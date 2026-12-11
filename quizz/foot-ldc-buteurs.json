@@ -1,0 +1,244 @@
+{
+  "id": "foot-ldc-buteurs",
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "titre": "Ligue des champions - Meilleurs buteurs de l’histoire (20)",
+  "type_indice": "Buts, pays",
+  "question": "Cite les 20 meilleurs buteurs de l’histoire de la Coupe d’Europe des clubs champions et de la Ligue des champions (buts contre son camp exclus)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "UEFA.com (API des statistiques)",
+    "repli": null,
+    "recoupement": "aucun (source unique, contrôle de tri et d’égalité)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "ldc-buteur-63706",
+      "indices": [
+        "141",
+        "POR"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "ldc-buteur-95803",
+      "indices": [
+        "129",
+        "ARG"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "ldc-buteur-250002096",
+      "indices": [
+        "109",
+        "POL"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "ldc-buteur-93321",
+      "indices": [
+        "90",
+        "FRA"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "ldc-buteur-250076574",
+      "indices": [
+        "76",
+        "FRA"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "ldc-buteur-26583",
+      "indices": [
+        "71",
+        "ESP"
+      ],
+      "affichee": "Raúl González",
+      "alias": [
+        "Raúl"
+      ]
+    },
+    {
+      "id": "ldc-buteur-250103758",
+      "indices": [
+        "62",
+        "NOR"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "ldc-buteur-38901",
+      "indices": [
+        "60",
+        "NED"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "van Nistelrooy",
+        "Nistelrooy"
+      ]
+    },
+    {
+      "id": "ldc-buteur-24271",
+      "indices": [
+        "59",
+        "UKR"
+      ],
+      "affichee": "Andriy Shevchenko",
+      "alias": [
+        "Shevchenko",
+        "Chevtchenko",
+        "Andrei Shevchenko"
+      ]
+    },
+    {
+      "id": "ldc-buteur-250016833",
+      "indices": [
+        "58",
+        "ENG"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "ldc-buteur-250003318",
+      "indices": [
+        "57",
+        "GER"
+      ],
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "ldc-buteur-250052469",
+      "indices": [
+        "54",
+        "EGY"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "ldc-buteur-24057",
+      "indices": [
+        "51",
+        "FRA"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "ldc-buteur-24353",
+      "indices": [
+        "50",
+        "ITA"
+      ],
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi",
+        "Pippo Inzaghi"
+      ]
+    },
+    {
+      "id": "ldc-buteur-38151",
+      "indices": [
+        "49",
+        "ESP"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "ldc-buteur-59217",
+      "indices": [
+        "49",
+        "SWE"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović",
+        "Zlatan"
+      ]
+    },
+    {
+      "id": "ldc-buteur-1903543",
+      "indices": [
+        "47",
+        "ARG"
+      ],
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero"
+      ]
+    },
+    {
+      "id": "ldc-buteur-37682",
+      "indices": [
+        "47",
+        "POR"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "ldc-buteur-250019498",
+      "indices": [
+        "45",
+        "FRA"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "ldc-buteur-70482",
+      "indices": [
+        "44",
+        "CIV"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    }
+  ],
+  "personnes": true
+}

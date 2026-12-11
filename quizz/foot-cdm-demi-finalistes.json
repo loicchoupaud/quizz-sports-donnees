@@ -1,0 +1,174 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-cdm-demi-finalistes",
+  "titre": "Coupe du monde - Pays dans le dernier carré au moins une fois",
+  "question": "Cite tous les pays qui ont atteint les demi-finales (ou la poule finale de 1950) de la Coupe du monde masculine",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Fjelstul (1930-2022), football-data.org (2026)",
+    "repli": null,
+    "recoupement": "matchs de demi-finale",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "foot-cdm-demi-finalistes-GER",
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-FRG",
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-ENG",
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-ARG",
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-AUT",
+      "affichee": "Autriche",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-BEL",
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-BRA",
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-BUL",
+      "affichee": "Bulgarie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-CHI",
+      "affichee": "Chili",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-KOR",
+      "affichee": "Corée du Sud",
+      "alias": [
+        "Corée"
+      ]
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-CRO",
+      "affichee": "Croatie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-ESP",
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-USA",
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-FRA",
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-HUN",
+      "affichee": "Hongrie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-ITA",
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-MAR",
+      "affichee": "Maroc",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-NED",
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-POL",
+      "affichee": "Pologne",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-POR",
+      "affichee": "Portugal",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-SWE",
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-TCH",
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-TUR",
+      "affichee": "Turquie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-URS",
+      "affichee": "Union soviétique",
+      "alias": [
+        "Union des républiques socialistes soviétiques",
+        "URSS",
+        "Union des Républiques socialistes soviétiques"
+      ]
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-URU",
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-demi-finalistes-YUG",
+      "affichee": "Yougoslavie",
+      "alias": []
+    }
+  ]
+}

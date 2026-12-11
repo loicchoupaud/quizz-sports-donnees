@@ -1,0 +1,405 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "euro-copa-can",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-copa-vainqueurs",
+  "titre": "Copa América - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les pays vainqueurs de la Copa América, édition par édition depuis 1916 (la Copa América Centenario de 2016 est comptée)",
+  "jusqu_a_edition": "2024",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès de la Copa América)",
+    "repli": null,
+    "recoupement": "RSSSF (Copa América Archive)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "copa1",
+      "indices": [
+        "1916"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa2",
+      "indices": [
+        "1917"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa3",
+      "indices": [
+        "1919"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa4",
+      "indices": [
+        "1920"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa5",
+      "indices": [
+        "1921"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa6",
+      "indices": [
+        "1922"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa7",
+      "indices": [
+        "1923"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa8",
+      "indices": [
+        "1924"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa9",
+      "indices": [
+        "1925"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa10",
+      "indices": [
+        "1926"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa11",
+      "indices": [
+        "1927"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa12",
+      "indices": [
+        "1929"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa13",
+      "indices": [
+        "1935"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa14",
+      "indices": [
+        "1937"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa15",
+      "indices": [
+        "1939"
+      ],
+      "affichee": "Pérou",
+      "alias": []
+    },
+    {
+      "id": "copa16",
+      "indices": [
+        "1941"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa17",
+      "indices": [
+        "1942"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa18",
+      "indices": [
+        "1945"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa19",
+      "indices": [
+        "1946"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa20",
+      "indices": [
+        "1947"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa21",
+      "indices": [
+        "1949"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa22",
+      "indices": [
+        "1953"
+      ],
+      "affichee": "Paraguay",
+      "alias": []
+    },
+    {
+      "id": "copa23",
+      "indices": [
+        "1955"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa24",
+      "indices": [
+        "1956"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa25",
+      "indices": [
+        "1957"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa26",
+      "indices": [
+        "1959"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa27",
+      "indices": [
+        "1959"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa28",
+      "indices": [
+        "1963"
+      ],
+      "affichee": "Bolivie",
+      "alias": []
+    },
+    {
+      "id": "copa29",
+      "indices": [
+        "1967"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa30",
+      "indices": [
+        "1975"
+      ],
+      "affichee": "Pérou",
+      "alias": []
+    },
+    {
+      "id": "copa31",
+      "indices": [
+        "1979"
+      ],
+      "affichee": "Paraguay",
+      "alias": []
+    },
+    {
+      "id": "copa32",
+      "indices": [
+        "1983"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa33",
+      "indices": [
+        "1987"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa34",
+      "indices": [
+        "1989"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa35",
+      "indices": [
+        "1991"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa36",
+      "indices": [
+        "1993"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa37",
+      "indices": [
+        "1995"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa38",
+      "indices": [
+        "1997"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa39",
+      "indices": [
+        "1999"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa40",
+      "indices": [
+        "2001"
+      ],
+      "affichee": "Colombie",
+      "alias": []
+    },
+    {
+      "id": "copa41",
+      "indices": [
+        "2004"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa42",
+      "indices": [
+        "2007"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa43",
+      "indices": [
+        "2011"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "copa44",
+      "indices": [
+        "2015"
+      ],
+      "affichee": "Chili",
+      "alias": []
+    },
+    {
+      "id": "copa45",
+      "indices": [
+        "2016"
+      ],
+      "affichee": "Chili",
+      "alias": []
+    },
+    {
+      "id": "copa46",
+      "indices": [
+        "2019"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "copa47",
+      "indices": [
+        "2021"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "copa48",
+      "indices": [
+        "2024"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    }
+  ]
+}

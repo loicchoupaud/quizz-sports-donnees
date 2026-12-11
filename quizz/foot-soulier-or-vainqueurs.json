@@ -1,0 +1,701 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "id": "foot-soulier-or-vainqueurs",
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "titre": "Soulier d’or - Tous les vainqueurs",
+  "type_indice": "Saison, pays, club",
+  "question": "Cite tous les vainqueurs du Soulier d’or européen, saison par saison depuis 1967-68 (non attribué de 1991-92 à 1995-96)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Soulier d’or européen)",
+    "repli": null,
+    "recoupement": "Wikidata (partiel : une quinzaine de vainqueurs datés)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "soulier-1967-eusebio",
+      "indices": [
+        "1967-68",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "soulier-1968-petar-jekov",
+      "indices": [
+        "1968-69",
+        "BUL",
+        "CSKA Sofia"
+      ],
+      "affichee": "Petar Jekov",
+      "alias": [
+        "Jekov"
+      ]
+    },
+    {
+      "id": "soulier-1969-gerd-muller",
+      "indices": [
+        "1969-70",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "soulier-1970-josip-skoblar",
+      "indices": [
+        "1970-71",
+        "YUG",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Josip Skoblar",
+      "alias": [
+        "Skoblar"
+      ]
+    },
+    {
+      "id": "soulier-1971-gerd-muller",
+      "indices": [
+        "1971-72",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "soulier-1972-eusebio",
+      "indices": [
+        "1972-73",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "soulier-1973-hector-yazalde",
+      "indices": [
+        "1973-74",
+        "ARG",
+        "Sporting Portugal"
+      ],
+      "affichee": "Héctor Yazalde",
+      "alias": [
+        "Yazalde"
+      ]
+    },
+    {
+      "id": "soulier-1974-dudu-georgescu",
+      "indices": [
+        "1974-75",
+        "ROU",
+        "Dinamo Bucarest"
+      ],
+      "affichee": "Dudu Georgescu",
+      "alias": [
+        "Georgescu"
+      ]
+    },
+    {
+      "id": "soulier-1975-sotiris-kaiafas",
+      "indices": [
+        "1975-76",
+        "CYP",
+        "Omónia Nicosie"
+      ],
+      "affichee": "Sotíris Kaïáfas",
+      "alias": [
+        "Kaïáfas"
+      ]
+    },
+    {
+      "id": "soulier-1976-dudu-georgescu",
+      "indices": [
+        "1976-77",
+        "ROU",
+        "Dinamo Bucarest"
+      ],
+      "affichee": "Dudu Georgescu",
+      "alias": [
+        "Georgescu"
+      ]
+    },
+    {
+      "id": "soulier-1977-hans-krankl",
+      "indices": [
+        "1977-78",
+        "AUT",
+        "Rapid Vienne"
+      ],
+      "affichee": "Hans Krankl",
+      "alias": [
+        "Krankl"
+      ]
+    },
+    {
+      "id": "soulier-1978-kees-kist",
+      "indices": [
+        "1978-79",
+        "NED",
+        "AZ Alkmaar"
+      ],
+      "affichee": "Kees Kist",
+      "alias": [
+        "Kist"
+      ]
+    },
+    {
+      "id": "soulier-1979-erwin-vandenbergh",
+      "indices": [
+        "1979-80",
+        "BEL",
+        "K Lierse SK"
+      ],
+      "affichee": "Erwin Vandenbergh",
+      "alias": [
+        "Vandenbergh"
+      ]
+    },
+    {
+      "id": "soulier-1980-georgi-slavkov",
+      "indices": [
+        "1980-81",
+        "BUL",
+        "Botev Plovdiv"
+      ],
+      "affichee": "Georgi Slavkov",
+      "alias": [
+        "Slavkov"
+      ]
+    },
+    {
+      "id": "soulier-1981-wim-kieft",
+      "indices": [
+        "1981-82",
+        "NED",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Wim Kieft",
+      "alias": [
+        "Kieft"
+      ]
+    },
+    {
+      "id": "soulier-1982-fernando-gomes",
+      "indices": [
+        "1982-83",
+        "POR",
+        "FC Porto"
+      ],
+      "affichee": "Fernando Gomes",
+      "alias": [
+        "Gomes"
+      ]
+    },
+    {
+      "id": "soulier-1983-ian-rush",
+      "indices": [
+        "1983-84",
+        "WAL",
+        "Liverpool FC"
+      ],
+      "affichee": "Ian Rush",
+      "alias": [
+        "Rush"
+      ]
+    },
+    {
+      "id": "soulier-1984-fernando-gomes",
+      "indices": [
+        "1984-85",
+        "POR",
+        "FC Porto"
+      ],
+      "affichee": "Fernando Gomes",
+      "alias": [
+        "Gomes"
+      ]
+    },
+    {
+      "id": "soulier-1985-marco-van-basten",
+      "indices": [
+        "1985-86",
+        "NED",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Van Basten",
+        "Basten"
+      ]
+    },
+    {
+      "id": "soulier-1986-toni-polster",
+      "indices": [
+        "1986-87",
+        "AUT",
+        "FK Austria Vienne"
+      ],
+      "affichee": "Toni Polster",
+      "alias": [
+        "Polster"
+      ]
+    },
+    {
+      "id": "soulier-1987-tanju-colak",
+      "indices": [
+        "1987-88",
+        "TUR",
+        "Galatasaray SK"
+      ],
+      "affichee": "Tanju Çolak",
+      "alias": [
+        "Çolak"
+      ]
+    },
+    {
+      "id": "soulier-1988-dorin-mateut",
+      "indices": [
+        "1988-89",
+        "ROU",
+        "Dinamo Bucarest"
+      ],
+      "affichee": "Dorin Mateuț",
+      "alias": [
+        "Mateuț"
+      ]
+    },
+    {
+      "id": "soulier-1989-hugo-sanchez",
+      "indices": [
+        "1989-90",
+        "MEX",
+        "Real Madrid"
+      ],
+      "affichee": "Hugo Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "soulier-1989-hristo-stoitchkov",
+      "indices": [
+        "1989-90",
+        "BUL",
+        "CSKA Sofia"
+      ],
+      "affichee": "Hristo Stoitchkov",
+      "alias": [
+        "Stoitchkov"
+      ]
+    },
+    {
+      "id": "soulier-1990-darko-pancev",
+      "indices": [
+        "1990-91",
+        "YUG",
+        "Étoile rouge de Belgrade"
+      ],
+      "affichee": "Darko Pančev",
+      "alias": [
+        "Pančev"
+      ]
+    },
+    {
+      "id": "soulier-1996-ronaldo",
+      "indices": [
+        "1996-97",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "soulier-1997-nikos-machlas",
+      "indices": [
+        "1997-98",
+        "GRE",
+        "Vitesse Arnhem"
+      ],
+      "affichee": "Níkos Machlás",
+      "alias": [
+        "Machlás"
+      ]
+    },
+    {
+      "id": "soulier-1998-mario-jardel",
+      "indices": [
+        "1998-99",
+        "BRA",
+        "FC Porto"
+      ],
+      "affichee": "Mário Jardel",
+      "alias": [
+        "Jardel"
+      ]
+    },
+    {
+      "id": "soulier-1999-kevin-phillips",
+      "indices": [
+        "1999-00",
+        "ENG",
+        "Sunderland AFC"
+      ],
+      "affichee": "Kevin Phillips",
+      "alias": [
+        "Phillips"
+      ]
+    },
+    {
+      "id": "soulier-2000-henrik-larsson",
+      "indices": [
+        "2000-01",
+        "SWE",
+        "Celtic FC"
+      ],
+      "affichee": "Henrik Larsson",
+      "alias": [
+        "Larsson"
+      ]
+    },
+    {
+      "id": "soulier-2001-mario-jardel",
+      "indices": [
+        "2001-02",
+        "BRA",
+        "Sporting Portugal"
+      ],
+      "affichee": "Mário Jardel",
+      "alias": [
+        "Jardel"
+      ]
+    },
+    {
+      "id": "soulier-2002-roy-makaay",
+      "indices": [
+        "2002-03",
+        "NED",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Roy Makaay",
+      "alias": [
+        "Makaay"
+      ]
+    },
+    {
+      "id": "soulier-2003-thierry-henry",
+      "indices": [
+        "2003-04",
+        "FRA",
+        "Arsenal FC"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "soulier-2004-thierry-henry",
+      "indices": [
+        "2004-05",
+        "FRA",
+        "Arsenal FC"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "soulier-2004-diego-forlan",
+      "indices": [
+        "2004-05",
+        "URU",
+        "Villarreal CF"
+      ],
+      "affichee": "Diego Forlán",
+      "alias": [
+        "Forlán"
+      ]
+    },
+    {
+      "id": "soulier-2005-luca-toni",
+      "indices": [
+        "2005-06",
+        "ITA",
+        "ACF Fiorentina"
+      ],
+      "affichee": "Luca Toni",
+      "alias": [
+        "Toni"
+      ]
+    },
+    {
+      "id": "soulier-2006-francesco-totti",
+      "indices": [
+        "2006-07",
+        "ITA",
+        "AS Rome"
+      ],
+      "affichee": "Francesco Totti",
+      "alias": [
+        "Totti"
+      ]
+    },
+    {
+      "id": "soulier-2007-cristiano-ronaldo",
+      "indices": [
+        "2007-08",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "soulier-2008-diego-forlan",
+      "indices": [
+        "2008-09",
+        "URU",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Forlán",
+      "alias": [
+        "Forlán"
+      ]
+    },
+    {
+      "id": "soulier-2009-lionel-messi",
+      "indices": [
+        "2009-10",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "soulier-2010-cristiano-ronaldo",
+      "indices": [
+        "2010-11",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "soulier-2011-lionel-messi",
+      "indices": [
+        "2011-12",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "soulier-2012-lionel-messi",
+      "indices": [
+        "2012-13",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "soulier-2013-cristiano-ronaldo",
+      "indices": [
+        "2013-14",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "soulier-2013-luis-suarez",
+      "indices": [
+        "2013-14",
+        "URU",
+        "Liverpool FC"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "soulier-2014-cristiano-ronaldo",
+      "indices": [
+        "2014-15",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "soulier-2015-luis-suarez",
+      "indices": [
+        "2015-16",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "soulier-2016-lionel-messi",
+      "indices": [
+        "2016-17",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "soulier-2017-lionel-messi",
+      "indices": [
+        "2017-18",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "soulier-2018-lionel-messi",
+      "indices": [
+        "2018-19",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "soulier-2019-ciro-immobile",
+      "indices": [
+        "2019-20",
+        "ITA",
+        "SS Lazio"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "soulier-2020-robert-lewandowski",
+      "indices": [
+        "2020-21",
+        "POL",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "soulier-2021-robert-lewandowski",
+      "indices": [
+        "2021-22",
+        "POL",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "soulier-2022-erling-haaland",
+      "indices": [
+        "2022-23",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "soulier-2023-harry-kane",
+      "indices": [
+        "2023-24",
+        "ENG",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "soulier-2024-kylian-mbappe",
+      "indices": [
+        "2024-25",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "soulier-2025-harry-kane",
+      "indices": [
+        "2025-26",
+        "ENG",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    }
+  ],
+  "personnes": true
+}

@@ -1,0 +1,346 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "id": "foot-ballon-dor-top30",
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "titre": "Ballon d’or 2026 - Top 30",
+  "type_indice": "Rang, pays",
+  "question": "Cite les 30 joueurs classés au Ballon d’or 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Ballon d’or 2026)",
+    "repli": null,
+    "recoupement": "podium recoupé avec la liste générale ; pas de 2e source indépendante",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "bo2026-1-harry-kane",
+      "indices": [
+        "1",
+        "ENG"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "bo2026-2-kylian-mbappe",
+      "indices": [
+        "2",
+        "FRA"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "bo2026-3-lamine-yamal",
+      "indices": [
+        "3",
+        "ESP"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "bo2026-4-rodri",
+      "indices": [
+        "4",
+        "ESP"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "bo2026-5-lionel-messi",
+      "indices": [
+        "5",
+        "ARG"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo2026-6-khvicha-kvaratskhelia",
+      "indices": [
+        "6",
+        "GEO"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ]
+    },
+    {
+      "id": "bo2026-7-ousmane-dembele",
+      "indices": [
+        "7",
+        "FRA"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "bo2026-8-erling-haaland",
+      "indices": [
+        "8",
+        "NOR"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "bo2026-9-michael-olise",
+      "indices": [
+        "9",
+        "FRA"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ]
+    },
+    {
+      "id": "bo2026-10-fabian-ruiz",
+      "indices": [
+        "10",
+        "ESP"
+      ],
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "bo2026-11-jude-bellingham",
+      "indices": [
+        "11",
+        "ENG"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "bo2026-12-pau-cubarsi",
+      "indices": [
+        "12",
+        "ESP"
+      ],
+      "affichee": "Pau Cubarsí",
+      "alias": [
+        "Cubarsí"
+      ]
+    },
+    {
+      "id": "bo2026-13-achraf-hakimi",
+      "indices": [
+        "13",
+        "MAR"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "bo2026-14-vitinha",
+      "indices": [
+        "14",
+        "POR"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "bo2026-15-declan-rice",
+      "indices": [
+        "15",
+        "ENG"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "bo2026-16-ferran-torres",
+      "indices": [
+        "16",
+        "ESP"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "bo2026-17-vinicius-junior",
+      "indices": [
+        "17",
+        "BRA"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "bo2026-18-marc-cucurella",
+      "indices": [
+        "18",
+        "ESP"
+      ],
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "id": "bo2026-19-joao-neves",
+      "indices": [
+        "19",
+        "POR"
+      ],
+      "affichee": "João Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "bo2026-20-willian-pacho",
+      "indices": [
+        "20",
+        "ECU"
+      ],
+      "affichee": "Willian Pacho",
+      "alias": [
+        "Pacho"
+      ]
+    },
+    {
+      "id": "bo2026-21-gabriel",
+      "indices": [
+        "21",
+        "BRA"
+      ],
+      "affichee": "Gabriel",
+      "alias": []
+    },
+    {
+      "id": "bo2026-22-lautaro-martinez",
+      "indices": [
+        "22",
+        "ARG"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "bo2026-23-nuno-mendes",
+      "indices": [
+        "23",
+        "POR"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "bo2026-24-luis-diaz",
+      "indices": [
+        "24",
+        "COL"
+      ],
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "id": "bo2026-25-marquinhos",
+      "indices": [
+        "25",
+        "BRA"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "bo2026-26-dayot-upamecano",
+      "indices": [
+        "26",
+        "FRA"
+      ],
+      "affichee": "Dayot Upamecano",
+      "alias": [
+        "Upamecano"
+      ]
+    },
+    {
+      "id": "bo2026-27-bruno-fernandes",
+      "indices": [
+        "27",
+        "POR"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "id": "bo2026-28-julian-quinones",
+      "indices": [
+        "28",
+        "MEX"
+      ],
+      "affichee": "Julián Quiñones",
+      "alias": [
+        "Quiñones"
+      ]
+    },
+    {
+      "id": "bo2026-29-sadio-mane",
+      "indices": [
+        "29",
+        "SEN"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "bo2026-29-william-saliba",
+      "indices": [
+        "29",
+        "FRA"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ]
+    }
+  ],
+  "personnes": true
+}

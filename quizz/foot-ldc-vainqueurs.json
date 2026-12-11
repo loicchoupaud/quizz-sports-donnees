@@ -1,0 +1,801 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "tolerance_fautes": 0,
+  "id": "foot-ldc-vainqueurs",
+  "type": "fixe",
+  "titre": "Ligue des champions - Vainqueur de chaque saison",
+  "type_indice": "Saison",
+  "question": "Cite les clubs vainqueurs de la Coupe des clubs champions européens puis de la Ligue des champions, saison par saison",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikidata",
+    "repli": null,
+    "recoupement": "UEFA.com (titres par club)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "ldc1955",
+      "indices": [
+        "1955-56"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc1956",
+      "indices": [
+        "1956-57"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc1957",
+      "indices": [
+        "1957-58"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc1958",
+      "indices": [
+        "1958-59"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc1959",
+      "indices": [
+        "1959-60"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc1960",
+      "indices": [
+        "1960-61"
+      ],
+      "affichee": "Benfica",
+      "alias": [
+        "SL Benfica",
+        "Benfica Lisbonne"
+      ]
+    },
+    {
+      "id": "ldc1961",
+      "indices": [
+        "1961-62"
+      ],
+      "affichee": "Benfica",
+      "alias": [
+        "SL Benfica",
+        "Benfica Lisbonne"
+      ]
+    },
+    {
+      "id": "ldc1962",
+      "indices": [
+        "1962-63"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "ldc1963",
+      "indices": [
+        "1963-64"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "ldc1964",
+      "indices": [
+        "1964-65"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "ldc1965",
+      "indices": [
+        "1965-66"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc1966",
+      "indices": [
+        "1966-67"
+      ],
+      "affichee": "Celtic",
+      "alias": [
+        "Celtic Glasgow",
+        "Celtic FC"
+      ]
+    },
+    {
+      "id": "ldc1967",
+      "indices": [
+        "1967-68"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "ldc1968",
+      "indices": [
+        "1968-69"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "ldc1969",
+      "indices": [
+        "1969-70"
+      ],
+      "affichee": "Feyenoord",
+      "alias": [
+        "Feyenoord Rotterdam"
+      ]
+    },
+    {
+      "id": "ldc1970",
+      "indices": [
+        "1970-71"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "ldc1971",
+      "indices": [
+        "1971-72"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "ldc1972",
+      "indices": [
+        "1972-73"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "ldc1973",
+      "indices": [
+        "1973-74"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "ldc1974",
+      "indices": [
+        "1974-75"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "ldc1975",
+      "indices": [
+        "1975-76"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "ldc1976",
+      "indices": [
+        "1976-77"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "ldc1977",
+      "indices": [
+        "1977-78"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "ldc1978",
+      "indices": [
+        "1978-79"
+      ],
+      "affichee": "Nottingham Forest",
+      "alias": [
+        "Forest",
+        "Nottingham"
+      ]
+    },
+    {
+      "id": "ldc1979",
+      "indices": [
+        "1979-80"
+      ],
+      "affichee": "Nottingham Forest",
+      "alias": [
+        "Forest",
+        "Nottingham"
+      ]
+    },
+    {
+      "id": "ldc1980",
+      "indices": [
+        "1980-81"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "ldc1981",
+      "indices": [
+        "1981-82"
+      ],
+      "affichee": "Aston Villa",
+      "alias": [
+        "Aston Villa FC",
+        "Villa"
+      ]
+    },
+    {
+      "id": "ldc1982",
+      "indices": [
+        "1982-83"
+      ],
+      "affichee": "Hambourg SV",
+      "alias": [
+        "Hambourg",
+        "Hamburg",
+        "Hamburger SV",
+        "HSV"
+      ]
+    },
+    {
+      "id": "ldc1983",
+      "indices": [
+        "1983-84"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "ldc1984",
+      "indices": [
+        "1984-85"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "ldc1985",
+      "indices": [
+        "1985-86"
+      ],
+      "affichee": "FCSB",
+      "alias": [
+        "Steaua Bucarest",
+        "Steaua București",
+        "Steaua"
+      ]
+    },
+    {
+      "id": "ldc1986",
+      "indices": [
+        "1986-87"
+      ],
+      "affichee": "FC Porto",
+      "alias": [
+        "Porto",
+        "Futebol Clube do Porto"
+      ]
+    },
+    {
+      "id": "ldc1987",
+      "indices": [
+        "1987-88"
+      ],
+      "affichee": "PSV Eindhoven",
+      "alias": [
+        "PSV"
+      ]
+    },
+    {
+      "id": "ldc1988",
+      "indices": [
+        "1988-89"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "ldc1989",
+      "indices": [
+        "1989-90"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "ldc1990",
+      "indices": [
+        "1990-91"
+      ],
+      "affichee": "Étoile rouge de Belgrade",
+      "alias": [
+        "Étoile rouge Belgrade",
+        "Crvena Zvezda",
+        "Red Star Belgrade"
+      ]
+    },
+    {
+      "id": "ldc1991",
+      "indices": [
+        "1991-92"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "ldc1992",
+      "indices": [
+        "1992-93"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "ldc1993",
+      "indices": [
+        "1993-94"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "ldc1994",
+      "indices": [
+        "1994-95"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "ldc1995",
+      "indices": [
+        "1995-96"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "ldc1996",
+      "indices": [
+        "1996-97"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "ldc1997",
+      "indices": [
+        "1997-98"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc1998",
+      "indices": [
+        "1998-99"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "ldc1999",
+      "indices": [
+        "1999-00"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc2000",
+      "indices": [
+        "2000-01"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "ldc2001",
+      "indices": [
+        "2001-02"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc2002",
+      "indices": [
+        "2002-03"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "ldc2003",
+      "indices": [
+        "2003-04"
+      ],
+      "affichee": "FC Porto",
+      "alias": [
+        "Porto",
+        "Futebol Clube do Porto"
+      ]
+    },
+    {
+      "id": "ldc2004",
+      "indices": [
+        "2004-05"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "ldc2005",
+      "indices": [
+        "2005-06"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "ldc2006",
+      "indices": [
+        "2006-07"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "ldc2007",
+      "indices": [
+        "2007-08"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "ldc2008",
+      "indices": [
+        "2008-09"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "ldc2009",
+      "indices": [
+        "2009-10"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "ldc2010",
+      "indices": [
+        "2010-11"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "ldc2011",
+      "indices": [
+        "2011-12"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "ldc2012",
+      "indices": [
+        "2012-13"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "ldc2013",
+      "indices": [
+        "2013-14"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc2014",
+      "indices": [
+        "2014-15"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "ldc2015",
+      "indices": [
+        "2015-16"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc2016",
+      "indices": [
+        "2016-17"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc2017",
+      "indices": [
+        "2017-18"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc2018",
+      "indices": [
+        "2018-19"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "ldc2019",
+      "indices": [
+        "2019-20"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "ldc2020",
+      "indices": [
+        "2020-21"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "ldc2021",
+      "indices": [
+        "2021-22"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc2022",
+      "indices": [
+        "2022-23"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City"
+      ]
+    },
+    {
+      "id": "ldc2023",
+      "indices": [
+        "2023-24"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "ldc2024",
+      "indices": [
+        "2024-25"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "ldc2025",
+      "indices": [
+        "2025-26"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    }
+  ]
+}

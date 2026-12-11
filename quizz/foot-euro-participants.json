@@ -1,0 +1,253 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "euro-copa-can",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "jusqu_a_edition": "2024",
+  "id": "foot-euro-participants",
+  "titre": "Euro - Pays ayant participé à une phase finale",
+  "question": "Cite tous les pays qui ont disputé au moins une phase finale du championnat d’Europe (les anciens pays comptent à part)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikidata (1960-1976), API UEFA (1980-2024)",
+    "repli": null,
+    "recoupement": "Wikidata (1980-2020), football-data.org (2024)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "euro-participants-ALB",
+      "affichee": "Albanie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-GER",
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-FRG",
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "euro-participants-ENG",
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-AUT",
+      "affichee": "Autriche",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-BEL",
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-BUL",
+      "affichee": "Bulgarie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-CIS",
+      "affichee": "Communauté des États indépendants",
+      "alias": [
+        "CEI"
+      ]
+    },
+    {
+      "id": "euro-participants-CRO",
+      "affichee": "Croatie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-DEN",
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-SCO",
+      "affichee": "Écosse",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-ESP",
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-FIN",
+      "affichee": "Finlande",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-FRA",
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-GEO",
+      "affichee": "Géorgie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-GRE",
+      "affichee": "Grèce",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-HUN",
+      "affichee": "Hongrie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-IRL",
+      "affichee": "Irlande",
+      "alias": [
+        "République d'Irlande",
+        "Eire"
+      ]
+    },
+    {
+      "id": "euro-participants-NIR",
+      "affichee": "Irlande du Nord",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-ISL",
+      "affichee": "Islande",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-ITA",
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-LVA",
+      "affichee": "Lettonie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-MKD",
+      "affichee": "Macédoine du Nord",
+      "alias": [
+        "Macédoine"
+      ]
+    },
+    {
+      "id": "euro-participants-NOR",
+      "affichee": "Norvège",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-WAL",
+      "affichee": "Pays de Galles",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-NED",
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "euro-participants-POL",
+      "affichee": "Pologne",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-POR",
+      "affichee": "Portugal",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-ROU",
+      "affichee": "Roumanie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-RUS",
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-SRB",
+      "affichee": "Serbie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-SVK",
+      "affichee": "Slovaquie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-SVN",
+      "affichee": "Slovénie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-SWE",
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-SUI",
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-TCH",
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "euro-participants-CZE",
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "euro-participants-TUR",
+      "affichee": "Turquie",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-UKR",
+      "affichee": "Ukraine",
+      "alias": []
+    },
+    {
+      "id": "euro-participants-URS",
+      "affichee": "Union soviétique",
+      "alias": [
+        "Union des républiques socialistes soviétiques",
+        "URSS",
+        "Union des Républiques socialistes soviétiques"
+      ]
+    },
+    {
+      "id": "euro-participants-YUG",
+      "affichee": "Yougoslavie",
+      "alias": []
+    }
+  ]
+}

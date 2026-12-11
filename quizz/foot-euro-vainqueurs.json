@@ -1,0 +1,183 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "euro-copa-can",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "jusqu_a_edition": "2024",
+  "id": "foot-euro-vainqueurs",
+  "titre": "Euro - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les pays vainqueurs du championnat d’Europe des nations, édition par édition",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "UEFA.com (1960-2020), football-data.org (2024)",
+    "repli": null,
+    "recoupement": "football-data.org, Wikidata",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "euro1960",
+      "indices": [
+        "1960"
+      ],
+      "affichee": "Union soviétique",
+      "alias": [
+        "Union des républiques socialistes soviétiques",
+        "URSS",
+        "Union des Républiques socialistes soviétiques"
+      ]
+    },
+    {
+      "id": "euro1964",
+      "indices": [
+        "1964"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "euro1968",
+      "indices": [
+        "1968"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "euro1972",
+      "indices": [
+        "1972"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "euro1976",
+      "indices": [
+        "1976"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "euro1980",
+      "indices": [
+        "1980"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "euro1984",
+      "indices": [
+        "1984"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "euro1988",
+      "indices": [
+        "1988"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "euro1992",
+      "indices": [
+        "1992"
+      ],
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "euro1996",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "euro2000",
+      "indices": [
+        "2000"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "euro2004",
+      "indices": [
+        "2004"
+      ],
+      "affichee": "Grèce",
+      "alias": []
+    },
+    {
+      "id": "euro2008",
+      "indices": [
+        "2008"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "euro2012",
+      "indices": [
+        "2012"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "euro2016",
+      "indices": [
+        "2016"
+      ],
+      "affichee": "Portugal",
+      "alias": []
+    },
+    {
+      "id": "euro2020",
+      "indices": [
+        "2020"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "euro2024",
+      "indices": [
+        "2024"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    }
+  ]
+}

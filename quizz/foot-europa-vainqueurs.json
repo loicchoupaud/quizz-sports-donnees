@@ -1,0 +1,639 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "tolerance_fautes": 0,
+  "id": "foot-europa-vainqueurs",
+  "type": "fixe",
+  "titre": "Ligue Europa - Vainqueur de chaque saison",
+  "type_indice": "Saison",
+  "question": "Cite les clubs vainqueurs de la Coupe UEFA puis de la Ligue Europa, saison par saison (depuis 1971-72)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikidata (Coupe UEFA et Ligue Europa)",
+    "repli": null,
+    "recoupement": "UEFA.com (titres par club)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "uel1971",
+      "indices": [
+        "1971-72"
+      ],
+      "affichee": "Tottenham",
+      "alias": [
+        "Tottenham Hotspur",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "uel1972",
+      "indices": [
+        "1972-73"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "uel1973",
+      "indices": [
+        "1973-74"
+      ],
+      "affichee": "Feyenoord",
+      "alias": [
+        "Feyenoord Rotterdam"
+      ]
+    },
+    {
+      "id": "uel1974",
+      "indices": [
+        "1974-75"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Mönchengladbach",
+        "Gladbach",
+        "Borussia M'gladbach"
+      ]
+    },
+    {
+      "id": "uel1975",
+      "indices": [
+        "1975-76"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "uel1976",
+      "indices": [
+        "1976-77"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "uel1977",
+      "indices": [
+        "1977-78"
+      ],
+      "affichee": "PSV Eindhoven",
+      "alias": [
+        "PSV"
+      ]
+    },
+    {
+      "id": "uel1978",
+      "indices": [
+        "1978-79"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Mönchengladbach",
+        "Gladbach",
+        "Borussia M'gladbach"
+      ]
+    },
+    {
+      "id": "uel1979",
+      "indices": [
+        "1979-80"
+      ],
+      "affichee": "Eintracht Francfort",
+      "alias": [
+        "Francfort",
+        "Eintracht Frankfurt",
+        "Frankfurt"
+      ]
+    },
+    {
+      "id": "uel1980",
+      "indices": [
+        "1980-81"
+      ],
+      "affichee": "Ipswich Town",
+      "alias": [
+        "Ipswich"
+      ]
+    },
+    {
+      "id": "uel1981",
+      "indices": [
+        "1981-82"
+      ],
+      "affichee": "IFK Göteborg",
+      "alias": [
+        "Göteborg",
+        "Gothenburg"
+      ]
+    },
+    {
+      "id": "uel1982",
+      "indices": [
+        "1982-83"
+      ],
+      "affichee": "Anderlecht",
+      "alias": [
+        "RSC Anderlecht"
+      ]
+    },
+    {
+      "id": "uel1983",
+      "indices": [
+        "1983-84"
+      ],
+      "affichee": "Tottenham",
+      "alias": [
+        "Tottenham Hotspur",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "uel1984",
+      "indices": [
+        "1984-85"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "uel1985",
+      "indices": [
+        "1985-86"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "uel1986",
+      "indices": [
+        "1986-87"
+      ],
+      "affichee": "IFK Göteborg",
+      "alias": [
+        "Göteborg",
+        "Gothenburg"
+      ]
+    },
+    {
+      "id": "uel1987",
+      "indices": [
+        "1987-88"
+      ],
+      "affichee": "Bayer Leverkusen",
+      "alias": [
+        "Leverkusen"
+      ]
+    },
+    {
+      "id": "uel1988",
+      "indices": [
+        "1988-89"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli",
+        "SSC Naples",
+        "Società Sportiva Calcio Napoli"
+      ]
+    },
+    {
+      "id": "uel1989",
+      "indices": [
+        "1989-90"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "uel1990",
+      "indices": [
+        "1990-91"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "uel1991",
+      "indices": [
+        "1991-92"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "uel1992",
+      "indices": [
+        "1992-93"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "uel1993",
+      "indices": [
+        "1993-94"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "uel1994",
+      "indices": [
+        "1994-95"
+      ],
+      "affichee": "Parme",
+      "alias": [
+        "Parma",
+        "Parme Calcio 1913"
+      ]
+    },
+    {
+      "id": "uel1995",
+      "indices": [
+        "1995-96"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "uel1996",
+      "indices": [
+        "1996-97"
+      ],
+      "affichee": "Schalke 04",
+      "alias": [
+        "Schalke",
+        "FC Schalke 04"
+      ]
+    },
+    {
+      "id": "uel1997",
+      "indices": [
+        "1997-98"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "uel1998",
+      "indices": [
+        "1998-99"
+      ],
+      "affichee": "Parme",
+      "alias": [
+        "Parma",
+        "Parme Calcio 1913"
+      ]
+    },
+    {
+      "id": "uel1999",
+      "indices": [
+        "1999-00"
+      ],
+      "affichee": "Galatasaray",
+      "alias": [
+        "Galatasaray SK"
+      ]
+    },
+    {
+      "id": "uel2000",
+      "indices": [
+        "2000-01"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "uel2001",
+      "indices": [
+        "2001-02"
+      ],
+      "affichee": "Feyenoord",
+      "alias": [
+        "Feyenoord Rotterdam"
+      ]
+    },
+    {
+      "id": "uel2002",
+      "indices": [
+        "2002-03"
+      ],
+      "affichee": "FC Porto",
+      "alias": [
+        "Porto",
+        "Futebol Clube do Porto"
+      ]
+    },
+    {
+      "id": "uel2003",
+      "indices": [
+        "2003-04"
+      ],
+      "affichee": "Valence",
+      "alias": [
+        "Valencia",
+        "Valence CF",
+        "Valencia CF"
+      ]
+    },
+    {
+      "id": "uel2004",
+      "indices": [
+        "2004-05"
+      ],
+      "affichee": "CSKA Moscou",
+      "alias": [
+        "CSKA Moskva",
+        "CSKA"
+      ]
+    },
+    {
+      "id": "uel2005",
+      "indices": [
+        "2005-06"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "uel2006",
+      "indices": [
+        "2006-07"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "uel2007",
+      "indices": [
+        "2007-08"
+      ],
+      "affichee": "Zénith Saint-Pétersbourg",
+      "alias": [
+        "Zénith",
+        "Zenit",
+        "Zenit Saint-Pétersbourg"
+      ]
+    },
+    {
+      "id": "uel2008",
+      "indices": [
+        "2008-09"
+      ],
+      "affichee": "Chakhtar Donetsk",
+      "alias": [
+        "Shakhtar",
+        "Shaktar",
+        "Shakhtar Donetsk",
+        "Chakhtar"
+      ]
+    },
+    {
+      "id": "uel2009",
+      "indices": [
+        "2009-10"
+      ],
+      "affichee": "Atlético de Madrid",
+      "alias": [
+        "Atlético",
+        "Atletico Madrid",
+        "Atleti"
+      ]
+    },
+    {
+      "id": "uel2010",
+      "indices": [
+        "2010-11"
+      ],
+      "affichee": "FC Porto",
+      "alias": [
+        "Porto",
+        "Futebol Clube do Porto"
+      ]
+    },
+    {
+      "id": "uel2011",
+      "indices": [
+        "2011-12"
+      ],
+      "affichee": "Atlético de Madrid",
+      "alias": [
+        "Atlético",
+        "Atletico Madrid",
+        "Atleti"
+      ]
+    },
+    {
+      "id": "uel2012",
+      "indices": [
+        "2012-13"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "uel2013",
+      "indices": [
+        "2013-14"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "uel2014",
+      "indices": [
+        "2014-15"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "uel2015",
+      "indices": [
+        "2015-16"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "uel2016",
+      "indices": [
+        "2016-17"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "uel2017",
+      "indices": [
+        "2017-18"
+      ],
+      "affichee": "Atlético de Madrid",
+      "alias": [
+        "Atlético",
+        "Atletico Madrid",
+        "Atleti"
+      ]
+    },
+    {
+      "id": "uel2018",
+      "indices": [
+        "2018-19"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "uel2019",
+      "indices": [
+        "2019-20"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "uel2020",
+      "indices": [
+        "2020-21"
+      ],
+      "affichee": "Villarreal",
+      "alias": [
+        "Villarreal CF"
+      ]
+    },
+    {
+      "id": "uel2021",
+      "indices": [
+        "2021-22"
+      ],
+      "affichee": "Eintracht Francfort",
+      "alias": [
+        "Francfort",
+        "Eintracht Frankfurt",
+        "Frankfurt"
+      ]
+    },
+    {
+      "id": "uel2022",
+      "indices": [
+        "2022-23"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "uel2023",
+      "indices": [
+        "2023-24"
+      ],
+      "affichee": "Atalanta",
+      "alias": [
+        "Atalanta Bergame",
+        "Atalanta Bergamo"
+      ]
+    },
+    {
+      "id": "uel2024",
+      "indices": [
+        "2024-25"
+      ],
+      "affichee": "Tottenham",
+      "alias": [
+        "Tottenham Hotspur",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "uel2025",
+      "indices": [
+        "2025-26"
+      ],
+      "affichee": "Aston Villa",
+      "alias": [
+        "Aston Villa FC",
+        "Villa"
+      ]
+    }
+  ]
+}

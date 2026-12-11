@@ -1,0 +1,395 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "championnats",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-champions",
+  "type": "fixe",
+  "titre": "Premier League - Champion de chaque saison",
+  "type_indice": "Saison",
+  "question": "Cite les clubs champions d’Angleterre depuis la création de la Premier League (1992-93), saison par saison",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès de la Premier League)",
+    "repli": null,
+    "recoupement": "football-data.org (1992-2022) et Wikidata",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "pl1993",
+      "indices": [
+        "1992-93"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl1994",
+      "indices": [
+        "1993-94"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl1995",
+      "indices": [
+        "1994-95"
+      ],
+      "affichee": "Blackburn Rovers",
+      "alias": [
+        "Blackburn"
+      ]
+    },
+    {
+      "id": "pl1996",
+      "indices": [
+        "1995-96"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl1997",
+      "indices": [
+        "1996-97"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl1998",
+      "indices": [
+        "1997-98"
+      ],
+      "affichee": "Arsenal",
+      "alias": [
+        "Arsenal FC"
+      ]
+    },
+    {
+      "id": "pl1999",
+      "indices": [
+        "1998-99"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2000",
+      "indices": [
+        "1999-00"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2001",
+      "indices": [
+        "2000-01"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2002",
+      "indices": [
+        "2001-02"
+      ],
+      "affichee": "Arsenal",
+      "alias": [
+        "Arsenal FC"
+      ]
+    },
+    {
+      "id": "pl2003",
+      "indices": [
+        "2002-03"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2004",
+      "indices": [
+        "2003-04"
+      ],
+      "affichee": "Arsenal",
+      "alias": [
+        "Arsenal FC"
+      ]
+    },
+    {
+      "id": "pl2005",
+      "indices": [
+        "2004-05"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "pl2006",
+      "indices": [
+        "2005-06"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "pl2007",
+      "indices": [
+        "2006-07"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2008",
+      "indices": [
+        "2007-08"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2009",
+      "indices": [
+        "2008-09"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2010",
+      "indices": [
+        "2009-10"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "pl2011",
+      "indices": [
+        "2010-11"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2012",
+      "indices": [
+        "2011-12"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl2013",
+      "indices": [
+        "2012-13"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl2014",
+      "indices": [
+        "2013-14"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl2015",
+      "indices": [
+        "2014-15"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "pl2016",
+      "indices": [
+        "2015-16"
+      ],
+      "affichee": "Leicester City",
+      "alias": [
+        "Leicester"
+      ]
+    },
+    {
+      "id": "pl2017",
+      "indices": [
+        "2016-17"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "pl2018",
+      "indices": [
+        "2017-18"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl2019",
+      "indices": [
+        "2018-19"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl2020",
+      "indices": [
+        "2019-20"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "pl2021",
+      "indices": [
+        "2020-21"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl2022",
+      "indices": [
+        "2021-22"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl2023",
+      "indices": [
+        "2022-23"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl2024",
+      "indices": [
+        "2023-24"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl2025",
+      "indices": [
+        "2024-25"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "pl2026",
+      "indices": [
+        "2025-26"
+      ],
+      "affichee": "Arsenal",
+      "alias": [
+        "Arsenal FC"
+      ]
+    }
+  ]
+}

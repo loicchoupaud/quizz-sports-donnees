@@ -1,0 +1,522 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-cdm-participants",
+  "titre": "Coupe du monde - Pays ayant participé à une phase finale",
+  "question": "Cite tous les pays qui ont disputé au moins une phase finale de la Coupe du monde masculine (les anciens pays comptent à part)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Fjelstul (1930-2022), football-data.org (2026)",
+    "repli": null,
+    "recoupement": "Wikidata",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "foot-cdm-participants-RSA",
+      "affichee": "Afrique du Sud",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-ALG",
+      "affichee": "Algérie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-GER",
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-FRG",
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-ENG",
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-ANG",
+      "affichee": "Angola",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-KSA",
+      "affichee": "Arabie saoudite",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-ARG",
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-AUS",
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-AUT",
+      "affichee": "Autriche",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-BEL",
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-BOL",
+      "affichee": "Bolivie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-BIH",
+      "affichee": "Bosnie-Herzégovine",
+      "alias": [
+        "Bosnie"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-BRA",
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-BUL",
+      "affichee": "Bulgarie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CMR",
+      "affichee": "Cameroun",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CAN",
+      "affichee": "Canada",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CPV",
+      "affichee": "Cap-Vert",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CHI",
+      "affichee": "Chili",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CHN",
+      "affichee": "Chine",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-COL",
+      "affichee": "Colombie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-PRK",
+      "affichee": "Corée du Nord",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-KOR",
+      "affichee": "Corée du Sud",
+      "alias": [
+        "Corée"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-CRC",
+      "affichee": "Costa Rica",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CIV",
+      "affichee": "Côte d'Ivoire",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CRO",
+      "affichee": "Croatie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CUB",
+      "affichee": "Cuba",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-CUW",
+      "affichee": "Curaçao",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-DEN",
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-SCO",
+      "affichee": "Écosse",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-EGY",
+      "affichee": "Égypte",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-UAE",
+      "affichee": "Émirats arabes unis",
+      "alias": [
+        "Emirats"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-ECU",
+      "affichee": "Équateur",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-ESP",
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-USA",
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-FRA",
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-GHA",
+      "affichee": "Ghana",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-GRE",
+      "affichee": "Grèce",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-HAI",
+      "affichee": "Haïti",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-HON",
+      "affichee": "Honduras",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-HUN",
+      "affichee": "Hongrie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-INH",
+      "affichee": "Indes orientales néerlandaises",
+      "alias": [
+        "Indes néerlandaises",
+        "Indes orientales hollandaises",
+        "Indes orientales neerlandaises"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-IRQ",
+      "affichee": "Irak",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-IRN",
+      "affichee": "Iran",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-IRL",
+      "affichee": "Irlande",
+      "alias": [
+        "République d'Irlande",
+        "Eire"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-NIR",
+      "affichee": "Irlande du Nord",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-ISL",
+      "affichee": "Islande",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-ISR",
+      "affichee": "Israël",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-ITA",
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-JAM",
+      "affichee": "Jamaïque",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-JPN",
+      "affichee": "Japon",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-JOR",
+      "affichee": "Jordanie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-KUW",
+      "affichee": "Koweït",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-MAR",
+      "affichee": "Maroc",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-MEX",
+      "affichee": "Mexique",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-NGA",
+      "affichee": "Nigeria",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-NOR",
+      "affichee": "Norvège",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-NZL",
+      "affichee": "Nouvelle-Zélande",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-UZB",
+      "affichee": "Ouzbékistan",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-PAN",
+      "affichee": "Panama",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-PAR",
+      "affichee": "Paraguay",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-WAL",
+      "affichee": "Pays de Galles",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-NED",
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-PER",
+      "affichee": "Pérou",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-POL",
+      "affichee": "Pologne",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-POR",
+      "affichee": "Portugal",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-QAT",
+      "affichee": "Qatar",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-GDR",
+      "affichee": "République démocratique allemande",
+      "alias": [
+        "Allemagne de l'Est",
+        "DDR",
+        "RDA",
+        "République démocratique d'Allemagne"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-COD",
+      "affichee": "République démocratique du Congo",
+      "alias": [
+        "RD Congo",
+        "Congo-Kinshasa"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-ROU",
+      "affichee": "Roumanie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-RUS",
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-SLV",
+      "affichee": "Salvador",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-SEN",
+      "affichee": "Sénégal",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-SRB",
+      "affichee": "Serbie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-SCG",
+      "affichee": "Serbie-et-Monténégro",
+      "alias": [
+        "Serbie et Montenegro",
+        "Serbie-Monténégro"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-SVK",
+      "affichee": "Slovaquie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-SVN",
+      "affichee": "Slovénie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-SWE",
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-SUI",
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-TCH",
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-CZE",
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-TOG",
+      "affichee": "Togo",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-TRI",
+      "affichee": "Trinité-et-Tobago",
+      "alias": [
+        "Trinité"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-TUN",
+      "affichee": "Tunisie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-TUR",
+      "affichee": "Turquie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-UKR",
+      "affichee": "Ukraine",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-URS",
+      "affichee": "Union soviétique",
+      "alias": [
+        "Union des républiques socialistes soviétiques",
+        "URSS",
+        "Union des Républiques socialistes soviétiques"
+      ]
+    },
+    {
+      "id": "foot-cdm-participants-URU",
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-YUG",
+      "affichee": "Yougoslavie",
+      "alias": []
+    },
+    {
+      "id": "foot-cdm-participants-ZAI",
+      "affichee": "Zaïre",
+      "alias": [
+        "République du Zaïre"
+      ]
+    }
+  ]
+}

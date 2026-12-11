@@ -1,0 +1,894 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "id": "foot-ldc-entraineurs",
+  "categorie": "coupes-europe",
+  "type": "fixe",
+  "titre": "Ligue des champions - Entraîneurs vainqueurs",
+  "type_indice": "Saison, pays, club",
+  "question": "Cite les entraîneurs vainqueurs de la Coupe des clubs champions européens puis de la Ligue des champions, saison par saison",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (UEFA Champions League winning managers)",
+    "repli": null,
+    "recoupement": "RSSSF (titres par entraîneur)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "ldc-entraineur-1956",
+      "indices": [
+        "1955-56",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Villalonga",
+      "alias": [
+        "Villalonga"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1957",
+      "indices": [
+        "1956-57",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Villalonga",
+      "alias": [
+        "Villalonga"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1958",
+      "indices": [
+        "1957-58",
+        "ARG",
+        "Real Madrid"
+      ],
+      "affichee": "Luis Carniglia",
+      "alias": [
+        "Carniglia"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1959",
+      "indices": [
+        "1958-59",
+        "ARG",
+        "Real Madrid"
+      ],
+      "affichee": "Luis Carniglia",
+      "alias": [
+        "Carniglia"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1960",
+      "indices": [
+        "1959-60",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1961",
+      "indices": [
+        "1960-61",
+        "HUN",
+        "Benfica"
+      ],
+      "affichee": "Béla Guttmann",
+      "alias": [
+        "Guttmann"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1962",
+      "indices": [
+        "1961-62",
+        "HUN",
+        "Benfica"
+      ],
+      "affichee": "Béla Guttmann",
+      "alias": [
+        "Guttmann"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1963",
+      "indices": [
+        "1962-63",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Nereo Rocco",
+      "alias": [
+        "Rocco"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1964",
+      "indices": [
+        "1963-64",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1965",
+      "indices": [
+        "1964-65",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1966",
+      "indices": [
+        "1965-66",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1967",
+      "indices": [
+        "1966-67",
+        "SCO",
+        "Celtic"
+      ],
+      "affichee": "Jock Stein",
+      "alias": [
+        "Stein"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1968",
+      "indices": [
+        "1967-68",
+        "SCO",
+        "Manchester United"
+      ],
+      "affichee": "Matt Busby",
+      "alias": [
+        "Busby"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1969",
+      "indices": [
+        "1968-69",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Nereo Rocco",
+      "alias": [
+        "Rocco"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1970",
+      "indices": [
+        "1969-70",
+        "AUT",
+        "Feyenoord"
+      ],
+      "affichee": "Ernst Happel",
+      "alias": [
+        "Happel"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1971",
+      "indices": [
+        "1970-71",
+        "NED",
+        "Ajax"
+      ],
+      "affichee": "Rinus Michels",
+      "alias": [
+        "Michels"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1972",
+      "indices": [
+        "1971-72",
+        "ROU",
+        "Ajax"
+      ],
+      "affichee": "Ștefan Kovács",
+      "alias": [
+        "Kovács"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1973",
+      "indices": [
+        "1972-73",
+        "ROU",
+        "Ajax"
+      ],
+      "affichee": "Ștefan Kovács",
+      "alias": [
+        "Kovács"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1974",
+      "indices": [
+        "1973-74",
+        "FRG",
+        "Bayern Munich"
+      ],
+      "affichee": "Udo Lattek",
+      "alias": [
+        "Lattek"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1975",
+      "indices": [
+        "1974-75",
+        "FRG",
+        "Bayern Munich"
+      ],
+      "affichee": "Dettmar Cramer",
+      "alias": [
+        "Cramer"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1976",
+      "indices": [
+        "1975-76",
+        "FRG",
+        "Bayern Munich"
+      ],
+      "affichee": "Dettmar Cramer",
+      "alias": [
+        "Cramer"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1977",
+      "indices": [
+        "1976-77",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Bob Paisley",
+      "alias": [
+        "Paisley",
+        "Robert Paisley"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1978",
+      "indices": [
+        "1977-78",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Bob Paisley",
+      "alias": [
+        "Paisley",
+        "Robert Paisley"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1979",
+      "indices": [
+        "1978-79",
+        "ENG",
+        "Nottingham Forest"
+      ],
+      "affichee": "Brian Clough",
+      "alias": [
+        "Clough"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1980",
+      "indices": [
+        "1979-80",
+        "ENG",
+        "Nottingham Forest"
+      ],
+      "affichee": "Brian Clough",
+      "alias": [
+        "Clough"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1981",
+      "indices": [
+        "1980-81",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Bob Paisley",
+      "alias": [
+        "Paisley",
+        "Robert Paisley"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1982",
+      "indices": [
+        "1981-82",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Tony Barton",
+      "alias": [
+        "Barton",
+        "Anthony Barton"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1983",
+      "indices": [
+        "1982-83",
+        "AUT",
+        "Hambourg SV"
+      ],
+      "affichee": "Ernst Happel",
+      "alias": [
+        "Happel"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1984",
+      "indices": [
+        "1983-84",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Joe Fagan",
+      "alias": [
+        "Fagan"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1985",
+      "indices": [
+        "1984-85",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1986",
+      "indices": [
+        "1985-86",
+        "ROU",
+        "FCSB"
+      ],
+      "affichee": "Emerich Jenei",
+      "alias": [
+        "Jenei"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1987",
+      "indices": [
+        "1986-87",
+        "POR",
+        "FC Porto"
+      ],
+      "affichee": "Artur Jorge",
+      "alias": [
+        "Jorge"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1988",
+      "indices": [
+        "1987-88",
+        "NED",
+        "PSV Eindhoven"
+      ],
+      "affichee": "Guus Hiddink",
+      "alias": [
+        "Hiddink"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1989",
+      "indices": [
+        "1988-89",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Arrigo Sacchi",
+      "alias": [
+        "Sacchi"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1990",
+      "indices": [
+        "1989-90",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Arrigo Sacchi",
+      "alias": [
+        "Sacchi"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1991",
+      "indices": [
+        "1990-91",
+        "YUG",
+        "Étoile rouge de Belgrade"
+      ],
+      "affichee": "Ljupko Petrović",
+      "alias": [
+        "Petrović",
+        "Petrovic",
+        "Ljubomir Petrović",
+        "Ljubomir Petrovic"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1992",
+      "indices": [
+        "1991-92",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff",
+        "Cruĳff"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1993",
+      "indices": [
+        "1992-93",
+        "BEL",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Raymond Goethals",
+      "alias": [
+        "Goethals"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1994",
+      "indices": [
+        "1993-94",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1995",
+      "indices": [
+        "1994-95",
+        "NED",
+        "Ajax"
+      ],
+      "affichee": "Louis van Gaal",
+      "alias": [
+        "Van Gaal",
+        "Gaal"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1996",
+      "indices": [
+        "1995-96",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Marcello Lippi",
+      "alias": [
+        "Lippi"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1997",
+      "indices": [
+        "1996-97",
+        "GER",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Ottmar Hitzfeld",
+      "alias": [
+        "Hitzfeld"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1998",
+      "indices": [
+        "1997-98",
+        "GER",
+        "Real Madrid"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-1999",
+      "indices": [
+        "1998-99",
+        "SCO",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2000",
+      "indices": [
+        "1999-00",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Vicente del Bosque",
+      "alias": [
+        "Del Bosque",
+        "Bosque"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2001",
+      "indices": [
+        "2000-01",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Ottmar Hitzfeld",
+      "alias": [
+        "Hitzfeld"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2002",
+      "indices": [
+        "2001-02",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Vicente del Bosque",
+      "alias": [
+        "Del Bosque",
+        "Bosque"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2003",
+      "indices": [
+        "2002-03",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2004",
+      "indices": [
+        "2003-04",
+        "POR",
+        "FC Porto"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2005",
+      "indices": [
+        "2004-05",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2006",
+      "indices": [
+        "2005-06",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard",
+        "Frank Rĳkaard"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2007",
+      "indices": [
+        "2006-07",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2008",
+      "indices": [
+        "2007-08",
+        "SCO",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2009",
+      "indices": [
+        "2008-09",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola",
+        "Josep Guardiola"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2010",
+      "indices": [
+        "2009-10",
+        "POR",
+        "Inter Milan"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2011",
+      "indices": [
+        "2010-11",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola",
+        "Josep Guardiola"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2012",
+      "indices": [
+        "2011-12",
+        "ITA",
+        "Chelsea"
+      ],
+      "affichee": "Roberto Di Matteo",
+      "alias": [
+        "Di Matteo",
+        "Matteo"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2013",
+      "indices": [
+        "2012-13",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2014",
+      "indices": [
+        "2013-14",
+        "ITA",
+        "Real Madrid"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2015",
+      "indices": [
+        "2014-15",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique",
+        "Luis Enrique Martínez"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2016",
+      "indices": [
+        "2015-16",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2017",
+      "indices": [
+        "2016-17",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2018",
+      "indices": [
+        "2017-18",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2019",
+      "indices": [
+        "2018-19",
+        "GER",
+        "Liverpool"
+      ],
+      "affichee": "Jürgen Klopp",
+      "alias": [
+        "Klopp"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2020",
+      "indices": [
+        "2019-20",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Hansi Flick",
+      "alias": [
+        "Flick"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2021",
+      "indices": [
+        "2020-21",
+        "GER",
+        "Chelsea"
+      ],
+      "affichee": "Thomas Tuchel",
+      "alias": [
+        "Tuchel"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2022",
+      "indices": [
+        "2021-22",
+        "ITA",
+        "Real Madrid"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2023",
+      "indices": [
+        "2022-23",
+        "ESP",
+        "Manchester City"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola",
+        "Josep Guardiola"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2024",
+      "indices": [
+        "2023-24",
+        "ITA",
+        "Real Madrid"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2025",
+      "indices": [
+        "2024-25",
+        "ESP",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique",
+        "Luis Enrique Martínez"
+      ]
+    },
+    {
+      "id": "ldc-entraineur-2026",
+      "indices": [
+        "2025-26",
+        "ESP",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique",
+        "Luis Enrique Martínez"
+      ]
+    }
+  ],
+  "personnes": true
+}

@@ -1,0 +1,244 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-cdm-hotes",
+  "titre": "Coupe du monde - Pays hôtes",
+  "type_indice": "Année",
+  "question": "Cite les pays hôtes de la Coupe du monde masculine (les co-organisateurs comptent chacun)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Fjelstul (1930-2022), Wikidata (2026)",
+    "repli": null,
+    "recoupement": "Wikidata (1930-2022), Wikipédia (2026)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "wc1930-URU",
+      "indices": [
+        "1930"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "wc1934-ITA",
+      "indices": [
+        "1934"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "wc1938-FRA",
+      "indices": [
+        "1938"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "wc1950-BRA",
+      "indices": [
+        "1950"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "wc1954-SUI",
+      "indices": [
+        "1954"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "wc1958-SWE",
+      "indices": [
+        "1958"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "wc1962-CHI",
+      "indices": [
+        "1962"
+      ],
+      "affichee": "Chili",
+      "alias": []
+    },
+    {
+      "id": "wc1966-ENG",
+      "indices": [
+        "1966"
+      ],
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "wc1970-MEX",
+      "indices": [
+        "1970"
+      ],
+      "affichee": "Mexique",
+      "alias": []
+    },
+    {
+      "id": "wc1974-FRG",
+      "indices": [
+        "1974"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "wc1978-ARG",
+      "indices": [
+        "1978"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "wc1982-ESP",
+      "indices": [
+        "1982"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "wc1986-MEX",
+      "indices": [
+        "1986"
+      ],
+      "affichee": "Mexique",
+      "alias": []
+    },
+    {
+      "id": "wc1990-ITA",
+      "indices": [
+        "1990"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "wc1994-USA",
+      "indices": [
+        "1994"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "wc1998-FRA",
+      "indices": [
+        "1998"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "wc2002-KOR",
+      "indices": [
+        "2002"
+      ],
+      "affichee": "Corée du Sud",
+      "alias": [
+        "Corée"
+      ]
+    },
+    {
+      "id": "wc2002-JPN",
+      "indices": [
+        "2002"
+      ],
+      "affichee": "Japon",
+      "alias": []
+    },
+    {
+      "id": "wc2006-GER",
+      "indices": [
+        "2006"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "wc2010-RSA",
+      "indices": [
+        "2010"
+      ],
+      "affichee": "Afrique du Sud",
+      "alias": []
+    },
+    {
+      "id": "wc2014-BRA",
+      "indices": [
+        "2014"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "wc2018-RUS",
+      "indices": [
+        "2018"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "wc2022-QAT",
+      "indices": [
+        "2022"
+      ],
+      "affichee": "Qatar",
+      "alias": []
+    },
+    {
+      "id": "wc2026-CAN",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "Canada",
+      "alias": []
+    },
+    {
+      "id": "wc2026-USA",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "wc2026-MEX",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "Mexique",
+      "alias": []
+    }
+  ]
+}

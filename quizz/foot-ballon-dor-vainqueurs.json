@@ -1,0 +1,865 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "id": "foot-ballon-dor-vainqueurs",
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "titre": "Ballon d’or - Tous les vainqueurs",
+  "type_indice": "Année, pays, club",
+  "question": "Cite tous les vainqueurs du Ballon d’or depuis 1956 (2020 : non attribué), édition par édition",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Ballon d’or)",
+    "repli": null,
+    "recoupement": "RSSSF (1956-2024, hors 2010-2015)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "bo-1956",
+      "indices": [
+        "1956",
+        "ENG",
+        "Blackpool FC"
+      ],
+      "affichee": "Stanley Matthews",
+      "alias": [
+        "Matthews"
+      ]
+    },
+    {
+      "id": "bo-1957",
+      "indices": [
+        "1957",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Di Stéfano",
+        "Stéfano"
+      ]
+    },
+    {
+      "id": "bo-1958",
+      "indices": [
+        "1958",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Raymond Kopa",
+      "alias": [
+        "Kopa"
+      ]
+    },
+    {
+      "id": "bo-1959",
+      "indices": [
+        "1959",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Di Stéfano",
+        "Stéfano"
+      ]
+    },
+    {
+      "id": "bo-1960",
+      "indices": [
+        "1960",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "bo-1961",
+      "indices": [
+        "1961",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Omar Sívori",
+      "alias": [
+        "Sívori"
+      ]
+    },
+    {
+      "id": "bo-1962",
+      "indices": [
+        "1962",
+        "TCH",
+        "Dukla Prague"
+      ],
+      "affichee": "Josef Masopust",
+      "alias": [
+        "Masopust"
+      ]
+    },
+    {
+      "id": "bo-1963",
+      "indices": [
+        "1963",
+        "URS",
+        "Dynamo Moscou"
+      ],
+      "affichee": "Lev Yachine",
+      "alias": [
+        "Yachine",
+        "Yashin",
+        "Yachin"
+      ]
+    },
+    {
+      "id": "bo-1964",
+      "indices": [
+        "1964",
+        "SCO",
+        "Manchester United"
+      ],
+      "affichee": "Denis Law",
+      "alias": [
+        "Law"
+      ]
+    },
+    {
+      "id": "bo-1965",
+      "indices": [
+        "1965",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "bo-1966",
+      "indices": [
+        "1966",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Bobby Charlton",
+      "alias": [
+        "Charlton"
+      ]
+    },
+    {
+      "id": "bo-1967",
+      "indices": [
+        "1967",
+        "HUN",
+        "Ferencváros TC"
+      ],
+      "affichee": "Flórián Albert",
+      "alias": [
+        "Albert"
+      ]
+    },
+    {
+      "id": "bo-1968",
+      "indices": [
+        "1968",
+        "NIR",
+        "Manchester United"
+      ],
+      "affichee": "George Best",
+      "alias": [
+        "Best"
+      ]
+    },
+    {
+      "id": "bo-1969",
+      "indices": [
+        "1969",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Gianni Rivera",
+      "alias": [
+        "Rivera"
+      ]
+    },
+    {
+      "id": "bo-1970",
+      "indices": [
+        "1970",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bo-1971",
+      "indices": [
+        "1971",
+        "NED",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff",
+        "Cruĳff"
+      ]
+    },
+    {
+      "id": "bo-1972",
+      "indices": [
+        "1972",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bo-1973",
+      "indices": [
+        "1973",
+        "NED",
+        "Ajax Amsterdam et FC Barcelone"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff",
+        "Cruĳff"
+      ]
+    },
+    {
+      "id": "bo-1974",
+      "indices": [
+        "1974",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff",
+        "Cruĳff"
+      ]
+    },
+    {
+      "id": "bo-1975",
+      "indices": [
+        "1975",
+        "URS",
+        "Dynamo Kiev"
+      ],
+      "affichee": "Oleg Blokhine",
+      "alias": [
+        "Blokhine",
+        "Blokhin"
+      ]
+    },
+    {
+      "id": "bo-1976",
+      "indices": [
+        "1976",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bo-1977",
+      "indices": [
+        "1977",
+        "DEN",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Allan Simonsen",
+      "alias": [
+        "Simonsen"
+      ]
+    },
+    {
+      "id": "bo-1978",
+      "indices": [
+        "1978",
+        "ENG",
+        "Hambourg SV"
+      ],
+      "affichee": "Kevin Keegan",
+      "alias": [
+        "Keegan"
+      ]
+    },
+    {
+      "id": "bo-1979",
+      "indices": [
+        "1979",
+        "ENG",
+        "Hambourg SV"
+      ],
+      "affichee": "Kevin Keegan",
+      "alias": [
+        "Keegan"
+      ]
+    },
+    {
+      "id": "bo-1980",
+      "indices": [
+        "1980",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bo-1981",
+      "indices": [
+        "1981",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bo-1982",
+      "indices": [
+        "1982",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "bo-1983",
+      "indices": [
+        "1983",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "bo-1984",
+      "indices": [
+        "1984",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "bo-1985",
+      "indices": [
+        "1985",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "bo-1986",
+      "indices": [
+        "1986",
+        "URS",
+        "Dynamo Kiev"
+      ],
+      "affichee": "Igor Belanov",
+      "alias": [
+        "Belanov"
+      ]
+    },
+    {
+      "id": "bo-1987",
+      "indices": [
+        "1987",
+        "NED",
+        "PSV Eindhoven et AC Milan"
+      ],
+      "affichee": "Ruud Gullit",
+      "alias": [
+        "Gullit"
+      ]
+    },
+    {
+      "id": "bo-1988",
+      "indices": [
+        "1988",
+        "NED",
+        "AC Milan"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Van Basten",
+        "Basten"
+      ]
+    },
+    {
+      "id": "bo-1989",
+      "indices": [
+        "1989",
+        "NED",
+        "AC Milan"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Van Basten",
+        "Basten"
+      ]
+    },
+    {
+      "id": "bo-1990",
+      "indices": [
+        "1990",
+        "GER",
+        "Inter Milan"
+      ],
+      "affichee": "Lothar Matthäus",
+      "alias": [
+        "Matthäus"
+      ]
+    },
+    {
+      "id": "bo-1991",
+      "indices": [
+        "1991",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "bo-1992",
+      "indices": [
+        "1992",
+        "NED",
+        "AC Milan"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Van Basten",
+        "Basten"
+      ]
+    },
+    {
+      "id": "bo-1993",
+      "indices": [
+        "1993",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Roberto Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "bo-1994",
+      "indices": [
+        "1994",
+        "BUL",
+        "FC Barcelone"
+      ],
+      "affichee": "Hristo Stoitchkov",
+      "alias": [
+        "Stoitchkov"
+      ]
+    },
+    {
+      "id": "bo-1995",
+      "indices": [
+        "1995",
+        "LBR",
+        "Paris Saint-Germain et AC Milan"
+      ],
+      "affichee": "George Weah",
+      "alias": [
+        "Weah"
+      ]
+    },
+    {
+      "id": "bo-1996",
+      "indices": [
+        "1996",
+        "GER",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Matthias Sammer",
+      "alias": [
+        "Sammer"
+      ]
+    },
+    {
+      "id": "bo-1997",
+      "indices": [
+        "1997",
+        "BRA",
+        "FC Barcelone et Inter Milan"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "bo-1998",
+      "indices": [
+        "1998",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "bo-1999",
+      "indices": [
+        "1999",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Rivaldo",
+      "alias": []
+    },
+    {
+      "id": "bo-2000",
+      "indices": [
+        "2000",
+        "POR",
+        "FC Barcelone et Real Madrid"
+      ],
+      "affichee": "Luís Figo",
+      "alias": [
+        "Figo"
+      ]
+    },
+    {
+      "id": "bo-2001",
+      "indices": [
+        "2001",
+        "ENG",
+        "Liverpool FC"
+      ],
+      "affichee": "Michael Owen",
+      "alias": [
+        "Owen"
+      ]
+    },
+    {
+      "id": "bo-2002",
+      "indices": [
+        "2002",
+        "BRA",
+        "Inter Milan et Real Madrid"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "bo-2003",
+      "indices": [
+        "2003",
+        "CZE",
+        "Juventus"
+      ],
+      "affichee": "Pavel Nedvěd",
+      "alias": [
+        "Nedvěd"
+      ]
+    },
+    {
+      "id": "bo-2004",
+      "indices": [
+        "2004",
+        "UKR",
+        "AC Milan"
+      ],
+      "affichee": "Andriy Chevtchenko",
+      "alias": [
+        "Chevtchenko",
+        "Shevchenko",
+        "Andriy Shevchenko",
+        "Andrei Shevchenko"
+      ]
+    },
+    {
+      "id": "bo-2005",
+      "indices": [
+        "2005",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Ronaldinho",
+      "alias": []
+    },
+    {
+      "id": "bo-2006",
+      "indices": [
+        "2006",
+        "ITA",
+        "Juventus et Real Madrid"
+      ],
+      "affichee": "Fabio Cannavaro",
+      "alias": [
+        "Cannavaro"
+      ]
+    },
+    {
+      "id": "bo-2007",
+      "indices": [
+        "2007",
+        "BRA",
+        "AC Milan"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "bo-2008",
+      "indices": [
+        "2008",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-2009",
+      "indices": [
+        "2009",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-2010",
+      "indices": [
+        "2010",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-2011",
+      "indices": [
+        "2011",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-2012",
+      "indices": [
+        "2012",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-2013",
+      "indices": [
+        "2013",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-2014",
+      "indices": [
+        "2014",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-2015",
+      "indices": [
+        "2015",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-2016",
+      "indices": [
+        "2016",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-2017",
+      "indices": [
+        "2017",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-2018",
+      "indices": [
+        "2018",
+        "CRO",
+        "Real Madrid"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "bo-2019",
+      "indices": [
+        "2019",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-2021",
+      "indices": [
+        "2021",
+        "ARG",
+        "FC Barcelone et Paris Saint-Germain"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-2022",
+      "indices": [
+        "2022",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "bo-2023",
+      "indices": [
+        "2023",
+        "ARG",
+        "Paris Saint-Germain et Inter Miami CF[17]"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-2024",
+      "indices": [
+        "2024",
+        "ESP",
+        "Manchester City"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "bo-2025",
+      "indices": [
+        "2025",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "bo-2026",
+      "indices": [
+        "2026",
+        "ENG",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    }
+  ],
+  "personnes": true
+}

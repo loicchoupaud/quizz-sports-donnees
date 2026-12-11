@@ -1,0 +1,226 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-cdm-vainqueurs",
+  "titre": "Coupe du monde - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les pays vainqueurs de la Coupe du monde masculine, édition par édition",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Fjelstul (1930-2022), football-data.org (2026)",
+    "repli": null,
+    "recoupement": "Wikidata",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "wc1930",
+      "indices": [
+        "1930"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "wc1934",
+      "indices": [
+        "1934"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "wc1938",
+      "indices": [
+        "1938"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "wc1950",
+      "indices": [
+        "1950"
+      ],
+      "affichee": "Uruguay",
+      "alias": []
+    },
+    {
+      "id": "wc1954",
+      "indices": [
+        "1954"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "wc1958",
+      "indices": [
+        "1958"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "wc1962",
+      "indices": [
+        "1962"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "wc1966",
+      "indices": [
+        "1966"
+      ],
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "wc1970",
+      "indices": [
+        "1970"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "wc1974",
+      "indices": [
+        "1974"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "wc1978",
+      "indices": [
+        "1978"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "wc1982",
+      "indices": [
+        "1982"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "wc1986",
+      "indices": [
+        "1986"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "wc1990",
+      "indices": [
+        "1990"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "wc1994",
+      "indices": [
+        "1994"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "wc1998",
+      "indices": [
+        "1998"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "wc2002",
+      "indices": [
+        "2002"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "wc2006",
+      "indices": [
+        "2006"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "wc2010",
+      "indices": [
+        "2010"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "wc2014",
+      "indices": [
+        "2014"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "wc2018",
+      "indices": [
+        "2018"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "wc2022",
+      "indices": [
+        "2022"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "wc2026",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    }
+  ]
+}

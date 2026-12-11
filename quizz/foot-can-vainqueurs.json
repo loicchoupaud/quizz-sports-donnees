@@ -1,0 +1,306 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "euro-copa-can",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-can-vainqueurs",
+  "titre": "Coupe d’Afrique des nations - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les pays vainqueurs de la Coupe d’Afrique des nations, édition par édition depuis 1957 (Zaïre et RD Congo comptent à part)",
+  "jusqu_a_edition": "2025",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès de la CAN)",
+    "repli": null,
+    "recoupement": "Wikidata",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "can1957",
+      "indices": [
+        "1957"
+      ],
+      "affichee": "Égypte",
+      "alias": []
+    },
+    {
+      "id": "can1959",
+      "indices": [
+        "1959"
+      ],
+      "affichee": "Égypte",
+      "alias": []
+    },
+    {
+      "id": "can1962",
+      "indices": [
+        "1962"
+      ],
+      "affichee": "Éthiopie",
+      "alias": []
+    },
+    {
+      "id": "can1963",
+      "indices": [
+        "1963"
+      ],
+      "affichee": "Ghana",
+      "alias": []
+    },
+    {
+      "id": "can1965",
+      "indices": [
+        "1965"
+      ],
+      "affichee": "Ghana",
+      "alias": []
+    },
+    {
+      "id": "can1968",
+      "indices": [
+        "1968"
+      ],
+      "affichee": "République démocratique du Congo",
+      "alias": [
+        "RD Congo",
+        "Congo-Kinshasa"
+      ]
+    },
+    {
+      "id": "can1970",
+      "indices": [
+        "1970"
+      ],
+      "affichee": "Soudan",
+      "alias": []
+    },
+    {
+      "id": "can1972",
+      "indices": [
+        "1972"
+      ],
+      "affichee": "Congo",
+      "alias": []
+    },
+    {
+      "id": "can1974",
+      "indices": [
+        "1974"
+      ],
+      "affichee": "Zaïre",
+      "alias": [
+        "République du Zaïre"
+      ]
+    },
+    {
+      "id": "can1976",
+      "indices": [
+        "1976"
+      ],
+      "affichee": "Maroc",
+      "alias": []
+    },
+    {
+      "id": "can1978",
+      "indices": [
+        "1978"
+      ],
+      "affichee": "Ghana",
+      "alias": []
+    },
+    {
+      "id": "can1980",
+      "indices": [
+        "1980"
+      ],
+      "affichee": "Nigeria",
+      "alias": []
+    },
+    {
+      "id": "can1982",
+      "indices": [
+        "1982"
+      ],
+      "affichee": "Ghana",
+      "alias": []
+    },
+    {
+      "id": "can1984",
+      "indices": [
+        "1984"
+      ],
+      "affichee": "Cameroun",
+      "alias": []
+    },
+    {
+      "id": "can1986",
+      "indices": [
+        "1986"
+      ],
+      "affichee": "Égypte",
+      "alias": []
+    },
+    {
+      "id": "can1988",
+      "indices": [
+        "1988"
+      ],
+      "affichee": "Cameroun",
+      "alias": []
+    },
+    {
+      "id": "can1990",
+      "indices": [
+        "1990"
+      ],
+      "affichee": "Algérie",
+      "alias": []
+    },
+    {
+      "id": "can1992",
+      "indices": [
+        "1992"
+      ],
+      "affichee": "Côte d'Ivoire",
+      "alias": []
+    },
+    {
+      "id": "can1994",
+      "indices": [
+        "1994"
+      ],
+      "affichee": "Nigeria",
+      "alias": []
+    },
+    {
+      "id": "can1996",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "Afrique du Sud",
+      "alias": []
+    },
+    {
+      "id": "can1998",
+      "indices": [
+        "1998"
+      ],
+      "affichee": "Égypte",
+      "alias": []
+    },
+    {
+      "id": "can2000",
+      "indices": [
+        "2000"
+      ],
+      "affichee": "Cameroun",
+      "alias": []
+    },
+    {
+      "id": "can2002",
+      "indices": [
+        "2002"
+      ],
+      "affichee": "Cameroun",
+      "alias": []
+    },
+    {
+      "id": "can2004",
+      "indices": [
+        "2004"
+      ],
+      "affichee": "Tunisie",
+      "alias": []
+    },
+    {
+      "id": "can2006",
+      "indices": [
+        "2006"
+      ],
+      "affichee": "Égypte",
+      "alias": []
+    },
+    {
+      "id": "can2008",
+      "indices": [
+        "2008"
+      ],
+      "affichee": "Égypte",
+      "alias": []
+    },
+    {
+      "id": "can2010",
+      "indices": [
+        "2010"
+      ],
+      "affichee": "Égypte",
+      "alias": []
+    },
+    {
+      "id": "can2012",
+      "indices": [
+        "2012"
+      ],
+      "affichee": "Zambie",
+      "alias": []
+    },
+    {
+      "id": "can2013",
+      "indices": [
+        "2013"
+      ],
+      "affichee": "Nigeria",
+      "alias": []
+    },
+    {
+      "id": "can2015",
+      "indices": [
+        "2015"
+      ],
+      "affichee": "Côte d'Ivoire",
+      "alias": []
+    },
+    {
+      "id": "can2017",
+      "indices": [
+        "2017"
+      ],
+      "affichee": "Cameroun",
+      "alias": []
+    },
+    {
+      "id": "can2019",
+      "indices": [
+        "2019"
+      ],
+      "affichee": "Algérie",
+      "alias": []
+    },
+    {
+      "id": "can2021",
+      "indices": [
+        "2021"
+      ],
+      "affichee": "Sénégal",
+      "alias": []
+    },
+    {
+      "id": "can2023",
+      "indices": [
+        "2023"
+      ],
+      "affichee": "Côte d'Ivoire",
+      "alias": []
+    },
+    {
+      "id": "can2025",
+      "indices": [
+        "2025"
+      ],
+      "affichee": "Sénégal",
+      "alias": []
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": "foot-france-selectionneurs",
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "france",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Équipe de France - Sélectionneurs depuis 1964",
+  "type_indice": "Période",
+  "question": "Cite les sélectionneurs de l’équipe de France de football depuis 1964, année de création du poste de sélectionneur unique",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (sélectionneurs de l’équipe de France)",
+    "repli": null,
+    "recoupement": "Wikidata",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "edf-sel-henri-guerin",
+      "indices": [
+        "1964-1966"
+      ],
+      "affichee": "Henri Guérin",
+      "alias": [
+        "Guérin"
+      ]
+    },
+    {
+      "id": "edf-sel-jose-arribas",
+      "indices": [
+        "1966"
+      ],
+      "affichee": "José Arribas",
+      "alias": [
+        "Arribas"
+      ]
+    },
+    {
+      "id": "edf-sel-jean-snella",
+      "indices": [
+        "1966"
+      ],
+      "affichee": "Jean Snella",
+      "alias": [
+        "Snella"
+      ]
+    },
+    {
+      "id": "edf-sel-just-fontaine",
+      "indices": [
+        "1967"
+      ],
+      "affichee": "Just Fontaine",
+      "alias": [
+        "Fontaine"
+      ]
+    },
+    {
+      "id": "edf-sel-louis-dugauguez",
+      "indices": [
+        "1967-1969"
+      ],
+      "affichee": "Louis Dugauguez",
+      "alias": [
+        "Dugauguez"
+      ]
+    },
+    {
+      "id": "edf-sel-georges-boulogne",
+      "indices": [
+        "1969-1973"
+      ],
+      "affichee": "Georges Boulogne",
+      "alias": [
+        "Boulogne"
+      ]
+    },
+    {
+      "id": "edf-sel-stefan-kovacs",
+      "indices": [
+        "1973-1975"
+      ],
+      "affichee": "Ștefan Kovács",
+      "alias": [
+        "Kovács"
+      ]
+    },
+    {
+      "id": "edf-sel-michel-hidalgo",
+      "indices": [
+        "1976-1984"
+      ],
+      "affichee": "Michel Hidalgo",
+      "alias": [
+        "Hidalgo"
+      ]
+    },
+    {
+      "id": "edf-sel-henri-michel",
+      "indices": [
+        "1984-1988"
+      ],
+      "affichee": "Henri Michel",
+      "alias": [
+        "Michel"
+      ]
+    },
+    {
+      "id": "edf-sel-michel-platini",
+      "indices": [
+        "1988-1992"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "edf-sel-gerard-houllier",
+      "indices": [
+        "1992-1993"
+      ],
+      "affichee": "Gérard Houllier",
+      "alias": [
+        "Houllier"
+      ]
+    },
+    {
+      "id": "edf-sel-aime-jacquet",
+      "indices": [
+        "1993-1998"
+      ],
+      "affichee": "Aimé Jacquet",
+      "alias": [
+        "Jacquet"
+      ]
+    },
+    {
+      "id": "edf-sel-roger-lemerre",
+      "indices": [
+        "1998-2002"
+      ],
+      "affichee": "Roger Lemerre",
+      "alias": [
+        "Lemerre"
+      ]
+    },
+    {
+      "id": "edf-sel-jacques-santini",
+      "indices": [
+        "2002-2004"
+      ],
+      "affichee": "Jacques Santini",
+      "alias": [
+        "Santini"
+      ]
+    },
+    {
+      "id": "edf-sel-raymond-domenech",
+      "indices": [
+        "2004-2010"
+      ],
+      "affichee": "Raymond Domenech",
+      "alias": [
+        "Domenech"
+      ]
+    },
+    {
+      "id": "edf-sel-laurent-blanc",
+      "indices": [
+        "2010-2012"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "edf-sel-didier-deschamps",
+      "indices": [
+        "2012-2026"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "id": "edf-sel-zinedine-zidane",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    }
+  ],
+  "personnes": true
+}

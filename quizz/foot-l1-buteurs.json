@@ -1,0 +1,241 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "championnats",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-buteurs",
+  "titre": "Ligue 1 - Meilleurs buteurs de l’histoire (20)",
+  "type_indice": "Buts, pays",
+  "question": "Cite les 20 meilleurs buteurs de l’histoire du championnat de France de football (classement au 29 novembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (meilleurs buteurs du championnat de France)",
+    "repli": null,
+    "recoupement": "aucun (source unique, contrôle de tri et d’égalité)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "l1-buteur-delio-onnis",
+      "indices": [
+        "299",
+        "ARG"
+      ],
+      "affichee": "Delio Onnis",
+      "alias": [
+        "Onnis"
+      ]
+    },
+    {
+      "id": "l1-buteur-bernard-lacombe",
+      "indices": [
+        "255",
+        "FRA"
+      ],
+      "affichee": "Bernard Lacombe",
+      "alias": [
+        "Lacombe"
+      ]
+    },
+    {
+      "id": "l1-buteur-herve-revelli",
+      "indices": [
+        "216",
+        "FRA"
+      ],
+      "affichee": "Hervé Revelli",
+      "alias": [
+        "Revelli"
+      ]
+    },
+    {
+      "id": "l1-buteur-roger-courtois",
+      "indices": [
+        "210",
+        "FRA"
+      ],
+      "affichee": "Roger Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "l1-buteur-thadee-cisowski",
+      "indices": [
+        "206",
+        "FRA"
+      ],
+      "affichee": "Thadée Cisowski",
+      "alias": [
+        "Cisowski"
+      ]
+    },
+    {
+      "id": "l1-buteur-roger-piantoni",
+      "indices": [
+        "203",
+        "FRA"
+      ],
+      "affichee": "Roger Piantoni",
+      "alias": [
+        "Piantoni"
+      ]
+    },
+    {
+      "id": "l1-buteur-kylian-mbappe",
+      "indices": [
+        "191",
+        "FRA"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-buteur-joseph-ujlaki",
+      "indices": [
+        "190",
+        "HUN"
+      ],
+      "affichee": "Joseph Ujlaki",
+      "alias": [
+        "Ujlaki"
+      ]
+    },
+    {
+      "id": "l1-buteur-fleury-di-nallo",
+      "indices": [
+        "187",
+        "FRA"
+      ],
+      "affichee": "Fleury Di Nallo",
+      "alias": [
+        "Di Nallo"
+      ]
+    },
+    {
+      "id": "l1-buteur-carlos-bianchi",
+      "indices": [
+        "179",
+        "ARG"
+      ],
+      "affichee": "Carlos Bianchi",
+      "alias": [
+        "Bianchi"
+      ]
+    },
+    {
+      "id": "l1-buteur-gunnar-andersson",
+      "indices": [
+        "179",
+        "SWE"
+      ],
+      "affichee": "Gunnar Andersson",
+      "alias": [
+        "Andersson"
+      ]
+    },
+    {
+      "id": "l1-buteur-hassan-akesbi",
+      "indices": [
+        "173",
+        "MAR"
+      ],
+      "affichee": "Hassan Akesbi",
+      "alias": [
+        "Akesbi"
+      ]
+    },
+    {
+      "id": "l1-buteur-jean-baratte",
+      "indices": [
+        "169",
+        "FRA"
+      ],
+      "affichee": "Jean Baratte",
+      "alias": [
+        "Baratte"
+      ]
+    },
+    {
+      "id": "l1-buteur-just-fontaine",
+      "indices": [
+        "164",
+        "FRA"
+      ],
+      "affichee": "Just Fontaine",
+      "alias": [
+        "Fontaine"
+      ]
+    },
+    {
+      "id": "l1-buteur-alain-giresse",
+      "indices": [
+        "163",
+        "FRA"
+      ],
+      "affichee": "Alain Giresse",
+      "alias": [
+        "Giresse"
+      ]
+    },
+    {
+      "id": "l1-buteur-alexandre-lacazette",
+      "indices": [
+        "161",
+        "FRA"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "id": "l1-buteur-wissam-ben-yedder",
+      "indices": [
+        "161",
+        "FRA"
+      ],
+      "affichee": "Wissam Ben Yedder",
+      "alias": [
+        "Ben Yedder"
+      ]
+    },
+    {
+      "id": "l1-buteur-andre-guy",
+      "indices": [
+        "159",
+        "FRA"
+      ],
+      "affichee": "André Guy",
+      "alias": [
+        "Guy"
+      ]
+    },
+    {
+      "id": "l1-buteur-desire-koranyi",
+      "indices": [
+        "157",
+        "HUN"
+      ],
+      "affichee": "Désiré Koranyi",
+      "alias": [
+        "Koranyi"
+      ]
+    },
+    {
+      "id": "l1-buteur-jean-pierre-papin",
+      "indices": [
+        "156",
+        "FRA"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    }
+  ],
+  "personnes": true
+}

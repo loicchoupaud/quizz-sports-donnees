@@ -1,0 +1,946 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "id": "foot-ballon-dor-podiums",
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "titre": "Ballon d’or - Tous les podiums depuis 2000",
+  "type_indice": "Année, pays, rang",
+  "question": "Cite les trois premiers du Ballon d’or de chaque édition depuis 2000 (2020 : non attribué)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Ballon d’or)",
+    "repli": null,
+    "recoupement": "RSSSF (2000-2024) ; 2025 : page de l’édition",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "bo-podium-2000-1-luis-figo",
+      "indices": [
+        "2000",
+        "POR",
+        "1er"
+      ],
+      "affichee": "Luís Figo",
+      "alias": [
+        "Figo"
+      ]
+    },
+    {
+      "id": "bo-podium-2000-2-zinedine-zidane",
+      "indices": [
+        "2000",
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "bo-podium-2000-3-andriy-chevtchenko",
+      "indices": [
+        "2000",
+        "UKR",
+        "3e"
+      ],
+      "affichee": "Andriy Chevtchenko",
+      "alias": [
+        "Chevtchenko",
+        "Shevchenko",
+        "Andriy Shevchenko",
+        "Andrei Shevchenko"
+      ]
+    },
+    {
+      "id": "bo-podium-2001-1-michael-owen",
+      "indices": [
+        "2001",
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Michael Owen",
+      "alias": [
+        "Owen"
+      ]
+    },
+    {
+      "id": "bo-podium-2001-2-raul",
+      "indices": [
+        "2001",
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2001-3-oliver-kahn",
+      "indices": [
+        "2001",
+        "GER",
+        "3e"
+      ],
+      "affichee": "Oliver Kahn",
+      "alias": [
+        "Kahn"
+      ]
+    },
+    {
+      "id": "bo-podium-2002-1-ronaldo",
+      "indices": [
+        "2002",
+        "BRA",
+        "1er"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2002-2-roberto-carlos",
+      "indices": [
+        "2002",
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Roberto Carlos",
+      "alias": [
+        "Carlos"
+      ]
+    },
+    {
+      "id": "bo-podium-2002-3-oliver-kahn",
+      "indices": [
+        "2002",
+        "GER",
+        "3e"
+      ],
+      "affichee": "Oliver Kahn",
+      "alias": [
+        "Kahn"
+      ]
+    },
+    {
+      "id": "bo-podium-2003-1-pavel-nedved",
+      "indices": [
+        "2003",
+        "CZE",
+        "1er"
+      ],
+      "affichee": "Pavel Nedvěd",
+      "alias": [
+        "Nedvěd"
+      ]
+    },
+    {
+      "id": "bo-podium-2003-2-thierry-henry",
+      "indices": [
+        "2003",
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "bo-podium-2003-3-paolo-maldini",
+      "indices": [
+        "2003",
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Paolo Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    },
+    {
+      "id": "bo-podium-2004-1-andriy-chevtchenko",
+      "indices": [
+        "2004",
+        "UKR",
+        "1er"
+      ],
+      "affichee": "Andriy Chevtchenko",
+      "alias": [
+        "Chevtchenko",
+        "Shevchenko",
+        "Andriy Shevchenko",
+        "Andrei Shevchenko"
+      ]
+    },
+    {
+      "id": "bo-podium-2004-2-deco",
+      "indices": [
+        "2004",
+        "POR",
+        "2e"
+      ],
+      "affichee": "Deco",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2004-3-ronaldinho",
+      "indices": [
+        "2004",
+        "BRA",
+        "3e"
+      ],
+      "affichee": "Ronaldinho",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2005-1-ronaldinho",
+      "indices": [
+        "2005",
+        "BRA",
+        "1er"
+      ],
+      "affichee": "Ronaldinho",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2005-2-frank-lampard",
+      "indices": [
+        "2005",
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ]
+    },
+    {
+      "id": "bo-podium-2005-3-steven-gerrard",
+      "indices": [
+        "2005",
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ]
+    },
+    {
+      "id": "bo-podium-2006-1-fabio-cannavaro",
+      "indices": [
+        "2006",
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Fabio Cannavaro",
+      "alias": [
+        "Cannavaro"
+      ]
+    },
+    {
+      "id": "bo-podium-2006-2-gianluigi-buffon",
+      "indices": [
+        "2006",
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "bo-podium-2006-3-thierry-henry",
+      "indices": [
+        "2006",
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "bo-podium-2007-1-kaka",
+      "indices": [
+        "2007",
+        "BRA",
+        "1er"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2007-2-cristiano-ronaldo",
+      "indices": [
+        "2007",
+        "POR",
+        "2e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2007-3-lionel-messi",
+      "indices": [
+        "2007",
+        "ARG",
+        "3e"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2008-1-cristiano-ronaldo",
+      "indices": [
+        "2008",
+        "POR",
+        "1er"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2008-2-lionel-messi",
+      "indices": [
+        "2008",
+        "ARG",
+        "2e"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2008-3-fernando-torres",
+      "indices": [
+        "2008",
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "bo-podium-2009-1-lionel-messi",
+      "indices": [
+        "2009",
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2009-2-cristiano-ronaldo",
+      "indices": [
+        "2009",
+        "POR",
+        "2e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2009-3-xavi",
+      "indices": [
+        "2009",
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2010-1-lionel-messi",
+      "indices": [
+        "2010",
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2010-2-andres-iniesta",
+      "indices": [
+        "2010",
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "bo-podium-2010-3-xavi",
+      "indices": [
+        "2010",
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2011-1-lionel-messi",
+      "indices": [
+        "2011",
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2011-2-cristiano-ronaldo",
+      "indices": [
+        "2011",
+        "POR",
+        "2e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2011-3-xavi",
+      "indices": [
+        "2011",
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2012-1-lionel-messi",
+      "indices": [
+        "2012",
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2012-2-cristiano-ronaldo",
+      "indices": [
+        "2012",
+        "POR",
+        "2e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2012-3-andres-iniesta",
+      "indices": [
+        "2012",
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "bo-podium-2013-1-cristiano-ronaldo",
+      "indices": [
+        "2013",
+        "POR",
+        "1er"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2013-2-lionel-messi",
+      "indices": [
+        "2013",
+        "ARG",
+        "2e"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2013-3-franck-ribery",
+      "indices": [
+        "2013",
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "bo-podium-2014-1-cristiano-ronaldo",
+      "indices": [
+        "2014",
+        "POR",
+        "1er"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2014-2-lionel-messi",
+      "indices": [
+        "2014",
+        "ARG",
+        "2e"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2014-3-manuel-neuer",
+      "indices": [
+        "2014",
+        "GER",
+        "3e"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "bo-podium-2015-1-lionel-messi",
+      "indices": [
+        "2015",
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2015-2-cristiano-ronaldo",
+      "indices": [
+        "2015",
+        "POR",
+        "2e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2015-3-neymar",
+      "indices": [
+        "2015",
+        "BRA",
+        "3e"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "bo-podium-2016-1-cristiano-ronaldo",
+      "indices": [
+        "2016",
+        "POR",
+        "1er"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2016-2-lionel-messi",
+      "indices": [
+        "2016",
+        "ARG",
+        "2e"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2016-3-antoine-griezmann",
+      "indices": [
+        "2016",
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "bo-podium-2017-1-cristiano-ronaldo",
+      "indices": [
+        "2017",
+        "POR",
+        "1er"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2017-2-lionel-messi",
+      "indices": [
+        "2017",
+        "ARG",
+        "2e"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2017-3-neymar",
+      "indices": [
+        "2017",
+        "BRA",
+        "3e"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "bo-podium-2018-1-luka-modric",
+      "indices": [
+        "2018",
+        "CRO",
+        "1er"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "bo-podium-2018-2-cristiano-ronaldo",
+      "indices": [
+        "2018",
+        "POR",
+        "2e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2018-3-antoine-griezmann",
+      "indices": [
+        "2018",
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "bo-podium-2019-1-lionel-messi",
+      "indices": [
+        "2019",
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2019-2-virgil-van-dijk",
+      "indices": [
+        "2019",
+        "NED",
+        "2e"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Van Dijk",
+        "Dijk"
+      ]
+    },
+    {
+      "id": "bo-podium-2019-3-cristiano-ronaldo",
+      "indices": [
+        "2019",
+        "POR",
+        "3e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "bo-podium-2021-1-lionel-messi",
+      "indices": [
+        "2021",
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2021-2-robert-lewandowski",
+      "indices": [
+        "2021",
+        "POL",
+        "2e"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bo-podium-2021-3-jorginho",
+      "indices": [
+        "2021",
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2022-1-karim-benzema",
+      "indices": [
+        "2022",
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "bo-podium-2022-2-sadio-mane",
+      "indices": [
+        "2022",
+        "SEN",
+        "2e"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "bo-podium-2022-3-kevin-de-bruyne",
+      "indices": [
+        "2022",
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "De Bruyne",
+        "Bruyne"
+      ]
+    },
+    {
+      "id": "bo-podium-2023-1-lionel-messi",
+      "indices": [
+        "2023",
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "bo-podium-2023-2-erling-haaland",
+      "indices": [
+        "2023",
+        "NOR",
+        "2e"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "bo-podium-2023-3-kylian-mbappe",
+      "indices": [
+        "2023",
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "bo-podium-2024-1-rodri",
+      "indices": [
+        "2024",
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2024-2-vinicius-junior",
+      "indices": [
+        "2024",
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "bo-podium-2024-3-jude-bellingham",
+      "indices": [
+        "2024",
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "bo-podium-2025-1-ousmane-dembele",
+      "indices": [
+        "2025",
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "bo-podium-2025-2-lamine-yamal",
+      "indices": [
+        "2025",
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "bo-podium-2025-3-vitinha",
+      "indices": [
+        "2025",
+        "POR",
+        "3e"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-2026-1-harry-kane",
+      "indices": [
+        "2026",
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "bo-podium-2026-2-kylian-mbappe",
+      "indices": [
+        "2026",
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "bo-podium-2026-3-lamine-yamal",
+      "indices": [
+        "2026",
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    }
+  ],
+  "personnes": true
+}

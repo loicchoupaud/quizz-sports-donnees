@@ -1,0 +1,148 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-cdm-meilleur-joueur",
+  "titre": "Coupe du monde - Meilleur joueur du tournoi par édition",
+  "type_indice": "Année, pays",
+  "question": "Cite les meilleurs joueurs de la Coupe du monde (Ballon d’or du tournoi, depuis 1982)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Fjelstul (1982-2022), Wikipédia et football-data.org (2026)",
+    "repli": null,
+    "recoupement": "Wikipédia (1982-2022)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "wc1982-meilleur-joueur",
+      "indices": [
+        "1982",
+        "ITA"
+      ],
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "wc1986-meilleur-joueur",
+      "indices": [
+        "1986",
+        "ARG"
+      ],
+      "affichee": "Diego Maradona",
+      "alias": [
+        "Maradona"
+      ]
+    },
+    {
+      "id": "wc1990-meilleur-joueur",
+      "indices": [
+        "1990",
+        "ITA"
+      ],
+      "affichee": "Salvatore Schillaci",
+      "alias": [
+        "Schillaci"
+      ]
+    },
+    {
+      "id": "wc1994-meilleur-joueur",
+      "indices": [
+        "1994",
+        "BRA"
+      ],
+      "affichee": "Romário",
+      "alias": []
+    },
+    {
+      "id": "wc1998-meilleur-joueur",
+      "indices": [
+        "1998",
+        "BRA"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "wc2002-meilleur-joueur",
+      "indices": [
+        "2002",
+        "GER"
+      ],
+      "affichee": "Oliver Kahn",
+      "alias": [
+        "Kahn"
+      ]
+    },
+    {
+      "id": "wc2006-meilleur-joueur",
+      "indices": [
+        "2006",
+        "FRA"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "wc2010-meilleur-joueur",
+      "indices": [
+        "2010",
+        "URU"
+      ],
+      "affichee": "Diego Forlán",
+      "alias": [
+        "Forlán"
+      ]
+    },
+    {
+      "id": "wc2014-meilleur-joueur",
+      "indices": [
+        "2014",
+        "ARG"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "wc2018-meilleur-joueur",
+      "indices": [
+        "2018",
+        "CRO"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "wc2022-meilleur-joueur",
+      "indices": [
+        "2022",
+        "ARG"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "wc2026-meilleur-joueur",
+      "indices": [
+        "2026",
+        "ESP"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    }
+  ],
+  "personnes": true
+}

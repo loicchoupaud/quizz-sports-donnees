@@ -1,0 +1,955 @@
+{
+  "id": "foot-euro-2024-buteurs",
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "euro-copa-can",
+  "type_indice": "Buts, pays",
+  "titre": "Euro 2024 - Tous les buteurs",
+  "question": "Cite tous les buteurs de l’Euro 2024 (buts contre son camp exclus)",
+  "type": "fixe",
+  "personnes": true,
+  "duree_secondes": 1200,
+  "tolerance_fautes": 0,
+  "source": {
+    "nom": "football-data.org",
+    "repli": null,
+    "recoupement": "uefa.com",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "euro2024-250016833",
+      "indices": [
+        "3",
+        "ENG"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "euro2024-250081720",
+      "indices": [
+        "3",
+        "ESP"
+      ],
+      "affichee": "Dani Olmo",
+      "alias": [
+        "Olmo"
+      ]
+    },
+    {
+      "id": "euro2024-250155025",
+      "indices": [
+        "3",
+        "GEO"
+      ],
+      "affichee": "Georges Mikautadze",
+      "alias": [
+        "Mikautadze"
+      ]
+    },
+    {
+      "id": "euro2024-250124430",
+      "indices": [
+        "3",
+        "GER"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "euro2024-250096849",
+      "indices": [
+        "3",
+        "NED"
+      ],
+      "affichee": "Cody Gakpo",
+      "alias": [
+        "Gakpo"
+      ]
+    },
+    {
+      "id": "euro2024-250012660",
+      "indices": [
+        "3",
+        "SVK"
+      ],
+      "affichee": "Ivan Schranz",
+      "alias": [
+        "Schranz"
+      ]
+    },
+    {
+      "id": "euro2024-250128377",
+      "indices": [
+        "2",
+        "ENG"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "euro2024-250115436",
+      "indices": [
+        "2",
+        "ESP"
+      ],
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "euro2024-250163185",
+      "indices": [
+        "2",
+        "ESP"
+      ],
+      "affichee": "Nico Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "euro2024-250041844",
+      "indices": [
+        "2",
+        "GER"
+      ],
+      "affichee": "Niclas Füllkrug",
+      "alias": [
+        "Füllkrug"
+      ]
+    },
+    {
+      "id": "euro2024-250087938",
+      "indices": [
+        "2",
+        "GER"
+      ],
+      "affichee": "Kai Havertz",
+      "alias": [
+        "Havertz"
+      ]
+    },
+    {
+      "id": "euro2024-250139445",
+      "indices": [
+        "2",
+        "GER"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ]
+    },
+    {
+      "id": "euro2024-250081555",
+      "indices": [
+        "2",
+        "NED"
+      ],
+      "affichee": "Donyell Malen",
+      "alias": [
+        "Malen"
+      ]
+    },
+    {
+      "id": "euro2024-250055294",
+      "indices": [
+        "2",
+        "ROU"
+      ],
+      "affichee": "Răzvan Marin",
+      "alias": [
+        "Marin"
+      ]
+    },
+    {
+      "id": "euro2024-250064274",
+      "indices": [
+        "2",
+        "SUI"
+      ],
+      "affichee": "Breel Embolo",
+      "alias": [
+        "Embolo"
+      ]
+    },
+    {
+      "id": "euro2024-250077686",
+      "indices": [
+        "2",
+        "TUR"
+      ],
+      "affichee": "Merih Demiral",
+      "alias": [
+        "Demiral"
+      ]
+    },
+    {
+      "id": "euro2024-250089373",
+      "indices": [
+        "1",
+        "ALB"
+      ],
+      "affichee": "Nedim Bajrami",
+      "alias": [
+        "Bajrami"
+      ]
+    },
+    {
+      "id": "euro2024-250134709",
+      "indices": [
+        "1",
+        "ALB"
+      ],
+      "affichee": "Klaus Gjasula",
+      "alias": [
+        "Gjasula"
+      ]
+    },
+    {
+      "id": "euro2024-250056159",
+      "indices": [
+        "1",
+        "ALB"
+      ],
+      "affichee": "Qazim Laçi",
+      "alias": [
+        "Laçi"
+      ]
+    },
+    {
+      "id": "euro2024-1903428",
+      "indices": [
+        "1",
+        "AUT"
+      ],
+      "affichee": "Marko Arnautović",
+      "alias": [
+        "Arnautović"
+      ]
+    },
+    {
+      "id": "euro2024-250089289",
+      "indices": [
+        "1",
+        "AUT"
+      ],
+      "affichee": "Christoph Baumgartner",
+      "alias": [
+        "Baumgartner"
+      ]
+    },
+    {
+      "id": "euro2024-250023832",
+      "indices": [
+        "1",
+        "AUT"
+      ],
+      "affichee": "Michael Gregoritsch",
+      "alias": [
+        "Gregoritsch"
+      ]
+    },
+    {
+      "id": "euro2024-250024349",
+      "indices": [
+        "1",
+        "AUT"
+      ],
+      "affichee": "Marcel Sabitzer",
+      "alias": [
+        "Sabitzer"
+      ]
+    },
+    {
+      "id": "euro2024-250097378",
+      "indices": [
+        "1",
+        "AUT"
+      ],
+      "affichee": "Romano Schmid",
+      "alias": [
+        "Schmid"
+      ]
+    },
+    {
+      "id": "euro2024-250019573",
+      "indices": [
+        "1",
+        "AUT"
+      ],
+      "affichee": "Gernot Trauner",
+      "alias": [
+        "Trauner"
+      ]
+    },
+    {
+      "id": "euro2024-250008901",
+      "indices": [
+        "1",
+        "BEL"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "De Bruyne"
+      ]
+    },
+    {
+      "id": "euro2024-250064006",
+      "indices": [
+        "1",
+        "BEL"
+      ],
+      "affichee": "Youri Tielemans",
+      "alias": [
+        "Tielemans"
+      ]
+    },
+    {
+      "id": "euro2024-1906416",
+      "indices": [
+        "1",
+        "CRO"
+      ],
+      "affichee": "Andrej Kramarić",
+      "alias": [
+        "Kramarić"
+      ]
+    },
+    {
+      "id": "euro2024-74699",
+      "indices": [
+        "1",
+        "CRO"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "euro2024-250064811",
+      "indices": [
+        "1",
+        "CZE"
+      ],
+      "affichee": "Lukáš Provod",
+      "alias": [
+        "Provod"
+      ]
+    },
+    {
+      "id": "euro2024-250055110",
+      "indices": [
+        "1",
+        "CZE"
+      ],
+      "affichee": "Patrik Schick",
+      "alias": [
+        "Schick"
+      ]
+    },
+    {
+      "id": "euro2024-250066618",
+      "indices": [
+        "1",
+        "CZE"
+      ],
+      "affichee": "Tomáš Souček",
+      "alias": [
+        "Souček"
+      ]
+    },
+    {
+      "id": "euro2024-1905884",
+      "indices": [
+        "1",
+        "DEN"
+      ],
+      "affichee": "Christian Eriksen",
+      "alias": [
+        "Eriksen"
+      ]
+    },
+    {
+      "id": "euro2024-250101557",
+      "indices": [
+        "1",
+        "DEN"
+      ],
+      "affichee": "Morten Hjulmand",
+      "alias": [
+        "Hjulmand"
+      ]
+    },
+    {
+      "id": "euro2024-250124282",
+      "indices": [
+        "1",
+        "ENG"
+      ],
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ]
+    },
+    {
+      "id": "euro2024-250106939",
+      "indices": [
+        "1",
+        "ENG"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "euro2024-250150887",
+      "indices": [
+        "1",
+        "ENG"
+      ],
+      "affichee": "Ollie Watkins",
+      "alias": [
+        "Watkins"
+      ]
+    },
+    {
+      "id": "euro2024-250024448",
+      "indices": [
+        "1",
+        "ESP"
+      ],
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "euro2024-250080572",
+      "indices": [
+        "1",
+        "ESP"
+      ],
+      "affichee": "Mikel Merino",
+      "alias": [
+        "Merino"
+      ]
+    },
+    {
+      "id": "euro2024-250024456",
+      "indices": [
+        "1",
+        "ESP"
+      ],
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    },
+    {
+      "id": "euro2024-250097180",
+      "indices": [
+        "1",
+        "ESP"
+      ],
+      "affichee": "Mikel Oyarzabal",
+      "alias": [
+        "Oyarzabal"
+      ]
+    },
+    {
+      "id": "euro2024-250082664",
+      "indices": [
+        "1",
+        "ESP"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "euro2024-250088320",
+      "indices": [
+        "1",
+        "ESP"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "euro2024-250176450",
+      "indices": [
+        "1",
+        "ESP"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "euro2024-250146926",
+      "indices": [
+        "1",
+        "FRA"
+      ],
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Kolo Muani"
+      ]
+    },
+    {
+      "id": "euro2024-250076574",
+      "indices": [
+        "1",
+        "FRA"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "euro2024-250101808",
+      "indices": [
+        "1",
+        "GEO"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ]
+    },
+    {
+      "id": "euro2024-250017824",
+      "indices": [
+        "1",
+        "GER"
+      ],
+      "affichee": "Emre Can",
+      "alias": [
+        "Can"
+      ]
+    },
+    {
+      "id": "euro2024-250005335",
+      "indices": [
+        "1",
+        "GER"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ]
+    },
+    {
+      "id": "euro2024-250104041",
+      "indices": [
+        "1",
+        "HUN"
+      ],
+      "affichee": "Kevin Csoboth",
+      "alias": [
+        "Csoboth"
+      ]
+    },
+    {
+      "id": "euro2024-250183450",
+      "indices": [
+        "1",
+        "HUN"
+      ],
+      "affichee": "Barnabás Varga",
+      "alias": [
+        "Varga"
+      ]
+    },
+    {
+      "id": "euro2024-250066739",
+      "indices": [
+        "1",
+        "ITA"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "id": "euro2024-250091199",
+      "indices": [
+        "1",
+        "ITA"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ]
+    },
+    {
+      "id": "euro2024-250150875",
+      "indices": [
+        "1",
+        "ITA"
+      ],
+      "affichee": "Mattia Zaccagni",
+      "alias": [
+        "Zaccagni"
+      ]
+    },
+    {
+      "id": "euro2024-50327428",
+      "indices": [
+        "1",
+        "NED"
+      ],
+      "affichee": "Stefan de Vrij",
+      "alias": [
+        "De Vrij"
+      ]
+    },
+    {
+      "id": "euro2024-250024860",
+      "indices": [
+        "1",
+        "NED"
+      ],
+      "affichee": "Memphis Depay",
+      "alias": [
+        "Depay"
+      ]
+    },
+    {
+      "id": "euro2024-250128451",
+      "indices": [
+        "1",
+        "NED"
+      ],
+      "affichee": "Xavi Simons",
+      "alias": [
+        "Simons"
+      ]
+    },
+    {
+      "id": "euro2024-250078682",
+      "indices": [
+        "1",
+        "NED"
+      ],
+      "affichee": "Wout Weghorst",
+      "alias": [
+        "Weghorst"
+      ]
+    },
+    {
+      "id": "euro2024-250058189",
+      "indices": [
+        "1",
+        "POL"
+      ],
+      "affichee": "Adam Buksa",
+      "alias": [
+        "Buksa"
+      ]
+    },
+    {
+      "id": "euro2024-250002096",
+      "indices": [
+        "1",
+        "POL"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "euro2024-250098778",
+      "indices": [
+        "1",
+        "POL"
+      ],
+      "affichee": "Krzysztof Piątek",
+      "alias": [
+        "Piątek"
+      ]
+    },
+    {
+      "id": "euro2024-250117405",
+      "indices": [
+        "1",
+        "POR"
+      ],
+      "affichee": "Francisco Conceição",
+      "alias": [
+        "Conceição"
+      ]
+    },
+    {
+      "id": "euro2024-250078886",
+      "indices": [
+        "1",
+        "POR"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "id": "euro2024-250059115",
+      "indices": [
+        "1",
+        "POR"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "euro2024-250088885",
+      "indices": [
+        "1",
+        "ROU"
+      ],
+      "affichee": "Denis Drăguş",
+      "alias": [
+        "Drăguş"
+      ]
+    },
+    {
+      "id": "euro2024-250035735",
+      "indices": [
+        "1",
+        "ROU"
+      ],
+      "affichee": "Nicolae Stanciu",
+      "alias": [
+        "Stanciu"
+      ]
+    },
+    {
+      "id": "euro2024-250088240",
+      "indices": [
+        "1",
+        "SCO"
+      ],
+      "affichee": "Scott McTominay",
+      "alias": [
+        "McTominay"
+      ]
+    },
+    {
+      "id": "euro2024-250058244",
+      "indices": [
+        "1",
+        "SRB"
+      ],
+      "affichee": "Luka Jović",
+      "alias": [
+        "Jović"
+      ]
+    },
+    {
+      "id": "euro2024-250099399",
+      "indices": [
+        "1",
+        "SUI"
+      ],
+      "affichee": "Michel Aebischer",
+      "alias": [
+        "Aebischer"
+      ]
+    },
+    {
+      "id": "euro2024-250092582",
+      "indices": [
+        "1",
+        "SUI"
+      ],
+      "affichee": "Kwadwo Duah",
+      "alias": [
+        "Duah"
+      ]
+    },
+    {
+      "id": "euro2024-250023097",
+      "indices": [
+        "1",
+        "SUI"
+      ],
+      "affichee": "Remo Freuler",
+      "alias": [
+        "Freuler"
+      ]
+    },
+    {
+      "id": "euro2024-250125538",
+      "indices": [
+        "1",
+        "SUI"
+      ],
+      "affichee": "Dan Ndoye",
+      "alias": [
+        "Ndoye"
+      ]
+    },
+    {
+      "id": "euro2024-1905360",
+      "indices": [
+        "1",
+        "SUI"
+      ],
+      "affichee": "Xherdan Shaqiri",
+      "alias": [
+        "Shaqiri"
+      ]
+    },
+    {
+      "id": "euro2024-250110397",
+      "indices": [
+        "1",
+        "SUI"
+      ],
+      "affichee": "Ruben Vargas",
+      "alias": [
+        "Vargas"
+      ]
+    },
+    {
+      "id": "euro2024-250055981",
+      "indices": [
+        "1",
+        "SVK"
+      ],
+      "affichee": "Ondrej Duda",
+      "alias": [
+        "Duda"
+      ]
+    },
+    {
+      "id": "euro2024-250014061",
+      "indices": [
+        "1",
+        "SVN"
+      ],
+      "affichee": "Erik Janža",
+      "alias": [
+        "Janža"
+      ]
+    },
+    {
+      "id": "euro2024-250103527",
+      "indices": [
+        "1",
+        "SVN"
+      ],
+      "affichee": "Žan Karničnik",
+      "alias": [
+        "Karničnik"
+      ]
+    },
+    {
+      "id": "euro2024-250181645",
+      "indices": [
+        "1",
+        "TUR"
+      ],
+      "affichee": "Samet Akaydin",
+      "alias": [
+        "Akaydın"
+      ]
+    },
+    {
+      "id": "euro2024-250146674",
+      "indices": [
+        "1",
+        "TUR"
+      ],
+      "affichee": "Kerem Aktürkoğlu",
+      "alias": [
+        "Muhammed Kerem Aktürkoğlu",
+        "Aktürkoğlu"
+      ]
+    },
+    {
+      "id": "euro2024-250022829",
+      "indices": [
+        "1",
+        "TUR"
+      ],
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ]
+    },
+    {
+      "id": "euro2024-250161881",
+      "indices": [
+        "1",
+        "TUR"
+      ],
+      "affichee": "Arda Güler",
+      "alias": [
+        "Güler"
+      ]
+    },
+    {
+      "id": "euro2024-250097238",
+      "indices": [
+        "1",
+        "TUR"
+      ],
+      "affichee": "Mert Müldür",
+      "alias": [
+        "Müldür"
+      ]
+    },
+    {
+      "id": "euro2024-1908297",
+      "indices": [
+        "1",
+        "TUR"
+      ],
+      "affichee": "Cenk Tosun",
+      "alias": [
+        "Tosun"
+      ]
+    },
+    {
+      "id": "euro2024-250087711",
+      "indices": [
+        "1",
+        "UKR"
+      ],
+      "affichee": "Mykola Shaparenko",
+      "alias": [
+        "Shaparenko"
+      ]
+    },
+    {
+      "id": "euro2024-250047100",
+      "indices": [
+        "1",
+        "UKR"
+      ],
+      "affichee": "Roman Yaremchuk",
+      "alias": [
+        "Yaremchuk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "sports": [
+    {
+      "id": "football",
+      "nom": "Football",
+      "categories": [
+        {
+          "id": "coupe-du-monde",
+          "nom": "Coupe du monde",
+          "sous_titre": "Vainqueurs, hôtes, buteurs, France 98"
+        },
+        {
+          "id": "ballon-dor",
+          "nom": "Ballon d’or et trophées",
+          "sous_titre": "Lauréats, classements, Soulier d’or"
+        },
+        {
+          "id": "euro-copa-can",
+          "nom": "Euro, Copa América, CAN",
+          "sous_titre": "Vainqueurs, participants, buteurs"
+        },
+        {
+          "id": "coupes-europe",
+          "nom": "Coupes d’Europe",
+          "sous_titre": "Ligue des champions, Ligue Europa"
+        },
+        {
+          "id": "championnats",
+          "nom": "Championnats",
+          "sous_titre": "Ligue 1, Premier League"
+        },
+        {
+          "id": "france",
+          "nom": "France",
+          "sous_titre": "Équipe de France, Coupe de France"
+        },
+        {
+          "id": "joueurs",
+          "nom": "Joueurs",
+          "sous_titre": "Exploits d’un joueur"
+        }
+      ]
+    }
+  ],
+  "quizz": [
+    {
+      "id": "foot-ballon-dor-podiums",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "titre": "Ballon d’or - Tous les podiums depuis 2000",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ballon-dor-top30",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "titre": "Ballon d’or 2026 - Top 30",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ballon-dor-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "titre": "Ballon d’or - Tous les vainqueurs",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-can-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "titre": "Coupe d’Afrique des nations - Vainqueur de chaque édition",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-cdf-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "france",
+      "titre": "Coupe de France - Vainqueur de chaque édition",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-cdm-2026-equipes",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde 2026 - Les 48 équipes qualifiées",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-cdm-buteurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Meilleurs buteurs de l’histoire (20)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-cdm-demi-finalistes",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Pays dans le dernier carré au moins une fois",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-cdm-finale-1998",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Finale de la Coupe du monde 1998 - Composition des deux équipes",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-cdm-hotes",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Pays hôtes",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-cdm-meilleur-joueur",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Meilleur joueur du tournoi par édition",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-cdm-participants",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Pays ayant participé à une phase finale",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-cdm-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Vainqueur de chaque édition",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-copa-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "titre": "Copa América - Vainqueur de chaque édition",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-2024-buteurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "titre": "Euro 2024 - Tous les buteurs",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-euro-participants",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "titre": "Euro - Pays ayant participé à une phase finale",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "titre": "Euro - Vainqueur de chaque édition",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-europa-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "titre": "Ligue Europa - Vainqueur de chaque saison",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-france-selectionneurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "france",
+      "titre": "Équipe de France - Sélectionneurs depuis 1964",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-france-selections",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "france",
+      "titre": "Équipe de France - Joueurs les plus sélectionnés (20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-l1-buteurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "championnats",
+      "titre": "Ligue 1 - Meilleurs buteurs de l’histoire (20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-l1-champions",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "championnats",
+      "titre": "Ligue 1 - Champion de France de chaque saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-l1-clubs-2026-27",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "championnats",
+      "titre": "Ligue 1 - Clubs de la saison en cours",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-buteurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "titre": "Ligue des champions - Meilleurs buteurs de l’histoire (20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-clubs-2026-27",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "titre": "Ligue des champions - Clubs de la saison en cours",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-entraineurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "titre": "Ligue des champions - Entraîneurs vainqueurs",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "titre": "Ligue des champions - Vainqueur de chaque saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-pl-buteurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "championnats",
+      "titre": "Premier League - Meilleurs buteurs de l’histoire (20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-pl-champions",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "championnats",
+      "titre": "Premier League - Champion de chaque saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-soulier-or-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "titre": "Soulier d’or - Tous les vainqueurs",
+      "duree_secondes": 600
+    }
+  ]
+}

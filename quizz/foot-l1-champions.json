@@ -1,0 +1,984 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "championnats",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-champions",
+  "type": "fixe",
+  "titre": "Ligue 1 - Champion de France de chaque saison",
+  "type_indice": "Saison",
+  "question": "Cite les clubs champions de France de football, saison par saison, depuis 1932-33 (1992-93 : titre non attribué)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du championnat de France)",
+    "repli": null,
+    "recoupement": "Wikidata (écart connu en 1992-93, 2024-25 absente)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "l1-1932",
+      "indices": [
+        "1932-33"
+      ],
+      "affichee": "LOSC Lille",
+      "alias": [
+        "Lille",
+        "LOSC",
+        "Lille OSC",
+        "Olympique lillois"
+      ]
+    },
+    {
+      "id": "l1-1933",
+      "indices": [
+        "1933-34"
+      ],
+      "affichee": "FC Sète",
+      "alias": [
+        "Sète"
+      ]
+    },
+    {
+      "id": "l1-1934",
+      "indices": [
+        "1934-35"
+      ],
+      "affichee": "FC Sochaux-Montbéliard",
+      "alias": [
+        "Sochaux",
+        "FC Sochaux"
+      ]
+    },
+    {
+      "id": "l1-1935",
+      "indices": [
+        "1935-36"
+      ],
+      "affichee": "Racing Club de France",
+      "alias": [
+        "RC Paris",
+        "Racing Club de Paris",
+        "Racing Paris"
+      ]
+    },
+    {
+      "id": "l1-1936",
+      "indices": [
+        "1936-37"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-1937",
+      "indices": [
+        "1937-38"
+      ],
+      "affichee": "FC Sochaux-Montbéliard",
+      "alias": [
+        "Sochaux",
+        "FC Sochaux"
+      ]
+    },
+    {
+      "id": "l1-1938",
+      "indices": [
+        "1938-39"
+      ],
+      "affichee": "FC Sète",
+      "alias": [
+        "Sète"
+      ]
+    },
+    {
+      "id": "l1-1945",
+      "indices": [
+        "1945-46"
+      ],
+      "affichee": "LOSC Lille",
+      "alias": [
+        "Lille",
+        "LOSC",
+        "Lille OSC",
+        "Olympique lillois"
+      ]
+    },
+    {
+      "id": "l1-1946",
+      "indices": [
+        "1946-47"
+      ],
+      "affichee": "CO Roubaix-Tourcoing",
+      "alias": [
+        "Roubaix-Tourcoing"
+      ]
+    },
+    {
+      "id": "l1-1947",
+      "indices": [
+        "1947-48"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-1948",
+      "indices": [
+        "1948-49"
+      ],
+      "affichee": "Stade de Reims",
+      "alias": [
+        "Reims"
+      ]
+    },
+    {
+      "id": "l1-1949",
+      "indices": [
+        "1949-50"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "Girondins AS Port"
+      ]
+    },
+    {
+      "id": "l1-1950",
+      "indices": [
+        "1950-51"
+      ],
+      "affichee": "OGC Nice",
+      "alias": [
+        "Nice"
+      ]
+    },
+    {
+      "id": "l1-1951",
+      "indices": [
+        "1951-52"
+      ],
+      "affichee": "OGC Nice",
+      "alias": [
+        "Nice"
+      ]
+    },
+    {
+      "id": "l1-1952",
+      "indices": [
+        "1952-53"
+      ],
+      "affichee": "Stade de Reims",
+      "alias": [
+        "Reims"
+      ]
+    },
+    {
+      "id": "l1-1953",
+      "indices": [
+        "1953-54"
+      ],
+      "affichee": "LOSC Lille",
+      "alias": [
+        "Lille",
+        "LOSC",
+        "Lille OSC",
+        "Olympique lillois"
+      ]
+    },
+    {
+      "id": "l1-1954",
+      "indices": [
+        "1954-55"
+      ],
+      "affichee": "Stade de Reims",
+      "alias": [
+        "Reims"
+      ]
+    },
+    {
+      "id": "l1-1955",
+      "indices": [
+        "1955-56"
+      ],
+      "affichee": "OGC Nice",
+      "alias": [
+        "Nice"
+      ]
+    },
+    {
+      "id": "l1-1956",
+      "indices": [
+        "1956-57"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1957",
+      "indices": [
+        "1957-58"
+      ],
+      "affichee": "Stade de Reims",
+      "alias": [
+        "Reims"
+      ]
+    },
+    {
+      "id": "l1-1958",
+      "indices": [
+        "1958-59"
+      ],
+      "affichee": "OGC Nice",
+      "alias": [
+        "Nice"
+      ]
+    },
+    {
+      "id": "l1-1959",
+      "indices": [
+        "1959-60"
+      ],
+      "affichee": "Stade de Reims",
+      "alias": [
+        "Reims"
+      ]
+    },
+    {
+      "id": "l1-1960",
+      "indices": [
+        "1960-61"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-1961",
+      "indices": [
+        "1961-62"
+      ],
+      "affichee": "Stade de Reims",
+      "alias": [
+        "Reims"
+      ]
+    },
+    {
+      "id": "l1-1962",
+      "indices": [
+        "1962-63"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-1963",
+      "indices": [
+        "1963-64"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1964",
+      "indices": [
+        "1964-65"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-1965",
+      "indices": [
+        "1965-66"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-1966",
+      "indices": [
+        "1966-67"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1967",
+      "indices": [
+        "1967-68"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1968",
+      "indices": [
+        "1968-69"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1969",
+      "indices": [
+        "1969-70"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1970",
+      "indices": [
+        "1970-71"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-1971",
+      "indices": [
+        "1971-72"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-1972",
+      "indices": [
+        "1972-73"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-1973",
+      "indices": [
+        "1973-74"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1974",
+      "indices": [
+        "1974-75"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1975",
+      "indices": [
+        "1975-76"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1976",
+      "indices": [
+        "1976-77"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-1977",
+      "indices": [
+        "1977-78"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-1978",
+      "indices": [
+        "1978-79"
+      ],
+      "affichee": "RC Strasbourg Alsace",
+      "alias": [
+        "Strasbourg",
+        "RC Strasbourg",
+        "Racing Club de Strasbourg"
+      ]
+    },
+    {
+      "id": "l1-1979",
+      "indices": [
+        "1979-80"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-1980",
+      "indices": [
+        "1980-81"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-1981",
+      "indices": [
+        "1981-82"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-1982",
+      "indices": [
+        "1982-83"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-1983",
+      "indices": [
+        "1983-84"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "Girondins AS Port"
+      ]
+    },
+    {
+      "id": "l1-1984",
+      "indices": [
+        "1984-85"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "Girondins AS Port"
+      ]
+    },
+    {
+      "id": "l1-1985",
+      "indices": [
+        "1985-86"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-1986",
+      "indices": [
+        "1986-87"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "Girondins AS Port"
+      ]
+    },
+    {
+      "id": "l1-1987",
+      "indices": [
+        "1987-88"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-1988",
+      "indices": [
+        "1988-89"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-1989",
+      "indices": [
+        "1989-90"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-1990",
+      "indices": [
+        "1990-91"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-1991",
+      "indices": [
+        "1991-92"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-1993",
+      "indices": [
+        "1993-94"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-1994",
+      "indices": [
+        "1994-95"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-1995",
+      "indices": [
+        "1995-96"
+      ],
+      "affichee": "AJ Auxerre",
+      "alias": [
+        "Auxerre"
+      ]
+    },
+    {
+      "id": "l1-1996",
+      "indices": [
+        "1996-97"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-1997",
+      "indices": [
+        "1997-98"
+      ],
+      "affichee": "RC Lens",
+      "alias": [
+        "Lens",
+        "Racing Club de Lens"
+      ]
+    },
+    {
+      "id": "l1-1998",
+      "indices": [
+        "1998-99"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "Girondins AS Port"
+      ]
+    },
+    {
+      "id": "l1-1999",
+      "indices": [
+        "1999-00"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-2000",
+      "indices": [
+        "2000-01"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-2001",
+      "indices": [
+        "2001-02"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "l1-2002",
+      "indices": [
+        "2002-03"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "l1-2003",
+      "indices": [
+        "2003-04"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "l1-2004",
+      "indices": [
+        "2004-05"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "l1-2005",
+      "indices": [
+        "2005-06"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "l1-2006",
+      "indices": [
+        "2006-07"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "l1-2007",
+      "indices": [
+        "2007-08"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "l1-2008",
+      "indices": [
+        "2008-09"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "Girondins AS Port"
+      ]
+    },
+    {
+      "id": "l1-2009",
+      "indices": [
+        "2009-10"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-2010",
+      "indices": [
+        "2010-11"
+      ],
+      "affichee": "LOSC Lille",
+      "alias": [
+        "Lille",
+        "LOSC",
+        "Lille OSC",
+        "Olympique lillois"
+      ]
+    },
+    {
+      "id": "l1-2011",
+      "indices": [
+        "2011-12"
+      ],
+      "affichee": "Montpellier HSC",
+      "alias": [
+        "Montpellier",
+        "MHSC",
+        "SO montpelliérain"
+      ]
+    },
+    {
+      "id": "l1-2012",
+      "indices": [
+        "2012-13"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2013",
+      "indices": [
+        "2013-14"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2014",
+      "indices": [
+        "2014-15"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2015",
+      "indices": [
+        "2015-16"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2016",
+      "indices": [
+        "2016-17"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-2017",
+      "indices": [
+        "2017-18"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2018",
+      "indices": [
+        "2018-19"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2019",
+      "indices": [
+        "2019-20"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2020",
+      "indices": [
+        "2020-21"
+      ],
+      "affichee": "LOSC Lille",
+      "alias": [
+        "Lille",
+        "LOSC",
+        "Lille OSC",
+        "Olympique lillois"
+      ]
+    },
+    {
+      "id": "l1-2021",
+      "indices": [
+        "2021-22"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2022",
+      "indices": [
+        "2022-23"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2023",
+      "indices": [
+        "2023-24"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2024",
+      "indices": [
+        "2024-25"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-2025",
+      "indices": [
+        "2025-26"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    }
+  ]
+}
