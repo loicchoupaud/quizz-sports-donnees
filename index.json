@@ -7,7 +7,13 @@
         {
           "id": "coupe-du-monde",
           "nom": "Coupe du monde",
-          "sous_titre": "Vainqueurs, hôtes, buteurs, France 98"
+          "sous_titre": "Vainqueurs, hôtes, buteurs, France 98",
+          "sous_categories": [
+            {
+              "id": "compositions-finales",
+              "nom": "Compositions des finales"
+            }
+          ]
         },
         {
           "id": "ballon-dor",
@@ -108,11 +114,39 @@
       "duree_secondes": 600
     },
     {
-      "id": "foot-cdm-finale-1998",
-      "version": "2026-12-08",
+      "id": "foot-cdm-finale-1930",
+      "version": "2026-12-12",
       "sport": "football",
       "categorie": "coupe-du-monde",
-      "titre": "Finale de la Coupe du monde 1998 - Composition des deux équipes",
+      "sous_categorie": "compositions-finales",
+      "titre": "Finale 1930 : Argentine - Uruguay",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-cdm-finale-1966",
+      "version": "2026-12-12",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "compositions-finales",
+      "titre": "Finale 1966 : Allemagne de l'Ouest - Angleterre",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-cdm-finale-1998",
+      "version": "2026-12-12",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "compositions-finales",
+      "titre": "Finale 1998 : Brésil - France",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-cdm-finale-2022",
+      "version": "2026-12-12",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "compositions-finales",
+      "titre": "Finale 2022 : Argentine - France",
       "duree_secondes": 600
     },
     {

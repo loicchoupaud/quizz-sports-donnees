@@ -1,19 +1,20 @@
 {
   "id": "foot-cdm-finale-1998",
-  "version": "2026-12-08",
+  "version": "2026-12-12",
   "sport": "football",
   "categorie": "coupe-du-monde",
+  "sous_categorie": "compositions-finales",
   "type": "fixe",
   "tolerance_fautes": 0,
-  "titre": "Finale de la Coupe du monde 1998 - Composition des deux équipes",
+  "titre": "Finale 1998 : Brésil - France",
   "type_indice": "Poste (G, D, M, A)",
-  "question": "Cite les joueurs de France et du Brésil qui ont joué la finale de 1998 (titulaires et remplaçants entrés en jeu)",
+  "question": "Cite les joueurs du Brésil et de la France qui ont joué la finale de la Coupe du monde 1998",
   "duree_secondes": 600,
   "source": {
-    "nom": "Wikipédia FR (feuille de match)",
+    "nom": "Fjelstul (effectifs et compositions)",
     "repli": null,
-    "recoupement": "Fjelstul",
-    "date_import": "2026-12-08"
+    "recoupement": "Wikipédia EN (feuille de match), joueur par joueur",
+    "date_import": "2026-12-12"
   },
   "reponses": [
     {

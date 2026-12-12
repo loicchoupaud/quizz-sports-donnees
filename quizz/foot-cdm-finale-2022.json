@@ -1,0 +1,407 @@
+{
+  "id": "foot-cdm-finale-2022",
+  "version": "2026-12-12",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "sous_categorie": "compositions-finales",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2022 : Argentine - France",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Argentine et de la France qui ont joué la finale de la Coupe du monde 2022",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Fjelstul (effectifs et compositions)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (feuille de match), joueur par joueur",
+    "date_import": "2026-12-12"
+  },
+  "reponses": [
+    {
+      "id": "wc2022f-ARG-23",
+      "indices": [
+        "G"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Emiliano Martínez",
+      "alias": []
+    },
+    {
+      "id": "wc2022f-ARG-26",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nahuel Molina",
+      "alias": [
+        "Molina"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-19",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nicolás Otamendi",
+      "alias": [
+        "Otamendi"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-13",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Cristian Romero",
+      "alias": [
+        "Romero"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nicolás Tagliafico",
+      "alias": [
+        "Tagliafico"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-20",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Alexis Mac Allister",
+      "alias": [
+        "Allister",
+        "Mac Allister"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-24",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-7",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Rodrigo De Paul",
+      "alias": [
+        "Paul",
+        "De Paul"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Julián Alvarez",
+      "alias": [
+        "Alvarez"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-11",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-10",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Gonzalo Montiel",
+      "alias": [
+        "Montiel"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Germán Pezzella",
+      "alias": [
+        "Pezzella"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Marcos Acuña",
+      "alias": [
+        "Acuña"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-5",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Leandro Paredes",
+      "alias": [
+        "Paredes"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-21",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-22",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Lautaro Martínez",
+      "alias": []
+    },
+    {
+      "id": "wc2022f-FRA-1",
+      "indices": [
+        "G"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-22",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Théo Hernandez",
+      "alias": [
+        "Hernandez"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-5",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Jules Koundé",
+      "alias": [
+        "Koundé"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-18",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Dayot Upamecano",
+      "alias": [
+        "Upamecano"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-4",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Raphaël Varane",
+      "alias": [
+        "Varane"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-7",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-14",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Adrien Rabiot",
+      "alias": [
+        "Rabiot"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-8",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Aurélien Tchouaméni",
+      "alias": [
+        "Tchouaméni"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-11",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-9",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Olivier Giroud",
+      "alias": [
+        "Giroud"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-10",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-3",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Axel Disasi",
+      "alias": [
+        "Disasi"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-24",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Ibrahima Konaté",
+      "alias": [
+        "Konaté"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-25",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Eduardo Camavinga",
+      "alias": [
+        "Camavinga"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-13",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Youssouf Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-20",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Kingsley Coman",
+      "alias": [
+        "Coman"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-12",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Kolo Muani",
+        "Muani"
+      ]
+    },
+    {
+      "id": "wc2022f-FRA-26",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Marcus Thuram",
+      "alias": [
+        "Thuram"
+      ]
+    }
+  ],
+  "personnes": true
+}
