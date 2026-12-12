@@ -1,0 +1,224 @@
+{
+  "id": "foot-cdm-tirs-au-but-defaites",
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Coupe du monde - Pays ayant perdu aux tirs au but",
+  "type_indice": "Défaites, années",
+  "jusqu_a_edition": "2026",
+  "question": "Cite les pays qui ont perdu au moins une séance de tirs au but en Coupe du monde masculine",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Fjelstul (1982-2022), football-data.org (2026)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (liste des séances de tirs au but)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "wc-tab-defaites-ESP",
+      "indices": [
+        "4",
+        "1986, 2002, 2018, 2022"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-NED",
+      "indices": [
+        "4",
+        "1998, 2014, 2022, 2026"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "wc-tab-defaites-ENG",
+      "indices": [
+        "3",
+        "1990, 1998, 2006"
+      ],
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-FRA",
+      "indices": [
+        "3",
+        "1982, 2006, 2022"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-ITA",
+      "indices": [
+        "3",
+        "1990, 1994, 1998"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-BRA",
+      "indices": [
+        "2",
+        "1986, 2022"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-COL",
+      "indices": [
+        "2",
+        "2018, 2026"
+      ],
+      "affichee": "Colombie",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-JPN",
+      "indices": [
+        "2",
+        "2010, 2022"
+      ],
+      "affichee": "Japon",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-MEX",
+      "indices": [
+        "2",
+        "1986, 1994"
+      ],
+      "affichee": "Mexique",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-ROU",
+      "indices": [
+        "2",
+        "1990, 1994"
+      ],
+      "affichee": "Roumanie",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-GER",
+      "indices": [
+        "1",
+        "2026"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-ARG",
+      "indices": [
+        "1",
+        "2006"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-AUS",
+      "indices": [
+        "1",
+        "2026"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-CHI",
+      "indices": [
+        "1",
+        "2014"
+      ],
+      "affichee": "Chili",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-CRC",
+      "indices": [
+        "1",
+        "2014"
+      ],
+      "affichee": "Costa Rica",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-DEN",
+      "indices": [
+        "1",
+        "2018"
+      ],
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-GHA",
+      "indices": [
+        "1",
+        "2010"
+      ],
+      "affichee": "Ghana",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-GRE",
+      "indices": [
+        "1",
+        "2014"
+      ],
+      "affichee": "Grèce",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-IRL",
+      "indices": [
+        "1",
+        "2002"
+      ],
+      "affichee": "Irlande",
+      "alias": [
+        "République d'Irlande",
+        "Eire"
+      ]
+    },
+    {
+      "id": "wc-tab-defaites-RUS",
+      "indices": [
+        "1",
+        "2018"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-SUI",
+      "indices": [
+        "1",
+        "2006"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "wc-tab-defaites-YUG",
+      "indices": [
+        "1",
+        "1990"
+      ],
+      "affichee": "Yougoslavie",
+      "alias": []
+    }
+  ]
+}

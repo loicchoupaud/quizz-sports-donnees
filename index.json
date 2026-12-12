@@ -116,6 +116,14 @@
       "duree_secondes": 600
     },
     {
+      "id": "foot-cdm-finales-buteurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Buteurs en finale",
+      "duree_secondes": 900
+    },
+    {
       "id": "foot-cdm-hotes",
       "version": "2026-12-08",
       "sport": "football",
@@ -138,6 +146,22 @@
       "categorie": "coupe-du-monde",
       "titre": "Coupe du monde - Pays ayant participé à une phase finale",
       "duree_secondes": 1200
+    },
+    {
+      "id": "foot-cdm-tirs-au-but-defaites",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Pays ayant perdu aux tirs au but",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-cdm-triples",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "titre": "Coupe du monde - Joueurs ayant marqué un triplé",
+      "duree_secondes": 900
     },
     {
       "id": "foot-cdm-vainqueurs",

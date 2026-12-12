@@ -1,0 +1,660 @@
+{
+  "id": "foot-cdm-triples",
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Coupe du monde - Joueurs ayant marqué un triplé",
+  "type_indice": "Triplés, pays, années",
+  "jusqu_a_edition": "2026",
+  "question": "Cite les joueurs qui ont marqué au moins trois buts dans un match de Coupe du monde masculine (buts contre son camp exclus)",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Fjelstul (1930-2022), Wikipédia EN (2026)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (liste des triplés), football-data.org (2026)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "wc-triple-P-84542",
+      "indices": [
+        "2",
+        "ARG",
+        "1994, 1998"
+      ],
+      "affichee": "Gabriel Batistuta",
+      "alias": [
+        "Batistuta"
+      ]
+    },
+    {
+      "id": "wc-triple-P-77939",
+      "indices": [
+        "2",
+        "FRA",
+        "1958"
+      ],
+      "affichee": "Just Fontaine",
+      "alias": [
+        "Fontaine"
+      ]
+    },
+    {
+      "id": "wc-triple-P-72441",
+      "indices": [
+        "2",
+        "FRG",
+        "1970"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "wc-triple-P-07028",
+      "indices": [
+        "2",
+        "HUN",
+        "1954"
+      ],
+      "affichee": "Sándor Kocsis",
+      "alias": [
+        "Kocsis"
+      ]
+    },
+    {
+      "id": "wc-triple-P-29398",
+      "indices": [
+        "1",
+        "ARG",
+        "2010"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ]
+    },
+    {
+      "id": "wc-triple-fd-3218",
+      "indices": [
+        "1",
+        "ARG",
+        "2026"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "wc-triple-P-56486",
+      "indices": [
+        "1",
+        "ARG",
+        "1930"
+      ],
+      "affichee": "Guillermo Stábile",
+      "alias": [
+        "Stábile"
+      ]
+    },
+    {
+      "id": "wc-triple-P-85257",
+      "indices": [
+        "1",
+        "AUT",
+        "1954"
+      ],
+      "affichee": "Erich Probst",
+      "alias": [
+        "Probst"
+      ]
+    },
+    {
+      "id": "wc-triple-P-35865",
+      "indices": [
+        "1",
+        "AUT",
+        "1954"
+      ],
+      "affichee": "Theodor Wagner",
+      "alias": [
+        "Wagner"
+      ]
+    },
+    {
+      "id": "wc-triple-P-49381",
+      "indices": [
+        "1",
+        "BRA",
+        "1950"
+      ],
+      "affichee": "Ademir",
+      "alias": []
+    },
+    {
+      "id": "wc-triple-P-09730",
+      "indices": [
+        "1",
+        "BRA",
+        "1938"
+      ],
+      "affichee": "Leônidas",
+      "alias": []
+    },
+    {
+      "id": "wc-triple-P-38906",
+      "indices": [
+        "1",
+        "BRA",
+        "1958"
+      ],
+      "affichee": "Pelé",
+      "alias": []
+    },
+    {
+      "id": "wc-triple-fd-8924",
+      "indices": [
+        "1",
+        "CAN",
+        "2026"
+      ],
+      "affichee": "Jonathan David",
+      "alias": [
+        "David"
+      ]
+    },
+    {
+      "id": "wc-triple-P-36502",
+      "indices": [
+        "1",
+        "DEN",
+        "1986"
+      ],
+      "affichee": "Preben Elkjær",
+      "alias": [
+        "Elkjær"
+      ]
+    },
+    {
+      "id": "wc-triple-P-34802",
+      "indices": [
+        "1",
+        "ENG",
+        "1966"
+      ],
+      "affichee": "Geoff Hurst",
+      "alias": [
+        "Hurst"
+      ]
+    },
+    {
+      "id": "wc-triple-P-58924",
+      "indices": [
+        "1",
+        "ENG",
+        "2018"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "wc-triple-P-36651",
+      "indices": [
+        "1",
+        "ENG",
+        "1986"
+      ],
+      "affichee": "Gary Lineker",
+      "alias": [
+        "Lineker"
+      ]
+    },
+    {
+      "id": "wc-triple-fd-99813",
+      "indices": [
+        "1",
+        "ENG",
+        "2026"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "wc-triple-P-12940",
+      "indices": [
+        "1",
+        "ESP",
+        "1986"
+      ],
+      "affichee": "Emilio Butragueño",
+      "alias": [
+        "Butragueño"
+      ]
+    },
+    {
+      "id": "wc-triple-P-06498",
+      "indices": [
+        "1",
+        "ESP",
+        "1990"
+      ],
+      "affichee": "Míchel",
+      "alias": []
+    },
+    {
+      "id": "wc-triple-fd-3373",
+      "indices": [
+        "1",
+        "FRA",
+        "2026"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "wc-triple-P-64077",
+      "indices": [
+        "1",
+        "FRA",
+        "2022"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "wc-triple-P-05766",
+      "indices": [
+        "1",
+        "FRG",
+        "1954"
+      ],
+      "affichee": "Max Morlock",
+      "alias": [
+        "Morlock"
+      ]
+    },
+    {
+      "id": "wc-triple-P-59574",
+      "indices": [
+        "1",
+        "FRG",
+        "1982"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "wc-triple-P-77348",
+      "indices": [
+        "1",
+        "GER",
+        "1934"
+      ],
+      "affichee": "Edmund Conen",
+      "alias": [
+        "Conen"
+      ]
+    },
+    {
+      "id": "wc-triple-P-27787",
+      "indices": [
+        "1",
+        "GER",
+        "2002"
+      ],
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "wc-triple-P-28154",
+      "indices": [
+        "1",
+        "GER",
+        "2014"
+      ],
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "wc-triple-P-21188",
+      "indices": [
+        "1",
+        "HUN",
+        "1962"
+      ],
+      "affichee": "Flórián Albert",
+      "alias": [
+        "Albert"
+      ]
+    },
+    {
+      "id": "wc-triple-P-53791",
+      "indices": [
+        "1",
+        "HUN",
+        "1982"
+      ],
+      "affichee": "László Kiss",
+      "alias": [
+        "Kiss"
+      ]
+    },
+    {
+      "id": "wc-triple-P-91717",
+      "indices": [
+        "1",
+        "ITA",
+        "1982"
+      ],
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "wc-triple-P-56703",
+      "indices": [
+        "1",
+        "ITA",
+        "1934"
+      ],
+      "affichee": "Angelo Schiavio",
+      "alias": [
+        "Schiavio"
+      ]
+    },
+    {
+      "id": "wc-triple-P-63266",
+      "indices": [
+        "1",
+        "NED",
+        "1978"
+      ],
+      "affichee": "Rob Rensenbrink",
+      "alias": [
+        "Rensenbrink"
+      ]
+    },
+    {
+      "id": "wc-triple-P-96979",
+      "indices": [
+        "1",
+        "PER",
+        "1978"
+      ],
+      "affichee": "Teófilo Cubillas",
+      "alias": [
+        "Cubillas"
+      ]
+    },
+    {
+      "id": "wc-triple-P-03652",
+      "indices": [
+        "1",
+        "POL",
+        "1982"
+      ],
+      "affichee": "Zbigniew Boniek",
+      "alias": [
+        "Boniek"
+      ]
+    },
+    {
+      "id": "wc-triple-P-92867",
+      "indices": [
+        "1",
+        "POL",
+        "1974"
+      ],
+      "affichee": "Andrzej Szarmach",
+      "alias": [
+        "Szarmach"
+      ]
+    },
+    {
+      "id": "wc-triple-P-13828",
+      "indices": [
+        "1",
+        "POL",
+        "1938"
+      ],
+      "affichee": "Ernst Wilimowski",
+      "alias": [
+        "Wilimowski"
+      ]
+    },
+    {
+      "id": "wc-triple-P-74747",
+      "indices": [
+        "1",
+        "POR",
+        "1966"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "wc-triple-P-57982",
+      "indices": [
+        "1",
+        "POR",
+        "2002"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "wc-triple-P-41647",
+      "indices": [
+        "1",
+        "POR",
+        "2022"
+      ],
+      "affichee": "Gonçalo Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "wc-triple-P-70442",
+      "indices": [
+        "1",
+        "POR",
+        "2018"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "wc-triple-P-73354",
+      "indices": [
+        "1",
+        "RUS",
+        "1994"
+      ],
+      "affichee": "Oleg Salenko",
+      "alias": [
+        "Salenko"
+      ]
+    },
+    {
+      "id": "wc-triple-P-14406",
+      "indices": [
+        "1",
+        "SUI",
+        "1954"
+      ],
+      "affichee": "Josef Hügi",
+      "alias": [
+        "Hügi"
+      ]
+    },
+    {
+      "id": "wc-triple-P-39460",
+      "indices": [
+        "1",
+        "SUI",
+        "2014"
+      ],
+      "affichee": "Xherdan Shaqiri",
+      "alias": [
+        "Shaqiri"
+      ]
+    },
+    {
+      "id": "wc-triple-P-38092",
+      "indices": [
+        "1",
+        "SWE",
+        "1938"
+      ],
+      "affichee": "Harry Andersson",
+      "alias": [
+        "Andersson"
+      ]
+    },
+    {
+      "id": "wc-triple-P-58852",
+      "indices": [
+        "1",
+        "SWE",
+        "1938"
+      ],
+      "affichee": "Gustav Wetterström",
+      "alias": [
+        "Wetterström"
+      ]
+    },
+    {
+      "id": "wc-triple-P-60513",
+      "indices": [
+        "1",
+        "TCH",
+        "1934"
+      ],
+      "affichee": "Oldřich Nejedlý",
+      "alias": [
+        "Nejedlý"
+      ]
+    },
+    {
+      "id": "wc-triple-P-71260",
+      "indices": [
+        "1",
+        "TCH",
+        "1990"
+      ],
+      "affichee": "Tomáš Skuhravý",
+      "alias": [
+        "Skuhravý"
+      ]
+    },
+    {
+      "id": "wc-triple-P-04515",
+      "indices": [
+        "1",
+        "TUR",
+        "1954"
+      ],
+      "affichee": "Burhan Sargun",
+      "alias": [
+        "Sargun",
+        "Sargin",
+        "Sargın"
+      ]
+    },
+    {
+      "id": "wc-triple-P-10855",
+      "indices": [
+        "1",
+        "URS",
+        "1986"
+      ],
+      "affichee": "Ihor Belanov",
+      "alias": [
+        "Belanov"
+      ]
+    },
+    {
+      "id": "wc-triple-P-90496",
+      "indices": [
+        "1",
+        "URU",
+        "1954"
+      ],
+      "affichee": "Carlos Borges",
+      "alias": [
+        "Borges"
+      ]
+    },
+    {
+      "id": "wc-triple-P-18628",
+      "indices": [
+        "1",
+        "URU",
+        "1930"
+      ],
+      "affichee": "Pedro Cea",
+      "alias": [
+        "Cea"
+      ]
+    },
+    {
+      "id": "wc-triple-P-18523",
+      "indices": [
+        "1",
+        "URU",
+        "1950"
+      ],
+      "affichee": "Oscar Míguez",
+      "alias": [
+        "Míguez"
+      ]
+    },
+    {
+      "id": "wc-triple-P-71973",
+      "indices": [
+        "1",
+        "USA",
+        "1930"
+      ],
+      "affichee": "Bert Patenaude",
+      "alias": [
+        "Patenaude"
+      ]
+    },
+    {
+      "id": "wc-triple-P-74389",
+      "indices": [
+        "1",
+        "YUG",
+        "1974"
+      ],
+      "affichee": "Dušan Bajević",
+      "alias": [
+        "Bajević"
+      ]
+    }
+  ],
+  "personnes": true
+}
