@@ -1,0 +1,385 @@
+{
+  "id": "foot-euro-finale-2020",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "euro-copa-can",
+  "sous_categorie": "compositions-finales-euro",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2020 : Angleterre - Italie",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Angleterre et de l'Italie qui ont joué la finale de l'Euro 2020",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "eu2020f-ENG-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Jordan Pickford",
+      "alias": [
+        "Pickford"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Harry Maguire",
+      "alias": [
+        "Maguire"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Luke Shaw",
+      "alias": [
+        "Shaw"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "John Stones",
+      "alias": [
+        "Stones"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-12",
+      "indices": [
+        "D"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Kieran Trippier",
+      "alias": [
+        "Trippier"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-14",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Kalvin Phillips",
+      "alias": [
+        "Phillips"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-4",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-19",
+      "indices": [
+        "A"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Mason Mount",
+      "alias": [
+        "Mount"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-10",
+      "indices": [
+        "A"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-7",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Remplaçants",
+      "affichee": "Jack Grealish",
+      "alias": [
+        "Grealish"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Remplaçants",
+      "affichee": "Jordan Henderson",
+      "alias": [
+        "Henderson"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-25",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Remplaçants",
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-17",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Remplaçants",
+      "affichee": "Jadon Sancho",
+      "alias": [
+        "Sancho"
+      ]
+    },
+    {
+      "id": "eu2020f-ENG-11",
+      "indices": [
+        "A"
+      ],
+      "section": "Angleterre · Remplaçants",
+      "affichee": "Marcus Rashford",
+      "alias": [
+        "Rashford"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-21",
+      "indices": [
+        "G"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-19",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Giovanni Di Lorenzo",
+      "alias": [
+        "Lorenzo",
+        "Di Lorenzo"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-13",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Emerson Palmieri",
+      "alias": [
+        "Palmieri",
+        "Emerson"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-18",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "id": "eu2020f-ITA-6",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-14",
+      "indices": [
+        "A"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Federico Chiesa",
+      "alias": [
+        "Chiesa"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-17",
+      "indices": [
+        "A"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-10",
+      "indices": [
+        "A"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Lorenzo Insigne",
+      "alias": [
+        "Insigne"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-24",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Alessandro Florenzi",
+      "alias": [
+        "Florenzi"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-11",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Domenico Berardi",
+      "alias": [
+        "Berardi"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-20",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Federico Bernardeschi",
+      "alias": [
+        "Bernardeschi"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-16",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Bryan Cristante",
+      "alias": [
+        "Cristante"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-5",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Manuel Locatelli",
+      "alias": [
+        "Locatelli"
+      ]
+    },
+    {
+      "id": "eu2020f-ITA-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Andrea Belotti",
+      "alias": [
+        "Belotti"
+      ]
+    }
+  ],
+  "personnes": true
+}

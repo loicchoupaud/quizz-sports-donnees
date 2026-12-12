@@ -1,6 +1,6 @@
 {
   "id": "foot-cdm-finale-2022",
-  "version": "2026-12-12",
+  "version": "2026-12-13",
   "sport": "football",
   "categorie": "coupe-du-monde",
   "sous_categorie": "compositions-finales",
@@ -14,7 +14,7 @@
     "nom": "Fjelstul (effectifs et compositions)",
     "repli": null,
     "recoupement": "Wikipédia EN (feuille de match), joueur par joueur",
-    "date_import": "2026-12-12"
+    "date_import": "2026-12-13"
   },
   "reponses": [
     {
@@ -24,7 +24,9 @@
       ],
       "section": "Argentine · Titulaires",
       "affichee": "Emiliano Martínez",
-      "alias": []
+      "alias": [
+        "Martínez"
+      ]
     },
     {
       "id": "wc2022f-ARG-26",
@@ -201,7 +203,9 @@
       ],
       "section": "Argentine · Remplaçants",
       "affichee": "Lautaro Martínez",
-      "alias": []
+      "alias": [
+        "Martínez"
+      ]
     },
     {
       "id": "wc2022f-FRA-1",

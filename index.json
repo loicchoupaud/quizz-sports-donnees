@@ -23,7 +23,13 @@
         {
           "id": "euro-copa-can",
           "nom": "Euro, Copa América, CAN",
-          "sous_titre": "Vainqueurs, participants, buteurs"
+          "sous_titre": "Vainqueurs, participants, buteurs",
+          "sous_categories": [
+            {
+              "id": "compositions-finales-euro",
+              "nom": "Compositions des finales de l’Euro"
+            }
+          ]
         },
         {
           "id": "coupes-europe",
@@ -115,7 +121,7 @@
     },
     {
       "id": "foot-cdm-finale-1930",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -124,7 +130,7 @@
     },
     {
       "id": "foot-cdm-finale-1934",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -133,7 +139,7 @@
     },
     {
       "id": "foot-cdm-finale-1938",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -142,7 +148,7 @@
     },
     {
       "id": "foot-cdm-finale-1954",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -151,7 +157,7 @@
     },
     {
       "id": "foot-cdm-finale-1958",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -160,7 +166,7 @@
     },
     {
       "id": "foot-cdm-finale-1962",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -169,7 +175,7 @@
     },
     {
       "id": "foot-cdm-finale-1966",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -178,7 +184,7 @@
     },
     {
       "id": "foot-cdm-finale-1970",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -187,7 +193,7 @@
     },
     {
       "id": "foot-cdm-finale-1974",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -196,7 +202,7 @@
     },
     {
       "id": "foot-cdm-finale-1978",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -205,7 +211,7 @@
     },
     {
       "id": "foot-cdm-finale-1982",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -214,7 +220,7 @@
     },
     {
       "id": "foot-cdm-finale-1986",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -223,7 +229,7 @@
     },
     {
       "id": "foot-cdm-finale-1990",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -232,7 +238,7 @@
     },
     {
       "id": "foot-cdm-finale-1994",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -241,7 +247,7 @@
     },
     {
       "id": "foot-cdm-finale-1998",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -250,7 +256,7 @@
     },
     {
       "id": "foot-cdm-finale-2002",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -259,7 +265,7 @@
     },
     {
       "id": "foot-cdm-finale-2006",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -268,7 +274,7 @@
     },
     {
       "id": "foot-cdm-finale-2010",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -277,7 +283,7 @@
     },
     {
       "id": "foot-cdm-finale-2014",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -286,7 +292,7 @@
     },
     {
       "id": "foot-cdm-finale-2018",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -295,7 +301,7 @@
     },
     {
       "id": "foot-cdm-finale-2022",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -304,7 +310,7 @@
     },
     {
       "id": "foot-cdm-finale-2026",
-      "version": "2026-12-12",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "coupe-du-monde",
       "sous_categorie": "compositions-finales",
@@ -382,6 +388,168 @@
       "categorie": "euro-copa-can",
       "titre": "Euro 2024 - Tous les buteurs",
       "duree_secondes": 1200
+    },
+    {
+      "id": "foot-euro-finale-1960",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1960 : Union soviétique - Yougoslavie",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-1964",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1964 : Espagne - Union soviétique",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-1968",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1968 : Italie - Yougoslavie",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-1968-rejouee",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1968 (match rejoué) : Italie - Yougoslavie",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-1972",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1972 : Allemagne de l'Ouest - Union soviétique",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-1976",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1976 : Allemagne de l'Ouest - Tchécoslovaquie",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finale-1980",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1980 : Allemagne de l'Ouest - Belgique",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-1984",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1984 : Espagne - France",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finale-1988",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1988 : Pays-Bas - Union soviétique",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-1992",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1992 : Allemagne - Danemark",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-1996",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 1996 : Allemagne - Tchéquie",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-euro-finale-2000",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 2000 : France - Italie",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finale-2004",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 2004 : Grèce - Portugal",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finale-2008",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 2008 : Allemagne - Espagne",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finale-2012",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 2012 : Espagne - Italie",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finale-2016",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 2016 : France - Portugal",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finale-2020",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 2020 : Angleterre - Italie",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finale-2024",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "euro-copa-can",
+      "sous_categorie": "compositions-finales-euro",
+      "titre": "Finale 2024 : Angleterre - Espagne",
+      "duree_secondes": 600
     },
     {
       "id": "foot-euro-participants",

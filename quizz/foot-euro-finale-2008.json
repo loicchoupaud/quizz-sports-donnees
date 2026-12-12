@@ -1,0 +1,328 @@
+{
+  "id": "foot-euro-finale-2008",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "euro-copa-can",
+  "sous_categorie": "compositions-finales-euro",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2008 : Allemagne - Espagne",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Allemagne et de l'Espagne qui ont joué la finale de l'Euro 2008",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "eu2008f-GER-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Jens Lehmann",
+      "alias": [
+        "Lehmann"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Arne Friedrich",
+      "alias": [
+        "Friedrich"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-16",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Philipp Lahm",
+      "alias": [
+        "Lahm"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-17",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Per Mertesacker",
+      "alias": [
+        "Mertesacker"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-21",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Christoph Metzelder",
+      "alias": [
+        "Metzelder"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-13",
+      "indices": [
+        "M"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Michael Ballack",
+      "alias": [
+        "Ballack"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Torsten Frings",
+      "alias": [
+        "Frings"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-15",
+      "indices": [
+        "M"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Thomas Hitzlsperger",
+      "alias": [
+        "Hitzlsperger"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-11",
+      "indices": [
+        "A"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-20",
+      "indices": [
+        "A"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Lukas Podolski",
+      "alias": [
+        "Podolski"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Bastian Schweinsteiger",
+      "alias": [
+        "Schweinsteiger"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Remplaçants",
+      "affichee": "Marcell Jansen",
+      "alias": [
+        "Jansen"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Allemagne · Remplaçants",
+      "affichee": "Mario Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "id": "eu2008f-GER-22",
+      "indices": [
+        "A"
+      ],
+      "section": "Allemagne · Remplaçants",
+      "affichee": "Kevin Kurányi",
+      "alias": [
+        "Kurányi"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-11",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Joan Capdevila",
+      "alias": [
+        "Capdevila"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Carlos Marchena",
+      "alias": [
+        "Marchena"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Carles Puyol",
+      "alias": [
+        "Puyol"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-15",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-10",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-6",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-19",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Marcos Senna",
+      "alias": [
+        "Senna"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-21",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "David Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "eu2008f-ESP-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-14",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-12",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Santi Cazorla",
+      "alias": [
+        "Cazorla"
+      ]
+    },
+    {
+      "id": "eu2008f-ESP-17",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Dani Güiza",
+      "alias": [
+        "Güiza"
+      ]
+    }
+  ],
+  "personnes": true
+}

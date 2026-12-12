@@ -1,0 +1,338 @@
+{
+  "id": "foot-euro-finale-2024",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "euro-copa-can",
+  "sous_categorie": "compositions-finales-euro",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2024 : Angleterre - Espagne",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Angleterre et de l'Espagne qui ont joué la finale de l'Euro 2024",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "eu2024f-ENG-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Jordan Pickford",
+      "alias": [
+        "Pickford"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Marc Guéhi",
+      "alias": [
+        "Guéhi"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "John Stones",
+      "alias": [
+        "Stones"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-10",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-11",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-26",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Kobbie Mainoo",
+      "alias": [
+        "Mainoo"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-4",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-7",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-3",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Luke Shaw",
+      "alias": [
+        "Shaw"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Angleterre · Titulaires",
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-24",
+      "indices": [
+        "M"
+      ],
+      "section": "Angleterre · Remplaçants",
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-17",
+      "indices": [
+        "A"
+      ],
+      "section": "Angleterre · Remplaçants",
+      "affichee": "Ivan Toney",
+      "alias": [
+        "Toney"
+      ]
+    },
+    {
+      "id": "eu2024f-ENG-19",
+      "indices": [
+        "A"
+      ],
+      "section": "Angleterre · Remplaçants",
+      "affichee": "Ollie Watkins",
+      "alias": [
+        "Watkins"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-23",
+      "indices": [
+        "G"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-24",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-14",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Robin Le Normand",
+      "alias": [
+        "Normand",
+        "Le Normand"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-10",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Dani Olmo",
+      "alias": [
+        "Olmo"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-16",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "eu2024f-ESP-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-17",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Nico Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-19",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Nacho",
+      "alias": []
+    },
+    {
+      "id": "eu2024f-ESP-6",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Mikel Merino",
+      "alias": [
+        "Merino"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-18",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Martín Zubimendi",
+      "alias": [
+        "Zubimendi"
+      ]
+    },
+    {
+      "id": "eu2024f-ESP-21",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Mikel Oyarzabal",
+      "alias": [
+        "Oyarzabal"
+      ]
+    }
+  ],
+  "personnes": true
+}
