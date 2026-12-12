@@ -1,0 +1,332 @@
+{
+  "id": "foot-cdm-finale-2006",
+  "version": "2026-12-12",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "sous_categorie": "compositions-finales",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2006 : France - Italie",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de la France et de l'Italie qui ont joué la finale de la Coupe du monde 2006",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Fjelstul (effectifs et compositions)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (feuille de match), joueur par joueur",
+    "date_import": "2026-12-12"
+  },
+  "reponses": [
+    {
+      "id": "wc2006f-FRA-16",
+      "indices": [
+        "G"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-3",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Eric Abidal",
+      "alias": [
+        "Abidal"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-5",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "William Gallas",
+      "alias": [
+        "Gallas"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-19",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Willy Sagnol",
+      "alias": [
+        "Sagnol"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-15",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Lilian Thuram",
+      "alias": [
+        "Thuram"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-6",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Claude Makélélé",
+      "alias": [
+        "Makélélé"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-4",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-10",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-12",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-7",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-22",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-18",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Alou Diarra",
+      "alias": [
+        "Diarra"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-20",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "id": "wc2006f-FRA-11",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Sylvain Wiltord",
+      "alias": [
+        "Wiltord"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Fabio Cannavaro",
+      "alias": [
+        "Cannavaro"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Fabio Grosso",
+      "alias": [
+        "Grosso"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-23",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Marco Materazzi",
+      "alias": [
+        "Materazzi"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-19",
+      "indices": [
+        "D"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Gianluca Zambrotta",
+      "alias": [
+        "Zambrotta"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-16",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Mauro Camoranesi",
+      "alias": [
+        "Camoranesi"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Gennaro Gattuso",
+      "alias": [
+        "Gattuso"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-20",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Simone Perrotta",
+      "alias": [
+        "Perrotta"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-21",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-10",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Francesco Totti",
+      "alias": [
+        "Totti"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Italie · Titulaires",
+      "affichee": "Luca Toni",
+      "alias": [
+        "Toni"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-4",
+      "indices": [
+        "M"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Daniele De Rossi",
+      "alias": [
+        "Rossi",
+        "De Rossi"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-15",
+      "indices": [
+        "A"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Vincenzo Iaquinta",
+      "alias": [
+        "Iaquinta"
+      ]
+    },
+    {
+      "id": "wc2006f-ITA-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Italie · Remplaçants",
+      "affichee": "Alessandro Del Piero",
+      "alias": [
+        "Piero",
+        "Del Piero"
+      ]
+    }
+  ],
+  "personnes": true
+}

@@ -1,0 +1,332 @@
+{
+  "id": "foot-cdm-finale-2010",
+  "version": "2026-12-12",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "sous_categorie": "compositions-finales",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2010 : Espagne - Pays-Bas",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Espagne et des Pays-Bas qui ont joué la finale de la Coupe du monde 2010",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Fjelstul (effectifs et compositions)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (feuille de match), joueur par joueur",
+    "date_import": "2026-12-12"
+  },
+  "reponses": [
+    {
+      "id": "wc2010f-ESP-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-11",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Joan Capdevila",
+      "alias": [
+        "Capdevila"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Carles Puyol",
+      "alias": [
+        "Puyol"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-15",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-14",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-16",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Sergio Busquets",
+      "alias": [
+        "Busquets"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "wc2010f-ESP-6",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-18",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "id": "wc2010f-ESP-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "David Villa",
+      "alias": [
+        "Villa"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-10",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-22",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Jesús Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "wc2010f-ESP-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Maarten Stekelenburg",
+      "alias": [
+        "Stekelenburg"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Giovanni van Bronckhorst",
+      "alias": [
+        "Bronckhorst",
+        "van Bronckhorst"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "John Heitinga",
+      "alias": [
+        "Heitinga"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Joris Mathijsen",
+      "alias": [
+        "Mathijsen"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Gregory van der Wiel",
+      "alias": [
+        "Wiel",
+        "van der Wiel"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-6",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Mark van Bommel",
+      "alias": [
+        "Bommel",
+        "van Bommel"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Nigel de Jong",
+      "alias": [
+        "Jong",
+        "de Jong"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-10",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Wesley Sneijder",
+      "alias": [
+        "Sneijder"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Dirk Kuyt",
+      "alias": [
+        "Kuyt"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Robin van Persie",
+      "alias": [
+        "Persie",
+        "van Persie"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-11",
+      "indices": [
+        "A"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-15",
+      "indices": [
+        "D"
+      ],
+      "section": "Pays-Bas · Remplaçants",
+      "affichee": "Edson Braafheid",
+      "alias": [
+        "Braafheid"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-17",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Remplaçants",
+      "affichee": "Eljero Elia",
+      "alias": [
+        "Elia"
+      ]
+    },
+    {
+      "id": "wc2010f-NED-23",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Remplaçants",
+      "affichee": "Rafael van der Vaart",
+      "alias": [
+        "Vaart",
+        "van der Vaart"
+      ]
+    }
+  ],
+  "personnes": true
+}

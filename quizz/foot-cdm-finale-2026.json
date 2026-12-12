@@ -1,0 +1,390 @@
+{
+  "id": "foot-cdm-finale-2026",
+  "version": "2026-12-12",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "sous_categorie": "compositions-finales",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2026 : Argentine - Espagne",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Argentine et de l'Espagne qui ont joué la finale de la Coupe du monde 2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "football-data (effectifs et score), joueur par joueur",
+    "date_import": "2026-12-12"
+  },
+  "reponses": [
+    {
+      "id": "wc2026f-ARG-23",
+      "indices": [
+        "G"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Emiliano Martínez",
+      "alias": []
+    },
+    {
+      "id": "wc2026f-ARG-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Lisandro Martínez",
+      "alias": []
+    },
+    {
+      "id": "wc2026f-ARG-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Gonzalo Montiel",
+      "alias": [
+        "Montiel"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-13",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Cristian Romero",
+      "alias": [
+        "Romero"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nicolás Tagliafico",
+      "alias": [
+        "Tagliafico"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-20",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Alexis Mac Allister",
+      "alias": [
+        "Allister",
+        "Mac Allister"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-24",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-7",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Rodrigo De Paul",
+      "alias": [
+        "Paul",
+        "De Paul"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Julián Alvarez",
+      "alias": [
+        "Alvarez"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-15",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nicolás González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-10",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-25",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Facundo Medina",
+      "alias": [
+        "Medina"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-26",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Nahuel Molina",
+      "alias": [
+        "Molina"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-19",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Nicolás Otamendi",
+      "alias": [
+        "Otamendi"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Marcos Senesi",
+      "alias": [
+        "Senesi"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-5",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Leandro Paredes",
+      "alias": [
+        "Paredes"
+      ]
+    },
+    {
+      "id": "wc2026f-ARG-17",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Giuliano Simeone",
+      "alias": [
+        "Simeone"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-23",
+      "indices": [
+        "G"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-22",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Pau Cubarsí",
+      "alias": [
+        "Cubarsí"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-24",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-14",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-12",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Pedro Porro",
+      "alias": [
+        "Porro"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-15",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Álex Baena",
+      "alias": [
+        "Baena"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-10",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Dani Olmo",
+      "alias": [
+        "Olmo"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-16",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "wc2026f-ESP-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-21",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Mikel Oyarzabal",
+      "alias": [
+        "Oyarzabal"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-19",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Titulaires",
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Eric Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-6",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Mikel Merino",
+      "alias": [
+        "Merino"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-20",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "wc2026f-ESP-18",
+      "indices": [
+        "M"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Martín Zubimendi",
+      "alias": [
+        "Zubimendi"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "wc2026f-ESP-17",
+      "indices": [
+        "A"
+      ],
+      "section": "Espagne · Remplaçants",
+      "affichee": "Nico Williams",
+      "alias": [
+        "Williams"
+      ]
+    }
+  ],
+  "personnes": true
+}
