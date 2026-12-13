@@ -1,0 +1,983 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-entraineurs-champions",
+  "titre": "Ligue 1 - Entraîneur champion de chaque saison",
+  "type_indice": "Saison, club",
+  "question": "Cite l’entraîneur champion de France de football de chaque saison depuis 1932-33 (1992-93 : titre non attribué)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "ligue1.com (Palmarès des entraîneurs champions de Ligue 1)",
+    "repli": null,
+    "recoupement": "club champion de chaque saison identique à celui du quizz « Champion de France de chaque saison » (87 saisons)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-ent-champion-1933-robert-de-veen",
+      "indices": [
+        "1932-33",
+        "Olympique lillois"
+      ],
+      "affichee": "Robert De Veen",
+      "alias": [
+        "Veen",
+        "De Veen"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1934-rene-dedieu",
+      "indices": [
+        "1933-34",
+        "FC Sète"
+      ],
+      "affichee": "René Dedieu",
+      "alias": [
+        "Dedieu"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1935-conrad-ross",
+      "indices": [
+        "1934-35",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Conrad Ross",
+      "alias": [
+        "Ross"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1936-george-kimpton",
+      "indices": [
+        "1935-36",
+        "Racing Club de France"
+      ],
+      "affichee": "George Kimpton",
+      "alias": [
+        "Kimpton"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1937-jozsef-eisenhoffer",
+      "indices": [
+        "1936-37",
+        "Olympique de Marseille"
+      ],
+      "affichee": "József Eisenhoffer",
+      "alias": [
+        "Eisenhoffer"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1938-conrad-ross",
+      "indices": [
+        "1937-38",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Conrad Ross",
+      "alias": [
+        "Ross"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1939-jean-marmies",
+      "indices": [
+        "1938-39",
+        "FC Sète"
+      ],
+      "affichee": "Jean Marmiès",
+      "alias": [
+        "Marmiès"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1946-george-berry",
+      "indices": [
+        "1945-46",
+        "LOSC Lille"
+      ],
+      "affichee": "George Berry",
+      "alias": [
+        "Berry"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1947-charles-demeillez",
+      "indices": [
+        "1946-47",
+        "CO Roubaix-Tourcoing"
+      ],
+      "affichee": "Charles Demeillez",
+      "alias": [
+        "Demeillez"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1948-giuseppe-zilizzi",
+      "indices": [
+        "1947-48",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Giuseppe Zilizzi",
+      "alias": [
+        "Zilizzi"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1949-henri-roessler",
+      "indices": [
+        "1948-49",
+        "Stade de Reims"
+      ],
+      "affichee": "Henri Roessler",
+      "alias": [
+        "Roessler"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1950-andre-gerard",
+      "indices": [
+        "1949-50",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "André Gérard",
+      "alias": [
+        "Gérard"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1951-numa-andoire",
+      "indices": [
+        "1950-51",
+        "OGC Nice"
+      ],
+      "affichee": "Numa Andoire",
+      "alias": [
+        "Andoire"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1952-numa-andoire",
+      "indices": [
+        "1951-52",
+        "OGC Nice"
+      ],
+      "affichee": "Numa Andoire",
+      "alias": [
+        "Andoire"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1953-albert-batteux",
+      "indices": [
+        "1952-53",
+        "Stade de Reims"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1954-andre-cheuva",
+      "indices": [
+        "1953-54",
+        "LOSC Lille"
+      ],
+      "affichee": "André Cheuva",
+      "alias": [
+        "Cheuva"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1955-albert-batteux",
+      "indices": [
+        "1954-55",
+        "Stade de Reims"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1956-luis-carniglia",
+      "indices": [
+        "1955-56",
+        "OGC Nice"
+      ],
+      "affichee": "Luis Carniglia",
+      "alias": [
+        "Carniglia"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1957-jean-snella",
+      "indices": [
+        "1956-57",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Jean Snella",
+      "alias": [
+        "Snella"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1958-albert-batteux",
+      "indices": [
+        "1957-58",
+        "Stade de Reims"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1959-jean-luciano",
+      "indices": [
+        "1958-59",
+        "OGC Nice"
+      ],
+      "affichee": "Jean Luciano",
+      "alias": [
+        "Luciano"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1960-albert-batteux",
+      "indices": [
+        "1959-60",
+        "Stade de Reims"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1961-lucien-leduc",
+      "indices": [
+        "1960-61",
+        "AS Monaco"
+      ],
+      "affichee": "Lucien Leduc",
+      "alias": [
+        "Leduc"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1962-albert-batteux",
+      "indices": [
+        "1961-62",
+        "Stade de Reims"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1963-lucien-leduc",
+      "indices": [
+        "1962-63",
+        "AS Monaco"
+      ],
+      "affichee": "Lucien Leduc",
+      "alias": [
+        "Leduc"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1964-jean-snella",
+      "indices": [
+        "1963-64",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Jean Snella",
+      "alias": [
+        "Snella"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1965-jose-arribas",
+      "indices": [
+        "1964-65",
+        "FC Nantes"
+      ],
+      "affichee": "José Arribas",
+      "alias": [
+        "Arribas"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1966-jose-arribas",
+      "indices": [
+        "1965-66",
+        "FC Nantes"
+      ],
+      "affichee": "José Arribas",
+      "alias": [
+        "Arribas"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1967-jean-snella",
+      "indices": [
+        "1966-67",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Jean Snella",
+      "alias": [
+        "Snella"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1968-albert-batteux",
+      "indices": [
+        "1967-68",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1969-albert-batteux",
+      "indices": [
+        "1968-69",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1970-albert-batteux",
+      "indices": [
+        "1969-70",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1971-lucien-leduc",
+      "indices": [
+        "1970-71",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Lucien Leduc",
+      "alias": [
+        "Leduc"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1972-mario-zatelli",
+      "indices": [
+        "1971-72",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Mario Zatelli",
+      "alias": [
+        "Zatelli"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1973-jose-arribas",
+      "indices": [
+        "1972-73",
+        "FC Nantes"
+      ],
+      "affichee": "José Arribas",
+      "alias": [
+        "Arribas"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1974-robert-herbin",
+      "indices": [
+        "1973-74",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Robert Herbin",
+      "alias": [
+        "Herbin"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1975-robert-herbin",
+      "indices": [
+        "1974-75",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Robert Herbin",
+      "alias": [
+        "Herbin"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1976-robert-herbin",
+      "indices": [
+        "1975-76",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Robert Herbin",
+      "alias": [
+        "Herbin"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1977-jean-vincent",
+      "indices": [
+        "1976-77",
+        "FC Nantes"
+      ],
+      "affichee": "Jean Vincent",
+      "alias": [
+        "Vincent"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1978-lucien-leduc",
+      "indices": [
+        "1977-78",
+        "AS Monaco"
+      ],
+      "affichee": "Lucien Leduc",
+      "alias": [
+        "Leduc"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1979-gilbert-gress",
+      "indices": [
+        "1978-79",
+        "RC Strasbourg Alsace"
+      ],
+      "affichee": "Gilbert Gress",
+      "alias": [
+        "Gress"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1980-jean-vincent",
+      "indices": [
+        "1979-80",
+        "FC Nantes"
+      ],
+      "affichee": "Jean Vincent",
+      "alias": [
+        "Vincent"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1981-robert-herbin",
+      "indices": [
+        "1980-81",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Robert Herbin",
+      "alias": [
+        "Herbin"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1982-gerard-banide",
+      "indices": [
+        "1981-82",
+        "AS Monaco"
+      ],
+      "affichee": "Gérard Banide",
+      "alias": [
+        "Banide"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1983-jean-claude-suaudeau",
+      "indices": [
+        "1982-83",
+        "FC Nantes"
+      ],
+      "affichee": "Jean-Claude Suaudeau",
+      "alias": [
+        "Suaudeau"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1984-aime-jacquet",
+      "indices": [
+        "1983-84",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Aimé Jacquet",
+      "alias": [
+        "Jacquet"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1985-aime-jacquet",
+      "indices": [
+        "1984-85",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Aimé Jacquet",
+      "alias": [
+        "Jacquet"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1986-gerard-houllier",
+      "indices": [
+        "1985-86",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gérard Houllier",
+      "alias": [
+        "Houllier"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1987-aime-jacquet",
+      "indices": [
+        "1986-87",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Aimé Jacquet",
+      "alias": [
+        "Jacquet"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1988-arsene-wenger",
+      "indices": [
+        "1987-88",
+        "AS Monaco"
+      ],
+      "affichee": "Arsène Wenger",
+      "alias": [
+        "Wenger"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1989-gerard-gili",
+      "indices": [
+        "1988-89",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Gérard Gili",
+      "alias": [
+        "Gili"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1990-gerard-gili",
+      "indices": [
+        "1989-90",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Gérard Gili",
+      "alias": [
+        "Gili"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1991-raymond-goethals",
+      "indices": [
+        "1990-91",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Raymond Goethals",
+      "alias": [
+        "Goethals"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1992-raymond-goethals",
+      "indices": [
+        "1991-92",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Raymond Goethals",
+      "alias": [
+        "Goethals"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1994-artur-jorge",
+      "indices": [
+        "1993-94",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Artur Jorge",
+      "alias": [
+        "Jorge"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1995-jean-claude-suaudeau",
+      "indices": [
+        "1994-95",
+        "FC Nantes"
+      ],
+      "affichee": "Jean-Claude Suaudeau",
+      "alias": [
+        "Suaudeau"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1996-guy-roux",
+      "indices": [
+        "1995-96",
+        "AJ Auxerre"
+      ],
+      "affichee": "Guy Roux",
+      "alias": [
+        "Roux"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1997-jean-tigana",
+      "indices": [
+        "1996-97",
+        "AS Monaco"
+      ],
+      "affichee": "Jean Tigana",
+      "alias": [
+        "Tigana"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1998-daniel-leclercq",
+      "indices": [
+        "1997-98",
+        "RC Lens"
+      ],
+      "affichee": "Daniel Leclercq",
+      "alias": [
+        "Leclercq"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-1999-elie-baup",
+      "indices": [
+        "1998-99",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Elie Baup",
+      "alias": [
+        "Baup"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2000-claude-puel",
+      "indices": [
+        "1999-00",
+        "AS Monaco"
+      ],
+      "affichee": "Claude Puel",
+      "alias": [
+        "Puel"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2001-raynald-denoueix",
+      "indices": [
+        "2000-01",
+        "FC Nantes"
+      ],
+      "affichee": "Raynald Denoueix",
+      "alias": [
+        "Denoueix"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2002-jacques-santini",
+      "indices": [
+        "2001-02",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Jacques Santini",
+      "alias": [
+        "Santini"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2003-paul-le-guen",
+      "indices": [
+        "2002-03",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Paul Le Guen",
+      "alias": [
+        "Guen",
+        "Le Guen"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2004-paul-le-guen",
+      "indices": [
+        "2003-04",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Paul Le Guen",
+      "alias": [
+        "Guen",
+        "Le Guen"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2005-paul-le-guen",
+      "indices": [
+        "2004-05",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Paul Le Guen",
+      "alias": [
+        "Guen",
+        "Le Guen"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2006-gerard-houllier",
+      "indices": [
+        "2005-06",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Gérard Houllier",
+      "alias": [
+        "Houllier"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2007-gerard-houllier",
+      "indices": [
+        "2006-07",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Gérard Houllier",
+      "alias": [
+        "Houllier"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2008-alain-perrin",
+      "indices": [
+        "2007-08",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Alain Perrin",
+      "alias": [
+        "Perrin"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2009-laurent-blanc",
+      "indices": [
+        "2008-09",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2010-didier-deschamps",
+      "indices": [
+        "2009-10",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2011-rudi-garcia",
+      "indices": [
+        "2010-11",
+        "LOSC Lille"
+      ],
+      "affichee": "Rudi Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2012-rene-girard",
+      "indices": [
+        "2011-12",
+        "Montpellier HSC"
+      ],
+      "affichee": "René Girard",
+      "alias": [
+        "Girard"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2013-carlo-ancelotti",
+      "indices": [
+        "2012-13",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2014-laurent-blanc",
+      "indices": [
+        "2013-14",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2015-laurent-blanc",
+      "indices": [
+        "2014-15",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2016-laurent-blanc",
+      "indices": [
+        "2015-16",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2017-leonardo-jardim",
+      "indices": [
+        "2016-17",
+        "AS Monaco"
+      ],
+      "affichee": "Leonardo Jardim",
+      "alias": [
+        "Jardim"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2018-unai-emery",
+      "indices": [
+        "2017-18",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Unaï Emery",
+      "alias": [
+        "Emery"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2019-thomas-tuchel",
+      "indices": [
+        "2018-19",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thomas Tuchel",
+      "alias": [
+        "Tuchel"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2020-thomas-tuchel",
+      "indices": [
+        "2019-20",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thomas Tuchel",
+      "alias": [
+        "Tuchel"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2021-christophe-galtier",
+      "indices": [
+        "2020-21",
+        "LOSC Lille"
+      ],
+      "affichee": "Christophe Galtier",
+      "alias": [
+        "Galtier"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2022-mauricio-pochettino",
+      "indices": [
+        "2021-22",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Mauricio Pochettino",
+      "alias": [
+        "Pochettino"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2023-christophe-galtier",
+      "indices": [
+        "2022-23",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Christophe Galtier",
+      "alias": [
+        "Galtier"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2024-luis-enrique",
+      "indices": [
+        "2023-24",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2025-luis-enrique",
+      "indices": [
+        "2024-25",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    },
+    {
+      "id": "l1-ent-champion-2026-luis-enrique",
+      "indices": [
+        "2025-26",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    }
+  ],
+  "personnes": true
+}

@@ -1,0 +1,369 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-unfp-joueur",
+  "titre": "Ligue 1 - Trophée UNFP du meilleur joueur",
+  "type_indice": "Saison, club",
+  "question": "Cite le meilleur joueur de Ligue 1 de chaque saison depuis 1993-94 (trophées UNFP, 2019-20 non décerné)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "ligue1.com (Trophées UNFP : palmarès des meilleurs joueurs)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôle : aucune année manquante hors 2020, un lauréat par année, 2 en cas d’ex æquo)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-unfp-joueur-1994-david-ginola",
+      "indices": [
+        "1993-94",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "David Ginola",
+      "alias": [
+        "Ginola"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-1995-vincent-guerin",
+      "indices": [
+        "1994-95",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Vincent Guérin",
+      "alias": [
+        "Guérin"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-1996-zinedine-zidane",
+      "indices": [
+        "1995-96",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-1997-sonny-anderson",
+      "indices": [
+        "1996-97",
+        "AS Monaco"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-1998-marco-simone",
+      "indices": [
+        "1997-98",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Simone",
+      "alias": [
+        "Simone"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-1999-ali-benarbia",
+      "indices": [
+        "1998-99",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Ali Benarbia",
+      "alias": [
+        "Benarbia"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2000-marcelo-gallardo",
+      "indices": [
+        "1999-00",
+        "AS Monaco"
+      ],
+      "affichee": "Marcelo Gallardo",
+      "alias": [
+        "Gallardo"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2001-eric-carriere",
+      "indices": [
+        "2000-01",
+        "FC Nantes"
+      ],
+      "affichee": "Eric Carrière",
+      "alias": [
+        "Carrière"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2002-pauleta",
+      "indices": [
+        "2001-02",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-unfp-joueur-2003-pauleta",
+      "indices": [
+        "2002-03",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-unfp-joueur-2004-didier-drogba",
+      "indices": [
+        "2003-04",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2005-michael-essien",
+      "indices": [
+        "2004-05",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Michael Essien",
+      "alias": [
+        "Essien"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2006-juninho",
+      "indices": [
+        "2005-06",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Juninho",
+      "alias": []
+    },
+    {
+      "id": "l1-unfp-joueur-2007-florent-malouda",
+      "indices": [
+        "2006-07",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2008-karim-benzema",
+      "indices": [
+        "2007-08",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2009-yoann-gourcuff",
+      "indices": [
+        "2008-09",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Yoann Gourcuff",
+      "alias": [
+        "Gourcuff"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2010-lisandro-lopez",
+      "indices": [
+        "2009-10",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Lisandro Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2011-eden-hazard",
+      "indices": [
+        "2010-11",
+        "LOSC Lille"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2012-eden-hazard",
+      "indices": [
+        "2011-12",
+        "LOSC Lille"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2013-zlatan-ibrahimovic",
+      "indices": [
+        "2012-13",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimovic",
+      "alias": [
+        "Ibrahimovic"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2014-zlatan-ibrahimovic",
+      "indices": [
+        "2013-14",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimovic",
+      "alias": [
+        "Ibrahimovic"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2015-alexandre-lacazette",
+      "indices": [
+        "2014-15",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2016-zlatan-ibrahimovic",
+      "indices": [
+        "2015-16",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimovic",
+      "alias": [
+        "Ibrahimovic"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2017-edinson-cavani",
+      "indices": [
+        "2016-17",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2018-neymar",
+      "indices": [
+        "2017-18",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2019-kylian-mbappe",
+      "indices": [
+        "2018-19",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2021-kylian-mbappe",
+      "indices": [
+        "2020-21",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2022-kylian-mbappe",
+      "indices": [
+        "2021-22",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2023-kylian-mbappe",
+      "indices": [
+        "2022-23",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2024-kylian-mbappe",
+      "indices": [
+        "2023-24",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2025-ousmane-dembele",
+      "indices": [
+        "2024-25",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "l1-unfp-joueur-2026-ousmane-dembele",
+      "indices": [
+        "2025-26",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    }
+  ],
+  "personnes": true
+}

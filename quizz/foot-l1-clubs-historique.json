@@ -1,0 +1,923 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-clubs-historique",
+  "titre": "Ligue 1 - Tous les clubs de l’histoire",
+  "type_indice": "Saisons, première saison",
+  "question": "Cite les 78 clubs qui ont joué en première division du championnat de France de football (1932-33 à 2025-26)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (classement final de chaque saison du championnat de France)",
+    "repli": null,
+    "recoupement": "nombre de saisons des 6 clubs du top 10 des participations (Wikipédia FR) ; clubs champions (palmarès) et clubs 2026-27 (football-data) tous présents",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-clubs-olympique-de-marseille",
+      "indices": [
+        "76",
+        "1932-33"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-clubs-as-saint-etienne",
+      "indices": [
+        "70",
+        "1938-39"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-clubs-girondins-de-bordeaux",
+      "indices": [
+        "69",
+        "1945-46"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "Girondins",
+        "Girondins AS Port"
+      ]
+    },
+    {
+      "id": "l1-clubs-stade-rennais-fc",
+      "indices": [
+        "69",
+        "1932-33"
+      ],
+      "affichee": "Stade rennais FC",
+      "alias": [
+        "Rennes",
+        "Stade rennais",
+        "Stade rennais UC"
+      ]
+    },
+    {
+      "id": "l1-clubs-as-monaco",
+      "indices": [
+        "67",
+        "1953-54"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-clubs-ogc-nice",
+      "indices": [
+        "67",
+        "1932-33"
+      ],
+      "affichee": "OGC Nice",
+      "alias": [
+        "Nice"
+      ]
+    },
+    {
+      "id": "l1-clubs-olympique-lyonnais",
+      "indices": [
+        "67",
+        "1951-52"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-sochaux-montbeliard",
+      "indices": [
+        "66",
+        "1932-33"
+      ],
+      "affichee": "FC Sochaux-Montbéliard",
+      "alias": [
+        "Sochaux",
+        "FC Sochaux"
+      ]
+    },
+    {
+      "id": "l1-clubs-losc-lille",
+      "indices": [
+        "66",
+        "1945-46"
+      ],
+      "affichee": "LOSC Lille",
+      "alias": [
+        "Lille",
+        "LOSC",
+        "Lille OSC"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-metz",
+      "indices": [
+        "65",
+        "1932-33"
+      ],
+      "affichee": "FC Metz",
+      "alias": [
+        "Metz"
+      ]
+    },
+    {
+      "id": "l1-clubs-rc-strasbourg-alsace",
+      "indices": [
+        "65",
+        "1934-35"
+      ],
+      "affichee": "RC Strasbourg Alsace",
+      "alias": [
+        "Strasbourg",
+        "RC Strasbourg",
+        "Racing Club de Strasbourg"
+      ]
+    },
+    {
+      "id": "l1-clubs-rc-lens",
+      "indices": [
+        "64",
+        "1937-38"
+      ],
+      "affichee": "RC Lens",
+      "alias": [
+        "Lens",
+        "Racing Club de Lens"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-nantes",
+      "indices": [
+        "58",
+        "1963-64"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-clubs-paris-saint-germain",
+      "indices": [
+        "53",
+        "1971-72"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-clubs-stade-de-reims",
+      "indices": [
+        "40",
+        "1945-46"
+      ],
+      "affichee": "Stade de Reims",
+      "alias": [
+        "Reims"
+      ]
+    },
+    {
+      "id": "l1-clubs-nimes-olympique",
+      "indices": [
+        "36",
+        "1950-51"
+      ],
+      "affichee": "Nîmes Olympique",
+      "alias": [
+        "Nîmes"
+      ]
+    },
+    {
+      "id": "l1-clubs-toulouse-fc",
+      "indices": [
+        "36",
+        "1982-83"
+      ],
+      "affichee": "Toulouse FC",
+      "alias": [
+        "Toulouse",
+        "TFC"
+      ]
+    },
+    {
+      "id": "l1-clubs-aj-auxerre",
+      "indices": [
+        "35",
+        "1980-81"
+      ],
+      "affichee": "AJ Auxerre",
+      "alias": [
+        "Auxerre"
+      ]
+    },
+    {
+      "id": "l1-clubs-racing-club-de-france",
+      "indices": [
+        "34",
+        "1932-33"
+      ],
+      "affichee": "Racing Club de France",
+      "alias": [
+        "RC Paris",
+        "Racing Club de Paris",
+        "Racing Paris",
+        "Matra Racing",
+        "RC Paris-Sedan",
+        "Racing Paris 1"
+      ]
+    },
+    {
+      "id": "l1-clubs-sc-bastia",
+      "indices": [
+        "34",
+        "1968-69"
+      ],
+      "affichee": "SC Bastia",
+      "alias": [
+        "Bastia",
+        "SEC Bastia"
+      ]
+    },
+    {
+      "id": "l1-clubs-angers-sco",
+      "indices": [
+        "33",
+        "1956-57"
+      ],
+      "affichee": "Angers SCO",
+      "alias": [
+        "Angers",
+        "SCO Angers"
+      ]
+    },
+    {
+      "id": "l1-clubs-montpellier-hsc",
+      "indices": [
+        "33",
+        "1981-82"
+      ],
+      "affichee": "Montpellier HSC",
+      "alias": [
+        "Montpellier",
+        "MHSC",
+        "Montpellier PSC"
+      ]
+    },
+    {
+      "id": "l1-clubs-valenciennes-fc",
+      "indices": [
+        "33",
+        "1935-36"
+      ],
+      "affichee": "Valenciennes FC",
+      "alias": [
+        "Valenciennes",
+        "US Valenciennes-Anzin",
+        "VAFC"
+      ]
+    },
+    {
+      "id": "l1-clubs-as-nancy-lorraine",
+      "indices": [
+        "30",
+        "1970-71"
+      ],
+      "affichee": "AS Nancy-Lorraine",
+      "alias": [
+        "Nancy",
+        "ASNL"
+      ]
+    },
+    {
+      "id": "l1-clubs-le-havre-ac",
+      "indices": [
+        "27",
+        "1938-39"
+      ],
+      "affichee": "Le Havre AC",
+      "alias": [
+        "Le Havre",
+        "HAC"
+      ]
+    },
+    {
+      "id": "l1-clubs-as-cannes",
+      "indices": [
+        "22",
+        "1932-33"
+      ],
+      "affichee": "AS Cannes",
+      "alias": [
+        "Cannes",
+        "AS Cannes-Grasse"
+      ]
+    },
+    {
+      "id": "l1-clubs-stade-brestois-29",
+      "indices": [
+        "20",
+        "1979-80"
+      ],
+      "affichee": "Stade brestois 29",
+      "alias": [
+        "Brest",
+        "Stade brestois",
+        "Brest Armorique",
+        "FC Brest Armorique"
+      ]
+    },
+    {
+      "id": "l1-clubs-cs-sedan-ardennes",
+      "indices": [
+        "19",
+        "1955-56"
+      ],
+      "affichee": "CS Sedan Ardennes",
+      "alias": [
+        "Sedan",
+        "UA Sedan-Torcy"
+      ]
+    },
+    {
+      "id": "l1-clubs-es-troyes-ac",
+      "indices": [
+        "19",
+        "1954-55"
+      ],
+      "affichee": "ES Troyes AC",
+      "alias": [
+        "Troyes",
+        "ESTAC",
+        "Troyes AF",
+        "AS Troyes-Savinienne"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-rouen",
+      "indices": [
+        "19",
+        "1936-37"
+      ],
+      "affichee": "FC Rouen",
+      "alias": [
+        "Rouen"
+      ]
+    },
+    {
+      "id": "l1-clubs-toulouse-fc-1937",
+      "indices": [
+        "19",
+        "1946-47"
+      ],
+      "affichee": "Toulouse FC (1937)",
+      "alias": []
+    },
+    {
+      "id": "l1-clubs-fc-lorient",
+      "indices": [
+        "18",
+        "1998-99"
+      ],
+      "affichee": "FC Lorient",
+      "alias": [
+        "Lorient"
+      ]
+    },
+    {
+      "id": "l1-clubs-sm-caen",
+      "indices": [
+        "18",
+        "1988-89"
+      ],
+      "affichee": "SM Caen",
+      "alias": [
+        "Caen",
+        "Stade Malherbe"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-sete",
+      "indices": [
+        "16",
+        "1932-33"
+      ],
+      "affichee": "FC Sète",
+      "alias": [
+        "Sète"
+      ]
+    },
+    {
+      "id": "l1-clubs-red-star",
+      "indices": [
+        "16",
+        "1932-33"
+      ],
+      "affichee": "Red Star",
+      "alias": [
+        "Red Star FC",
+        "Red Star Olympique",
+        "Red Star OA"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-nancy",
+      "indices": [
+        "15",
+        "1946-47"
+      ],
+      "affichee": "FC Nancy",
+      "alias": []
+    },
+    {
+      "id": "l1-clubs-ac-ajaccio",
+      "indices": [
+        "14",
+        "1967-68"
+      ],
+      "affichee": "AC Ajaccio",
+      "alias": [
+        "Ajaccio",
+        "ACA"
+      ]
+    },
+    {
+      "id": "l1-clubs-stade-francais-fc",
+      "indices": [
+        "14",
+        "1946-47"
+      ],
+      "affichee": "Stade français FC",
+      "alias": [
+        "Stade français",
+        "Stade français-Red Star"
+      ]
+    },
+    {
+      "id": "l1-clubs-ea-guingamp",
+      "indices": [
+        "13",
+        "1995-96"
+      ],
+      "affichee": "EA Guingamp",
+      "alias": [
+        "Guingamp"
+      ]
+    },
+    {
+      "id": "l1-clubs-stade-lavallois",
+      "indices": [
+        "13",
+        "1976-77"
+      ],
+      "affichee": "Stade lavallois",
+      "alias": [
+        "Laval"
+      ]
+    },
+    {
+      "id": "l1-clubs-sc-toulon",
+      "indices": [
+        "12",
+        "1959-60"
+      ],
+      "affichee": "SC Toulon",
+      "alias": [
+        "Toulon",
+        "Sporting Toulon Var"
+      ]
+    },
+    {
+      "id": "l1-clubs-co-roubaix-tourcoing",
+      "indices": [
+        "10",
+        "1945-46"
+      ],
+      "affichee": "CO Roubaix-Tourcoing",
+      "alias": [
+        "Roubaix-Tourcoing"
+      ]
+    },
+    {
+      "id": "l1-clubs-so-montpellier",
+      "indices": [
+        "10",
+        "1932-33"
+      ],
+      "affichee": "SO Montpellier",
+      "alias": [
+        "SO montpelliérain"
+      ]
+    },
+    {
+      "id": "l1-clubs-excelsior-ac-roubaix",
+      "indices": [
+        "7",
+        "1932-33"
+      ],
+      "affichee": "Excelsior AC Roubaix",
+      "alias": [
+        "Excelsior Roubaix",
+        "Excelsior"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-antibes",
+      "indices": [
+        "7",
+        "1932-33"
+      ],
+      "affichee": "FC Antibes",
+      "alias": [
+        "Antibes",
+        "Olympique d'Antibes"
+      ]
+    },
+    {
+      "id": "l1-clubs-olympique-lillois",
+      "indices": [
+        "7",
+        "1932-33"
+      ],
+      "affichee": "Olympique lillois",
+      "alias": []
+    },
+    {
+      "id": "l1-clubs-sc-fives",
+      "indices": [
+        "7",
+        "1932-33"
+      ],
+      "affichee": "SC Fives",
+      "alias": [
+        "Fives"
+      ]
+    },
+    {
+      "id": "l1-clubs-dijon-fco",
+      "indices": [
+        "6",
+        "2011-12"
+      ],
+      "affichee": "Dijon FCO",
+      "alias": [
+        "Dijon"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-mulhouse",
+      "indices": [
+        "6",
+        "1932-33"
+      ],
+      "affichee": "FC Mulhouse",
+      "alias": [
+        "Mulhouse"
+      ]
+    },
+    {
+      "id": "l1-clubs-le-mans-uc",
+      "indices": [
+        "6",
+        "2003-04"
+      ],
+      "affichee": "Le Mans UC",
+      "alias": [
+        "Le Mans",
+        "MUC 72"
+      ]
+    },
+    {
+      "id": "l1-clubs-olympique-d-ales",
+      "indices": [
+        "6",
+        "1932-33"
+      ],
+      "affichee": "Olympique d'Alès",
+      "alias": [
+        "Alès",
+        "Olympique Alès",
+        "Olympique alésien"
+      ]
+    },
+    {
+      "id": "l1-clubs-evian-thonon-gaillard-fc",
+      "indices": [
+        "4",
+        "2011-12"
+      ],
+      "affichee": "Évian Thonon Gaillard FC",
+      "alias": [
+        "Évian",
+        "Évian TG",
+        "Évian Thonon Gaillard"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-grenoble",
+      "indices": [
+        "4",
+        "1960-61"
+      ],
+      "affichee": "FC Grenoble",
+      "alias": [
+        "Grenoble",
+        "Grenoble Foot 38"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-tours",
+      "indices": [
+        "4",
+        "1980-81"
+      ],
+      "affichee": "FC Tours",
+      "alias": [
+        "Tours"
+      ]
+    },
+    {
+      "id": "l1-clubs-paris-fc",
+      "indices": [
+        "4",
+        "1972-73"
+      ],
+      "affichee": "Paris FC",
+      "alias": [
+        "PFC"
+      ]
+    },
+    {
+      "id": "l1-clubs-amiens-sc",
+      "indices": [
+        "3",
+        "2017-18"
+      ],
+      "affichee": "Amiens SC",
+      "alias": [
+        "Amiens"
+      ]
+    },
+    {
+      "id": "l1-clubs-as-angouleme",
+      "indices": [
+        "3",
+        "1969-70"
+      ],
+      "affichee": "AS Angoulême",
+      "alias": [
+        "Angoulême"
+      ]
+    },
+    {
+      "id": "l1-clubs-clermont-foot-63",
+      "indices": [
+        "3",
+        "2021-22"
+      ],
+      "affichee": "Clermont Foot 63",
+      "alias": [
+        "Clermont",
+        "Clermont Foot"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-martigues",
+      "indices": [
+        "3",
+        "1993-94"
+      ],
+      "affichee": "FC Martigues",
+      "alias": [
+        "Martigues"
+      ]
+    },
+    {
+      "id": "l1-clubs-limoges-fc",
+      "indices": [
+        "3",
+        "1958-59"
+      ],
+      "affichee": "Limoges FC",
+      "alias": [
+        "Limoges"
+      ]
+    },
+    {
+      "id": "l1-clubs-rc-roubaix",
+      "indices": [
+        "3",
+        "1936-37"
+      ],
+      "affichee": "RC Roubaix",
+      "alias": [
+        "Racing Club de Roubaix"
+      ]
+    },
+    {
+      "id": "l1-clubs-sc-nimes",
+      "indices": [
+        "3",
+        "1932-33"
+      ],
+      "affichee": "SC Nîmes",
+      "alias": []
+    },
+    {
+      "id": "l1-clubs-ca-paris",
+      "indices": [
+        "2",
+        "1932-33"
+      ],
+      "affichee": "CA Paris",
+      "alias": []
+    },
+    {
+      "id": "l1-clubs-ac-arles-avignon",
+      "indices": [
+        "1",
+        "2010-11"
+      ],
+      "affichee": "AC Arles-Avignon",
+      "alias": [
+        "Arles-Avignon",
+        "Arles"
+      ]
+    },
+    {
+      "id": "l1-clubs-as-aix",
+      "indices": [
+        "1",
+        "1967-68"
+      ],
+      "affichee": "AS Aix",
+      "alias": [
+        "Aix"
+      ]
+    },
+    {
+      "id": "l1-clubs-as-beziers",
+      "indices": [
+        "1",
+        "1957-58"
+      ],
+      "affichee": "AS Béziers",
+      "alias": [
+        "Béziers"
+      ]
+    },
+    {
+      "id": "l1-clubs-chamois-niortais-fc",
+      "indices": [
+        "1",
+        "1987-88"
+      ],
+      "affichee": "Chamois niortais FC",
+      "alias": [
+        "Niort",
+        "Chamois niortais"
+      ]
+    },
+    {
+      "id": "l1-clubs-club-francais",
+      "indices": [
+        "1",
+        "1932-33"
+      ],
+      "affichee": "Club français",
+      "alias": []
+    },
+    {
+      "id": "l1-clubs-fc-gueugnon",
+      "indices": [
+        "1",
+        "1995-96"
+      ],
+      "affichee": "FC Gueugnon",
+      "alias": [
+        "Gueugnon"
+      ]
+    },
+    {
+      "id": "l1-clubs-fc-istres",
+      "indices": [
+        "1",
+        "2004-05"
+      ],
+      "affichee": "FC Istres",
+      "alias": [
+        "Istres"
+      ]
+    },
+    {
+      "id": "l1-clubs-gfc-ajaccio",
+      "indices": [
+        "1",
+        "2015-16"
+      ],
+      "affichee": "GFC Ajaccio",
+      "alias": [
+        "Gazélec Ajaccio",
+        "Gazélec"
+      ]
+    },
+    {
+      "id": "l1-clubs-hyeres-fc",
+      "indices": [
+        "1",
+        "1932-33"
+      ],
+      "affichee": "Hyères FC",
+      "alias": [
+        "Hyères"
+      ]
+    },
+    {
+      "id": "l1-clubs-lb-chateauroux",
+      "indices": [
+        "1",
+        "1997-98"
+      ],
+      "affichee": "LB Châteauroux",
+      "alias": [
+        "Châteauroux",
+        "La Berrichonne de Châteauroux",
+        "Berrichonne"
+      ]
+    },
+    {
+      "id": "l1-clubs-lyon-ou",
+      "indices": [
+        "1",
+        "1945-46"
+      ],
+      "affichee": "Lyon OU",
+      "alias": [
+        "Lyon Olympique Universitaire"
+      ]
+    },
+    {
+      "id": "l1-clubs-olympique-avignonnais",
+      "indices": [
+        "1",
+        "1975-76"
+      ],
+      "affichee": "Olympique avignonnais",
+      "alias": [
+        "Avignon"
+      ]
+    },
+    {
+      "id": "l1-clubs-sr-colmar",
+      "indices": [
+        "1",
+        "1948-49"
+      ],
+      "affichee": "SR Colmar",
+      "alias": [
+        "Colmar"
+      ]
+    },
+    {
+      "id": "l1-clubs-stade-de-paris-fc",
+      "indices": [
+        "1",
+        "1966-67"
+      ],
+      "affichee": "Stade de Paris FC",
+      "alias": []
+    },
+    {
+      "id": "l1-clubs-us-boulogne",
+      "indices": [
+        "1",
+        "2009-10"
+      ],
+      "affichee": "US Boulogne",
+      "alias": [
+        "Boulogne"
+      ]
+    }
+  ]
+}

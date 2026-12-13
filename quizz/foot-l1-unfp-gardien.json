@@ -1,0 +1,286 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-unfp-gardien",
+  "titre": "Ligue 1 - Trophée UNFP du meilleur gardien",
+  "type_indice": "Saison, club",
+  "question": "Cite le meilleur gardien de Ligue 1 de chaque saison depuis 2001-02 (trophées UNFP, 2019-20 non décerné)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "ligue1.com (Trophées UNFP : palmarès des meilleurs gardiens)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôle : aucune année manquante hors 2020, un lauréat par année, 2 en cas d’ex æquo)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-unfp-gardien-2002-ulrich-rame",
+      "indices": [
+        "2001-02",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Ulrich Ramé",
+      "alias": [
+        "Ramé"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2003-gregory-coupet",
+      "indices": [
+        "2002-03",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Grégory Coupet",
+      "alias": [
+        "Coupet"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2004-gregory-coupet",
+      "indices": [
+        "2003-04",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Grégory Coupet",
+      "alias": [
+        "Coupet"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2005-gregory-coupet",
+      "indices": [
+        "2004-05",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Grégory Coupet",
+      "alias": [
+        "Coupet"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2006-gregory-coupet",
+      "indices": [
+        "2005-06",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Grégory Coupet",
+      "alias": [
+        "Coupet"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2007-teddy-richert",
+      "indices": [
+        "2006-07",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Teddy Richert",
+      "alias": [
+        "Richert"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2008-steve-mandanda",
+      "indices": [
+        "2007-08",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2009-hugo-lloris",
+      "indices": [
+        "2008-09",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2010-hugo-lloris",
+      "indices": [
+        "2009-10",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2011-steve-mandanda",
+      "indices": [
+        "2010-11",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2012-hugo-lloris",
+      "indices": [
+        "2011-12",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2013-salvatore-sirigu",
+      "indices": [
+        "2012-13",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Salvatore Sirigu",
+      "alias": [
+        "Sirigu"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2014-salvatore-sirigu",
+      "indices": [
+        "2013-14",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Salvatore Sirigu",
+      "alias": [
+        "Sirigu"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2015-steve-mandanda",
+      "indices": [
+        "2014-15",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2016-steve-mandanda",
+      "indices": [
+        "2015-16",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2017-danijel-subasic",
+      "indices": [
+        "2016-17",
+        "AS Monaco"
+      ],
+      "affichee": "Danijel Subasic",
+      "alias": [
+        "Subasic"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2018-steve-mandanda",
+      "indices": [
+        "2017-18",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2019-mike-maignan",
+      "indices": [
+        "2018-19",
+        "LOSC Lille"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2021-keylor-navas",
+      "indices": [
+        "2020-21",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Keylor Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2022-gianluigi-donnarumma",
+      "indices": [
+        "2021-22",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2023-brice-samba",
+      "indices": [
+        "2022-23",
+        "RC Lens"
+      ],
+      "affichee": "Brice Samba",
+      "alias": [
+        "Samba"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2024-gianluigi-donnarumma",
+      "indices": [
+        "2023-24",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2025-lucas-chevalier",
+      "indices": [
+        "2024-25",
+        "LOSC Lille"
+      ],
+      "affichee": "Lucas Chevalier",
+      "alias": [
+        "Chevalier"
+      ]
+    },
+    {
+      "id": "l1-unfp-gardien-2026-robin-risser",
+      "indices": [
+        "2025-26",
+        "RC Lens"
+      ],
+      "affichee": "Robin Risser",
+      "alias": [
+        "Risser"
+      ]
+    }
+  ],
+  "personnes": true
+}

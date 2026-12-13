@@ -921,12 +921,20 @@
       "duree_secondes": 300
     },
     {
-      "id": "foot-l1-clubs-2026-27",
-      "version": "2026-12-08",
+      "id": "foot-l1-clubs-historique",
+      "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
-      "titre": "Ligue 1 - Clubs de la saison en cours",
-      "duree_secondes": 300
+      "titre": "Ligue 1 - Tous les clubs de l’histoire",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-l1-entraineurs-champions",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Entraîneur champion de chaque saison",
+      "duree_secondes": 900
     },
     {
       "id": "foot-l1-meilleur-buteur-saison",
@@ -942,6 +950,38 @@
       "sport": "football",
       "categorie": "ligue-1",
       "titre": "Ligue 1 - Palmarès par club",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-l1-unfp-entraineur",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Trophée UNFP du meilleur entraîneur",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-l1-unfp-espoir",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Trophée UNFP du meilleur espoir",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-l1-unfp-gardien",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Trophée UNFP du meilleur gardien",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-l1-unfp-joueur",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Trophée UNFP du meilleur joueur",
       "duree_secondes": 300
     },
     {

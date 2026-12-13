@@ -1,0 +1,386 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-unfp-entraineur",
+  "titre": "Ligue 1 - Trophée UNFP du meilleur entraîneur",
+  "type_indice": "Saison, club",
+  "question": "Cite le meilleur entraîneur de Ligue 1 de chaque saison depuis 1993-94 (trophées UNFP, 2019-20 non décerné)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "ligue1.com (Trophées UNFP : palmarès des meilleurs entraîneurs)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôle : aucune année manquante hors 2020, un lauréat par année, 2 en cas d’ex æquo)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-unfp-entraineur-1994-luis-fernandez",
+      "indices": [
+        "1993-94",
+        "AS Cannes"
+      ],
+      "affichee": "Luis Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-1995-francis-smerecki",
+      "indices": [
+        "1994-95",
+        "EA Guingamp"
+      ],
+      "affichee": "Francis Smerecki",
+      "alias": [
+        "Smerecki"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-1996-guy-roux",
+      "indices": [
+        "1995-96",
+        "AJ Auxerre"
+      ],
+      "affichee": "Guy Roux",
+      "alias": [
+        "Roux"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-1997-jean-tigana",
+      "indices": [
+        "1996-97",
+        "AS Monaco"
+      ],
+      "affichee": "Jean Tigana",
+      "alias": [
+        "Tigana"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-1998-daniel-leclercq",
+      "indices": [
+        "1997-98",
+        "RC Lens"
+      ],
+      "affichee": "Daniel Leclercq",
+      "alias": [
+        "Leclercq"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-1999-elie-baup",
+      "indices": [
+        "1998-99",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Elie Baup",
+      "alias": [
+        "Baup"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2000-claude-puel",
+      "indices": [
+        "1999-00",
+        "AS Monaco"
+      ],
+      "affichee": "Claude Puel",
+      "alias": [
+        "Puel"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2001-raynald-denoueix",
+      "indices": [
+        "2000-01",
+        "FC Nantes"
+      ],
+      "affichee": "Raynald Denoueix",
+      "alias": [
+        "Denoueix"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2002-joel-muller",
+      "indices": [
+        "2001-02",
+        "RC Lens"
+      ],
+      "affichee": "Joël Muller",
+      "alias": [
+        "Muller"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2003-guy-lacombe",
+      "indices": [
+        "2002-03",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Guy Lacombe",
+      "alias": [
+        "Lacombe"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2004-didier-deschamps",
+      "indices": [
+        "2003-04",
+        "AS Monaco"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2005-paul-le-guen",
+      "indices": [
+        "2004-05",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Paul Le Guen",
+      "alias": [
+        "Guen",
+        "Le Guen"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2006-claude-puel",
+      "indices": [
+        "2005-06",
+        "LOSC Lille"
+      ],
+      "affichee": "Claude Puel",
+      "alias": [
+        "Puel"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2007-gerard-houllier",
+      "indices": [
+        "2006-07",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Gérard Houllier",
+      "alias": [
+        "Houllier"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2008-laurent-blanc",
+      "indices": [
+        "2007-08",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2009-eric-gerets",
+      "indices": [
+        "2008-09",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Eric Gerets",
+      "alias": [
+        "Gerets"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2010-jean-fernandez",
+      "indices": [
+        "2009-10",
+        "AJ Auxerre"
+      ],
+      "affichee": "Jean Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2011-rudi-garcia",
+      "indices": [
+        "2010-11",
+        "LOSC Lille"
+      ],
+      "affichee": "Rudi Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2012-rene-girard",
+      "indices": [
+        "2011-12",
+        "Montpellier HSC"
+      ],
+      "affichee": "René Girard",
+      "alias": [
+        "Girard"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2013-carlo-ancelotti",
+      "indices": [
+        "2012-13",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2013-christophe-galtier",
+      "indices": [
+        "2012-13",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Christophe Galtier",
+      "alias": [
+        "Galtier"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2014-rene-girard",
+      "indices": [
+        "2013-14",
+        "LOSC Lille"
+      ],
+      "affichee": "René Girard",
+      "alias": [
+        "Girard"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2015-laurent-blanc",
+      "indices": [
+        "2014-15",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2016-laurent-blanc",
+      "indices": [
+        "2015-16",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2017-leonardo-jardim",
+      "indices": [
+        "2016-17",
+        "AS Monaco"
+      ],
+      "affichee": "Leonardo Jardim",
+      "alias": [
+        "Jardim"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2018-unai-emery",
+      "indices": [
+        "2017-18",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Unai Emery",
+      "alias": [
+        "Emery"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2019-christophe-galtier",
+      "indices": [
+        "2018-19",
+        "LOSC Lille"
+      ],
+      "affichee": "Christophe Galtier",
+      "alias": [
+        "Galtier"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2021-christophe-galtier",
+      "indices": [
+        "2020-21",
+        "LOSC Lille"
+      ],
+      "affichee": "Christophe Galtier",
+      "alias": [
+        "Galtier"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2022-bruno-genesio",
+      "indices": [
+        "2021-22",
+        "Stade rennais FC"
+      ],
+      "affichee": "Bruno Genesio",
+      "alias": [
+        "Genesio"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2023-franck-haise",
+      "indices": [
+        "2022-23",
+        "RC Lens"
+      ],
+      "affichee": "Franck Haise",
+      "alias": [
+        "Haise"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2024-eric-roy",
+      "indices": [
+        "2023-24",
+        "Stade brestois 29"
+      ],
+      "affichee": "Eric Roy",
+      "alias": [
+        "Roy"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2025-luis-enrique",
+      "indices": [
+        "2024-25",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    },
+    {
+      "id": "l1-unfp-entraineur-2026-pierre-sage",
+      "indices": [
+        "2025-26",
+        "RC Lens"
+      ],
+      "affichee": "Pierre Sage",
+      "alias": [
+        "Sage"
+      ]
+    }
+  ],
+  "personnes": true
+}

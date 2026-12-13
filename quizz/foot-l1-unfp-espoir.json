@@ -1,0 +1,374 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-unfp-espoir",
+  "titre": "Ligue 1 - Trophée UNFP du meilleur espoir",
+  "type_indice": "Saison, club",
+  "question": "Cite le meilleur espoir de Ligue 1 de chaque saison depuis 1993-94 (trophées UNFP, 2019-20 non décerné)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "ligue1.com (Trophées UNFP : palmarès des meilleurs espoirs)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôle : aucune année manquante hors 2020, un lauréat par année, 2 en cas d’ex æquo)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-unfp-espoir-1994-zinedine-zidane",
+      "indices": [
+        "1993-94",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-1995-florian-maurice",
+      "indices": [
+        "1994-95",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Florian Maurice",
+      "alias": [
+        "Maurice"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-1996-robert-pires",
+      "indices": [
+        "1995-96",
+        "FC Metz"
+      ],
+      "affichee": "Robert Pirès",
+      "alias": [
+        "Pirès"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-1997-thierry-henry",
+      "indices": [
+        "1996-97",
+        "AS Monaco"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-1998-david-trezeguet",
+      "indices": [
+        "1997-98",
+        "AS Monaco"
+      ],
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-1999-olivier-monterrubio",
+      "indices": [
+        "1998-99",
+        "FC Nantes"
+      ],
+      "affichee": "Olivier Monterrubio",
+      "alias": [
+        "Monterrubio"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2000-philippe-christanval",
+      "indices": [
+        "1999-00",
+        "AS Monaco"
+      ],
+      "affichee": "Philippe Christanval",
+      "alias": [
+        "Christanval"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2001-sidney-govou",
+      "indices": [
+        "2000-01",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Sidney Govou",
+      "alias": [
+        "Govou"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2002-djibril-cisse",
+      "indices": [
+        "2001-02",
+        "AJ Auxerre"
+      ],
+      "affichee": "Djibril Cissé",
+      "alias": [
+        "Cissé"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2003-lionel-mathis",
+      "indices": [
+        "2002-03",
+        "AJ Auxerre"
+      ],
+      "affichee": "Lionel Mathis",
+      "alias": [
+        "Mathis"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2004-patrice-evra",
+      "indices": [
+        "2003-04",
+        "AS Monaco"
+      ],
+      "affichee": "Patrice Evra",
+      "alias": [
+        "Evra"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2005-jeremy-toulalan",
+      "indices": [
+        "2004-05",
+        "FC Nantes"
+      ],
+      "affichee": "Jérémy Toulalan",
+      "alias": [
+        "Toulalan"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2006-franck-ribery",
+      "indices": [
+        "2005-06",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2007-samir-nasri",
+      "indices": [
+        "2006-07",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Samir Nasri",
+      "alias": [
+        "Nasri"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2008-hatem-ben-arfa",
+      "indices": [
+        "2007-08",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Hatem Ben Arfa",
+      "alias": [
+        "Arfa"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2009-eden-hazard",
+      "indices": [
+        "2008-09",
+        "LOSC Lille"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2010-eden-hazard",
+      "indices": [
+        "2009-10",
+        "LOSC Lille"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2011-mamadou-sakho",
+      "indices": [
+        "2010-11",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Mamadou Sakho",
+      "alias": [
+        "Sakho"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2012-younes-belhanda",
+      "indices": [
+        "2011-12",
+        "Montpellier HSC"
+      ],
+      "affichee": "Younes Belhanda",
+      "alias": [
+        "Belhanda"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2013-florian-thauvin",
+      "indices": [
+        "2012-13",
+        "SC Bastia"
+      ],
+      "affichee": "Florian Thauvin",
+      "alias": [
+        "Thauvin"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2014-marco-verratti",
+      "indices": [
+        "2013-14",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2015-nabil-fekir",
+      "indices": [
+        "2014-15",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Nabil Fekir",
+      "alias": [
+        "Fekir"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2016-ousmane-dembele",
+      "indices": [
+        "2015-16",
+        "Stade rennais FC"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2017-kylian-mbappe",
+      "indices": [
+        "2016-17",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2018-kylian-mbappe",
+      "indices": [
+        "2017-18",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2019-kylian-mbappe",
+      "indices": [
+        "2018-19",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2021-aurelien-tchouameni",
+      "indices": [
+        "2020-21",
+        "AS Monaco"
+      ],
+      "affichee": "Aurélien Tchouaméni",
+      "alias": [
+        "Tchouaméni"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2022-william-saliba",
+      "indices": [
+        "2021-22",
+        "Olympique de Marseille"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2023-nuno-mendes",
+      "indices": [
+        "2022-23",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2024-warren-zaire-emery",
+      "indices": [
+        "2023-24",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Warren Zaïre-Emery",
+      "alias": [
+        "Zaïre-Emery"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2025-desire-doue",
+      "indices": [
+        "2024-25",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Désiré Doué",
+      "alias": [
+        "Doué"
+      ]
+    },
+    {
+      "id": "l1-unfp-espoir-2026-desire-doue",
+      "indices": [
+        "2025-26",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Désiré Doué",
+      "alias": [
+        "Doué"
+      ]
+    }
+  ],
+  "personnes": true
+}
