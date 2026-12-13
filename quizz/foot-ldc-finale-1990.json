@@ -1,0 +1,323 @@
+{
+  "id": "foot-ldc-finale-1990",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1990 : AC Milan - Benfica",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'AC Milan et de Benfica qui ont joué la finale de la Coupe d'Europe des clubs champions 1990",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1990f-ac-milan-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Giovanni Galli",
+      "alias": [
+        "Galli"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-6",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Franco Baresi",
+      "alias": [
+        "Baresi"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-5",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Alessandro Costacurta",
+      "alias": [
+        "Costacurta"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Paolo Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-2",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Mauro Tassotti",
+      "alias": [
+        "Tassotti"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-7",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-4",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Angelo Colombo",
+      "alias": [
+        "Colombo"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-11",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Alberico Evani",
+      "alias": [
+        "Evani"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-8",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-9",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Basten",
+        "van Basten"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-10",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Ruud Gullit",
+      "alias": [
+        "Gullit"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-13",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Filippo Galli",
+      "alias": [
+        "Galli"
+      ]
+    },
+    {
+      "id": "ldc1990f-ac-milan-14",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Daniele Massaro",
+      "alias": [
+        "Massaro"
+      ]
+    },
+    {
+      "id": "ldc1990f-benfica-1",
+      "indices": [
+        "G",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Silvino",
+      "alias": []
+    },
+    {
+      "id": "ldc1990f-benfica-5",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Aldair",
+      "alias": []
+    },
+    {
+      "id": "ldc1990f-benfica-2",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "José Carlos",
+      "alias": [
+        "Carlos"
+      ]
+    },
+    {
+      "id": "ldc1990f-benfica-3",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Ricardo Gomes",
+      "alias": [
+        "Gomes"
+      ]
+    },
+    {
+      "id": "ldc1990f-benfica-4",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Samuel",
+      "alias": []
+    },
+    {
+      "id": "ldc1990f-benfica-9",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Hernâni",
+      "alias": []
+    },
+    {
+      "id": "ldc1990f-benfica-6",
+      "indices": [
+        "M",
+        "SWE"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Jonas Thern",
+      "alias": [
+        "Thern"
+      ]
+    },
+    {
+      "id": "ldc1990f-benfica-10",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Valdo",
+      "alias": []
+    },
+    {
+      "id": "ldc1990f-benfica-11",
+      "indices": [
+        "A",
+        "SWE"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Mats Magnusson",
+      "alias": [
+        "Magnusson"
+      ]
+    },
+    {
+      "id": "ldc1990f-benfica-8",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "António Pacheco",
+      "alias": [
+        "Pacheco"
+      ]
+    },
+    {
+      "id": "ldc1990f-benfica-7",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Vítor Paneira",
+      "alias": [
+        "Paneira"
+      ]
+    },
+    {
+      "id": "ldc1990f-benfica-15",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Benfica · Remplaçants",
+      "affichee": "César Brito",
+      "alias": [
+        "Brito"
+      ]
+    },
+    {
+      "id": "ldc1990f-benfica-16",
+      "indices": [
+        "A",
+        "ANG"
+      ],
+      "section": "Benfica · Remplaçants",
+      "affichee": "Vata",
+      "alias": []
+    }
+  ],
+  "personnes": true
+}

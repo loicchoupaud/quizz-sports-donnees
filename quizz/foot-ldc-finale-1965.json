@@ -1,0 +1,282 @@
+{
+  "id": "foot-ldc-finale-1965",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1965 : Benfica - Inter Milan",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de Benfica et de l'Inter Milan qui ont joué la finale de la Coupe d'Europe des clubs champions 1965",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1965f-benfica-1",
+      "indices": [
+        "G",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Costa Pereira",
+      "alias": [
+        "Pereira"
+      ]
+    },
+    {
+      "id": "ldc1965f-benfica-2",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Domiciano Cavém",
+      "alias": [
+        "Cavém"
+      ]
+    },
+    {
+      "id": "ldc1965f-benfica-5",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Fernando Cruz",
+      "alias": [
+        "Cruz"
+      ]
+    },
+    {
+      "id": "ldc1965f-benfica-3",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Germano",
+      "alias": []
+    },
+    {
+      "id": "ldc1965f-benfica-4",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Raul Machado",
+      "alias": [
+        "Machado"
+      ]
+    },
+    {
+      "id": "ldc1965f-benfica-7",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Mário Coluna",
+      "alias": [
+        "Coluna"
+      ]
+    },
+    {
+      "id": "ldc1965f-benfica-6",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "José Neto",
+      "alias": [
+        "Neto"
+      ]
+    },
+    {
+      "id": "ldc1965f-benfica-8",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "José Augusto",
+      "alias": [
+        "Augusto"
+      ]
+    },
+    {
+      "id": "ldc1965f-benfica-10",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "ldc1965f-benfica-11",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "António Simões",
+      "alias": [
+        "Simões"
+      ]
+    },
+    {
+      "id": "ldc1965f-benfica-9",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Benfica · Titulaires",
+      "affichee": "José Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Giuliano Sarti",
+      "alias": [
+        "Sarti"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-2",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Tarcisio Burgnich",
+      "alias": [
+        "Burgnich"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Giacinto Facchetti",
+      "alias": [
+        "Facchetti"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-5",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Aristide Guarneri",
+      "alias": [
+        "Guarneri"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-6",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Armando Picchi",
+      "alias": [
+        "Picchi"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-4",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Gianfranco Bedin",
+      "alias": [
+        "Bedin"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-11",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Mario Corso",
+      "alias": [
+        "Corso"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-10",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-7",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Jair",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-8",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Sandro Mazzola",
+      "alias": [
+        "Mazzola"
+      ]
+    },
+    {
+      "id": "ldc1965f-inter-milan-9",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Joaquín Peiró",
+      "alias": [
+        "Peiró"
+      ]
+    }
+  ],
+  "personnes": true
+}

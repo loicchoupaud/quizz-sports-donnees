@@ -1,0 +1,308 @@
+{
+  "id": "foot-ldc-finale-1985",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1985 : Juventus - Liverpool",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de la Juventus et de Liverpool qui ont joué la finale de la Coupe d'Europe des clubs champions 1985",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1985f-juventus-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Stefano Tacconi",
+      "alias": [
+        "Tacconi"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Sergio Brio",
+      "alias": [
+        "Brio"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Luciano Favero",
+      "alias": [
+        "Favero"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gaetano Scirea",
+      "alias": [
+        "Scirea"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-4",
+      "indices": [
+        "M"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Massimo Bonini",
+      "alias": [
+        "Bonini"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-7",
+      "indices": [
+        "M"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Massimo Briaschi",
+      "alias": [
+        "Briaschi"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-3",
+      "indices": [
+        "M"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Antonio Cabrini",
+      "alias": [
+        "Cabrini"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-10",
+      "indices": [
+        "M"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Marco Tardelli",
+      "alias": [
+        "Tardelli"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-11",
+      "indices": [
+        "A"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Zbigniew Boniek",
+      "alias": [
+        "Boniek"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-14",
+      "indices": [
+        "M"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Cesare Prandelli",
+      "alias": [
+        "Prandelli"
+      ]
+    },
+    {
+      "id": "ldc1985f-juventus-16",
+      "indices": [
+        "M"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Beniamino Vignola",
+      "alias": [
+        "Vignola"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Bruce Grobbelaar",
+      "alias": [
+        "Grobbelaar"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Jim Beglin",
+      "alias": [
+        "Beglin"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Alan Hansen",
+      "alias": [
+        "Hansen"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Mark Lawrenson",
+      "alias": [
+        "Lawrenson"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Phil Neal",
+      "alias": [
+        "Neal"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-5",
+      "indices": [
+        "M"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Steve Nicol",
+      "alias": [
+        "Nicol"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-11",
+      "indices": [
+        "M"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "John Wark",
+      "alias": [
+        "Wark"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Ronnie Whelan",
+      "alias": [
+        "Whelan"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Kenny Dalglish",
+      "alias": [
+        "Dalglish"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Ian Rush",
+      "alias": [
+        "Rush"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-10",
+      "indices": [
+        "A"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Paul Walsh",
+      "alias": [
+        "Walsh"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-12",
+      "indices": [
+        "D"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Gary Gillespie",
+      "alias": [
+        "Gillespie"
+      ]
+    },
+    {
+      "id": "ldc1985f-liverpool-16",
+      "indices": [
+        "M"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Craig Johnston",
+      "alias": [
+        "Johnston"
+      ]
+    }
+  ],
+  "personnes": true
+}

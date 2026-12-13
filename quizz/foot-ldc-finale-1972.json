@@ -1,0 +1,312 @@
+{
+  "id": "foot-ldc-finale-1972",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1972 : Ajax - Inter Milan",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Ajax et de l'Inter Milan qui ont joué la finale de la Coupe d'Europe des clubs champions 1972",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1972f-ajax-1",
+      "indices": [
+        "G",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Heinz Stuy",
+      "alias": [
+        "Stuy"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-12",
+      "indices": [
+        "D",
+        "FRG"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Horst Blankenburg",
+      "alias": [
+        "Blankenburg"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-4",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Barry Hulshoff",
+      "alias": [
+        "Hulshoff"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-5",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Ruud Krol",
+      "alias": [
+        "Krol"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-3",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Wim Suurbier",
+      "alias": [
+        "Suurbier"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-15",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Arie Haan",
+      "alias": [
+        "Haan"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-9",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Gerrie Mühren",
+      "alias": [
+        "Mühren"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-7",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Johan Neeskens",
+      "alias": [
+        "Neeskens"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-14",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-11",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Piet Keizer",
+      "alias": [
+        "Keizer"
+      ]
+    },
+    {
+      "id": "ldc1972f-ajax-8",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Sjaak Swart",
+      "alias": [
+        "Swart"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Ivano Bordon",
+      "alias": [
+        "Bordon"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-2",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Mauro Bellugi",
+      "alias": [
+        "Bellugi"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-6",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Tarcisio Burgnich",
+      "alias": [
+        "Burgnich"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Giacinto Facchetti",
+      "alias": [
+        "Facchetti"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-5",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Mario Giubertoni",
+      "alias": [
+        "Giubertoni"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Gianfranco Bedin",
+      "alias": [
+        "Bedin"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-10",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Sandro Mazzola",
+      "alias": [
+        "Mazzola"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-4",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Gabriele Oriali",
+      "alias": [
+        "Oriali"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-9",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Roberto Boninsegna",
+      "alias": [
+        "Boninsegna"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-7",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Jair da Costa",
+      "alias": [
+        "Costa",
+        "da Costa"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-11",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Mario Frustalupi",
+      "alias": [
+        "Frustalupi"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-14",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Mario Bertini",
+      "alias": [
+        "Bertini"
+      ]
+    },
+    {
+      "id": "ldc1972f-inter-milan-16",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Sergio Pellizzaro",
+      "alias": [
+        "Pellizzaro"
+      ]
+    }
+  ],
+  "personnes": true
+}

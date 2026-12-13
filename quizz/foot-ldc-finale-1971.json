@@ -1,0 +1,312 @@
+{
+  "id": "foot-ldc-finale-1971",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1971 : Ajax - Panathinaïkos",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Ajax et du Panathinaïkos qui ont joué la finale de la Coupe d'Europe des clubs champions 1971",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1971f-ajax-1",
+      "indices": [
+        "G",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Heinz Stuy",
+      "alias": [
+        "Stuy"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-4",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Barry Hulshoff",
+      "alias": [
+        "Hulshoff"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-3",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Wim Suurbier",
+      "alias": [
+        "Suurbier"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-2",
+      "indices": [
+        "D",
+        "YUG"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Velibor Vasović",
+      "alias": [
+        "Vasović"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-14",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-9",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Gerrie Mühren",
+      "alias": [
+        "Mühren"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-7",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Johan Neeskens",
+      "alias": [
+        "Neeskens"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-6",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Nico Rijnders",
+      "alias": [
+        "Rijnders"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-10",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Dick van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-11",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Piet Keizer",
+      "alias": [
+        "Keizer"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-8",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Sjaak Swart",
+      "alias": [
+        "Swart"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-12",
+      "indices": [
+        "D",
+        "FRG"
+      ],
+      "section": "Ajax · Remplaçants",
+      "affichee": "Horst Blankenburg",
+      "alias": [
+        "Blankenburg"
+      ]
+    },
+    {
+      "id": "ldc1971f-ajax-15",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Remplaçants",
+      "affichee": "Arie Haan",
+      "alias": [
+        "Haan"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-1",
+      "indices": [
+        "G",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Takis Ikonomopoulos",
+      "alias": [
+        "Ikonomopoulos"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-11",
+      "indices": [
+        "D",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Anthimos Kapsis",
+      "alias": [
+        "Kapsis"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-6",
+      "indices": [
+        "D",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Frangiskos Sourpis",
+      "alias": [
+        "Sourpis"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-2",
+      "indices": [
+        "D",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Yiannis Tomaras",
+      "alias": [
+        "Tomaras"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-3",
+      "indices": [
+        "D",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Giorgos Vlachos",
+      "alias": [
+        "Vlachos"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-4",
+      "indices": [
+        "M",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Kostas Eleftherakis",
+      "alias": [
+        "Eleftherakis"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-7",
+      "indices": [
+        "M",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Charis Grammos",
+      "alias": [
+        "Grammos"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-5",
+      "indices": [
+        "M",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Aristidis Kamaras",
+      "alias": [
+        "Kamaras"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-9",
+      "indices": [
+        "A",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Antonis Antoniadis",
+      "alias": [
+        "Antoniadis"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-10",
+      "indices": [
+        "A",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Mimis Domazos",
+      "alias": [
+        "Domazos"
+      ]
+    },
+    {
+      "id": "ldc1971f-panathinaikos-8",
+      "indices": [
+        "A",
+        "GRE"
+      ],
+      "section": "Panathinaïkos · Titulaires",
+      "affichee": "Totis Filakouris",
+      "alias": [
+        "Filakouris",
+        "Fylakoúris"
+      ]
+    }
+  ],
+  "personnes": true
+}

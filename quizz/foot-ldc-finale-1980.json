@@ -1,0 +1,322 @@
+{
+  "id": "foot-ldc-finale-1980",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1980 : Hambourg SV - Nottingham Forest",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du Hambourg SV et de Nottingham Forest qui ont joué la finale de la Coupe d'Europe des clubs champions 1980",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1980f-hambourg-sv-1",
+      "indices": [
+        "G",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Rudi Kargus",
+      "alias": [
+        "Kargus"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-5",
+      "indices": [
+        "D",
+        "YUG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Ivan Buljan",
+      "alias": [
+        "Buljan"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-4",
+      "indices": [
+        "D",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Ditmar Jakobs",
+      "alias": [
+        "Jakobs"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-3",
+      "indices": [
+        "D",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Peter Nogly",
+      "alias": [
+        "Nogly"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-6",
+      "indices": [
+        "M",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Holger Hieronymus",
+      "alias": [
+        "Hieronymus"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-2",
+      "indices": [
+        "M",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Manfred Kaltz",
+      "alias": [
+        "Kaltz"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-7",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Kevin Keegan",
+      "alias": [
+        "Keegan"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-10",
+      "indices": [
+        "M",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Felix Magath",
+      "alias": [
+        "Magath"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-8",
+      "indices": [
+        "M",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Caspar Memering",
+      "alias": [
+        "Memering"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-9",
+      "indices": [
+        "A",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Jürgen Milewski",
+      "alias": [
+        "Milewski"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-11",
+      "indices": [
+        "A",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Titulaires",
+      "affichee": "Willi Reimann",
+      "alias": [
+        "Reimann"
+      ]
+    },
+    {
+      "id": "ldc1980f-hambourg-sv-14",
+      "indices": [
+        "A",
+        "FRG"
+      ],
+      "section": "Hambourg SV · Remplaçants",
+      "affichee": "Horst Hrubesch",
+      "alias": [
+        "Hrubesch"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-1",
+      "indices": [
+        "G",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Peter Shilton",
+      "alias": [
+        "Shilton"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-2",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Viv Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-6",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Kenny Burns",
+      "alias": [
+        "Burns"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-3",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Frank Gray",
+      "alias": [
+        "Gray"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-5",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Larry Lloyd",
+      "alias": [
+        "Lloyd"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Ian Bowyer",
+      "alias": [
+        "Bowyer"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-4",
+      "indices": [
+        "M",
+        "SCO"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "John McGovern",
+      "alias": [
+        "McGovern"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-10",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Gary Mills",
+      "alias": [
+        "Mills"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-9",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Garry Birtles",
+      "alias": [
+        "Birtles"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-7",
+      "indices": [
+        "A",
+        "NIR"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Martin O'Neill",
+      "alias": [
+        "O'Neill"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-11",
+      "indices": [
+        "A",
+        "SCO"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "John Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-15",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Remplaçants",
+      "affichee": "Bryn Gunn",
+      "alias": [
+        "Gunn"
+      ]
+    },
+    {
+      "id": "ldc1980f-nottingham-forest-12",
+      "indices": [
+        "M",
+        "SCO"
+      ],
+      "section": "Nottingham Forest · Remplaçants",
+      "affichee": "John O'Hare",
+      "alias": [
+        "O'Hare"
+      ]
+    }
+  ],
+  "personnes": true
+}

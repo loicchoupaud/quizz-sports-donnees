@@ -38,7 +38,11 @@
           "sous_categories": [
             {
               "id": "compositions-finales-ldc",
-              "nom": "Compositions des finales de la Ligue des champions"
+              "nom": "Compositions des finales de la Ligue des champions (depuis 1993)"
+            },
+            {
+              "id": "compositions-finales-cec",
+              "nom": "Compositions des finales de la Coupe d’Europe des clubs champions (1956-1992)"
             }
           ]
         },
@@ -643,6 +647,348 @@
       "sport": "football",
       "categorie": "coupes-europe",
       "titre": "Ligue des champions - Entraîneurs vainqueurs",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1956",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1956 : Real Madrid - Stade de Reims",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1957",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1957 : ACF Fiorentina - Real Madrid",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1958",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1958 : AC Milan - Real Madrid",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1959",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1959 : Real Madrid - Stade de Reims",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1960",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1960 : Eintracht Francfort - Real Madrid",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1961",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1961 : Benfica - FC Barcelone",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1962",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1962 : Benfica - Real Madrid",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1963",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1963 : AC Milan - Benfica",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1964",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1964 : Inter Milan - Real Madrid",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1965",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1965 : Benfica - Inter Milan",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1966",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1966 : Partizan Belgrade - Real Madrid",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1967",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1967 : Celtic - Inter Milan",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1968",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1968 : Benfica - Manchester United",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1969",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1969 : AC Milan - Ajax",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1970",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1970 : Celtic - Feyenoord",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1971",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1971 : Ajax - Panathinaïkos",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1972",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1972 : Ajax - Inter Milan",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1973",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1973 : Ajax - Juventus",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1974",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1974 : Atlético de Madrid - Bayern Munich",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1974-rejouee",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1974 (match rejoué) : Atlético de Madrid - Bayern Munich",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1975",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1975 : Bayern Munich - Leeds United",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1976",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1976 : AS Saint-Étienne - Bayern Munich",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1977",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1977 : Borussia Mönchengladbach - Liverpool",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1978",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1978 : FC Bruges - Liverpool",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1979",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1979 : Malmö FF - Nottingham Forest",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1980",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1980 : Hambourg SV - Nottingham Forest",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1981",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1981 : Liverpool - Real Madrid",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1982",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1982 : Aston Villa - Bayern Munich",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1983",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1983 : Hambourg SV - Juventus",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1984",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1984 : AS Rome - Liverpool",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1985",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1985 : Juventus - Liverpool",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1986",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1986 : FC Barcelone - FCSB (Steaua Bucarest)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1987",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1987 : Bayern Munich - FC Porto",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1988",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1988 : Benfica - PSV Eindhoven",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1989",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1989 : AC Milan - FCSB (Steaua Bucarest)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1990",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1990 : AC Milan - Benfica",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1991",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1991 : Étoile rouge de Belgrade - Olympique de Marseille",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1992",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-cec",
+      "titre": "Finale 1992 : FC Barcelone - UC Sampdoria",
       "duree_secondes": 600
     },
     {

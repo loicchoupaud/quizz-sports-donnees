@@ -1,0 +1,312 @@
+{
+  "id": "foot-ldc-finale-1970",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1970 : Celtic - Feyenoord",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du Celtic et de Feyenoord qui ont joué la finale de la Coupe d'Europe des clubs champions 1970",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1970f-celtic-1",
+      "indices": [
+        "G",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Evan Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-6",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Jim Brogan",
+      "alias": [
+        "Brogan"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-3",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Tommy Gemmell",
+      "alias": [
+        "Gemmell"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-2",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "David Hay",
+      "alias": [
+        "Hay"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-5",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Billy McNeill",
+      "alias": [
+        "McNeill"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-10",
+      "indices": [
+        "M",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Bertie Auld",
+      "alias": [
+        "Auld"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-4",
+      "indices": [
+        "M",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Bobby Murdoch",
+      "alias": [
+        "Murdoch"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-9",
+      "indices": [
+        "A",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "John Hughes",
+      "alias": [
+        "Hughes"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-7",
+      "indices": [
+        "A",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Jimmy Johnstone",
+      "alias": [
+        "Johnstone"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-11",
+      "indices": [
+        "A",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Bobby Lennox",
+      "alias": [
+        "Lennox"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-8",
+      "indices": [
+        "A",
+        "SCO"
+      ],
+      "section": "Celtic · Titulaires",
+      "affichee": "Willie Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "ldc1970f-celtic-14",
+      "indices": [
+        "M",
+        "SCO"
+      ],
+      "section": "Celtic · Remplaçants",
+      "affichee": "George Connelly",
+      "alias": [
+        "Connelly"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-1",
+      "indices": [
+        "G",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Eddy Pieters Graafland",
+      "alias": [
+        "Graafland"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-5",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Theo van Duivenbode",
+      "alias": [
+        "Duivenbode",
+        "van Duivenbode"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-3",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Rinus Israël",
+      "alias": [
+        "Israël"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-4",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Theo Laseroms",
+      "alias": [
+        "Laseroms"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-2",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Piet Romeijn",
+      "alias": [
+        "Romeijn"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-10",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Willem van Hanegem",
+      "alias": [
+        "Hanegem",
+        "van Hanegem"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-6",
+      "indices": [
+        "M",
+        "AUT"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Franz Hasil",
+      "alias": [
+        "Hasil"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-7",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Wim Jansen",
+      "alias": [
+        "Jansen"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-9",
+      "indices": [
+        "A",
+        "SWE"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Ove Kindvall",
+      "alias": [
+        "Kindvall"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-11",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Coen Moulijn",
+      "alias": [
+        "Moulijn"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-8",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Feyenoord · Titulaires",
+      "affichee": "Henk Wery",
+      "alias": [
+        "Wery"
+      ]
+    },
+    {
+      "id": "ldc1970f-feyenoord-15",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Feyenoord · Remplaçants",
+      "affichee": "Guus Haak",
+      "alias": [
+        "Haak"
+      ]
+    }
+  ],
+  "personnes": true
+}

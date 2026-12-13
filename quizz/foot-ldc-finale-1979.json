@@ -1,0 +1,311 @@
+{
+  "id": "foot-ldc-finale-1979",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1979 : Malmö FF - Nottingham Forest",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de Malmö FF et de Nottingham Forest qui ont joué la finale de la Coupe d'Europe des clubs champions 1979",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1979f-malmo-ff-1",
+      "indices": [
+        "G",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Jan Möller",
+      "alias": [
+        "Möller"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-2",
+      "indices": [
+        "D",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Roland Andersson",
+      "alias": [
+        "Andersson"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-5",
+      "indices": [
+        "D",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Magnus Andersson",
+      "alias": [
+        "Andersson"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-3",
+      "indices": [
+        "D",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Ingemar Erlandsson",
+      "alias": [
+        "Erlandsson"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-4",
+      "indices": [
+        "D",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Kent Jönsson",
+      "alias": [
+        "Jönsson"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-11",
+      "indices": [
+        "M",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Jan-Olov Kindvall",
+      "alias": [
+        "Kindvall",
+        "Kinnvall"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-7",
+      "indices": [
+        "M",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Anders Ljungberg",
+      "alias": [
+        "Ljungberg"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-8",
+      "indices": [
+        "M",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Robert Prytz",
+      "alias": [
+        "Prytz"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-6",
+      "indices": [
+        "M",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Staffan Tapper",
+      "alias": [
+        "Tapper"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-10",
+      "indices": [
+        "A",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Tore Cervin",
+      "alias": [
+        "Cervin"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-9",
+      "indices": [
+        "A",
+        "SWE"
+      ],
+      "section": "Malmö FF · Titulaires",
+      "affichee": "Tommy Hansson",
+      "alias": [
+        "Hansson"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-14",
+      "indices": [
+        "M",
+        "SWE"
+      ],
+      "section": "Malmö FF · Remplaçants",
+      "affichee": "Claes Malmberg",
+      "alias": [
+        "Malmberg"
+      ]
+    },
+    {
+      "id": "ldc1979f-malmo-ff-13",
+      "indices": [
+        "A",
+        "SWE"
+      ],
+      "section": "Malmö FF · Remplaçants",
+      "affichee": "Tommy Andersson",
+      "alias": [
+        "Andersson"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-1",
+      "indices": [
+        "G",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Peter Shilton",
+      "alias": [
+        "Shilton"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-2",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Viv Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-6",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Kenny Burns",
+      "alias": [
+        "Burns"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-3",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Frank Clark",
+      "alias": [
+        "Clark"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-5",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Larry Lloyd",
+      "alias": [
+        "Lloyd"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Ian Bowyer",
+      "alias": [
+        "Bowyer"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-7",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Trevor Francis",
+      "alias": [
+        "Francis"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-4",
+      "indices": [
+        "M",
+        "SCO"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "John McGovern",
+      "alias": [
+        "McGovern"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-11",
+      "indices": [
+        "M",
+        "SCO"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "John Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-9",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Garry Birtles",
+      "alias": [
+        "Birtles"
+      ]
+    },
+    {
+      "id": "ldc1979f-nottingham-forest-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Nottingham Forest · Titulaires",
+      "affichee": "Tony Woodcock",
+      "alias": [
+        "Woodcock"
+      ]
+    }
+  ],
+  "personnes": true
+}

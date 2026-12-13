@@ -1,0 +1,311 @@
+{
+  "id": "foot-ldc-finale-1973",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-cec",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1973 : Ajax - Juventus",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Ajax et de la Juventus qui ont joué la finale de la Coupe d'Europe des clubs champions 1973",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score ; RSSSF (compositions)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1973f-ajax-1",
+      "indices": [
+        "G",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Heinz Stuy",
+      "alias": [
+        "Stuy"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-12",
+      "indices": [
+        "D",
+        "FRG"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Horst Blankenburg",
+      "alias": [
+        "Blankenburg"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-13",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Barry Hulshoff",
+      "alias": [
+        "Hulshoff"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-5",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Ruud Krol",
+      "alias": [
+        "Krol"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-3",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Wim Suurbier",
+      "alias": [
+        "Suurbier"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-15",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Arie Haan",
+      "alias": [
+        "Haan"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-9",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Gerrie Mühren",
+      "alias": [
+        "Mühren"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-7",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Johan Neeskens",
+      "alias": [
+        "Neeskens"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-14",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-11",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Piet Keizer",
+      "alias": [
+        "Keizer"
+      ]
+    },
+    {
+      "id": "ldc1973f-ajax-16",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Johnny Rep",
+      "alias": [
+        "Rep"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Dino Zoff",
+      "alias": [
+        "Zoff"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Silvio Longobucco",
+      "alias": [
+        "Longobucco"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-2",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gianpietro Marchetti",
+      "alias": [
+        "Marchetti"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-5",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Francesco Morini",
+      "alias": [
+        "Morini"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-6",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Sandro Salvadore",
+      "alias": [
+        "Salvadore"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-10",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Franco Causio",
+      "alias": [
+        "Causio"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-4",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Giuseppe Furino",
+      "alias": [
+        "Furino"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-7",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "José Altafini",
+      "alias": [
+        "Altafini"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-9",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Pietro Anastasi",
+      "alias": [
+        "Anastasi"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-11",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Roberto Bettega",
+      "alias": [
+        "Bettega"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-14",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Antonello Cuccureddu",
+      "alias": [
+        "Cuccureddu"
+      ]
+    },
+    {
+      "id": "ldc1973f-juventus-15",
+      "indices": [
+        "M",
+        "FRG"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Helmut Haller",
+      "alias": [
+        "Haller"
+      ]
+    }
+  ],
+  "personnes": true
+}
