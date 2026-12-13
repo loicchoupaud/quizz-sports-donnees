@@ -152,6 +152,17 @@
           ]
         },
         {
+          "id": "clubs",
+          "nom": "Clubs",
+          "sous_titre": "Joueurs les plus capés, buteurs et transferts de chaque club",
+          "sous_categories": [
+            {
+              "id": "paris-saint-germain",
+              "nom": "Paris Saint-Germain"
+            }
+          ]
+        },
+        {
           "id": "france",
           "nom": "France",
           "sous_titre": "Équipe de France, Coupe de France",
@@ -506,6 +517,33 @@
       "categorie": "coupe-du-monde",
       "sous_categorie": "palmares",
       "titre": "Coupe du monde - Vainqueur de chaque édition",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-psg-buteurs-20",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "paris-saint-germain",
+      "titre": "Paris Saint-Germain - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-psg-capes-30",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "paris-saint-germain",
+      "titre": "Paris Saint-Germain - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-psg-transferts-10",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "paris-saint-germain",
+      "titre": "Paris Saint-Germain - Top 10 des transferts (arrivées et départs)",
       "duree_secondes": 300
     },
     {
