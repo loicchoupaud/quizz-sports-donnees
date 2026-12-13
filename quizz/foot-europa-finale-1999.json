@@ -1,0 +1,332 @@
+{
+  "id": "foot-europa-finale-1999",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "sous_categorie": "compositions-finales-europa",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1999 : Olympique de Marseille - Parme",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Olympique de Marseille et de Parme qui ont joué la finale de la Coupe UEFA 1999",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "europa1999f-olympique-de-marseille-16",
+      "indices": [
+        "G",
+        "FRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Stéphane Porato",
+      "alias": [
+        "Porato"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-5",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-2",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Patrick Blondeau",
+      "alias": [
+        "Blondeau"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-17",
+      "indices": [
+        "D",
+        "CIV"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Cyril Domoraud",
+      "alias": [
+        "Domoraud"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-28",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Edson",
+      "alias": []
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-4",
+      "indices": [
+        "D",
+        "RSA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Pierre Issa",
+      "alias": [
+        "Issa"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-8",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Frédéric Brando",
+      "alias": [
+        "Brando"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-27",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Daniel Bravo",
+      "alias": [
+        "Bravo"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-10",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Jocelyn Gourvennec",
+      "alias": [
+        "Gourvennec"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-9",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Florian Maurice",
+      "alias": [
+        "Maurice"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-7",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Olympique de Marseille · Titulaires",
+      "affichee": "Robert Pires",
+      "alias": [
+        "Pires"
+      ]
+    },
+    {
+      "id": "europa1999f-olympique-de-marseille-13",
+      "indices": [
+        "A",
+        "GUI"
+      ],
+      "section": "Olympique de Marseille · Remplaçants",
+      "affichee": "Titi Camara",
+      "alias": [
+        "Camara"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-17",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Fabio Cannavaro",
+      "alias": [
+        "Cannavaro"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-6",
+      "indices": [
+        "D",
+        "ARG"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Roberto Sensini",
+      "alias": [
+        "Sensini"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-21",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Lilian Thuram",
+      "alias": [
+        "Thuram"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Dino Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-15",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Alain Boghossian",
+      "alias": [
+        "Boghossian"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-11",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Juan Sebastián Verón",
+      "alias": [
+        "Verón"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-20",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Enrico Chiesa",
+      "alias": [
+        "Chiesa"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-9",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-7",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Diego Fuser",
+      "alias": [
+        "Fuser"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-24",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Parme · Titulaires",
+      "affichee": "Paolo Vanoli",
+      "alias": [
+        "Vanoli"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-23",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Parme · Remplaçants",
+      "affichee": "Stefano Fiore",
+      "alias": [
+        "Fiore"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-10",
+      "indices": [
+        "A",
+        "COL"
+      ],
+      "section": "Parme · Remplaçants",
+      "affichee": "Faustino Asprilla",
+      "alias": [
+        "Asprilla"
+      ]
+    },
+    {
+      "id": "europa1999f-parme-18",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Parme · Remplaçants",
+      "affichee": "Abel Balbo",
+      "alias": [
+        "Balbo"
+      ]
+    }
+  ],
+  "personnes": true
+}

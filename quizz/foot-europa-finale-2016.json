@@ -1,0 +1,352 @@
+{
+  "id": "foot-europa-finale-2016",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "sous_categorie": "compositions-finales-europa",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2016 : FC Séville - Liverpool",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du FC Séville et de Liverpool qui ont joué la finale de la Ligue Europa 2016",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "europa2016f-fc-seville-31",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "David Soria",
+      "alias": [
+        "Soria"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-6",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Daniel Carriço",
+      "alias": [
+        "Carriço"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-18",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Sergio Escudero",
+      "alias": [
+        "Escudero"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-25",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Mariano",
+      "alias": []
+    },
+    {
+      "id": "europa2016f-fc-seville-3",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Adil Rami",
+      "alias": [
+        "Rami"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-19",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Éver Banega",
+      "alias": [
+        "Banega"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-4",
+      "indices": [
+        "M",
+        "POL"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Grzegorz Krychowiak",
+      "alias": [
+        "Krychowiak"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-15",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Steven Nzonzi",
+      "alias": [
+        "Nzonzi"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-23",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Coke",
+      "alias": []
+    },
+    {
+      "id": "europa2016f-fc-seville-9",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Kevin Gameiro",
+      "alias": [
+        "Gameiro"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-20",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Vitolo",
+      "alias": []
+    },
+    {
+      "id": "europa2016f-fc-seville-5",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Timothée Kolodziejczak",
+      "alias": [
+        "Kolodziejczak"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-14",
+      "indices": [
+        "M",
+        "URU"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Sebastián Cristóforo",
+      "alias": [
+        "Cristóforo"
+      ]
+    },
+    {
+      "id": "europa2016f-fc-seville-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Vicente Iborra",
+      "alias": [
+        "Iborra"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-22",
+      "indices": [
+        "G",
+        "BEL"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Simon Mignolet",
+      "alias": [
+        "Mignolet"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-2",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Nathaniel Clyne",
+      "alias": [
+        "Clyne"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-6",
+      "indices": [
+        "D",
+        "CRO"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Dejan Lovren",
+      "alias": [
+        "Lovren"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-18",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Alberto Moreno",
+      "alias": [
+        "Moreno"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-4",
+      "indices": [
+        "D",
+        "CIV"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Kolo Touré",
+      "alias": [
+        "Touré"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-23",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Emre Can",
+      "alias": [
+        "Can"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-11",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Roberto Firmino",
+      "alias": [
+        "Firmino"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-7",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "James Milner",
+      "alias": [
+        "Milner"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-10",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Philippe Coutinho",
+      "alias": [
+        "Coutinho"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-20",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Adam Lallana",
+      "alias": [
+        "Lallana"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-15",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Daniel Sturridge",
+      "alias": [
+        "Sturridge"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-24",
+      "indices": [
+        "M",
+        "WAL"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Joe Allen",
+      "alias": [
+        "Allen"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-9",
+      "indices": [
+        "A",
+        "BEL"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Christian Benteke",
+      "alias": [
+        "Benteke"
+      ]
+    },
+    {
+      "id": "europa2016f-liverpool-27",
+      "indices": [
+        "A",
+        "BEL"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Divock Origi",
+      "alias": [
+        "Origi"
+      ]
+    }
+  ],
+  "personnes": true
+}

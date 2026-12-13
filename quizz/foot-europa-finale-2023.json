@@ -1,0 +1,425 @@
+{
+  "id": "foot-europa-finale-2023",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "sous_categorie": "compositions-finales-europa",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2023 : AS Rome - FC Séville",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'AS Rome et du FC Séville qui ont joué la finale de la Ligue Europa 2023",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "europa2023f-as-rome-1",
+      "indices": [
+        "G",
+        "POR"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Rui Patrício",
+      "alias": [
+        "Patrício"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-3",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Roger Ibañez",
+      "alias": [
+        "Ibañez"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-23",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Gianluca Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-6",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Chris Smalling",
+      "alias": [
+        "Smalling"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-19",
+      "indices": [
+        "M",
+        "TUR"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Zeki Çelik",
+      "alias": [
+        "Çelik"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-4",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Bryan Cristante",
+      "alias": [
+        "Cristante"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-8",
+      "indices": [
+        "M",
+        "SRB"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Nemanja Matić",
+      "alias": [
+        "Matić"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-7",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Lorenzo Pellegrini",
+      "alias": [
+        "Pellegrini"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-37",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Leonardo Spinazzola",
+      "alias": [
+        "Spinazzola"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-9",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Tammy Abraham",
+      "alias": [
+        "Abraham"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-21",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "AS Rome · Titulaires",
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-14",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "AS Rome · Remplaçants",
+      "affichee": "Diego Llorente",
+      "alias": [
+        "Llorente"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-52",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AS Rome · Remplaçants",
+      "affichee": "Edoardo Bove",
+      "alias": [
+        "Bove"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-25",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "AS Rome · Remplaçants",
+      "affichee": "Georginio Wijnaldum",
+      "alias": [
+        "Wijnaldum"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-59",
+      "indices": [
+        "M",
+        "POL"
+      ],
+      "section": "AS Rome · Remplaçants",
+      "affichee": "Nicola Zalewski",
+      "alias": [
+        "Zalewski"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-11",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "AS Rome · Remplaçants",
+      "affichee": "Andrea Belotti",
+      "alias": [
+        "Belotti"
+      ]
+    },
+    {
+      "id": "europa2023f-as-rome-92",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "AS Rome · Remplaçants",
+      "affichee": "Stephan El Shaarawy",
+      "alias": [
+        "Shaarawy",
+        "El Shaarawy"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-13",
+      "indices": [
+        "G",
+        "MAR"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-44",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Loïc Badé",
+      "alias": [
+        "Badé"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-6",
+      "indices": [
+        "D",
+        "SRB"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Nemanja Gudelj",
+      "alias": [
+        "Gudelj"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-16",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Jesús Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-3",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Alex Telles",
+      "alias": [
+        "Telles"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-20",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Fernando",
+      "alias": []
+    },
+    {
+      "id": "europa2023f-fc-seville-10",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Ivan Rakitić",
+      "alias": [
+        "Rakitić"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-21",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Óliver Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-15",
+      "indices": [
+        "A",
+        "MAR"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Youssef En-Nesyri",
+      "alias": [
+        "En-Nesyri"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-25",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Bryan Gil",
+      "alias": [
+        "Gil"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-55",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Lucas Ocampos",
+      "alias": [
+        "Ocampos"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-23",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Marcão",
+      "alias": []
+    },
+    {
+      "id": "europa2023f-fc-seville-2",
+      "indices": [
+        "D",
+        "ARG"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Gonzalo Montiel",
+      "alias": [
+        "Montiel"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-4",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Karim Rekik",
+      "alias": [
+        "Rekik"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Joan Jordán",
+      "alias": [
+        "Jordán"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-17",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Erik Lamela",
+      "alias": [
+        "Lamela"
+      ]
+    },
+    {
+      "id": "europa2023f-fc-seville-7",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Suso",
+      "alias": []
+    }
+  ],
+  "personnes": true
+}

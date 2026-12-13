@@ -1,0 +1,378 @@
+{
+  "id": "foot-europa-finale-2020",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "sous_categorie": "compositions-finales-europa",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2020 : FC Séville - Inter Milan",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du FC Séville et de l'Inter Milan qui ont joué la finale de la Ligue Europa 2020",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "europa2020f-fc-seville-13",
+      "indices": [
+        "G",
+        "MAR"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-20",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Diego Carlos",
+      "alias": [
+        "Carlos"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-12",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Jules Koundé",
+      "alias": [
+        "Koundé"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-16",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Jesús Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-23",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Sergio Reguilón",
+      "alias": [
+        "Reguilón"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-10",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Éver Banega",
+      "alias": [
+        "Banega"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-25",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Fernando",
+      "alias": []
+    },
+    {
+      "id": "europa2020f-fc-seville-24",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Joan Jordán",
+      "alias": [
+        "Jordán"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-19",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Luuk de Jong",
+      "alias": [
+        "Jong",
+        "de Jong"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-5",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Lucas Ocampos",
+      "alias": [
+        "Ocampos"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-41",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Suso",
+      "alias": []
+    },
+    {
+      "id": "europa2020f-fc-seville-17",
+      "indices": [
+        "M",
+        "SRB"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Nemanja Gudelj",
+      "alias": [
+        "Gudelj"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-22",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Franco Vázquez",
+      "alias": [
+        "Vázquez"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-51",
+      "indices": [
+        "A",
+        "MAR"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Youssef En-Nesyri",
+      "alias": [
+        "En-Nesyri"
+      ]
+    },
+    {
+      "id": "europa2020f-fc-seville-11",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Munir",
+      "alias": []
+    },
+    {
+      "id": "europa2020f-inter-milan-1",
+      "indices": [
+        "G",
+        "SVN"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Samir Handanović",
+      "alias": [
+        "Handanović"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-95",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-2",
+      "indices": [
+        "D",
+        "URU"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-6",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Stefan de Vrij",
+      "alias": [
+        "Vrij",
+        "de Vrij"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-23",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-77",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Marcelo Brozović",
+      "alias": [
+        "Brozović"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-33",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Danilo D'Ambrosio",
+      "alias": [
+        "D'Ambrosio"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-5",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Roberto Gagliardini",
+      "alias": [
+        "Gagliardini"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-15",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Ashley Young",
+      "alias": [
+        "Young"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-9",
+      "indices": [
+        "A",
+        "BEL"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-10",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-87",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Antonio Candreva",
+      "alias": [
+        "Candreva"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-24",
+      "indices": [
+        "M",
+        "DEN"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Christian Eriksen",
+      "alias": [
+        "Eriksen"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-11",
+      "indices": [
+        "M",
+        "NGA"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Victor Moses",
+      "alias": [
+        "Moses"
+      ]
+    },
+    {
+      "id": "europa2020f-inter-milan-7",
+      "indices": [
+        "A",
+        "CHI"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Alexis Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    }
+  ],
+  "personnes": true
+}

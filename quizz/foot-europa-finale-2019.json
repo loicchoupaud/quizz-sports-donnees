@@ -1,0 +1,353 @@
+{
+  "id": "foot-europa-finale-2019",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "sous_categorie": "compositions-finales-europa",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2019 : Arsenal - Chelsea",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs d'Arsenal et de Chelsea qui ont joué la finale de la Ligue Europa 2019",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "europa2019f-arsenal-1",
+      "indices": [
+        "G",
+        "CZE"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-6",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Laurent Koscielny",
+      "alias": [
+        "Koscielny"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-18",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Nacho Monreal",
+      "alias": [
+        "Monreal"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-5",
+      "indices": [
+        "D",
+        "GRE"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Sokratis Papastathopoulos",
+      "alias": [
+        "Papastathopoulos",
+        "Sokrátis"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-31",
+      "indices": [
+        "M",
+        "BIH"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Sead Kolašinac",
+      "alias": [
+        "Kolašinac"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-15",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Ainsley Maitland-Niles",
+      "alias": [
+        "Maitland-Niles"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-10",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-11",
+      "indices": [
+        "M",
+        "URU"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Lucas Torreira",
+      "alias": [
+        "Torreira"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-34",
+      "indices": [
+        "M",
+        "SUI"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Granit Xhaka",
+      "alias": [
+        "Xhaka"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-14",
+      "indices": [
+        "A",
+        "GAB"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-9",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-29",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Matteo Guendouzi",
+      "alias": [
+        "Guendouzi"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-59",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Joe Willock",
+      "alias": [
+        "Willock"
+      ]
+    },
+    {
+      "id": "europa2019f-arsenal-17",
+      "indices": [
+        "A",
+        "NGA"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Alex Iwobi",
+      "alias": [
+        "Iwobi"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-1",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Kepa Arrizabalaga",
+      "alias": [
+        "Arrizabalaga"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-28",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "César Azpilicueta",
+      "alias": [
+        "Azpilicueta"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-27",
+      "indices": [
+        "D",
+        "DEN"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Andreas Christensen",
+      "alias": [
+        "Christensen"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-30",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "David Luiz",
+      "alias": [
+        "Luiz"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-33",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Emerson Palmieri",
+      "alias": [
+        "Palmieri"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-5",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "id": "europa2019f-chelsea-7",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "N'Golo Kanté",
+      "alias": [
+        "Kanté"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-17",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Mateo Kovačić",
+      "alias": [
+        "Kovačić"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-18",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Olivier Giroud",
+      "alias": [
+        "Giroud"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-10",
+      "indices": [
+        "A",
+        "BEL"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-11",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "id": "europa2019f-chelsea-21",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Davide Zappacosta",
+      "alias": [
+        "Zappacosta"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Ross Barkley",
+      "alias": [
+        "Barkley"
+      ]
+    },
+    {
+      "id": "europa2019f-chelsea-22",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Willian",
+      "alias": []
+    }
+  ],
+  "personnes": true
+}

@@ -59,7 +59,13 @@
         {
           "id": "ligue-europa",
           "nom": "Ligue Europa",
-          "sous_titre": "Vainqueurs"
+          "sous_titre": "Vainqueurs, finales",
+          "sous_categories": [
+            {
+              "id": "compositions-finales-europa",
+              "nom": "Compositions des finales"
+            }
+          ]
         },
         {
           "id": "championnats",
@@ -591,6 +597,267 @@
       "categorie": "euro",
       "titre": "Euro - Vainqueur de chaque édition",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-europa-finale-1998",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 1998 : Inter Milan - Lazio",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-1999",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 1999 : Olympique de Marseille - Parme",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2000",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2000 : Arsenal - Galatasaray",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2001",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2001 : Alavés - Liverpool",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2002",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2002 : Borussia Dortmund - Feyenoord",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2003",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2003 : Celtic - FC Porto",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2004",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2004 : Olympique de Marseille - Valence",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2005",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2005 : CSKA Moscou - Sporting CP",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2006",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2006 : FC Séville - Middlesbrough",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2007",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2007 : Espanyol - FC Séville",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2008",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2008 : Rangers - Zénith Saint-Pétersbourg",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2009",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2009 : Chakhtar Donetsk - Werder Brême",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2010",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2010 : Atlético de Madrid - Fulham",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2011",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2011 : FC Porto - Sporting Braga",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2012",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2012 : Athletic Bilbao - Atlético de Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2013",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2013 : Benfica - Chelsea",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-europa-finale-2014",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2014 : Benfica - FC Séville",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2015",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2015 : Dnipro - FC Séville",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2016",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2016 : FC Séville - Liverpool",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2017",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2017 : Ajax - Manchester United",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2018",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2018 : Atlético de Madrid - Olympique de Marseille",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2019",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2019 : Arsenal - Chelsea",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2020",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2020 : FC Séville - Inter Milan",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2021",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2021 : Manchester United - Villarreal",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2022",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2022 : Eintracht Francfort - Rangers",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2023",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2023 : AS Rome - FC Séville",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2024",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2024 : Atalanta - Bayer Leverkusen",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2025",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2025 : Manchester United - Tottenham",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finale-2026",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "compositions-finales-europa",
+      "titre": "Finale 2026 : Aston Villa - SC Fribourg",
+      "duree_secondes": 600
     },
     {
       "id": "foot-europa-vainqueurs",

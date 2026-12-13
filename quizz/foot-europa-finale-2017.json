@@ -1,0 +1,361 @@
+{
+  "id": "foot-europa-finale-2017",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "sous_categorie": "compositions-finales-europa",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2017 : Ajax - Manchester United",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Ajax et de Manchester United qui ont joué la finale de la Ligue Europa 2017",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "europa2017f-ajax-24",
+      "indices": [
+        "G",
+        "CMR"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "André Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-36",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-4",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Jaïro Riedewald",
+      "alias": [
+        "Riedewald"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-5",
+      "indices": [
+        "D",
+        "COL"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Davinson Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-3",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Joël Veltman",
+      "alias": [
+        "Veltman"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-10",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Davy Klaassen",
+      "alias": [
+        "Klaassen"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-20",
+      "indices": [
+        "M",
+        "DEN"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Lasse Schöne",
+      "alias": [
+        "Schöne"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-22",
+      "indices": [
+        "M",
+        "MAR"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Hakim Ziyech",
+      "alias": [
+        "Ziyech"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-25",
+      "indices": [
+        "A",
+        "DEN"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Kasper Dolberg",
+      "alias": [
+        "Dolberg"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-9",
+      "indices": [
+        "A",
+        "BFA"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Bertrand Traoré",
+      "alias": [
+        "Traoré"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-11",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Amin Younes",
+      "alias": [
+        "Younes"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-30",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Remplaçants",
+      "affichee": "Donny van de Beek",
+      "alias": [
+        "Beek",
+        "van de Beek"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-21",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Remplaçants",
+      "affichee": "Frenkie de Jong",
+      "alias": [
+        "Jong",
+        "de Jong"
+      ]
+    },
+    {
+      "id": "europa2017f-ajax-77",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Ajax · Remplaçants",
+      "affichee": "David Neres",
+      "alias": [
+        "Neres"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-20",
+      "indices": [
+        "G",
+        "ARG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Sergio Romero",
+      "alias": [
+        "Romero"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-17",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Daley Blind",
+      "alias": [
+        "Blind"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-36",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Matteo Darmian",
+      "alias": [
+        "Darmian"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-12",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Chris Smalling",
+      "alias": [
+        "Smalling"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-25",
+      "indices": [
+        "D",
+        "ECU"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Antonio Valencia",
+      "alias": [
+        "Valencia"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-27",
+      "indices": [
+        "M",
+        "BEL"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Marouane Fellaini",
+      "alias": [
+        "Fellaini"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-21",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Ander Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Juan Mata",
+      "alias": [
+        "Mata"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-22",
+      "indices": [
+        "M",
+        "ARM"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Henrikh Mkhitaryan",
+      "alias": [
+        "Mkhitaryan"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-6",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-19",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Marcus Rashford",
+      "alias": [
+        "Rashford"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-14",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Jesse Lingard",
+      "alias": [
+        "Lingard"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-11",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Anthony Martial",
+      "alias": [
+        "Martial"
+      ]
+    },
+    {
+      "id": "europa2017f-manchester-united-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    }
+  ],
+  "personnes": true
+}

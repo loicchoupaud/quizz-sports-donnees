@@ -1,0 +1,356 @@
+{
+  "id": "foot-europa-finale-2007",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "sous_categorie": "compositions-finales-europa",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2007 : Espanyol - FC Séville",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Espanyol et du FC Séville qui ont joué la finale de la Coupe UEFA 2007",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "europa2007f-espanyol-1",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Gorka Iraizoz",
+      "alias": [
+        "Iraizoz"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-3",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "David García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-21",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Daniel Jarque",
+      "alias": [
+        "Jarque"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-19",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Marc Torrejón",
+      "alias": [
+        "Torrejón"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-8",
+      "indices": [
+        "D",
+        "ARG"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Pablo Zabaleta",
+      "alias": [
+        "Zabaleta"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-22",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Moisés Hurtado",
+      "alias": [
+        "Hurtado"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-9",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Iván de la Peña",
+      "alias": [
+        "Peña",
+        "de la Peña"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-11",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Albert Riera",
+      "alias": [
+        "Riera"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-18",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Francisco Rufete",
+      "alias": [
+        "Rufete"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-10",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Luis García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-23",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Espanyol · Titulaires",
+      "affichee": "Raúl Tamudo",
+      "alias": [
+        "Tamudo"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-4",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Espanyol · Remplaçants",
+      "affichee": "Jesús María Lacruz",
+      "alias": [
+        "Lacruz"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-16",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Espanyol · Remplaçants",
+      "affichee": "Jônatas",
+      "alias": [
+        "Domingos"
+      ]
+    },
+    {
+      "id": "europa2007f-espanyol-7",
+      "indices": [
+        "A",
+        "URU"
+      ],
+      "section": "Espanyol · Remplaçants",
+      "affichee": "Walter Pandiani",
+      "alias": [
+        "Pandiani"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-1",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Andrés Palop",
+      "alias": [
+        "Palop"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-4",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-19",
+      "indices": [
+        "D",
+        "SRB"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Ivica Dragutinović",
+      "alias": [
+        "Dragutinović"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-2",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Javi Navarro",
+      "alias": [
+        "Navarro"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-16",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Antonio Puerta",
+      "alias": [
+        "Puerta"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-6",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Adriano",
+      "alias": []
+    },
+    {
+      "id": "europa2007f-fc-seville-25",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Enzo Maresca",
+      "alias": [
+        "Maresca"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-18",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "José Luis Martí",
+      "alias": [
+        "Martí"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-8",
+      "indices": [
+        "M",
+        "DEN"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Christian Poulsen",
+      "alias": [
+        "Poulsen"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-10",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Luís Fabiano",
+      "alias": [
+        "Fabiano"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-12",
+      "indices": [
+        "A",
+        "MLI"
+      ],
+      "section": "FC Séville · Titulaires",
+      "affichee": "Frédéric Kanouté",
+      "alias": [
+        "Kanouté"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-15",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Jesús Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "europa2007f-fc-seville-11",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Renato",
+      "alias": []
+    },
+    {
+      "id": "europa2007f-fc-seville-9",
+      "indices": [
+        "A",
+        "RUS"
+      ],
+      "section": "FC Séville · Remplaçants",
+      "affichee": "Aleksandr Kerzhakov",
+      "alias": [
+        "Kerzhakov",
+        "Kerjakov"
+      ]
+    }
+  ],
+  "personnes": true
+}
