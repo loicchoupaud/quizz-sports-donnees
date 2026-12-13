@@ -1,7 +1,7 @@
 {
   "version": "2026-12-08",
   "sport": "football",
-  "categorie": "championnats",
+  "categorie": "premier-league",
   "tolerance_fautes": 0,
   "id": "foot-pl-champions",
   "type": "fixe",
@@ -391,5 +391,6 @@
         "Arsenal FC"
       ]
     }
-  ]
+  ],
+  "sous_categorie": "palmares"
 }

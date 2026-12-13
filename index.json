@@ -10,6 +10,14 @@
           "sous_titre": "Vainqueurs, hôtes, buteurs, France 98",
           "sous_categories": [
             {
+              "id": "palmares",
+              "nom": "Palmarès et pays"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et buteurs"
+            },
+            {
               "id": "compositions-finales",
               "nom": "Compositions des finales"
             }
@@ -18,13 +26,31 @@
         {
           "id": "ballon-dor",
           "nom": "Ballon d’or et trophées",
-          "sous_titre": "Lauréats, classements, Soulier d’or"
+          "sous_titre": "Lauréats, classements, Soulier d’or",
+          "sous_categories": [
+            {
+              "id": "ballon-dor",
+              "nom": "Ballon d’or"
+            },
+            {
+              "id": "soulier-or",
+              "nom": "Soulier d’or"
+            }
+          ]
         },
         {
           "id": "euro",
           "nom": "Euro",
           "sous_titre": "Vainqueurs, participants, buteurs, finales",
           "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et pays"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et buteurs"
+            },
             {
               "id": "compositions-finales-euro",
               "nom": "Compositions des finales"
@@ -34,18 +60,38 @@
         {
           "id": "copa-america",
           "nom": "Copa América",
-          "sous_titre": "Vainqueurs"
+          "sous_titre": "Vainqueurs",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et pays"
+            }
+          ]
         },
         {
           "id": "can",
           "nom": "CAN",
-          "sous_titre": "Coupe d’Afrique des nations : vainqueurs"
+          "sous_titre": "Coupe d’Afrique des nations : vainqueurs",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et pays"
+            }
+          ]
         },
         {
           "id": "ligue-des-champions",
           "nom": "Ligue des champions",
           "sous_titre": "Vainqueurs, buteurs, finales",
           "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et clubs"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et buteurs"
+            },
             {
               "id": "compositions-finales-ldc",
               "nom": "Compositions des finales (depuis 1993)"
@@ -62,6 +108,10 @@
           "sous_titre": "Vainqueurs, finales",
           "sous_categories": [
             {
+              "id": "palmares",
+              "nom": "Palmarès et clubs"
+            },
+            {
               "id": "compositions-finales-europa",
               "nom": "Compositions des finales"
             }
@@ -70,17 +120,51 @@
         {
           "id": "ligue-1",
           "nom": "Ligue 1",
-          "sous_titre": "Champions, clubs, buteurs, trophées UNFP, entraîneurs"
+          "sous_titre": "Champions, clubs, buteurs, trophées UNFP, entraîneurs",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et clubs"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et buteurs"
+            },
+            {
+              "id": "trophees",
+              "nom": "Trophées"
+            }
+          ]
         },
         {
-          "id": "championnats",
-          "nom": "Championnats",
-          "sous_titre": "Premier League"
+          "id": "premier-league",
+          "nom": "Premier League",
+          "sous_titre": "Champions, buteurs",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et clubs"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et buteurs"
+            }
+          ]
         },
         {
           "id": "france",
           "nom": "France",
-          "sous_titre": "Équipe de France, Coupe de France"
+          "sous_titre": "Équipe de France, Coupe de France",
+          "sous_categories": [
+            {
+              "id": "equipe-de-france",
+              "nom": "Équipe de France"
+            },
+            {
+              "id": "coupe-de-france",
+              "nom": "Coupe de France"
+            }
+          ]
         },
         {
           "id": "joueurs",
@@ -96,6 +180,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
       "titre": "Ballon d’or - Tous les podiums depuis 2000",
       "duree_secondes": 600
     },
@@ -104,7 +189,8 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ballon-dor",
-      "titre": "Ballon d’or 2026 - Top 30",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Top 30 de 2026",
       "duree_secondes": 600
     },
     {
@@ -112,6 +198,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
       "titre": "Ballon d’or - Tous les vainqueurs",
       "duree_secondes": 600
     },
@@ -120,7 +207,8 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "can",
-      "titre": "Coupe d’Afrique des nations - Vainqueur de chaque édition",
+      "sous_categorie": "palmares",
+      "titre": "CAN - Vainqueur de chaque édition",
       "duree_secondes": 300
     },
     {
@@ -128,6 +216,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "france",
+      "sous_categorie": "coupe-de-france",
       "titre": "Coupe de France - Vainqueur de chaque édition",
       "duree_secondes": 600
     },
@@ -136,7 +225,8 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
-      "titre": "Coupe du monde 2026 - Les 48 équipes qualifiées",
+      "sous_categorie": "palmares",
+      "titre": "Coupe du monde - Les 48 équipes qualifiées de 2026",
       "duree_secondes": 600
     },
     {
@@ -144,6 +234,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Coupe du monde - Meilleurs buteurs de l’histoire (20)",
       "duree_secondes": 600
     },
@@ -152,6 +243,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "palmares",
       "titre": "Coupe du monde - Pays dans le dernier carré au moins une fois",
       "duree_secondes": 600
     },
@@ -358,6 +450,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Coupe du monde - Buteurs en finale",
       "duree_secondes": 900
     },
@@ -366,6 +459,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "palmares",
       "titre": "Coupe du monde - Pays hôtes",
       "duree_secondes": 300
     },
@@ -374,6 +468,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Coupe du monde - Meilleur joueur du tournoi par édition",
       "duree_secondes": 300
     },
@@ -382,6 +477,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "palmares",
       "titre": "Coupe du monde - Pays ayant participé à une phase finale",
       "duree_secondes": 1200
     },
@@ -390,6 +486,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "palmares",
       "titre": "Coupe du monde - Pays ayant perdu aux tirs au but",
       "duree_secondes": 300
     },
@@ -398,6 +495,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Coupe du monde - Joueurs ayant marqué un triplé",
       "duree_secondes": 900
     },
@@ -406,6 +504,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "coupe-du-monde",
+      "sous_categorie": "palmares",
       "titre": "Coupe du monde - Vainqueur de chaque édition",
       "duree_secondes": 300
     },
@@ -414,6 +513,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "copa-america",
+      "sous_categorie": "palmares",
       "titre": "Copa América - Vainqueur de chaque édition",
       "duree_secondes": 300
     },
@@ -422,7 +522,8 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "euro",
-      "titre": "Euro 2024 - Tous les buteurs",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Euro - Tous les buteurs de 2024",
       "duree_secondes": 1200
     },
     {
@@ -592,6 +693,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "euro",
+      "sous_categorie": "palmares",
       "titre": "Euro - Pays ayant participé à une phase finale",
       "duree_secondes": 600
     },
@@ -600,6 +702,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "euro",
+      "sous_categorie": "palmares",
       "titre": "Euro - Vainqueur de chaque édition",
       "duree_secondes": 300
     },
@@ -869,6 +972,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ligue-europa",
+      "sous_categorie": "palmares",
       "titre": "Ligue Europa - Vainqueur de chaque saison",
       "duree_secondes": 600
     },
@@ -877,6 +981,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "france",
+      "sous_categorie": "equipe-de-france",
       "titre": "Équipe de France - Sélectionneurs depuis 1964",
       "duree_secondes": 300
     },
@@ -885,6 +990,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "france",
+      "sous_categorie": "equipe-de-france",
       "titre": "Équipe de France - Joueurs les plus sélectionnés (20)",
       "duree_secondes": 300
     },
@@ -893,6 +999,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Ligue 1 - Joueurs les plus utilisés (50)",
       "duree_secondes": 600
     },
@@ -901,6 +1008,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Ligue 1 - Meilleurs buteurs de l’histoire (50)",
       "duree_secondes": 900
     },
@@ -909,6 +1017,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Ligue 1 - Meilleurs buteurs depuis 2000 (50)",
       "duree_secondes": 900
     },
@@ -917,6 +1026,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "palmares",
       "titre": "Ligue 1 - Champion de France de chaque saison",
       "duree_secondes": 300
     },
@@ -925,6 +1035,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "palmares",
       "titre": "Ligue 1 - Tous les clubs de l’histoire",
       "duree_secondes": 1200
     },
@@ -933,6 +1044,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "palmares",
       "titre": "Ligue 1 - Entraîneur champion de chaque saison",
       "duree_secondes": 900
     },
@@ -941,6 +1053,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Ligue 1 - Meilleur buteur de chaque saison",
       "duree_secondes": 900
     },
@@ -949,6 +1062,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "palmares",
       "titre": "Ligue 1 - Palmarès par club",
       "duree_secondes": 300
     },
@@ -957,6 +1071,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "trophees",
       "titre": "Ligue 1 - Trophée UNFP du meilleur entraîneur",
       "duree_secondes": 600
     },
@@ -965,6 +1080,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "trophees",
       "titre": "Ligue 1 - Trophée UNFP du meilleur espoir",
       "duree_secondes": 600
     },
@@ -973,6 +1089,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "trophees",
       "titre": "Ligue 1 - Trophée UNFP du meilleur gardien",
       "duree_secondes": 300
     },
@@ -981,6 +1098,7 @@
       "version": "2026-12-13",
       "sport": "football",
       "categorie": "ligue-1",
+      "sous_categorie": "trophees",
       "titre": "Ligue 1 - Trophée UNFP du meilleur joueur",
       "duree_secondes": 300
     },
@@ -989,6 +1107,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ligue-des-champions",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Ligue des champions - Meilleurs buteurs de l’histoire (20)",
       "duree_secondes": 300
     },
@@ -997,6 +1116,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ligue-des-champions",
+      "sous_categorie": "palmares",
       "titre": "Ligue des champions - Clubs de la saison en cours",
       "duree_secondes": 600
     },
@@ -1005,6 +1125,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ligue-des-champions",
+      "sous_categorie": "palmares",
       "titre": "Ligue des champions - Entraîneurs vainqueurs",
       "duree_secondes": 600
     },
@@ -1661,6 +1782,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ligue-des-champions",
+      "sous_categorie": "palmares",
       "titre": "Ligue des champions - Vainqueur de chaque saison",
       "duree_secondes": 300
     },
@@ -1668,7 +1790,8 @@
       "id": "foot-pl-buteurs",
       "version": "2026-12-08",
       "sport": "football",
-      "categorie": "championnats",
+      "categorie": "premier-league",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Premier League - Meilleurs buteurs de l’histoire (20)",
       "duree_secondes": 300
     },
@@ -1676,7 +1799,8 @@
       "id": "foot-pl-champions",
       "version": "2026-12-08",
       "sport": "football",
-      "categorie": "championnats",
+      "categorie": "premier-league",
+      "sous_categorie": "palmares",
       "titre": "Premier League - Champion de chaque saison",
       "duree_secondes": 300
     },
@@ -1685,6 +1809,7 @@
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ballon-dor",
+      "sous_categorie": "soulier-or",
       "titre": "Soulier d’or - Tous les vainqueurs",
       "duree_secondes": 600
     }
