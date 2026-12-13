@@ -1,0 +1,380 @@
+{
+  "id": "foot-ldc-finale-2020",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2020 : Bayern Munich - Paris Saint-Germain",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du Bayern Munich et du Paris Saint-Germain qui ont joué la finale de la Ligue des champions 2020",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2020f-bayern-munich-1",
+      "indices": [
+        "G",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-27",
+      "indices": [
+        "D",
+        "AUT"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "David Alaba",
+      "alias": [
+        "Alaba"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-17",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Jérôme Boateng",
+      "alias": [
+        "Boateng"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-19",
+      "indices": [
+        "D",
+        "CAN"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Alphonso Davies",
+      "alias": [
+        "Davies"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-32",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Joshua Kimmich",
+      "alias": [
+        "Kimmich"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-18",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Leon Goretzka",
+      "alias": [
+        "Goretzka"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-25",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-6",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Thiago",
+      "alias": []
+    },
+    {
+      "id": "ldc2020f-bayern-munich-29",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Kingsley Coman",
+      "alias": [
+        "Coman"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-22",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Serge Gnabry",
+      "alias": [
+        "Gnabry"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-9",
+      "indices": [
+        "A",
+        "POL"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-4",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayern Munich · Remplaçants",
+      "affichee": "Niklas Süle",
+      "alias": [
+        "Süle"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-10",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Bayern Munich · Remplaçants",
+      "affichee": "Philippe Coutinho",
+      "alias": [
+        "Coutinho"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-14",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Bayern Munich · Remplaçants",
+      "affichee": "Ivan Perišić",
+      "alias": [
+        "Perišić"
+      ]
+    },
+    {
+      "id": "ldc2020f-bayern-munich-24",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Bayern Munich · Remplaçants",
+      "affichee": "Corentin Tolisso",
+      "alias": [
+        "Tolisso"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-1",
+      "indices": [
+        "G",
+        "CRC"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Keylor Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-14",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Juan Bernat",
+      "alias": [
+        "Bernat"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-4",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Thilo Kehrer",
+      "alias": [
+        "Kehrer"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-3",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Presnel Kimpembe",
+      "alias": [
+        "Kimpembe"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-2",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-21",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Ander Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-5",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-8",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Leandro Paredes",
+      "alias": [
+        "Paredes"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-11",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-7",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-10",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-20",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Layvin Kurzawa",
+      "alias": [
+        "Kurzawa"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-23",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Julian Draxler",
+      "alias": [
+        "Draxler"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-6",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "ldc2020f-paris-saint-germain-17",
+      "indices": [
+        "A",
+        "CMR"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Eric Maxim Choupo-Moting",
+      "alias": [
+        "Choupo-Moting"
+      ]
+    }
+  ],
+  "personnes": true
+}

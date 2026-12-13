@@ -1,0 +1,338 @@
+{
+  "id": "foot-ldc-finale-2012",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2012 : Bayern Munich - Chelsea",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du Bayern Munich et de Chelsea qui ont joué la finale de la Ligue des champions 2012",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2012f-bayern-munich-1",
+      "indices": [
+        "G",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-17",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Jérôme Boateng",
+      "alias": [
+        "Boateng"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-26",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Diego Contento",
+      "alias": [
+        "Contento"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-21",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Philipp Lahm",
+      "alias": [
+        "Lahm"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-44",
+      "indices": [
+        "D",
+        "UKR"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Anatoliy Tymoshchuk",
+      "alias": [
+        "Tymoshchuk",
+        "Timochtchouk"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-39",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-25",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-31",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Bastian Schweinsteiger",
+      "alias": [
+        "Schweinsteiger"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-33",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Mario Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-7",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-10",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-5",
+      "indices": [
+        "D",
+        "BEL"
+      ],
+      "section": "Bayern Munich · Remplaçants",
+      "affichee": "Daniel Van Buyten",
+      "alias": [
+        "Buyten",
+        "Van Buyten"
+      ]
+    },
+    {
+      "id": "ldc2012f-bayern-munich-11",
+      "indices": [
+        "A",
+        "CRO"
+      ],
+      "section": "Bayern Munich · Remplaçants",
+      "affichee": "Ivica Olić",
+      "alias": [
+        "Olić"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-1",
+      "indices": [
+        "G",
+        "CZE"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-17",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "José Bosingwa",
+      "alias": [
+        "Bosingwa"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-24",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Gary Cahill",
+      "alias": [
+        "Cahill"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-3",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Ashley Cole",
+      "alias": [
+        "Cole"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-4",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "David Luiz",
+      "alias": [
+        "Luiz"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-10",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Juan Mata",
+      "alias": [
+        "Mata"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-12",
+      "indices": [
+        "M",
+        "NGA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Mikel John Obi",
+      "alias": [
+        "Mikel",
+        "John Obi Mikel",
+        "Obi"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-34",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Ryan Bertrand",
+      "alias": [
+        "Bertrand"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-11",
+      "indices": [
+        "A",
+        "CIV"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-21",
+      "indices": [
+        "A",
+        "CIV"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Salomon Kalou",
+      "alias": [
+        "Kalou"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-15",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ]
+    },
+    {
+      "id": "ldc2012f-chelsea-9",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    }
+  ],
+  "personnes": true
+}

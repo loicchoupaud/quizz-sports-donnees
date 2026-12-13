@@ -1,0 +1,356 @@
+{
+  "id": "foot-ldc-finale-2003",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2003 : AC Milan - Juventus",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'AC Milan et de la Juventus qui ont joué la finale de la Ligue des champions 2003",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2003f-ac-milan-12",
+      "indices": [
+        "G",
+        "BRA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Dida",
+      "alias": []
+    },
+    {
+      "id": "ldc2003f-ac-milan-19",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Alessandro Costacurta",
+      "alias": [
+        "Costacurta"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-4",
+      "indices": [
+        "D",
+        "GEO"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Kakha Kaladze",
+      "alias": [
+        "Kaladze"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Paolo Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-13",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-10",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Rui Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Gennaro Gattuso",
+      "alias": [
+        "Gattuso"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-21",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-20",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Clarence Seedorf",
+      "alias": [
+        "Seedorf"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-9",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-7",
+      "indices": [
+        "A",
+        "UKR"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Andriy Shevchenko",
+      "alias": [
+        "Shevchenko",
+        "Chevtchenko"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-25",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Roque Júnior",
+      "alias": [
+        "Júnior"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-23",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Massimo Ambrosini",
+      "alias": [
+        "Ambrosini"
+      ]
+    },
+    {
+      "id": "ldc2003f-ac-milan-27",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Serginho",
+      "alias": []
+    },
+    {
+      "id": "ldc2003f-juventus-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-2",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Ciro Ferrara",
+      "alias": [
+        "Ferrara"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-4",
+      "indices": [
+        "D",
+        "URU"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Paolo Montero",
+      "alias": [
+        "Montero"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-21",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Lilian Thuram",
+      "alias": [
+        "Thuram"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-5",
+      "indices": [
+        "D",
+        "CRO"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Igor Tudor",
+      "alias": [
+        "Tudor"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-16",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Mauro Camoranesi",
+      "alias": [
+        "Camoranesi"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-26",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Edgar Davids",
+      "alias": [
+        "Davids"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-3",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Alessio Tacchinardi",
+      "alias": [
+        "Tacchinardi"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-19",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gianluca Zambrotta",
+      "alias": [
+        "Zambrotta"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-10",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Alessandro Del Piero",
+      "alias": [
+        "Piero",
+        "Del Piero"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-17",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-15",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Alessandro Birindelli",
+      "alias": [
+        "Birindelli"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "ldc2003f-juventus-25",
+      "indices": [
+        "A",
+        "URU"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Marcelo Zalayeta",
+      "alias": [
+        "Zalayeta"
+      ]
+    }
+  ],
+  "personnes": true
+}

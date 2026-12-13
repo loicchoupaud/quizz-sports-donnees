@@ -1,0 +1,339 @@
+{
+  "id": "foot-ldc-finale-2011",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2011 : FC Barcelone - Manchester United",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du FC Barcelone et de Manchester United qui ont joué la finale de la Ligue des champions 2011",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2011f-fc-barcelone-1",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-22",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Eric Abidal",
+      "alias": [
+        "Abidal"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-2",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-14",
+      "indices": [
+        "D",
+        "ARG"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Javier Mascherano",
+      "alias": [
+        "Mascherano"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-3",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-16",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Sergio Busquets",
+      "alias": [
+        "Busquets"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-6",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-10",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-17",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-7",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "David Villa",
+      "alias": [
+        "Villa"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-5",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Remplaçants",
+      "affichee": "Carles Puyol",
+      "alias": [
+        "Puyol"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-20",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "FC Barcelone · Remplaçants",
+      "affichee": "Ibrahim Afellay",
+      "alias": [
+        "Afellay"
+      ]
+    },
+    {
+      "id": "ldc2011f-fc-barcelone-15",
+      "indices": [
+        "M",
+        "MLI"
+      ],
+      "section": "FC Barcelone · Remplaçants",
+      "affichee": "Seydou Keita",
+      "alias": [
+        "Keita"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-1",
+      "indices": [
+        "G",
+        "NED"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-3",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Patrice Evra",
+      "alias": [
+        "Evra"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-20",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Fábio",
+      "alias": []
+    },
+    {
+      "id": "ldc2011f-manchester-united-5",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-15",
+      "indices": [
+        "D",
+        "SRB"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-16",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Michael Carrick",
+      "alias": [
+        "Carrick"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-11",
+      "indices": [
+        "M",
+        "WAL"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-13",
+      "indices": [
+        "M",
+        "KOR"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Park Ji-sung",
+      "alias": [
+        "Ji-sung"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-25",
+      "indices": [
+        "M",
+        "ECU"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Antonio Valencia",
+      "alias": [
+        "Valencia"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-14",
+      "indices": [
+        "A",
+        "MEX"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Javier Hernández",
+      "alias": [
+        "Hernández"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    },
+    {
+      "id": "ldc2011f-manchester-united-17",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Nani",
+      "alias": []
+    },
+    {
+      "id": "ldc2011f-manchester-united-18",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ]
+    }
+  ],
+  "personnes": true
+}

@@ -1,0 +1,355 @@
+{
+  "id": "foot-ldc-finale-2019",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2019 : Liverpool - Tottenham",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de Liverpool et de Tottenham qui ont joué la finale de la Ligue des champions 2019",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2019f-liverpool-13",
+      "indices": [
+        "G",
+        "BRA"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "ldc2019f-liverpool-66",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-4",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-32",
+      "indices": [
+        "D",
+        "CMR"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Joël Matip",
+      "alias": [
+        "Matip"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-26",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Andy Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-3",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Fabinho",
+      "alias": []
+    },
+    {
+      "id": "ldc2019f-liverpool-14",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Jordan Henderson",
+      "alias": [
+        "Henderson"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-5",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Georginio Wijnaldum",
+      "alias": [
+        "Wijnaldum"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-9",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Roberto Firmino",
+      "alias": [
+        "Firmino"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-10",
+      "indices": [
+        "A",
+        "SEN"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-11",
+      "indices": [
+        "A",
+        "EGY"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-12",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Joe Gomez",
+      "alias": [
+        "Gomez"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-7",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "James Milner",
+      "alias": [
+        "Milner"
+      ]
+    },
+    {
+      "id": "ldc2019f-liverpool-27",
+      "indices": [
+        "A",
+        "BEL"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Divock Origi",
+      "alias": [
+        "Origi"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-1",
+      "indices": [
+        "G",
+        "FRA"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-4",
+      "indices": [
+        "D",
+        "BEL"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Toby Alderweireld",
+      "alias": [
+        "Alderweireld"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-3",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Danny Rose",
+      "alias": [
+        "Rose"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-2",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Kieran Trippier",
+      "alias": [
+        "Trippier"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-5",
+      "indices": [
+        "D",
+        "BEL"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Jan Vertonghen",
+      "alias": [
+        "Vertonghen"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-23",
+      "indices": [
+        "M",
+        "DEN"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Christian Eriksen",
+      "alias": [
+        "Eriksen"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-17",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Moussa Sissoko",
+      "alias": [
+        "Sissoko"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Harry Winks",
+      "alias": [
+        "Winks"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-20",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Dele Alli",
+      "alias": [
+        "Alli"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-7",
+      "indices": [
+        "A",
+        "KOR"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Heung-min"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Tottenham · Titulaires",
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-15",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Tottenham · Remplaçants",
+      "affichee": "Eric Dier",
+      "alias": [
+        "Dier"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-27",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Tottenham · Remplaçants",
+      "affichee": "Lucas Moura",
+      "alias": [
+        "Moura"
+      ]
+    },
+    {
+      "id": "ldc2019f-tottenham-18",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Tottenham · Remplaçants",
+      "affichee": "Fernando Llorente",
+      "alias": [
+        "Llorente"
+      ]
+    }
+  ],
+  "personnes": true
+}

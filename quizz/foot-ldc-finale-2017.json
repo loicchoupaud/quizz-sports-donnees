@@ -1,0 +1,352 @@
+{
+  "id": "foot-ldc-finale-2017",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2017 : Juventus - Real Madrid",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de la Juventus et du Real Madrid qui ont joué la finale de la Ligue des champions 2017",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2017f-juventus-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-15",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Andrea Barzagli",
+      "alias": [
+        "Barzagli"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-19",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-23",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-21",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-6",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Sami Khedira",
+      "alias": [
+        "Khedira"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-5",
+      "indices": [
+        "M",
+        "BIH"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Miralem Pjanić",
+      "alias": [
+        "Pjanić"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-12",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Alex Sandro",
+      "alias": [
+        "Sandro"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-9",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-17",
+      "indices": [
+        "A",
+        "CRO"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Mario Mandžukić",
+      "alias": [
+        "Mandžukić"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-7",
+      "indices": [
+        "M",
+        "COL"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Juan Cuadrado",
+      "alias": [
+        "Cuadrado"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-18",
+      "indices": [
+        "M",
+        "GAB"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Mario Lemina",
+      "alias": [
+        "Lemina"
+      ]
+    },
+    {
+      "id": "ldc2017f-juventus-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Claudio Marchisio",
+      "alias": [
+        "Marchisio"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-1",
+      "indices": [
+        "G",
+        "CRC"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Keylor Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-2",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-12",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Marcelo",
+      "alias": []
+    },
+    {
+      "id": "ldc2017f-real-madrid-4",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-5",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Raphaël Varane",
+      "alias": [
+        "Varane"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-14",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Casemiro",
+      "alias": []
+    },
+    {
+      "id": "ldc2017f-real-madrid-8",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-19",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-9",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-22",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Isco",
+      "alias": []
+    },
+    {
+      "id": "ldc2017f-real-madrid-7",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-20",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Marco Asensio",
+      "alias": [
+        "Asensio"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-11",
+      "indices": [
+        "A",
+        "WAL"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "ldc2017f-real-madrid-21",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    }
+  ],
+  "personnes": true
+}

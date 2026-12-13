@@ -1,0 +1,356 @@
+{
+  "id": "foot-ldc-finale-2015",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2015 : FC Barcelone - Juventus",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du FC Barcelone et de la Juventus qui ont joué la finale de la Ligue des champions 2015",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2015f-fc-barcelone-1",
+      "indices": [
+        "G",
+        "GER"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Marc-André ter Stegen",
+      "alias": [
+        "Stegen",
+        "ter Stegen"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-18",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Jordi Alba",
+      "alias": [
+        "Alba"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-22",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-14",
+      "indices": [
+        "D",
+        "ARG"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Javier Mascherano",
+      "alias": [
+        "Mascherano"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-3",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-5",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Sergio Busquets",
+      "alias": [
+        "Busquets"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-4",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Ivan Rakitić",
+      "alias": [
+        "Rakitić"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-10",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-11",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-9",
+      "indices": [
+        "A",
+        "URU"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-24",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "FC Barcelone · Remplaçants",
+      "affichee": "Jérémy Mathieu",
+      "alias": [
+        "Mathieu"
+      ]
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-6",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Remplaçants",
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "ldc2015f-fc-barcelone-7",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Remplaçants",
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "id": "ldc2015f-juventus-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-15",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Andrea Barzagli",
+      "alias": [
+        "Barzagli"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-19",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-33",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Patrice Evra",
+      "alias": [
+        "Evra"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-26",
+      "indices": [
+        "D",
+        "SUI"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Stephan Lichtsteiner",
+      "alias": [
+        "Lichtsteiner"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Claudio Marchisio",
+      "alias": [
+        "Marchisio"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-21",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-6",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-23",
+      "indices": [
+        "M",
+        "CHI"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Arturo Vidal",
+      "alias": [
+        "Vidal"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-9",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-10",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-11",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Kingsley Coman",
+      "alias": [
+        "Coman"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-37",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Roberto Pereyra",
+      "alias": [
+        "Pereyra"
+      ]
+    },
+    {
+      "id": "ldc2015f-juventus-14",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Fernando Llorente",
+      "alias": [
+        "Llorente"
+      ]
+    }
+  ],
+  "personnes": true
+}

@@ -1,0 +1,367 @@
+{
+  "id": "foot-ldc-finale-2023",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2023 : Inter Milan - Manchester City",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Inter Milan et de Manchester City qui ont joué la finale de la Ligue des champions 2023",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2023f-inter-milan-24",
+      "indices": [
+        "G",
+        "CMR"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "André Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-15",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Francesco Acerbi",
+      "alias": [
+        "Acerbi"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-95",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-36",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Matteo Darmian",
+      "alias": [
+        "Darmian"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-23",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-77",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Marcelo Brozović",
+      "alias": [
+        "Brozović"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-20",
+      "indices": [
+        "M",
+        "TUR"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-32",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Federico Dimarco",
+      "alias": [
+        "Dimarco"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-2",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Denzel Dumfries",
+      "alias": [
+        "Dumfries"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-9",
+      "indices": [
+        "A",
+        "BIH"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Edin Džeko",
+      "alias": [
+        "Džeko"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-10",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Inter Milan · Titulaires",
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-12",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Raoul Bellanova",
+      "alias": [
+        "Bellanova"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-33",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Danilo D'Ambrosio",
+      "alias": [
+        "D'Ambrosio"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-8",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Robin Gosens",
+      "alias": [
+        "Gosens"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-22",
+      "indices": [
+        "M",
+        "ARM"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Henrikh Mkhitaryan",
+      "alias": [
+        "Mkhitaryan"
+      ]
+    },
+    {
+      "id": "ldc2023f-inter-milan-90",
+      "indices": [
+        "A",
+        "BEL"
+      ],
+      "section": "Inter Milan · Remplaçants",
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-31",
+      "indices": [
+        "G",
+        "BRA"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "ldc2023f-manchester-city-25",
+      "indices": [
+        "D",
+        "SUI"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Manuel Akanji",
+      "alias": [
+        "Akanji"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-6",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Nathan Aké",
+      "alias": [
+        "Aké"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-3",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-17",
+      "indices": [
+        "M",
+        "BEL"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-8",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-16",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "ldc2023f-manchester-city-5",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "John Stones",
+      "alias": [
+        "Stones"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Jack Grealish",
+      "alias": [
+        "Grealish"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-9",
+      "indices": [
+        "A",
+        "NOR"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-20",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-2",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Manchester City · Remplaçants",
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "ldc2023f-manchester-city-47",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester City · Remplaçants",
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    }
+  ],
+  "personnes": true
+}

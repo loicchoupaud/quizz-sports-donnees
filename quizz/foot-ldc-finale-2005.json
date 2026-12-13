@@ -1,0 +1,351 @@
+{
+  "id": "foot-ldc-finale-2005",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2005 : AC Milan - Liverpool",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'AC Milan et de Liverpool qui ont joué la finale de la Ligue des champions 2005",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2005f-ac-milan-1",
+      "indices": [
+        "G",
+        "BRA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Dida",
+      "alias": []
+    },
+    {
+      "id": "ldc2005f-ac-milan-2",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Cafu",
+      "alias": []
+    },
+    {
+      "id": "ldc2005f-ac-milan-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Paolo Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-13",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-31",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Jaap Stam",
+      "alias": [
+        "Stam"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Gennaro Gattuso",
+      "alias": [
+        "Gattuso"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-22",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "ldc2005f-ac-milan-21",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-20",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Clarence Seedorf",
+      "alias": [
+        "Seedorf"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-11",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-7",
+      "indices": [
+        "A",
+        "UKR"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Andriy Shevchenko",
+      "alias": [
+        "Shevchenko",
+        "Chevtchenko"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-10",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Rui Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "ldc2005f-ac-milan-27",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Serginho",
+      "alias": []
+    },
+    {
+      "id": "ldc2005f-ac-milan-15",
+      "indices": [
+        "A",
+        "DEN"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Jon Dahl Tomasson",
+      "alias": [
+        "Tomasson"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-1",
+      "indices": [
+        "G",
+        "POL"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Jerzy Dudek",
+      "alias": [
+        "Dudek"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-23",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Jamie Carragher",
+      "alias": [
+        "Carragher"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-3",
+      "indices": [
+        "D",
+        "IRL"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Steve Finnan",
+      "alias": [
+        "Finnan"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-4",
+      "indices": [
+        "D",
+        "FIN"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Sami Hyypiä",
+      "alias": [
+        "Hyypiä"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-21",
+      "indices": [
+        "D",
+        "MLI"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Djimi Traoré",
+      "alias": [
+        "Traoré"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-14",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-10",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Luis García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-6",
+      "indices": [
+        "M",
+        "NOR"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "John Arne Riise",
+      "alias": [
+        "Riise"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-5",
+      "indices": [
+        "A",
+        "CZE"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Milan Baroš",
+      "alias": [
+        "Baroš"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-7",
+      "indices": [
+        "A",
+        "AUS"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Harry Kewell",
+      "alias": [
+        "Kewell"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-16",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Dietmar Hamann",
+      "alias": [
+        "Hamann"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-9",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Djibril Cissé",
+      "alias": [
+        "Cissé"
+      ]
+    },
+    {
+      "id": "ldc2005f-liverpool-11",
+      "indices": [
+        "A",
+        "CZE"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Vladimír Šmicer",
+      "alias": [
+        "Šmicer"
+      ]
+    }
+  ],
+  "personnes": true
+}

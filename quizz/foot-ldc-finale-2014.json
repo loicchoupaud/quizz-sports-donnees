@@ -1,0 +1,345 @@
+{
+  "id": "foot-ldc-finale-2014",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2014 : Atlético de Madrid - Real Madrid",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Atlético de Madrid et du Real Madrid qui ont joué la finale de la Ligue des champions 2014",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2014f-atletico-de-madrid-13",
+      "indices": [
+        "G",
+        "BEL"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-2",
+      "indices": [
+        "D",
+        "URU"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ]
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-20",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Juanfran",
+      "alias": []
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-3",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Filipe Luís",
+      "alias": [
+        "Luís"
+      ]
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-23",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Miranda",
+      "alias": []
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-14",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Gabi",
+      "alias": []
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Raúl García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-6",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Koke",
+      "alias": []
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-5",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Tiago",
+      "alias": []
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-19",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Diego Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-9",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "David Villa",
+      "alias": [
+        "Villa"
+      ]
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-12",
+      "indices": [
+        "D",
+        "BEL"
+      ],
+      "section": "Atlético de Madrid · Remplaçants",
+      "affichee": "Toby Alderweireld",
+      "alias": [
+        "Alderweireld"
+      ]
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-24",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Atlético de Madrid · Remplaçants",
+      "affichee": "José Sosa",
+      "alias": [
+        "Sosa"
+      ]
+    },
+    {
+      "id": "ldc2014f-atletico-de-madrid-7",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Remplaçants",
+      "affichee": "Adrián",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-1",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-15",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-5",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Fábio Coentrão",
+      "alias": [
+        "Coentrão"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-4",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-2",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Raphaël Varane",
+      "alias": [
+        "Varane"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-6",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Sami Khedira",
+      "alias": [
+        "Khedira"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-22",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-19",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-11",
+      "indices": [
+        "A",
+        "WAL"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-9",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-7",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "ldc2014f-real-madrid-12",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Marcelo",
+      "alias": []
+    },
+    {
+      "id": "ldc2014f-real-madrid-23",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Isco",
+      "alias": []
+    },
+    {
+      "id": "ldc2014f-real-madrid-21",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    }
+  ],
+  "personnes": true
+}

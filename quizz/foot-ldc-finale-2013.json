@@ -1,0 +1,332 @@
+{
+  "id": "foot-ldc-finale-2013",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2013 : Bayern Munich - Borussia Dortmund",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du Bayern Munich et du Borussia Dortmund qui ont joué la finale de la Ligue des champions 2013",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2013f-bayern-munich-1",
+      "indices": [
+        "G",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-27",
+      "indices": [
+        "D",
+        "AUT"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "David Alaba",
+      "alias": [
+        "Alaba"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-17",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Jérôme Boateng",
+      "alias": [
+        "Boateng"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-4",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Dante",
+      "alias": []
+    },
+    {
+      "id": "ldc2013f-bayern-munich-21",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Philipp Lahm",
+      "alias": [
+        "Lahm"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Javi Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-25",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-31",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Bastian Schweinsteiger",
+      "alias": [
+        "Schweinsteiger"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-9",
+      "indices": [
+        "A",
+        "CRO"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Mario Mandžukić",
+      "alias": [
+        "Mandžukić"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-7",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-10",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Bayern Munich · Titulaires",
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-30",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Bayern Munich · Remplaçants",
+      "affichee": "Luiz Gustavo",
+      "alias": [
+        "Gustavo"
+      ]
+    },
+    {
+      "id": "ldc2013f-bayern-munich-33",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Bayern Munich · Remplaçants",
+      "affichee": "Mario Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-1",
+      "indices": [
+        "G",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Roman Weidenfeller",
+      "alias": [
+        "Weidenfeller"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-15",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-26",
+      "indices": [
+        "D",
+        "POL"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Łukasz Piszczek",
+      "alias": [
+        "Piszczek"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-29",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Marcel Schmelzer",
+      "alias": [
+        "Schmelzer"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-4",
+      "indices": [
+        "D",
+        "SRB"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Neven Subotić",
+      "alias": [
+        "Subotić"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-6",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Sven Bender",
+      "alias": [
+        "Bender"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-8",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-11",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-16",
+      "indices": [
+        "A",
+        "POL"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Jakub Błaszczykowski",
+      "alias": [
+        "Błaszczykowski"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-19",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Kevin Großkreutz",
+      "alias": [
+        "Großkreutz"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-9",
+      "indices": [
+        "A",
+        "POL"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-18",
+      "indices": [
+        "M",
+        "TUR"
+      ],
+      "section": "Borussia Dortmund · Remplaçants",
+      "affichee": "Nuri Şahin",
+      "alias": [
+        "Şahin"
+      ]
+    },
+    {
+      "id": "ldc2013f-borussia-dortmund-23",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Remplaçants",
+      "affichee": "Julian Schieber",
+      "alias": [
+        "Schieber"
+      ]
+    }
+  ],
+  "personnes": true
+}

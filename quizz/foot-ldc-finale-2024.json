@@ -1,0 +1,378 @@
+{
+  "id": "foot-ldc-finale-2024",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2024 : Borussia Dortmund - Real Madrid",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du Borussia Dortmund et du Real Madrid qui ont joué la finale de la Ligue des champions 2024",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2024f-borussia-dortmund-1",
+      "indices": [
+        "G",
+        "SUI"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Gregor Kobel",
+      "alias": [
+        "Kobel"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-15",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-22",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Ian Maatsen",
+      "alias": [
+        "Maatsen"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-26",
+      "indices": [
+        "D",
+        "NOR"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Julian Ryerson",
+      "alias": [
+        "Ryerson"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-4",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Nico Schlotterbeck",
+      "alias": [
+        "Schlotterbeck"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-19",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Julian Brandt",
+      "alias": [
+        "Brandt"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-23",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Emre Can",
+      "alias": [
+        "Can"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-20",
+      "indices": [
+        "M",
+        "AUT"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Marcel Sabitzer",
+      "alias": [
+        "Sabitzer"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-27",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Karim Adeyemi",
+      "alias": [
+        "Adeyemi"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-14",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Niclas Füllkrug",
+      "alias": [
+        "Füllkrug"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Borussia Dortmund · Titulaires",
+      "affichee": "Jadon Sancho",
+      "alias": [
+        "Sancho"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-43",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Borussia Dortmund · Remplaçants",
+      "affichee": "Jamie Bynoe-Gittens",
+      "alias": [
+        "Bynoe-Gittens"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-11",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Borussia Dortmund · Remplaçants",
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-9",
+      "indices": [
+        "A",
+        "CIV"
+      ],
+      "section": "Borussia Dortmund · Remplaçants",
+      "affichee": "Sébastien Haller",
+      "alias": [
+        "Haller"
+      ]
+    },
+    {
+      "id": "ldc2024f-borussia-dortmund-21",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Borussia Dortmund · Remplaçants",
+      "affichee": "Donyell Malen",
+      "alias": [
+        "Malen"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-1",
+      "indices": [
+        "G",
+        "BEL"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-2",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-23",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Ferland Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-6",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Nacho",
+      "alias": []
+    },
+    {
+      "id": "ldc2024f-real-madrid-22",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-5",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-12",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Eduardo Camavinga",
+      "alias": [
+        "Camavinga"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-8",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-15",
+      "indices": [
+        "M",
+        "URU"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-7",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-11",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Rodrygo",
+      "alias": []
+    },
+    {
+      "id": "ldc2024f-real-madrid-3",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Éder Militão",
+      "alias": [
+        "Militão"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-17",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Lucas Vázquez",
+      "alias": [
+        "Vázquez"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-10",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "ldc2024f-real-madrid-14",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Joselu",
+      "alias": []
+    }
+  ],
+  "personnes": true
+}

@@ -1,0 +1,363 @@
+{
+  "id": "foot-ldc-finale-1996",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 1996 : Ajax - Juventus",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Ajax et de la Juventus qui ont joué la finale de la Ligue des champions 1996",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc1996f-ajax-1",
+      "indices": [
+        "G",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-3",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Danny Blind",
+      "alias": [
+        "Blind"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-5",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Winston Bogarde",
+      "alias": [
+        "Bogarde"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-2",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Sonny Silooy",
+      "alias": [
+        "Silooy"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-4",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Frank de Boer",
+      "alias": [
+        "Boer",
+        "de Boer"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-6",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Ronald de Boer",
+      "alias": [
+        "Boer",
+        "de Boer"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-8",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Edgar Davids",
+      "alias": [
+        "Davids"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-10",
+      "indices": [
+        "M",
+        "FIN"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Jari Litmanen",
+      "alias": [
+        "Litmanen"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-7",
+      "indices": [
+        "A",
+        "NGA"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Finidi George",
+      "alias": [
+        "George"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-9",
+      "indices": [
+        "A",
+        "NGA"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Nwankwo Kanu",
+      "alias": [
+        "Kanu"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-11",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Titulaires",
+      "affichee": "Kiki Musampa",
+      "alias": [
+        "Musampa"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-13",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Remplaçants",
+      "affichee": "Arnold Scholten",
+      "alias": [
+        "Scholten"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-16",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Ajax · Remplaçants",
+      "affichee": "Nordin Wooter",
+      "alias": [
+        "Wooter"
+      ]
+    },
+    {
+      "id": "ldc1996f-ajax-15",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Ajax · Remplaçants",
+      "affichee": "Patrick Kluivert",
+      "alias": [
+        "Kluivert"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-1",
+      "indices": [
+        "G",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Angelo Peruzzi",
+      "alias": [
+        "Peruzzi"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-2",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Ciro Ferrara",
+      "alias": [
+        "Ferrara"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gianluca Pessotto",
+      "alias": [
+        "Pessotto"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-4",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Moreno Torricelli",
+      "alias": [
+        "Torricelli"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-5",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Pietro Vierchowod",
+      "alias": [
+        "Vierchowod"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-7",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-6",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Paulo Sousa",
+      "alias": [
+        "Sousa"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-10",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Alessandro Del Piero",
+      "alias": [
+        "Piero",
+        "Del Piero"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-11",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Fabrizio Ravanelli",
+      "alias": [
+        "Ravanelli"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-9",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Juventus · Titulaires",
+      "affichee": "Gianluca Vialli",
+      "alias": [
+        "Vialli"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-14",
+      "indices": [
+        "M",
+        "YUG"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Vladimir Jugović",
+      "alias": [
+        "Jugović"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-15",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Angelo Di Livio",
+      "alias": [
+        "Livio",
+        "Di Livio"
+      ]
+    },
+    {
+      "id": "ldc1996f-juventus-16",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "Juventus · Remplaçants",
+      "affichee": "Michele Padovano",
+      "alias": [
+        "Padovano"
+      ]
+    }
+  ],
+  "personnes": true
+}

@@ -1,0 +1,353 @@
+{
+  "id": "foot-ldc-finale-2022",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2022 : Liverpool - Real Madrid",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de Liverpool et du Real Madrid qui ont joué la finale de la Ligue des champions 2022",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2022f-liverpool-1",
+      "indices": [
+        "G",
+        "BRA"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "ldc2022f-liverpool-66",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-4",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-5",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Ibrahima Konaté",
+      "alias": [
+        "Konaté"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-26",
+      "indices": [
+        "D",
+        "SCO"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Andrew Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-6",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Thiago Alcântara",
+      "alias": [
+        "Alcântara"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-3",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Fabinho",
+      "alias": []
+    },
+    {
+      "id": "ldc2022f-liverpool-14",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Jordan Henderson",
+      "alias": [
+        "Henderson"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-23",
+      "indices": [
+        "A",
+        "COL"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-10",
+      "indices": [
+        "A",
+        "SEN"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-11",
+      "indices": [
+        "A",
+        "EGY"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-8",
+      "indices": [
+        "M",
+        "GUI"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Naby Keïta",
+      "alias": [
+        "Keïta"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-9",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Roberto Firmino",
+      "alias": [
+        "Firmino"
+      ]
+    },
+    {
+      "id": "ldc2022f-liverpool-20",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Diogo Jota",
+      "alias": [
+        "Jota"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-1",
+      "indices": [
+        "G",
+        "BEL"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-4",
+      "indices": [
+        "D",
+        "AUT"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "David Alaba",
+      "alias": [
+        "Alaba"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-2",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-23",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Ferland Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-3",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Éder Militão",
+      "alias": [
+        "Militão"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-14",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Casemiro",
+      "alias": []
+    },
+    {
+      "id": "ldc2022f-real-madrid-8",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-10",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-9",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-20",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-15",
+      "indices": [
+        "A",
+        "URU"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-25",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Eduardo Camavinga",
+      "alias": [
+        "Camavinga"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-19",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Dani Ceballos",
+      "alias": [
+        "Ceballos"
+      ]
+    },
+    {
+      "id": "ldc2022f-real-madrid-21",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Rodrygo",
+      "alias": []
+    }
+  ],
+  "personnes": true
+}

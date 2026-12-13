@@ -1,0 +1,352 @@
+{
+  "id": "foot-ldc-finale-2002",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2002 : Bayer Leverkusen - Real Madrid",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du Bayer Leverkusen et du Real Madrid qui ont joué la finale de la Ligue des champions 2002",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2002f-bayer-leverkusen-1",
+      "indices": [
+        "G",
+        "GER"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Hans-Jörg Butt",
+      "alias": [
+        "Butt"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-19",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Lúcio",
+      "alias": []
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-35",
+      "indices": [
+        "D",
+        "ARG"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Diego Placente",
+      "alias": [
+        "Placente"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-26",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Zoltán Sebescen",
+      "alias": [
+        "Sebescen"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-6",
+      "indices": [
+        "D",
+        "CRO"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Boris Živković",
+      "alias": [
+        "Živković"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-13",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Michael Ballack",
+      "alias": [
+        "Ballack"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-10",
+      "indices": [
+        "M",
+        "TUR"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Yıldıray Baştürk",
+      "alias": [
+        "Baştürk"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-23",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Thomas Brdarić",
+      "alias": [
+        "Brdarić"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-28",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Carsten Ramelow",
+      "alias": [
+        "Ramelow"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-25",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Bernd Schneider",
+      "alias": [
+        "Schneider"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-27",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Bayer Leverkusen · Titulaires",
+      "affichee": "Oliver Neuville",
+      "alias": [
+        "Neuville"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-3",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Bayer Leverkusen · Remplaçants",
+      "affichee": "Marko Babić",
+      "alias": [
+        "Babić"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-12",
+      "indices": [
+        "A",
+        "BUL"
+      ],
+      "section": "Bayer Leverkusen · Remplaçants",
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ]
+    },
+    {
+      "id": "ldc2002f-bayer-leverkusen-9",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Bayer Leverkusen · Remplaçants",
+      "affichee": "Ulf Kirsten",
+      "alias": [
+        "Kirsten"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-13",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "César",
+      "alias": []
+    },
+    {
+      "id": "ldc2002f-real-madrid-3",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Roberto Carlos",
+      "alias": [
+        "Carlos"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-6",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Iván Helguera",
+      "alias": [
+        "Helguera"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-4",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Fernando Hierro",
+      "alias": [
+        "Hierro"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-2",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Míchel Salgado",
+      "alias": [
+        "Salgado"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-10",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Luís Figo",
+      "alias": [
+        "Figo"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-24",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Claude Makélélé",
+      "alias": [
+        "Makélélé"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-21",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Santiago Solari",
+      "alias": [
+        "Solari"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-5",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-9",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Fernando Morientes",
+      "alias": [
+        "Morientes"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-7",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "ldc2002f-real-madrid-1",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-16",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Flávio Conceição",
+      "alias": [
+        "Conceição"
+      ]
+    },
+    {
+      "id": "ldc2002f-real-madrid-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Steve McManaman",
+      "alias": [
+        "McManaman"
+      ]
+    }
+  ],
+  "personnes": true
+}

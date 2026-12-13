@@ -1,0 +1,339 @@
+{
+  "id": "foot-ldc-finale-2009",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2009 : FC Barcelone - Manchester United",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs du FC Barcelone et de Manchester United qui ont joué la finale de la Ligue des champions 2009",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2009f-fc-barcelone-1",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-3",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-5",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Carles Puyol",
+      "alias": [
+        "Puyol"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-16",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Sylvinho",
+      "alias": []
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-24",
+      "indices": [
+        "D",
+        "CIV"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Yaya Touré",
+      "alias": [
+        "Touré"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-28",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Sergio Busquets",
+      "alias": [
+        "Busquets"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-6",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-9",
+      "indices": [
+        "A",
+        "CMR"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Samuel Eto'o",
+      "alias": [
+        "Eto'o"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-14",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-10",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "FC Barcelone · Titulaires",
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-15",
+      "indices": [
+        "M",
+        "MLI"
+      ],
+      "section": "FC Barcelone · Remplaçants",
+      "affichee": "Seydou Keita",
+      "alias": [
+        "Keita"
+      ]
+    },
+    {
+      "id": "ldc2009f-fc-barcelone-27",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "FC Barcelone · Remplaçants",
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "id": "ldc2009f-manchester-united-1",
+      "indices": [
+        "G",
+        "NED"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-3",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Patrice Evra",
+      "alias": [
+        "Evra"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-5",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-22",
+      "indices": [
+        "D",
+        "IRL"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "John O'Shea",
+      "alias": [
+        "O'Shea"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-15",
+      "indices": [
+        "D",
+        "SRB"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-8",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Anderson",
+      "alias": []
+    },
+    {
+      "id": "ldc2009f-manchester-united-16",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Michael Carrick",
+      "alias": [
+        "Carrick"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-11",
+      "indices": [
+        "M",
+        "WAL"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-13",
+      "indices": [
+        "A",
+        "KOR"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Park Ji-sung",
+      "alias": [
+        "Ji-sung"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-7",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-18",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-9",
+      "indices": [
+        "A",
+        "BUL"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ]
+    },
+    {
+      "id": "ldc2009f-manchester-united-32",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ]
+    }
+  ],
+  "personnes": true
+}

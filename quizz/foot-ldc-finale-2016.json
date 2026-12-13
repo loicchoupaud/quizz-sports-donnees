@@ -1,0 +1,342 @@
+{
+  "id": "foot-ldc-finale-2016",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2016 : Atlético de Madrid - Real Madrid",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'Atlético de Madrid et du Real Madrid qui ont joué la finale de la Ligue des champions 2016",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2016f-atletico-de-madrid-13",
+      "indices": [
+        "G",
+        "SVN"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-2",
+      "indices": [
+        "D",
+        "URU"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-20",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Juanfran",
+      "alias": []
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-3",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Filipe Luís",
+      "alias": [
+        "Luís"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-15",
+      "indices": [
+        "D",
+        "MNE"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Stefan Savić",
+      "alias": [
+        "Savić"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-12",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Augusto Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-14",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Gabi",
+      "alias": []
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-6",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Koke",
+      "alias": []
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-17",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Saúl",
+      "alias": [
+        "Ñíguez"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-7",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-9",
+      "indices": [
+        "A",
+        "ESP"
+      ],
+      "section": "Atlético de Madrid · Titulaires",
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-19",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Atlético de Madrid · Remplaçants",
+      "affichee": "Lucas Hernandez",
+      "alias": [
+        "Hernandez"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-21",
+      "indices": [
+        "M",
+        "BEL"
+      ],
+      "section": "Atlético de Madrid · Remplaçants",
+      "affichee": "Yannick Carrasco",
+      "alias": [
+        "Carrasco"
+      ]
+    },
+    {
+      "id": "ldc2016f-atletico-de-madrid-22",
+      "indices": [
+        "M",
+        "GHA"
+      ],
+      "section": "Atlético de Madrid · Remplaçants",
+      "affichee": "Thomas Partey",
+      "alias": [
+        "Partey"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-1",
+      "indices": [
+        "G",
+        "CRC"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Keylor Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-15",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-12",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Marcelo",
+      "alias": []
+    },
+    {
+      "id": "ldc2016f-real-madrid-3",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Pepe",
+      "alias": []
+    },
+    {
+      "id": "ldc2016f-real-madrid-4",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-14",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Casemiro",
+      "alias": []
+    },
+    {
+      "id": "ldc2016f-real-madrid-8",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-19",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-11",
+      "indices": [
+        "A",
+        "WAL"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-9",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-7",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Real Madrid · Titulaires",
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "ldc2016f-real-madrid-23",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Danilo",
+      "alias": []
+    },
+    {
+      "id": "ldc2016f-real-madrid-22",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Isco",
+      "alias": []
+    },
+    {
+      "id": "ldc2016f-real-madrid-18",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Real Madrid · Remplaçants",
+      "affichee": "Lucas Vázquez",
+      "alias": [
+        "Vázquez"
+      ]
+    }
+  ],
+  "personnes": true
+}

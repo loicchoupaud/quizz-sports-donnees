@@ -1,0 +1,354 @@
+{
+  "id": "foot-ldc-finale-2007",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2007 : AC Milan - Liverpool",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de l'AC Milan et de Liverpool qui ont joué la finale de la Ligue des champions 2007",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2007f-ac-milan-1",
+      "indices": [
+        "G",
+        "BRA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Dida",
+      "alias": []
+    },
+    {
+      "id": "ldc2007f-ac-milan-18",
+      "indices": [
+        "D",
+        "CZE"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Marek Jankulovski",
+      "alias": [
+        "Jankulovski"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-3",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Paolo Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-13",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-44",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Massimo Oddo",
+      "alias": [
+        "Oddo"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-23",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Massimo Ambrosini",
+      "alias": [
+        "Ambrosini"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-8",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Gennaro Gattuso",
+      "alias": [
+        "Gattuso"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-21",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-10",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Clarence Seedorf",
+      "alias": [
+        "Seedorf"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-9",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-22",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "AC Milan · Titulaires",
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "ldc2007f-ac-milan-19",
+      "indices": [
+        "D",
+        "ITA"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Giuseppe Favalli",
+      "alias": [
+        "Favalli"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-4",
+      "indices": [
+        "D",
+        "GEO"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Kakha Kaladze",
+      "alias": [
+        "Kaladze"
+      ]
+    },
+    {
+      "id": "ldc2007f-ac-milan-11",
+      "indices": [
+        "A",
+        "ITA"
+      ],
+      "section": "AC Milan · Remplaçants",
+      "affichee": "Alberto Gilardino",
+      "alias": [
+        "Gilardino"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-25",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Pepe Reina",
+      "alias": [
+        "Reina"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-5",
+      "indices": [
+        "D",
+        "DEN"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Daniel Agger",
+      "alias": [
+        "Agger"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-23",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Jamie Carragher",
+      "alias": [
+        "Carragher"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-3",
+      "indices": [
+        "D",
+        "IRL"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Steve Finnan",
+      "alias": [
+        "Finnan"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-6",
+      "indices": [
+        "D",
+        "NOR"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "John Arne Riise",
+      "alias": [
+        "Riise"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-14",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-20",
+      "indices": [
+        "M",
+        "ARG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Javier Mascherano",
+      "alias": [
+        "Mascherano"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-16",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Jermaine Pennant",
+      "alias": [
+        "Pennant"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-32",
+      "indices": [
+        "M",
+        "NED"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Boudewijn Zenden",
+      "alias": [
+        "Zenden"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-18",
+      "indices": [
+        "A",
+        "NED"
+      ],
+      "section": "Liverpool · Titulaires",
+      "affichee": "Dirk Kuyt",
+      "alias": [
+        "Kuyt"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-2",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Álvaro Arbeloa",
+      "alias": [
+        "Arbeloa"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-15",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Peter Crouch",
+      "alias": [
+        "Crouch"
+      ]
+    },
+    {
+      "id": "ldc2007f-liverpool-7",
+      "indices": [
+        "A",
+        "AUS"
+      ],
+      "section": "Liverpool · Remplaçants",
+      "affichee": "Harry Kewell",
+      "alias": [
+        "Kewell"
+      ]
+    }
+  ],
+  "personnes": true
+}

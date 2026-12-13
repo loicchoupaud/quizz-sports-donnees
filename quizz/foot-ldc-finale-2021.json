@@ -1,0 +1,353 @@
+{
+  "id": "foot-ldc-finale-2021",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2021 : Chelsea - Manchester City",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de Chelsea et de Manchester City qui ont joué la finale de la Ligue des champions 2021",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2021f-chelsea-16",
+      "indices": [
+        "G",
+        "SEN"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Édouard Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-28",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "César Azpilicueta",
+      "alias": [
+        "Azpilicueta"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-21",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Ben Chilwell",
+      "alias": [
+        "Chilwell"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-24",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Reece James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-2",
+      "indices": [
+        "D",
+        "GER"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-6",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-29",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Kai Havertz",
+      "alias": [
+        "Havertz"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-5",
+      "indices": [
+        "M",
+        "ITA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "id": "ldc2021f-chelsea-7",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "N'Golo Kanté",
+      "alias": [
+        "Kanté"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-19",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Mason Mount",
+      "alias": [
+        "Mount"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-11",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Timo Werner",
+      "alias": [
+        "Werner"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-4",
+      "indices": [
+        "D",
+        "DEN"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Andreas Christensen",
+      "alias": [
+        "Christensen"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-17",
+      "indices": [
+        "M",
+        "CRO"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Mateo Kovačić",
+      "alias": [
+        "Kovačić"
+      ]
+    },
+    {
+      "id": "ldc2021f-chelsea-10",
+      "indices": [
+        "M",
+        "USA"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Christian Pulisic",
+      "alias": [
+        "Pulisic"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-31",
+      "indices": [
+        "G",
+        "BRA"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "ldc2021f-manchester-city-3",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-5",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "John Stones",
+      "alias": [
+        "Stones"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-2",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-11",
+      "indices": [
+        "D",
+        "UKR"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Oleksandr Zinchenko",
+      "alias": [
+        "Zinchenko"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-17",
+      "indices": [
+        "M",
+        "BEL"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-47",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-8",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-20",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-26",
+      "indices": [
+        "A",
+        "ALG"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Riyad Mahrez",
+      "alias": [
+        "Mahrez"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-7",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Manchester City · Titulaires",
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-25",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Manchester City · Remplaçants",
+      "affichee": "Fernandinho",
+      "alias": []
+    },
+    {
+      "id": "ldc2021f-manchester-city-10",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Manchester City · Remplaçants",
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero"
+      ]
+    },
+    {
+      "id": "ldc2021f-manchester-city-9",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Manchester City · Remplaçants",
+      "affichee": "Gabriel Jesus",
+      "alias": [
+        "Jesus"
+      ]
+    }
+  ],
+  "personnes": true
+}

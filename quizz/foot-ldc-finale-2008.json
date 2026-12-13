@@ -1,0 +1,355 @@
+{
+  "id": "foot-ldc-finale-2008",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2008 : Chelsea - Manchester United",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs de Chelsea et de Manchester United qui ont joué la finale de la Ligue des champions 2008",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2008f-chelsea-1",
+      "indices": [
+        "G",
+        "CZE"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-6",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Ricardo Carvalho",
+      "alias": [
+        "Carvalho"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-3",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Ashley Cole",
+      "alias": [
+        "Cole"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-5",
+      "indices": [
+        "D",
+        "GHA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Michael Essien",
+      "alias": [
+        "Essien"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-26",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "John Terry",
+      "alias": [
+        "Terry"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-13",
+      "indices": [
+        "M",
+        "GER"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Michael Ballack",
+      "alias": [
+        "Ballack"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-8",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-4",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Claude Makélélé",
+      "alias": [
+        "Makélélé"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Joe Cole",
+      "alias": [
+        "Cole"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-11",
+      "indices": [
+        "A",
+        "CIV"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-15",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Chelsea · Titulaires",
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-35",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Juliano Belletti",
+      "alias": [
+        "Belletti"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-39",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Nicolas Anelka",
+      "alias": [
+        "Anelka"
+      ]
+    },
+    {
+      "id": "ldc2008f-chelsea-21",
+      "indices": [
+        "A",
+        "CIV"
+      ],
+      "section": "Chelsea · Remplaçants",
+      "affichee": "Salomon Kalou",
+      "alias": [
+        "Kalou"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-1",
+      "indices": [
+        "G",
+        "NED"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-6",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Wes Brown",
+      "alias": [
+        "Brown"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-3",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Patrice Evra",
+      "alias": [
+        "Evra"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-5",
+      "indices": [
+        "D",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-15",
+      "indices": [
+        "D",
+        "SRB"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-16",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Michael Carrick",
+      "alias": [
+        "Carrick"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-4",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Owen Hargreaves",
+      "alias": [
+        "Hargreaves"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-7",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-18",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-10",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-32",
+      "indices": [
+        "A",
+        "ARG"
+      ],
+      "section": "Manchester United · Titulaires",
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-8",
+      "indices": [
+        "M",
+        "BRA"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Anderson",
+      "alias": []
+    },
+    {
+      "id": "ldc2008f-manchester-united-11",
+      "indices": [
+        "M",
+        "WAL"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ]
+    },
+    {
+      "id": "ldc2008f-manchester-united-17",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Manchester United · Remplaçants",
+      "affichee": "Nani",
+      "alias": []
+    }
+  ],
+  "personnes": true
+}

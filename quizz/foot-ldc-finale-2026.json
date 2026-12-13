@@ -1,0 +1,415 @@
+{
+  "id": "foot-ldc-finale-2026",
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "coupes-europe",
+  "sous_categorie": "compositions-finales-ldc",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Finale 2026 : Arsenal - Paris Saint-Germain",
+  "type_indice": "Poste (G, D, M, A), pays",
+  "question": "Cite les joueurs d'Arsenal et du Paris Saint-Germain qui ont joué la finale de la Ligue des champions 2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (feuille de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (feuille de match), joueur par joueur, pays et score",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "ldc2026f-arsenal-1",
+      "indices": [
+        "G",
+        "ESP"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-5",
+      "indices": [
+        "D",
+        "ECU"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Piero Hincapié",
+      "alias": [
+        "Hincapié"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-6",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Gabriel Magalhães",
+      "alias": [
+        "Gabriel",
+        "Magalhães"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-3",
+      "indices": [
+        "D",
+        "ESP"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Cristhian Mosquera",
+      "alias": [
+        "Mosquera"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-2",
+      "indices": [
+        "D",
+        "FRA"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-49",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Myles Lewis-Skelly",
+      "alias": [
+        "Lewis-Skelly"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-8",
+      "indices": [
+        "M",
+        "NOR"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Martin Ødegaard",
+      "alias": [
+        "Ødegaard"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-41",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-29",
+      "indices": [
+        "A",
+        "GER"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Kai Havertz",
+      "alias": [
+        "Havertz"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-7",
+      "indices": [
+        "A",
+        "ENG"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-19",
+      "indices": [
+        "A",
+        "BEL"
+      ],
+      "section": "Arsenal · Titulaires",
+      "affichee": "Leandro Trossard",
+      "alias": [
+        "Trossard"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-12",
+      "indices": [
+        "D",
+        "NED"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Jurriën Timber",
+      "alias": [
+        "Timber"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-10",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Eberechi Eze",
+      "alias": [
+        "Eze"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-20",
+      "indices": [
+        "M",
+        "ENG"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Noni Madueke",
+      "alias": [
+        "Madueke"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-36",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Martín Zubimendi",
+      "alias": [
+        "Zubimendi"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-14",
+      "indices": [
+        "A",
+        "SWE"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Viktor Gyökeres",
+      "alias": [
+        "Gyökeres"
+      ]
+    },
+    {
+      "id": "ldc2026f-arsenal-11",
+      "indices": [
+        "A",
+        "BRA"
+      ],
+      "section": "Arsenal · Remplaçants",
+      "affichee": "Gabriel Martinelli",
+      "alias": [
+        "Martinelli"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-39",
+      "indices": [
+        "G",
+        "RUS"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Matvey Safonov",
+      "alias": [
+        "Safonov"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-2",
+      "indices": [
+        "D",
+        "MAR"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-5",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-25",
+      "indices": [
+        "D",
+        "POR"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-51",
+      "indices": [
+        "D",
+        "ECU"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Willian Pacho",
+      "alias": [
+        "Pacho"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-87",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "João Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-8",
+      "indices": [
+        "M",
+        "ESP"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-17",
+      "indices": [
+        "M",
+        "POR"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-10",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-14",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Désiré Doué",
+      "alias": [
+        "Doué"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-7",
+      "indices": [
+        "A",
+        "GEO"
+      ],
+      "section": "Paris Saint-Germain · Titulaires",
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-4",
+      "indices": [
+        "D",
+        "BRA"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Lucas Beraldo",
+      "alias": [
+        "Beraldo"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-6",
+      "indices": [
+        "D",
+        "UKR"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Illia Zabarnyi",
+      "alias": [
+        "Zabarnyi"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-33",
+      "indices": [
+        "M",
+        "FRA"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Warren Zaïre-Emery",
+      "alias": [
+        "Zaïre-Emery"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-29",
+      "indices": [
+        "A",
+        "FRA"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Bradley Barcola",
+      "alias": [
+        "Barcola"
+      ]
+    },
+    {
+      "id": "ldc2026f-paris-saint-germain-9",
+      "indices": [
+        "A",
+        "POR"
+      ],
+      "section": "Paris Saint-Germain · Remplaçants",
+      "affichee": "Gonçalo Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    }
+  ],
+  "personnes": true
+}

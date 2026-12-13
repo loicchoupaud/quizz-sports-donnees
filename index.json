@@ -34,7 +34,13 @@
         {
           "id": "coupes-europe",
           "nom": "Coupes d’Europe",
-          "sous_titre": "Ligue des champions, Ligue Europa"
+          "sous_titre": "Ligue des champions, Ligue Europa",
+          "sous_categories": [
+            {
+              "id": "compositions-finales-ldc",
+              "nom": "Compositions des finales de la Ligue des champions"
+            }
+          ]
         },
         {
           "id": "championnats",
@@ -637,6 +643,312 @@
       "sport": "football",
       "categorie": "coupes-europe",
       "titre": "Ligue des champions - Entraîneurs vainqueurs",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1993",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 1993 : AC Milan - Olympique de Marseille",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1994",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 1994 : AC Milan - FC Barcelone",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ldc-finale-1995",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 1995 : AC Milan - Ajax",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1996",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 1996 : Ajax - Juventus",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1997",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 1997 : Borussia Dortmund - Juventus",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1998",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 1998 : Juventus - Real Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-1999",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 1999 : Bayern Munich - Manchester United",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2000",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2000 : Real Madrid - Valence",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2001",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2001 : Bayern Munich - Valence",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2002",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2002 : Bayer Leverkusen - Real Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2003",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2003 : AC Milan - Juventus",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2004",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2004 : AS Monaco - FC Porto",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2005",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2005 : AC Milan - Liverpool",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2006",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2006 : Arsenal - FC Barcelone",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2007",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2007 : AC Milan - Liverpool",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2008",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2008 : Chelsea - Manchester United",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2009",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2009 : FC Barcelone - Manchester United",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2010",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2010 : Bayern Munich - Inter Milan",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2011",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2011 : FC Barcelone - Manchester United",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2012",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2012 : Bayern Munich - Chelsea",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2013",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2013 : Bayern Munich - Borussia Dortmund",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2014",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2014 : Atlético de Madrid - Real Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2015",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2015 : FC Barcelone - Juventus",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2016",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2016 : Atlético de Madrid - Real Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2017",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2017 : Juventus - Real Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2018",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2018 : Liverpool - Real Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2019",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2019 : Liverpool - Tottenham",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2020",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2020 : Bayern Munich - Paris Saint-Germain",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2021",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2021 : Chelsea - Manchester City",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2022",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2022 : Liverpool - Real Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2023",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2023 : Inter Milan - Manchester City",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2024",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2024 : Borussia Dortmund - Real Madrid",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2025",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2025 : Inter Milan - Paris Saint-Germain",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-finale-2026",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "coupes-europe",
+      "sous_categorie": "compositions-finales-ldc",
+      "titre": "Finale 2026 : Arsenal - Paris Saint-Germain",
       "duree_secondes": 600
     },
     {
