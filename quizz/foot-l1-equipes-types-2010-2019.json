@@ -1,0 +1,1440 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-equipes-types-2010-2019",
+  "titre": "Ligue 1 - Équipes types UNFP 2010-2019",
+  "type_indice": "Année, poste, pays, club",
+  "question": "Cite les joueurs de l’équipe type UNFP de Ligue 1 de chaque année de 2010 à 2019 (année du trophée = fin de saison)",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (Trophées UNFP du football, équipe type de Ligue 1)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 11 joueurs dont 1 gardien par année, années consécutives, pays et clubs connus)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-eq-2010-hugo-lloris",
+      "indices": [
+        "2010",
+        "Gardien",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-rod-fanni",
+      "indices": [
+        "2010",
+        "Défenseur",
+        "FRA",
+        "Stade rennais FC"
+      ],
+      "affichee": "Rod Fanni",
+      "alias": [
+        "Fanni"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-souleymane-diawara",
+      "indices": [
+        "2010",
+        "Défenseur",
+        "SEN",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Souleymane Diawara",
+      "alias": [
+        "Diawara"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-michael-ciani",
+      "indices": [
+        "2010",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Michaël Ciani",
+      "alias": [
+        "Ciani"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-benoit-tremoulinas",
+      "indices": [
+        "2010",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Benoît Trémoulinas",
+      "alias": [
+        "Trémoulinas"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-benoit-cheyrou",
+      "indices": [
+        "2010",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Benoît Cheyrou",
+      "alias": [
+        "Cheyrou"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-yoann-gourcuff",
+      "indices": [
+        "2010",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Yoann Gourcuff",
+      "alias": [
+        "Gourcuff"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-eden-hazard",
+      "indices": [
+        "2010",
+        "Milieu",
+        "BEL",
+        "LOSC Lille"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-lisandro-lopez",
+      "indices": [
+        "2010",
+        "Attaquant",
+        "ARG",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Lisandro López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-marouane-chamakh",
+      "indices": [
+        "2010",
+        "Attaquant",
+        "MAR",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Marouane Chamakh",
+      "alias": [
+        "Chamakh"
+      ]
+    },
+    {
+      "id": "l1-eq-2010-mamadou-niang",
+      "indices": [
+        "2010",
+        "Attaquant",
+        "SEN",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Mamadou Niang",
+      "alias": [
+        "Niang"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-steve-mandanda",
+      "indices": [
+        "2011",
+        "Gardien",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-anthony-reveillere",
+      "indices": [
+        "2011",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Anthony Réveillère",
+      "alias": [
+        "Réveillère"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-adil-rami",
+      "indices": [
+        "2011",
+        "Défenseur",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Adil Rami",
+      "alias": [
+        "Rami"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-mamadou-sakho",
+      "indices": [
+        "2011",
+        "Défenseur",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Mamadou Sakho",
+      "alias": [
+        "Sakho"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-taye-taiwo",
+      "indices": [
+        "2011",
+        "Défenseur",
+        "NGA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Taye Taiwo",
+      "alias": [
+        "Taiwo"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-gervinho",
+      "indices": [
+        "2011",
+        "Milieu",
+        "CIV",
+        "LOSC Lille"
+      ],
+      "affichee": "Gervinho",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2011-yann-m-vila",
+      "indices": [
+        "2011",
+        "Milieu",
+        "FRA",
+        "Stade rennais FC"
+      ],
+      "affichee": "Yann M'Vila",
+      "alias": [
+        "M'Vila"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-eden-hazard",
+      "indices": [
+        "2011",
+        "Milieu",
+        "BEL",
+        "LOSC Lille"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-nene",
+      "indices": [
+        "2011",
+        "Milieu",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nenê",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2011-kevin-gameiro",
+      "indices": [
+        "2011",
+        "Attaquant",
+        "FRA",
+        "FC Lorient"
+      ],
+      "affichee": "Kevin Gameiro",
+      "alias": [
+        "Gameiro"
+      ]
+    },
+    {
+      "id": "l1-eq-2011-moussa-sow",
+      "indices": [
+        "2011",
+        "Attaquant",
+        "SEN",
+        "LOSC Lille"
+      ],
+      "affichee": "Moussa Sow",
+      "alias": [
+        "Sow"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-hugo-lloris",
+      "indices": [
+        "2012",
+        "Gardien",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-mathieu-debuchy",
+      "indices": [
+        "2012",
+        "Défenseur",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Mathieu Debuchy",
+      "alias": [
+        "Debuchy"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-nicolas-nkoulou",
+      "indices": [
+        "2012",
+        "Défenseur",
+        "CMR",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Nicolas Nkoulou",
+      "alias": [
+        "Nkoulou"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-vitorino-hilton",
+      "indices": [
+        "2012",
+        "Défenseur",
+        "BRA",
+        "Montpellier HSC"
+      ],
+      "affichee": "Vitorino Hilton",
+      "alias": [
+        "Hilton"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-henri-bedimo",
+      "indices": [
+        "2012",
+        "Défenseur",
+        "CMR",
+        "Montpellier HSC"
+      ],
+      "affichee": "Henri Bedimo",
+      "alias": [
+        "Bedimo"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-etienne-capoue",
+      "indices": [
+        "2012",
+        "Milieu",
+        "FRA",
+        "Toulouse FC (1937)"
+      ],
+      "affichee": "Étienne Capoue",
+      "alias": [
+        "Capoue"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-rio-mavuba",
+      "indices": [
+        "2012",
+        "Milieu",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Rio Mavuba",
+      "alias": [
+        "Mavuba"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-nene",
+      "indices": [
+        "2012",
+        "Milieu",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nenê",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2012-eden-hazard",
+      "indices": [
+        "2012",
+        "Milieu",
+        "BEL",
+        "LOSC Lille"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-younes-belhanda",
+      "indices": [
+        "2012",
+        "Milieu",
+        "MAR",
+        "Montpellier HSC"
+      ],
+      "affichee": "Younès Belhanda",
+      "alias": [
+        "Belhanda"
+      ]
+    },
+    {
+      "id": "l1-eq-2012-olivier-giroud",
+      "indices": [
+        "2012",
+        "Attaquant",
+        "FRA",
+        "Montpellier HSC"
+      ],
+      "affichee": "Olivier Giroud",
+      "alias": [
+        "Giroud"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-salvatore-sirigu",
+      "indices": [
+        "2013",
+        "Gardien",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Salvatore Sirigu",
+      "alias": [
+        "Sirigu"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-christophe-jallet",
+      "indices": [
+        "2013",
+        "Défenseur",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Christophe Jallet",
+      "alias": [
+        "Jallet"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-nicolas-nkoulou",
+      "indices": [
+        "2013",
+        "Défenseur",
+        "CMR",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Nicolas Nkoulou",
+      "alias": [
+        "Nkoulou"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-thiago-silva",
+      "indices": [
+        "2013",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-maxwell",
+      "indices": [
+        "2013",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Maxwell",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2013-mathieu-valbuena",
+      "indices": [
+        "2013",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Mathieu Valbuena",
+      "alias": [
+        "Valbuena"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-marco-verratti",
+      "indices": [
+        "2013",
+        "Milieu",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-blaise-matuidi",
+      "indices": [
+        "2013",
+        "Milieu",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Blaise Matuidi",
+      "alias": [
+        "Matuidi"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-dimitri-payet",
+      "indices": [
+        "2013",
+        "Milieu",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-zlatan-ibrahimovic",
+      "indices": [
+        "2013",
+        "Attaquant",
+        "SWE",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "l1-eq-2013-pierre-emerick-aubameyang",
+      "indices": [
+        "2013",
+        "Attaquant",
+        "GAB",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-salvatore-sirigu",
+      "indices": [
+        "2014",
+        "Gardien",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Salvatore Sirigu",
+      "alias": [
+        "Sirigu"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-serge-aurier",
+      "indices": [
+        "2014",
+        "Défenseur",
+        "CIV",
+        "Toulouse FC (1937)"
+      ],
+      "affichee": "Serge Aurier",
+      "alias": [
+        "Aurier"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-thiago-silva",
+      "indices": [
+        "2014",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-loic-perrin",
+      "indices": [
+        "2014",
+        "Défenseur",
+        "FRA",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Loïc Perrin",
+      "alias": [
+        "Perrin"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-layvin-kurzawa",
+      "indices": [
+        "2014",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Layvin Kurzawa",
+      "alias": [
+        "Kurzawa"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-alexandre-lacazette",
+      "indices": [
+        "2014",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-marco-verratti",
+      "indices": [
+        "2014",
+        "Milieu",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-thiago-motta",
+      "indices": [
+        "2014",
+        "Milieu",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Motta",
+      "alias": [
+        "Motta"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-james-rodriguez",
+      "indices": [
+        "2014",
+        "Milieu",
+        "COL",
+        "AS Monaco"
+      ],
+      "affichee": "James Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-edinson-cavani",
+      "indices": [
+        "2014",
+        "Attaquant",
+        "URU",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "l1-eq-2014-zlatan-ibrahimovic",
+      "indices": [
+        "2014",
+        "Attaquant",
+        "SWE",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-steve-mandanda",
+      "indices": [
+        "2015",
+        "Gardien",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-christophe-jallet",
+      "indices": [
+        "2015",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Christophe Jallet",
+      "alias": [
+        "Jallet"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-thiago-silva",
+      "indices": [
+        "2015",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-david-luiz",
+      "indices": [
+        "2015",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "David Luiz",
+      "alias": [
+        "Luiz"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-maxwell",
+      "indices": [
+        "2015",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Maxwell",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2015-marco-verratti",
+      "indices": [
+        "2015",
+        "Milieu",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-javier-pastore",
+      "indices": [
+        "2015",
+        "Milieu",
+        "ARG",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Javier Pastore",
+      "alias": [
+        "Pastore"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-dimitri-payet",
+      "indices": [
+        "2015",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-nabil-fekir",
+      "indices": [
+        "2015",
+        "Attaquant",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Nabil Fekir",
+      "alias": [
+        "Fekir"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-zlatan-ibrahimovic",
+      "indices": [
+        "2015",
+        "Attaquant",
+        "SWE",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "l1-eq-2015-alexandre-lacazette",
+      "indices": [
+        "2015",
+        "Attaquant",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-steve-mandanda",
+      "indices": [
+        "2016",
+        "Gardien",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-serge-aurier",
+      "indices": [
+        "2016",
+        "Défenseur",
+        "CIV",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Serge Aurier",
+      "alias": [
+        "Aurier"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-thiago-silva",
+      "indices": [
+        "2016",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-david-luiz",
+      "indices": [
+        "2016",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "David Luiz",
+      "alias": [
+        "Luiz"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-maxwell",
+      "indices": [
+        "2016",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Maxwell",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2016-lassana-diarra",
+      "indices": [
+        "2016",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Lassana Diarra",
+      "alias": [
+        "Diarra"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-marco-verratti",
+      "indices": [
+        "2016",
+        "Milieu",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-blaise-matuidi",
+      "indices": [
+        "2016",
+        "Milieu",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Blaise Matuidi",
+      "alias": [
+        "Matuidi"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-hatem-ben-arfa",
+      "indices": [
+        "2016",
+        "Attaquant",
+        "FRA",
+        "OGC Nice"
+      ],
+      "affichee": "Hatem Ben Arfa",
+      "alias": [
+        "Arfa"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-zlatan-ibrahimovic",
+      "indices": [
+        "2016",
+        "Attaquant",
+        "SWE",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "l1-eq-2016-angel-di-maria",
+      "indices": [
+        "2016",
+        "Attaquant",
+        "ARG",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-danijel-subasic",
+      "indices": [
+        "2017",
+        "Gardien",
+        "CRO",
+        "AS Monaco"
+      ],
+      "affichee": "Danijel Subašić",
+      "alias": [
+        "Subašić"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-djibril-sidibe",
+      "indices": [
+        "2017",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Djibril Sidibé",
+      "alias": [
+        "Sidibé"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-kamil-glik",
+      "indices": [
+        "2017",
+        "Défenseur",
+        "POL",
+        "AS Monaco"
+      ],
+      "affichee": "Kamil Glik",
+      "alias": [
+        "Glik"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-thiago-silva",
+      "indices": [
+        "2017",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-benjamin-mendy",
+      "indices": [
+        "2017",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Benjamin Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-jean-michael-seri",
+      "indices": [
+        "2017",
+        "Milieu",
+        "CIV",
+        "OGC Nice"
+      ],
+      "affichee": "Jean Michaël Seri",
+      "alias": [
+        "Seri"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-marco-verratti",
+      "indices": [
+        "2017",
+        "Milieu",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-bernardo-silva",
+      "indices": [
+        "2017",
+        "Milieu",
+        "POR",
+        "AS Monaco"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-alexandre-lacazette",
+      "indices": [
+        "2017",
+        "Attaquant",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-edinson-cavani",
+      "indices": [
+        "2017",
+        "Attaquant",
+        "URU",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "l1-eq-2017-kylian-mbappe",
+      "indices": [
+        "2017",
+        "Attaquant",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-steve-mandanda",
+      "indices": [
+        "2018",
+        "Gardien",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-dani-alves",
+      "indices": [
+        "2018",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-marquinhos",
+      "indices": [
+        "2018",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2018-thiago-silva",
+      "indices": [
+        "2018",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-ferland-mendy",
+      "indices": [
+        "2018",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Ferland Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-marco-verratti",
+      "indices": [
+        "2018",
+        "Milieu",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-luiz-gustavo",
+      "indices": [
+        "2018",
+        "Milieu",
+        "BRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Luiz Gustavo",
+      "alias": [
+        "Gustavo"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-nabil-fekir",
+      "indices": [
+        "2018",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Nabil Fekir",
+      "alias": [
+        "Fekir"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-neymar",
+      "indices": [
+        "2018",
+        "Attaquant",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-edinson-cavani",
+      "indices": [
+        "2018",
+        "Attaquant",
+        "URU",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "l1-eq-2018-kylian-mbappe",
+      "indices": [
+        "2018",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-mike-maignan",
+      "indices": [
+        "2019",
+        "Gardien",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-ferland-mendy",
+      "indices": [
+        "2019",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Ferland Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-marquinhos",
+      "indices": [
+        "2019",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2019-thiago-silva",
+      "indices": [
+        "2019",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-kenny-lala",
+      "indices": [
+        "2019",
+        "Défenseur",
+        "FRA",
+        "RC Strasbourg Alsace"
+      ],
+      "affichee": "Kenny Lala",
+      "alias": [
+        "Lala"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-angel-di-maria",
+      "indices": [
+        "2019",
+        "Milieu",
+        "ARG",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-marco-verratti",
+      "indices": [
+        "2019",
+        "Milieu",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-tanguy-ndombele",
+      "indices": [
+        "2019",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Tanguy Ndombele",
+      "alias": [
+        "Ndombele"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-neymar",
+      "indices": [
+        "2019",
+        "Attaquant",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-kylian-mbappe",
+      "indices": [
+        "2019",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-eq-2019-nicolas-pepe",
+      "indices": [
+        "2019",
+        "Attaquant",
+        "CIV",
+        "LOSC Lille"
+      ],
+      "affichee": "Nicolas Pépé",
+      "alias": [
+        "Pépé"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

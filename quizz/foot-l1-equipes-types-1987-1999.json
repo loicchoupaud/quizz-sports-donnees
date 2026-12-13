@@ -1,0 +1,739 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-equipes-types-1987-1999",
+  "titre": "Ligue 1 - Équipes types UNFP 1987-1999",
+  "type_indice": "Année, poste, pays, club",
+  "question": "Cite les joueurs de l’équipe type UNFP de Ligue 1 de chaque année de 1987 à 1999 (année du trophée = fin de saison ; non décerné de 1989 à 1996)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Trophées UNFP du football, équipe type de Ligue 1)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 11 joueurs dont 1 gardien par année, années consécutives, pays et clubs connus)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-eq-1987-joseph-antoine-bell",
+      "indices": [
+        "1987",
+        "Gardien",
+        "CMR",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Joseph-Antoine Bell",
+      "alias": [
+        "Bell"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-jean-christophe-thouvenel",
+      "indices": [
+        "1987",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Jean-Christophe Thouvenel",
+      "alias": [
+        "Thouvenel"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-karl-heinz-forster",
+      "indices": [
+        "1987",
+        "Défenseur",
+        "FRG",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Karl-Heinz Förster",
+      "alias": [
+        "Förster"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-patrick-battiston",
+      "indices": [
+        "1987",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Patrick Battiston",
+      "alias": [
+        "Battiston"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-manuel-amoros",
+      "indices": [
+        "1987",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Manuel Amoros",
+      "alias": [
+        "Amoros"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-fabrice-poullain",
+      "indices": [
+        "1987",
+        "Milieu",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Fabrice Poullain",
+      "alias": [
+        "Poullain"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-jean-tigana",
+      "indices": [
+        "1987",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Jean Tigana",
+      "alias": [
+        "Tigana"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-alain-giresse",
+      "indices": [
+        "1987",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Alain Giresse",
+      "alias": [
+        "Giresse"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-bernard-zenier",
+      "indices": [
+        "1987",
+        "Attaquant",
+        "FRA",
+        "FC Metz"
+      ],
+      "affichee": "Bernard Zénier",
+      "alias": [
+        "Zénier"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-gerard-buscher",
+      "indices": [
+        "1987",
+        "Attaquant",
+        "FRA",
+        "Stade brestois 29"
+      ],
+      "affichee": "Gérard Buscher",
+      "alias": [
+        "Buscher"
+      ]
+    },
+    {
+      "id": "l1-eq-1987-carmelo-micciche",
+      "indices": [
+        "1987",
+        "Attaquant",
+        "FRA",
+        "FC Metz"
+      ],
+      "affichee": "Carmelo Micciche",
+      "alias": [
+        "Micciche"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-joel-bats",
+      "indices": [
+        "1988",
+        "Gardien",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Joël Bats",
+      "alias": [
+        "Bats"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-jean-christophe-thouvenel",
+      "indices": [
+        "1988",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Jean-Christophe Thouvenel",
+      "alias": [
+        "Thouvenel"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-manuel-amoros",
+      "indices": [
+        "1988",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Manuel Amoros",
+      "alias": [
+        "Amoros"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-karl-heinz-forster",
+      "indices": [
+        "1988",
+        "Défenseur",
+        "FRG",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Karl-Heinz Förster",
+      "alias": [
+        "Förster"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-alain-roche",
+      "indices": [
+        "1988",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Alain Roche",
+      "alias": [
+        "Roche"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-jean-tigana",
+      "indices": [
+        "1988",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Jean Tigana",
+      "alias": [
+        "Tigana"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-jean-marc-ferreri",
+      "indices": [
+        "1988",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Jean-Marc Ferreri",
+      "alias": [
+        "Ferreri"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-daniel-bravo",
+      "indices": [
+        "1988",
+        "Milieu",
+        "FRA",
+        "OGC Nice"
+      ],
+      "affichee": "Daniel Bravo",
+      "alias": [
+        "Bravo"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-jean-pierre-papin",
+      "indices": [
+        "1988",
+        "Attaquant",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-glenn-hoddle",
+      "indices": [
+        "1988",
+        "Attaquant",
+        "ENG",
+        "AS Monaco"
+      ],
+      "affichee": "Glenn Hoddle",
+      "alias": [
+        "Hoddle"
+      ]
+    },
+    {
+      "id": "l1-eq-1988-christian-perez",
+      "indices": [
+        "1988",
+        "Attaquant",
+        "FRA",
+        "Montpellier HSC"
+      ],
+      "affichee": "Christian Perez",
+      "alias": [
+        "Perez"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-fabien-barthez",
+      "indices": [
+        "1997",
+        "Gardien",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-patrick-blondeau",
+      "indices": [
+        "1997",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Patrick Blondeau",
+      "alias": [
+        "Blondeau"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-franck-silvestre",
+      "indices": [
+        "1997",
+        "Défenseur",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Franck Silvestre",
+      "alias": [
+        "Silvestre"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-franck-dumas",
+      "indices": [
+        "1997",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Franck Dumas",
+      "alias": [
+        "Dumas"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-emmanuel-petit",
+      "indices": [
+        "1997",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Emmanuel Petit",
+      "alias": [
+        "Petit"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-ibrahim-ba",
+      "indices": [
+        "1997",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Ibrahim Ba",
+      "alias": [
+        "Ba"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-sylvain-legwinski",
+      "indices": [
+        "1997",
+        "Milieu",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Sylvain Legwinski",
+      "alias": [
+        "Legwinski"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-ali-benarbia",
+      "indices": [
+        "1997",
+        "Milieu",
+        "ALG",
+        "AS Monaco"
+      ],
+      "affichee": "Ali Benarbia",
+      "alias": [
+        "Benarbia"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-japhet-n-doram",
+      "indices": [
+        "1997",
+        "Milieu",
+        "CHA",
+        "FC Nantes"
+      ],
+      "affichee": "Japhet N'Doram",
+      "alias": [
+        "N'Doram"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-sonny-anderson",
+      "indices": [
+        "1997",
+        "Attaquant",
+        "BRA",
+        "AS Monaco"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-eq-1997-david-zitelli",
+      "indices": [
+        "1997",
+        "Attaquant",
+        "FRA",
+        "RC Strasbourg Alsace"
+      ],
+      "affichee": "David Zitelli",
+      "alias": [
+        "Zitelli"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-fabien-barthez",
+      "indices": [
+        "1998",
+        "Gardien",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-eric-sikora",
+      "indices": [
+        "1998",
+        "Défenseur",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Éric Sikora",
+      "alias": [
+        "Sikora"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-rigobert-song",
+      "indices": [
+        "1998",
+        "Défenseur",
+        "CMR",
+        "FC Metz"
+      ],
+      "affichee": "Rigobert Song",
+      "alias": [
+        "Song"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-laurent-blanc",
+      "indices": [
+        "1998",
+        "Défenseur",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-manuel-dos-santos",
+      "indices": [
+        "1998",
+        "Défenseur",
+        "FRA",
+        "Montpellier HSC"
+      ],
+      "affichee": "Manuel Dos Santos",
+      "alias": [
+        "Santos",
+        "Dos Santos"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-martin-djetou",
+      "indices": [
+        "1998",
+        "Milieu",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Martin Djetou",
+      "alias": [
+        "Djetou"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-johan-micoud",
+      "indices": [
+        "1998",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Johan Micoud",
+      "alias": [
+        "Micoud"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-robert-pires",
+      "indices": [
+        "1998",
+        "Milieu",
+        "FRA",
+        "FC Metz"
+      ],
+      "affichee": "Robert Pirès",
+      "alias": [
+        "Pirès"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-stephane-ziani",
+      "indices": [
+        "1998",
+        "Milieu",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Stéphane Ziani",
+      "alias": [
+        "Ziani"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-stephane-guivarc-h",
+      "indices": [
+        "1998",
+        "Attaquant",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Stéphane Guivarc'h",
+      "alias": [
+        "Guivarc'h"
+      ]
+    },
+    {
+      "id": "l1-eq-1998-marco-simone",
+      "indices": [
+        "1998",
+        "Attaquant",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Simone",
+      "alias": [
+        "Simone"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-fabien-barthez",
+      "indices": [
+        "1999",
+        "Gardien",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-patrice-carteron",
+      "indices": [
+        "1999",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Patrice Carteron",
+      "alias": [
+        "Carteron"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-laurent-blanc",
+      "indices": [
+        "1999",
+        "Défenseur",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-nestor-fabbri",
+      "indices": [
+        "1999",
+        "Défenseur",
+        "ARG",
+        "FC Nantes"
+      ],
+      "affichee": "Néstor Fabbri",
+      "alias": [
+        "Fabbri"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-manuel-dos-santos",
+      "indices": [
+        "1999",
+        "Défenseur",
+        "FRA",
+        "Montpellier HSC"
+      ],
+      "affichee": "Manuel Dos Santos",
+      "alias": [
+        "Santos",
+        "Dos Santos"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-ali-benarbia",
+      "indices": [
+        "1999",
+        "Milieu",
+        "ALG",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Ali Benarbia",
+      "alias": [
+        "Benarbia"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-michel-pavon",
+      "indices": [
+        "1999",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Michel Pavon",
+      "alias": [
+        "Pavon"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-johan-micoud",
+      "indices": [
+        "1999",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Johan Micoud",
+      "alias": [
+        "Micoud"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-vikash-dhorasoo",
+      "indices": [
+        "1999",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Vikash Dhorasoo",
+      "alias": [
+        "Dhorasoo"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-lilian-laslandes",
+      "indices": [
+        "1999",
+        "Attaquant",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Lilian Laslandes",
+      "alias": [
+        "Laslandes"
+      ]
+    },
+    {
+      "id": "l1-eq-1999-sylvain-wiltord",
+      "indices": [
+        "1999",
+        "Attaquant",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Sylvain Wiltord",
+      "alias": [
+        "Wiltord"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

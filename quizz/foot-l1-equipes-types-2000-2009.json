@@ -1,0 +1,1428 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-equipes-types-2000-2009",
+  "titre": "Ligue 1 - Équipes types UNFP 2000-2009",
+  "type_indice": "Année, poste, pays, club",
+  "question": "Cite les joueurs de l’équipe type UNFP de Ligue 1 de chaque année de 2000 à 2009 (année du trophée = fin de saison)",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (Trophées UNFP du football, équipe type de Ligue 1)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 11 joueurs dont 1 gardien par année, années consécutives, pays et clubs connus)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-eq-2000-fabien-barthez",
+      "indices": [
+        "2000",
+        "Gardien",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-patrice-carteron",
+      "indices": [
+        "2000",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Patrice Carteron",
+      "alias": [
+        "Carteron"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-eric-rabesandratana",
+      "indices": [
+        "2000",
+        "Défenseur",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Éric Rabesandratana",
+      "alias": [
+        "Rabesandratana"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-rafael-marquez",
+      "indices": [
+        "2000",
+        "Défenseur",
+        "MEX",
+        "AS Monaco"
+      ],
+      "affichee": "Rafael Márquez",
+      "alias": [
+        "Márquez"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-jerome-bonnissel",
+      "indices": [
+        "2000",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Jérôme Bonnissel",
+      "alias": [
+        "Bonnissel"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-michel-pavon",
+      "indices": [
+        "2000",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Michel Pavon",
+      "alias": [
+        "Pavon"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-sabri-lamouchi",
+      "indices": [
+        "2000",
+        "Milieu",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Sabri Lamouchi",
+      "alias": [
+        "Lamouchi"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-marcelo-gallardo",
+      "indices": [
+        "2000",
+        "Milieu",
+        "ARG",
+        "AS Monaco"
+      ],
+      "affichee": "Marcelo Gallardo",
+      "alias": [
+        "Gallardo"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-ludovic-giuly",
+      "indices": [
+        "2000",
+        "Attaquant",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Ludovic Giuly",
+      "alias": [
+        "Giuly"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-sonny-anderson",
+      "indices": [
+        "2000",
+        "Attaquant",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-eq-2000-marco-simone",
+      "indices": [
+        "2000",
+        "Attaquant",
+        "ITA",
+        "AS Monaco"
+      ],
+      "affichee": "Marco Simone",
+      "alias": [
+        "Simone"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-lionel-letizi",
+      "indices": [
+        "2001",
+        "Gardien",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Lionel Letizi",
+      "alias": [
+        "Letizi"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-francois-grenet",
+      "indices": [
+        "2001",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "François Grenet",
+      "alias": [
+        "Grenet"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-pascal-cygan",
+      "indices": [
+        "2001",
+        "Défenseur",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Pascal Cygan",
+      "alias": [
+        "Cygan"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-edmilson",
+      "indices": [
+        "2001",
+        "Défenseur",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Edmílson",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2001-jerome-bonnissel",
+      "indices": [
+        "2001",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Jérôme Bonnissel",
+      "alias": [
+        "Bonnissel"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-mathieu-berson",
+      "indices": [
+        "2001",
+        "Milieu",
+        "FRA",
+        "FC Nantes"
+      ],
+      "affichee": "Mathieu Berson",
+      "alias": [
+        "Berson"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-philippe-violeau",
+      "indices": [
+        "2001",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Philippe Violeau",
+      "alias": [
+        "Violeau"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-eric-carriere",
+      "indices": [
+        "2001",
+        "Milieu",
+        "FRA",
+        "FC Nantes"
+      ],
+      "affichee": "Éric Carrière",
+      "alias": [
+        "Carrière"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-olivier-quint",
+      "indices": [
+        "2001",
+        "Milieu",
+        "FRA",
+        "CS Sedan Ardennes"
+      ],
+      "affichee": "Olivier Quint",
+      "alias": [
+        "Quint"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-sonny-anderson",
+      "indices": [
+        "2001",
+        "Attaquant",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-eq-2001-pauleta",
+      "indices": [
+        "2001",
+        "Attaquant",
+        "POR",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2002-ulrich-rame",
+      "indices": [
+        "2002",
+        "Gardien",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Ulrich Ramé",
+      "alias": [
+        "Ramé"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-stephane-pichot",
+      "indices": [
+        "2002",
+        "Défenseur",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Stéphane Pichot",
+      "alias": [
+        "Pichot"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-philippe-mexes",
+      "indices": [
+        "2002",
+        "Défenseur",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Philippe Mexès",
+      "alias": [
+        "Mexès"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-david-sommeil",
+      "indices": [
+        "2002",
+        "Défenseur",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "David Sommeil",
+      "alias": [
+        "Sommeil"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-gabriel-heinze",
+      "indices": [
+        "2002",
+        "Défenseur",
+        "ARG",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gabriel Heinze",
+      "alias": [
+        "Heinze"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-stephane-pedron",
+      "indices": [
+        "2002",
+        "Milieu",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Stéphane Pédron",
+      "alias": [
+        "Pédron"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-mikel-arteta",
+      "indices": [
+        "2002",
+        "Milieu",
+        "ESP",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Mikel Arteta",
+      "alias": [
+        "Arteta"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-jocelyn-blanchard",
+      "indices": [
+        "2002",
+        "Milieu",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Jocelyn Blanchard",
+      "alias": [
+        "Blanchard"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-ronaldinho",
+      "indices": [
+        "2002",
+        "Milieu",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ronaldinho",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2002-djibril-cisse",
+      "indices": [
+        "2002",
+        "Attaquant",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Djibril Cissé",
+      "alias": [
+        "Cissé"
+      ]
+    },
+    {
+      "id": "l1-eq-2002-pauleta",
+      "indices": [
+        "2002",
+        "Attaquant",
+        "POR",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2003-gregory-coupet",
+      "indices": [
+        "2003",
+        "Gardien",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Grégory Coupet",
+      "alias": [
+        "Coupet"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-johan-radet",
+      "indices": [
+        "2003",
+        "Défenseur",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Johan Radet",
+      "alias": [
+        "Radet"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-daniel-van-buyten",
+      "indices": [
+        "2003",
+        "Défenseur",
+        "BEL",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Daniel Van Buyten",
+      "alias": [
+        "Buyten",
+        "Van Buyten"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-philippe-mexes",
+      "indices": [
+        "2003",
+        "Défenseur",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Philippe Mexès",
+      "alias": [
+        "Mexès"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-manuel-dos-santos",
+      "indices": [
+        "2003",
+        "Défenseur",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Manuel Dos Santos",
+      "alias": [
+        "Santos",
+        "Dos Santos"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-benoit-pedretti",
+      "indices": [
+        "2003",
+        "Milieu",
+        "FRA",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Benoît Pedretti",
+      "alias": [
+        "Pedretti"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-michael-essien",
+      "indices": [
+        "2003",
+        "Milieu",
+        "GHA",
+        "SC Bastia"
+      ],
+      "affichee": "Michael Essien",
+      "alias": [
+        "Essien"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-ludovic-giuly",
+      "indices": [
+        "2003",
+        "Milieu",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Ludovic Giuly",
+      "alias": [
+        "Giuly"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-jerome-rothen",
+      "indices": [
+        "2003",
+        "Milieu",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Jérôme Rothen",
+      "alias": [
+        "Rothen"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-shabani-nonda",
+      "indices": [
+        "2003",
+        "Attaquant",
+        "COD",
+        "AS Monaco"
+      ],
+      "affichee": "Shabani Nonda",
+      "alias": [
+        "Nonda"
+      ]
+    },
+    {
+      "id": "l1-eq-2003-pauleta",
+      "indices": [
+        "2003",
+        "Attaquant",
+        "POR",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2004-gregory-coupet",
+      "indices": [
+        "2004",
+        "Gardien",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Grégory Coupet",
+      "alias": [
+        "Coupet"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-bernard-mendy",
+      "indices": [
+        "2004",
+        "Défenseur",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Bernard Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-mario-yepes",
+      "indices": [
+        "2004",
+        "Défenseur",
+        "COL",
+        "FC Nantes"
+      ],
+      "affichee": "Mario Yepes",
+      "alias": [
+        "Yepes"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-sebastien-squillaci",
+      "indices": [
+        "2004",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Sébastien Squillaci",
+      "alias": [
+        "Squillaci"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-patrice-evra",
+      "indices": [
+        "2004",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Patrice Évra",
+      "alias": [
+        "Évra"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-benoit-pedretti",
+      "indices": [
+        "2004",
+        "Milieu",
+        "FRA",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Benoît Pedretti",
+      "alias": [
+        "Pedretti"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-lucas-bernardi",
+      "indices": [
+        "2004",
+        "Milieu",
+        "ARG",
+        "AS Monaco"
+      ],
+      "affichee": "Lucas Bernardi",
+      "alias": [
+        "Bernardi"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-ludovic-giuly",
+      "indices": [
+        "2004",
+        "Milieu",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Ludovic Giuly",
+      "alias": [
+        "Giuly"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-juninho",
+      "indices": [
+        "2004",
+        "Milieu",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Juninho",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2004-didier-drogba",
+      "indices": [
+        "2004",
+        "Attaquant",
+        "CIV",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "l1-eq-2004-fernando-morientes",
+      "indices": [
+        "2004",
+        "Attaquant",
+        "ESP",
+        "AS Monaco"
+      ],
+      "affichee": "Fernando Morientes",
+      "alias": [
+        "Morientes"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-gregory-coupet",
+      "indices": [
+        "2005",
+        "Gardien",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Grégory Coupet",
+      "alias": [
+        "Coupet"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-habib-beye",
+      "indices": [
+        "2005",
+        "Défenseur",
+        "SEN",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Habib Beye",
+      "alias": [
+        "Beye"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-cris",
+      "indices": [
+        "2005",
+        "Défenseur",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Cris",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2005-gael-givet",
+      "indices": [
+        "2005",
+        "Défenseur",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Gaël Givet",
+      "alias": [
+        "Givet"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-eric-abidal",
+      "indices": [
+        "2005",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Éric Abidal",
+      "alias": [
+        "Abidal"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-bonaventure-kalou",
+      "indices": [
+        "2005",
+        "Milieu",
+        "CIV",
+        "AJ Auxerre"
+      ],
+      "affichee": "Bonaventure Kalou",
+      "alias": [
+        "Kalou"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-juninho",
+      "indices": [
+        "2005",
+        "Milieu",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Juninho",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2005-michael-essien",
+      "indices": [
+        "2005",
+        "Milieu",
+        "GHA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Michael Essien",
+      "alias": [
+        "Essien"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-florent-malouda",
+      "indices": [
+        "2005",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-sylvain-wiltord",
+      "indices": [
+        "2005",
+        "Attaquant",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Sylvain Wiltord",
+      "alias": [
+        "Wiltord"
+      ]
+    },
+    {
+      "id": "l1-eq-2005-alexander-frei",
+      "indices": [
+        "2005",
+        "Attaquant",
+        "SUI",
+        "Stade rennais FC"
+      ],
+      "affichee": "Alexander Frei",
+      "alias": [
+        "Frei"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-gregory-coupet",
+      "indices": [
+        "2006",
+        "Gardien",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Grégory Coupet",
+      "alias": [
+        "Coupet"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-david-jemmali",
+      "indices": [
+        "2006",
+        "Défenseur",
+        "TUN",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "David Jemmali",
+      "alias": [
+        "Jemmali"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-cris",
+      "indices": [
+        "2006",
+        "Défenseur",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Cris",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2006-mario-yepes",
+      "indices": [
+        "2006",
+        "Défenseur",
+        "COL",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Mario Yepes",
+      "alias": [
+        "Yepes"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-eric-abidal",
+      "indices": [
+        "2006",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Éric Abidal",
+      "alias": [
+        "Abidal"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-mahamadou-diarra",
+      "indices": [
+        "2006",
+        "Milieu",
+        "MLI",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Mahamadou Diarra",
+      "alias": [
+        "Diarra"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-juninho",
+      "indices": [
+        "2006",
+        "Milieu",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Juninho",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2006-franck-ribery",
+      "indices": [
+        "2006",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-florent-malouda",
+      "indices": [
+        "2006",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-sylvain-wiltord",
+      "indices": [
+        "2006",
+        "Attaquant",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Sylvain Wiltord",
+      "alias": [
+        "Wiltord"
+      ]
+    },
+    {
+      "id": "l1-eq-2006-pauleta",
+      "indices": [
+        "2006",
+        "Attaquant",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2007-teddy-richert",
+      "indices": [
+        "2007",
+        "Gardien",
+        "FRA",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Teddy Richert",
+      "alias": [
+        "Richert"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-bacary-sagna",
+      "indices": [
+        "2007",
+        "Défenseur",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Bacary Sagna",
+      "alias": [
+        "Sagna"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-cris",
+      "indices": [
+        "2007",
+        "Défenseur",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Cris",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2007-vitorino-hilton",
+      "indices": [
+        "2007",
+        "Défenseur",
+        "BRA",
+        "RC Lens"
+      ],
+      "affichee": "Vitorino Hilton",
+      "alias": [
+        "Hilton"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-eric-abidal",
+      "indices": [
+        "2007",
+        "Défenseur",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Éric Abidal",
+      "alias": [
+        "Abidal"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-kader-keita",
+      "indices": [
+        "2007",
+        "Milieu",
+        "CIV",
+        "LOSC Lille"
+      ],
+      "affichee": "Kader Keita",
+      "alias": [
+        "Keita"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-samir-nasri",
+      "indices": [
+        "2007",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Samir Nasri",
+      "alias": [
+        "Nasri"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-seydou-keita",
+      "indices": [
+        "2007",
+        "Milieu",
+        "MLI",
+        "RC Lens"
+      ],
+      "affichee": "Seydou Keita",
+      "alias": [
+        "Keita"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-florent-malouda",
+      "indices": [
+        "2007",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-steve-savidan",
+      "indices": [
+        "2007",
+        "Attaquant",
+        "FRA",
+        "Valenciennes FC"
+      ],
+      "affichee": "Steve Savidan",
+      "alias": [
+        "Savidan"
+      ]
+    },
+    {
+      "id": "l1-eq-2007-johan-elmander",
+      "indices": [
+        "2007",
+        "Attaquant",
+        "SWE",
+        "Toulouse FC (1937)"
+      ],
+      "affichee": "Johan Elmander",
+      "alias": [
+        "Elmander"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-steve-mandanda",
+      "indices": [
+        "2008",
+        "Gardien",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Steve Mandanda",
+      "alias": [
+        "Mandanda"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-laurent-bonnart",
+      "indices": [
+        "2008",
+        "Défenseur",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Laurent Bonnart",
+      "alias": [
+        "Bonnart"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-sebastien-puygrenier",
+      "indices": [
+        "2008",
+        "Défenseur",
+        "FRA",
+        "AS Nancy-Lorraine"
+      ],
+      "affichee": "Sébastien Puygrenier",
+      "alias": [
+        "Puygrenier"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-vitorino-hilton",
+      "indices": [
+        "2008",
+        "Défenseur",
+        "BRA",
+        "RC Lens"
+      ],
+      "affichee": "Vitorino Hilton",
+      "alias": [
+        "Hilton"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-taye-taiwo",
+      "indices": [
+        "2008",
+        "Défenseur",
+        "NGA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Taye Taiwo",
+      "alias": [
+        "Taiwo"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-jeremy-toulalan",
+      "indices": [
+        "2008",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Jérémy Toulalan",
+      "alias": [
+        "Toulalan"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-benoit-cheyrou",
+      "indices": [
+        "2008",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Benoît Cheyrou",
+      "alias": [
+        "Cheyrou"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-mathieu-valbuena",
+      "indices": [
+        "2008",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Mathieu Valbuena",
+      "alias": [
+        "Valbuena"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-wendel",
+      "indices": [
+        "2008",
+        "Milieu",
+        "BRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Wendel",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2008-mamadou-niang",
+      "indices": [
+        "2008",
+        "Attaquant",
+        "SEN",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Mamadou Niang",
+      "alias": [
+        "Niang"
+      ]
+    },
+    {
+      "id": "l1-eq-2008-karim-benzema",
+      "indices": [
+        "2008",
+        "Attaquant",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-hugo-lloris",
+      "indices": [
+        "2009",
+        "Gardien",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-rod-fanni",
+      "indices": [
+        "2009",
+        "Défenseur",
+        "FRA",
+        "Stade rennais FC"
+      ],
+      "affichee": "Rod Fanni",
+      "alias": [
+        "Fanni"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-souleymane-diawara",
+      "indices": [
+        "2009",
+        "Défenseur",
+        "SEN",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Souleymane Diawara",
+      "alias": [
+        "Diawara"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-vitorino-hilton",
+      "indices": [
+        "2009",
+        "Défenseur",
+        "BRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Vitorino Hilton",
+      "alias": [
+        "Hilton"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-taye-taiwo",
+      "indices": [
+        "2009",
+        "Défenseur",
+        "NGA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Taye Taiwo",
+      "alias": [
+        "Taiwo"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-stephane-sessegnon",
+      "indices": [
+        "2009",
+        "Milieu",
+        "BEN",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Stéphane Sessègnon",
+      "alias": [
+        "Sessègnon"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-benoit-cheyrou",
+      "indices": [
+        "2009",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Benoît Cheyrou",
+      "alias": [
+        "Cheyrou"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-yoann-gourcuff",
+      "indices": [
+        "2009",
+        "Milieu",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Yoann Gourcuff",
+      "alias": [
+        "Gourcuff"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-michel-bastos",
+      "indices": [
+        "2009",
+        "Milieu",
+        "BRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Michel Bastos",
+      "alias": [
+        "Bastos"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-guillaume-hoarau",
+      "indices": [
+        "2009",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Guillaume Hoarau",
+      "alias": [
+        "Hoarau"
+      ]
+    },
+    {
+      "id": "l1-eq-2009-andre-pierre-gignac",
+      "indices": [
+        "2009",
+        "Attaquant",
+        "FRA",
+        "Toulouse FC (1937)"
+      ],
+      "affichee": "André-Pierre Gignac",
+      "alias": [
+        "Gignac"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

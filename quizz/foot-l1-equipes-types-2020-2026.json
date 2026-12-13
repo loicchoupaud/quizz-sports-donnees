@@ -1,0 +1,868 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-equipes-types-2020-2026",
+  "titre": "Ligue 1 - Équipes types UNFP 2020-2026",
+  "type_indice": "Année, poste, pays, club",
+  "question": "Cite les joueurs de l’équipe type UNFP de Ligue 1 de chaque année de 2020 à 2026 (année du trophée = fin de saison ; 2020 annulé)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Trophées UNFP du football, équipe type de Ligue 1)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 11 joueurs dont 1 gardien par année, années consécutives, pays et clubs connus)",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-eq-2021-keylor-navas",
+      "indices": [
+        "2021",
+        "Gardien",
+        "CRC",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Keylor Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-reinildo-mandava",
+      "indices": [
+        "2021",
+        "Défenseur",
+        "MOZ",
+        "LOSC Lille"
+      ],
+      "affichee": "Reinildo Mandava",
+      "alias": [
+        "Mandava"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-marquinhos",
+      "indices": [
+        "2021",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2021-presnel-kimpembe",
+      "indices": [
+        "2021",
+        "Défenseur",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Presnel Kimpembe",
+      "alias": [
+        "Kimpembe"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-jonathan-clauss",
+      "indices": [
+        "2021",
+        "Défenseur",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Jonathan Clauss",
+      "alias": [
+        "Clauss"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-benjamin-andre",
+      "indices": [
+        "2021",
+        "Milieu",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Benjamin André",
+      "alias": [
+        "André"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-lucas-paqueta",
+      "indices": [
+        "2021",
+        "Milieu",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Lucas Paquetá",
+      "alias": [
+        "Paquetá"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-aurelien-tchouameni",
+      "indices": [
+        "2021",
+        "Milieu",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Aurélien Tchouaméni",
+      "alias": [
+        "Tchouaméni"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-kylian-mbappe",
+      "indices": [
+        "2021",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-neymar",
+      "indices": [
+        "2021",
+        "Attaquant",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "l1-eq-2021-memphis-depay",
+      "indices": [
+        "2021",
+        "Attaquant",
+        "NED",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Memphis Depay",
+      "alias": [
+        "Depay"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-gianluigi-donnarumma",
+      "indices": [
+        "2022",
+        "Gardien",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-nuno-mendes",
+      "indices": [
+        "2022",
+        "Défenseur",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-william-saliba",
+      "indices": [
+        "2022",
+        "Défenseur",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-marquinhos",
+      "indices": [
+        "2022",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2022-jonathan-clauss",
+      "indices": [
+        "2022",
+        "Défenseur",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Jonathan Clauss",
+      "alias": [
+        "Clauss"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-dimitri-payet",
+      "indices": [
+        "2022",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-aurelien-tchouameni",
+      "indices": [
+        "2022",
+        "Milieu",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Aurélien Tchouaméni",
+      "alias": [
+        "Tchouaméni"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-seko-fofana",
+      "indices": [
+        "2022",
+        "Milieu",
+        "CIV",
+        "RC Lens"
+      ],
+      "affichee": "Seko Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-kylian-mbappe",
+      "indices": [
+        "2022",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-martin-terrier",
+      "indices": [
+        "2022",
+        "Attaquant",
+        "FRA",
+        "Stade rennais FC"
+      ],
+      "affichee": "Martin Terrier",
+      "alias": [
+        "Terrier"
+      ]
+    },
+    {
+      "id": "l1-eq-2022-wissam-ben-yedder",
+      "indices": [
+        "2022",
+        "Attaquant",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Wissam Ben Yedder",
+      "alias": [
+        "Yedder"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-brice-samba",
+      "indices": [
+        "2023",
+        "Gardien",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Brice Samba",
+      "alias": [
+        "Samba"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-nuno-mendes",
+      "indices": [
+        "2023",
+        "Défenseur",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-kevin-danso",
+      "indices": [
+        "2023",
+        "Défenseur",
+        "AUT",
+        "RC Lens"
+      ],
+      "affichee": "Kevin Danso",
+      "alias": [
+        "Danso"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-chancel-mbemba",
+      "indices": [
+        "2023",
+        "Défenseur",
+        "COD",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Chancel Mbemba",
+      "alias": [
+        "Mbemba"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-achraf-hakimi",
+      "indices": [
+        "2023",
+        "Défenseur",
+        "MAR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-seko-fofana",
+      "indices": [
+        "2023",
+        "Milieu",
+        "CIV",
+        "RC Lens"
+      ],
+      "affichee": "Seko Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-valentin-rongier",
+      "indices": [
+        "2023",
+        "Milieu",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Valentin Rongier",
+      "alias": [
+        "Rongier"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-khephren-thuram",
+      "indices": [
+        "2023",
+        "Milieu",
+        "FRA",
+        "OGC Nice"
+      ],
+      "affichee": "Khéphren Thuram",
+      "alias": [
+        "Thuram"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-kylian-mbappe",
+      "indices": [
+        "2023",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-lois-openda",
+      "indices": [
+        "2023",
+        "Attaquant",
+        "BEL",
+        "RC Lens"
+      ],
+      "affichee": "Loïs Openda",
+      "alias": [
+        "Openda"
+      ]
+    },
+    {
+      "id": "l1-eq-2023-lionel-messi",
+      "indices": [
+        "2023",
+        "Attaquant",
+        "ARG",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-gianluigi-donnarumma",
+      "indices": [
+        "2024",
+        "Gardien",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-bradley-locko",
+      "indices": [
+        "2024",
+        "Défenseur",
+        "FRA",
+        "Stade brestois 29"
+      ],
+      "affichee": "Bradley Locko",
+      "alias": [
+        "Locko"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-leny-yoro",
+      "indices": [
+        "2024",
+        "Défenseur",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Leny Yoro",
+      "alias": [
+        "Yoro"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-marquinhos",
+      "indices": [
+        "2024",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2024-achraf-hakimi",
+      "indices": [
+        "2024",
+        "Défenseur",
+        "MAR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-vitinha",
+      "indices": [
+        "2024",
+        "Milieu",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2024-pierre-lees-melou",
+      "indices": [
+        "2024",
+        "Milieu",
+        "FRA",
+        "Stade brestois 29"
+      ],
+      "affichee": "Pierre Lees-Melou",
+      "alias": [
+        "Lees-Melou"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-warren-zaire-emery",
+      "indices": [
+        "2024",
+        "Milieu",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Warren Zaïre-Emery",
+      "alias": [
+        "Zaïre-Emery"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-kylian-mbappe",
+      "indices": [
+        "2024",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-pierre-emerick-aubameyang",
+      "indices": [
+        "2024",
+        "Attaquant",
+        "GAB",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "l1-eq-2024-ousmane-dembele",
+      "indices": [
+        "2024",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-lucas-chevalier",
+      "indices": [
+        "2025",
+        "Gardien",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Lucas Chevalier",
+      "alias": [
+        "Chevalier"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-nuno-mendes",
+      "indices": [
+        "2025",
+        "Défenseur",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-willian-pacho",
+      "indices": [
+        "2025",
+        "Défenseur",
+        "ECU",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Willian Pacho",
+      "alias": [
+        "Pacho"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-marquinhos",
+      "indices": [
+        "2025",
+        "Défenseur",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2025-achraf-hakimi",
+      "indices": [
+        "2025",
+        "Défenseur",
+        "MAR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-vitinha",
+      "indices": [
+        "2025",
+        "Milieu",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2025-joao-neves",
+      "indices": [
+        "2025",
+        "Milieu",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "João Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-rayan-cherki",
+      "indices": [
+        "2025",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Rayan Cherki",
+      "alias": [
+        "Cherki"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-bradley-barcola",
+      "indices": [
+        "2025",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Bradley Barcola",
+      "alias": [
+        "Barcola"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-ousmane-dembele",
+      "indices": [
+        "2025",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "l1-eq-2025-desire-doue",
+      "indices": [
+        "2025",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Désiré Doué",
+      "alias": [
+        "Doué"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-robin-risser",
+      "indices": [
+        "2026",
+        "Gardien",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Robin Risser",
+      "alias": [
+        "Risser"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-nuno-mendes",
+      "indices": [
+        "2026",
+        "Défenseur",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-malang-sarr",
+      "indices": [
+        "2026",
+        "Défenseur",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Malang Sarr",
+      "alias": [
+        "Sarr"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-willian-pacho",
+      "indices": [
+        "2026",
+        "Défenseur",
+        "ECU",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Willian Pacho",
+      "alias": [
+        "Pacho"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-achraf-hakimi",
+      "indices": [
+        "2026",
+        "Défenseur",
+        "MAR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-vitinha",
+      "indices": [
+        "2026",
+        "Milieu",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "l1-eq-2026-corentin-tolisso",
+      "indices": [
+        "2026",
+        "Milieu",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Corentin Tolisso",
+      "alias": [
+        "Tolisso"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-mamadou-sangare",
+      "indices": [
+        "2026",
+        "Milieu",
+        "MLI",
+        "RC Lens"
+      ],
+      "affichee": "Mamadou Sangaré",
+      "alias": [
+        "Sangaré"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-florian-thauvin",
+      "indices": [
+        "2026",
+        "Attaquant",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Florian Thauvin",
+      "alias": [
+        "Thauvin"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-ousmane-dembele",
+      "indices": [
+        "2026",
+        "Attaquant",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "l1-eq-2026-mason-greenwood",
+      "indices": [
+        "2026",
+        "Attaquant",
+        "ENG",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Mason Greenwood",
+      "alias": [
+        "Greenwood"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}
