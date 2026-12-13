@@ -1,0 +1,1202 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-meilleur-buteur-saison",
+  "type": "fixe",
+  "titre": "Ligue 1 - Meilleur buteur de chaque saison",
+  "type_indice": "Saison, pays, club",
+  "question": "Cite le meilleur buteur du championnat de France de football de chaque saison depuis 1932-33 (ex æquo : tous les joueurs)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (meilleurs buteurs du championnat de France, palmarès par édition)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (87 saisons) et RSSSF (88 saisons) ; écarts tranchés dans donnees/alias/foot-l1-meilleur-buteur-arbitrages.json",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "l1-mb-1932-33-walter-kaiser",
+      "indices": [
+        "1932-33",
+        "GER",
+        "Stade rennais FC"
+      ],
+      "affichee": "Walter Kaiser",
+      "alias": [
+        "Kaiser"
+      ]
+    },
+    {
+      "id": "l1-mb-1932-33-robert-mercier",
+      "indices": [
+        "1932-33",
+        "FRA",
+        "Club français"
+      ],
+      "affichee": "Robert Mercier",
+      "alias": [
+        "Mercier"
+      ]
+    },
+    {
+      "id": "l1-mb-1933-34-istvan-lukacs",
+      "indices": [
+        "1933-34",
+        "HUN",
+        "FC Sète"
+      ],
+      "affichee": "István Lukács",
+      "alias": [
+        "Lukács"
+      ]
+    },
+    {
+      "id": "l1-mb-1934-35-andre-abegglen",
+      "indices": [
+        "1934-35",
+        "SUI",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "André Abegglen",
+      "alias": [
+        "Abegglen"
+      ]
+    },
+    {
+      "id": "l1-mb-1935-36-roger-courtois",
+      "indices": [
+        "1935-36",
+        "FRA",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Roger Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "l1-mb-1936-37-oskar-rohr",
+      "indices": [
+        "1936-37",
+        "GER",
+        "RC Strasbourg Alsace"
+      ],
+      "affichee": "Oskar Rohr",
+      "alias": [
+        "Rohr"
+      ]
+    },
+    {
+      "id": "l1-mb-1937-38-jean-nicolas",
+      "indices": [
+        "1937-38",
+        "FRA",
+        "FC Rouen"
+      ],
+      "affichee": "Jean Nicolas",
+      "alias": [
+        "Nicolas"
+      ]
+    },
+    {
+      "id": "l1-mb-1938-39-roger-courtois",
+      "indices": [
+        "1938-39",
+        "FRA",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Roger Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "l1-mb-1938-39-desire-koranyi",
+      "indices": [
+        "1938-39",
+        "FRA",
+        "FC Sète"
+      ],
+      "affichee": "Désiré Koranyi",
+      "alias": [
+        "Koranyi"
+      ]
+    },
+    {
+      "id": "l1-mb-1945-46-rene-bihel",
+      "indices": [
+        "1945-46",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "René Bihel",
+      "alias": [
+        "Bihel"
+      ]
+    },
+    {
+      "id": "l1-mb-1946-47-pierre-sinibaldi",
+      "indices": [
+        "1946-47",
+        "FRA",
+        "Stade de Reims"
+      ],
+      "affichee": "Pierre Sinibaldi",
+      "alias": [
+        "Sinibaldi"
+      ]
+    },
+    {
+      "id": "l1-mb-1947-48-jean-baratte",
+      "indices": [
+        "1947-48",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Jean Baratte",
+      "alias": [
+        "Baratte"
+      ]
+    },
+    {
+      "id": "l1-mb-1948-49-jean-baratte",
+      "indices": [
+        "1948-49",
+        "FRA",
+        "LOSC Lille"
+      ],
+      "affichee": "Jean Baratte",
+      "alias": [
+        "Baratte"
+      ]
+    },
+    {
+      "id": "l1-mb-1948-49-pepi-humpal",
+      "indices": [
+        "1948-49",
+        "TCH",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Pépi Humpal",
+      "alias": [
+        "Humpal"
+      ]
+    },
+    {
+      "id": "l1-mb-1949-50-jean-grumellon",
+      "indices": [
+        "1949-50",
+        "FRA",
+        "Stade rennais FC"
+      ],
+      "affichee": "Jean Grumellon",
+      "alias": [
+        "Grumellon"
+      ]
+    },
+    {
+      "id": "l1-mb-1950-51-roger-piantoni",
+      "indices": [
+        "1950-51",
+        "FRA",
+        "AS Nancy-Lorraine"
+      ],
+      "affichee": "Roger Piantoni",
+      "alias": [
+        "Piantoni"
+      ]
+    },
+    {
+      "id": "l1-mb-1951-52-gunnar-andersson",
+      "indices": [
+        "1951-52",
+        "SWE",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Gunnar Andersson",
+      "alias": [
+        "Andersson"
+      ]
+    },
+    {
+      "id": "l1-mb-1952-53-gunnar-andersson",
+      "indices": [
+        "1952-53",
+        "SWE",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Gunnar Andersson",
+      "alias": [
+        "Andersson"
+      ]
+    },
+    {
+      "id": "l1-mb-1953-54-edouard-kargu",
+      "indices": [
+        "1953-54",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Édouard Kargu",
+      "alias": [
+        "Kargu"
+      ]
+    },
+    {
+      "id": "l1-mb-1954-55-rene-bliard",
+      "indices": [
+        "1954-55",
+        "FRA",
+        "Stade de Reims"
+      ],
+      "affichee": "René Bliard",
+      "alias": [
+        "Bliard"
+      ]
+    },
+    {
+      "id": "l1-mb-1955-56-thadee-cisowski",
+      "indices": [
+        "1955-56",
+        "FRA",
+        "Racing Club de France"
+      ],
+      "affichee": "Thadée Cisowski",
+      "alias": [
+        "Cisowski"
+      ]
+    },
+    {
+      "id": "l1-mb-1956-57-thadee-cisowski",
+      "indices": [
+        "1956-57",
+        "FRA",
+        "Racing Club de France"
+      ],
+      "affichee": "Thadée Cisowski",
+      "alias": [
+        "Cisowski"
+      ]
+    },
+    {
+      "id": "l1-mb-1957-58-just-fontaine",
+      "indices": [
+        "1957-58",
+        "FRA",
+        "Stade de Reims"
+      ],
+      "affichee": "Just Fontaine",
+      "alias": [
+        "Fontaine"
+      ]
+    },
+    {
+      "id": "l1-mb-1958-59-thadee-cisowski",
+      "indices": [
+        "1958-59",
+        "FRA",
+        "Racing Club de France"
+      ],
+      "affichee": "Thadée Cisowski",
+      "alias": [
+        "Cisowski"
+      ]
+    },
+    {
+      "id": "l1-mb-1959-60-just-fontaine",
+      "indices": [
+        "1959-60",
+        "FRA",
+        "Stade de Reims"
+      ],
+      "affichee": "Just Fontaine",
+      "alias": [
+        "Fontaine"
+      ]
+    },
+    {
+      "id": "l1-mb-1960-61-roger-piantoni",
+      "indices": [
+        "1960-61",
+        "FRA",
+        "Stade de Reims"
+      ],
+      "affichee": "Roger Piantoni",
+      "alias": [
+        "Piantoni"
+      ]
+    },
+    {
+      "id": "l1-mb-1961-62-sekou-toure",
+      "indices": [
+        "1961-62",
+        "CIV",
+        "Montpellier HSC"
+      ],
+      "affichee": "Sékou Touré",
+      "alias": [
+        "Touré"
+      ]
+    },
+    {
+      "id": "l1-mb-1962-63-serge-masnaghetti",
+      "indices": [
+        "1962-63",
+        "FRA",
+        "Valenciennes FC"
+      ],
+      "affichee": "Serge Masnaghetti",
+      "alias": [
+        "Masnaghetti"
+      ]
+    },
+    {
+      "id": "l1-mb-1963-64-ahmed-oudjani",
+      "indices": [
+        "1963-64",
+        "ALG",
+        "RC Lens"
+      ],
+      "affichee": "Ahmed Oudjani",
+      "alias": [
+        "Oudjani"
+      ]
+    },
+    {
+      "id": "l1-mb-1964-65-jacky-simon",
+      "indices": [
+        "1964-65",
+        "FRA",
+        "FC Nantes"
+      ],
+      "affichee": "Jacky Simon",
+      "alias": [
+        "Simon"
+      ]
+    },
+    {
+      "id": "l1-mb-1965-66-philippe-gondet",
+      "indices": [
+        "1965-66",
+        "FRA",
+        "FC Nantes"
+      ],
+      "affichee": "Philippe Gondet",
+      "alias": [
+        "Gondet"
+      ]
+    },
+    {
+      "id": "l1-mb-1966-67-herve-revelli",
+      "indices": [
+        "1966-67",
+        "FRA",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Hervé Revelli",
+      "alias": [
+        "Revelli"
+      ]
+    },
+    {
+      "id": "l1-mb-1967-68-etienne-sansonetti",
+      "indices": [
+        "1967-68",
+        "FRA",
+        "AC Ajaccio"
+      ],
+      "affichee": "Étienne Sansonetti",
+      "alias": [
+        "Sansonetti"
+      ]
+    },
+    {
+      "id": "l1-mb-1968-69-andre-guy",
+      "indices": [
+        "1968-69",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "André Guy",
+      "alias": [
+        "Guy"
+      ]
+    },
+    {
+      "id": "l1-mb-1969-70-herve-revelli",
+      "indices": [
+        "1969-70",
+        "FRA",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Hervé Revelli",
+      "alias": [
+        "Revelli"
+      ]
+    },
+    {
+      "id": "l1-mb-1970-71-josip-skoblar",
+      "indices": [
+        "1970-71",
+        "YUG",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Josip Skoblar",
+      "alias": [
+        "Skoblar"
+      ]
+    },
+    {
+      "id": "l1-mb-1971-72-josip-skoblar",
+      "indices": [
+        "1971-72",
+        "YUG",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Josip Skoblar",
+      "alias": [
+        "Skoblar"
+      ]
+    },
+    {
+      "id": "l1-mb-1972-73-josip-skoblar",
+      "indices": [
+        "1972-73",
+        "YUG",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Josip Skoblar",
+      "alias": [
+        "Skoblar"
+      ]
+    },
+    {
+      "id": "l1-mb-1973-74-carlos-bianchi",
+      "indices": [
+        "1973-74",
+        "ARG",
+        "Stade de Reims"
+      ],
+      "affichee": "Carlos Bianchi",
+      "alias": [
+        "Bianchi"
+      ]
+    },
+    {
+      "id": "l1-mb-1974-75-delio-onnis",
+      "indices": [
+        "1974-75",
+        "ARG",
+        "AS Monaco"
+      ],
+      "affichee": "Delio Onnis",
+      "alias": [
+        "Onnis"
+      ]
+    },
+    {
+      "id": "l1-mb-1975-76-carlos-bianchi",
+      "indices": [
+        "1975-76",
+        "ARG",
+        "Stade de Reims"
+      ],
+      "affichee": "Carlos Bianchi",
+      "alias": [
+        "Bianchi"
+      ]
+    },
+    {
+      "id": "l1-mb-1976-77-carlos-bianchi",
+      "indices": [
+        "1976-77",
+        "ARG",
+        "Stade de Reims"
+      ],
+      "affichee": "Carlos Bianchi",
+      "alias": [
+        "Bianchi"
+      ]
+    },
+    {
+      "id": "l1-mb-1977-78-carlos-bianchi",
+      "indices": [
+        "1977-78",
+        "ARG",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Carlos Bianchi",
+      "alias": [
+        "Bianchi"
+      ]
+    },
+    {
+      "id": "l1-mb-1978-79-carlos-bianchi",
+      "indices": [
+        "1978-79",
+        "ARG",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Carlos Bianchi",
+      "alias": [
+        "Bianchi"
+      ]
+    },
+    {
+      "id": "l1-mb-1979-80-erwin-kostedde",
+      "indices": [
+        "1979-80",
+        "GER",
+        "Stade lavallois"
+      ],
+      "affichee": "Erwin Kostedde",
+      "alias": [
+        "Kostedde"
+      ]
+    },
+    {
+      "id": "l1-mb-1979-80-delio-onnis",
+      "indices": [
+        "1979-80",
+        "ARG",
+        "AS Monaco"
+      ],
+      "affichee": "Delio Onnis",
+      "alias": [
+        "Onnis"
+      ]
+    },
+    {
+      "id": "l1-mb-1980-81-delio-onnis",
+      "indices": [
+        "1980-81",
+        "ARG",
+        "Tours FC"
+      ],
+      "affichee": "Delio Onnis",
+      "alias": [
+        "Onnis"
+      ]
+    },
+    {
+      "id": "l1-mb-1981-82-delio-onnis",
+      "indices": [
+        "1981-82",
+        "ARG",
+        "Tours FC"
+      ],
+      "affichee": "Delio Onnis",
+      "alias": [
+        "Onnis"
+      ]
+    },
+    {
+      "id": "l1-mb-1982-83-vahid-halilhodzic",
+      "indices": [
+        "1982-83",
+        "YUG",
+        "FC Nantes"
+      ],
+      "affichee": "Vahid Halilhodžić",
+      "alias": [
+        "Halilhodžić"
+      ]
+    },
+    {
+      "id": "l1-mb-1983-84-patrice-garande",
+      "indices": [
+        "1983-84",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Patrice Garande",
+      "alias": [
+        "Garande"
+      ]
+    },
+    {
+      "id": "l1-mb-1983-84-delio-onnis",
+      "indices": [
+        "1983-84",
+        "ARG",
+        "Sporting Toulon Var"
+      ],
+      "affichee": "Delio Onnis",
+      "alias": [
+        "Onnis"
+      ]
+    },
+    {
+      "id": "l1-mb-1984-85-vahid-halilhodzic",
+      "indices": [
+        "1984-85",
+        "YUG",
+        "FC Nantes"
+      ],
+      "affichee": "Vahid Halilhodžić",
+      "alias": [
+        "Halilhodžić"
+      ]
+    },
+    {
+      "id": "l1-mb-1985-86-jules-bocande",
+      "indices": [
+        "1985-86",
+        "SEN",
+        "FC Metz"
+      ],
+      "affichee": "Jules Bocandé",
+      "alias": [
+        "Bocandé"
+      ]
+    },
+    {
+      "id": "l1-mb-1986-87-bernard-zenier",
+      "indices": [
+        "1986-87",
+        "FRA",
+        "FC Metz"
+      ],
+      "affichee": "Bernard Zénier",
+      "alias": [
+        "Zénier"
+      ]
+    },
+    {
+      "id": "l1-mb-1987-88-jean-pierre-papin",
+      "indices": [
+        "1987-88",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "l1-mb-1988-89-jean-pierre-papin",
+      "indices": [
+        "1988-89",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "l1-mb-1989-90-jean-pierre-papin",
+      "indices": [
+        "1989-90",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "l1-mb-1990-91-jean-pierre-papin",
+      "indices": [
+        "1990-91",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "l1-mb-1991-92-jean-pierre-papin",
+      "indices": [
+        "1991-92",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "l1-mb-1992-93-alen-boksic",
+      "indices": [
+        "1992-93",
+        "CRO",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Alen Bokšić",
+      "alias": [
+        "Bokšić"
+      ]
+    },
+    {
+      "id": "l1-mb-1993-94-roger-boli",
+      "indices": [
+        "1993-94",
+        "FRA",
+        "RC Lens"
+      ],
+      "affichee": "Roger Boli",
+      "alias": [
+        "Boli"
+      ]
+    },
+    {
+      "id": "l1-mb-1993-94-youri-djorkaeff",
+      "indices": [
+        "1993-94",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Youri Djorkaeff",
+      "alias": [
+        "Djorkaeff"
+      ]
+    },
+    {
+      "id": "l1-mb-1993-94-nicolas-ouedec",
+      "indices": [
+        "1993-94",
+        "FRA",
+        "FC Nantes"
+      ],
+      "affichee": "Nicolas Ouédec",
+      "alias": [
+        "Ouédec"
+      ]
+    },
+    {
+      "id": "l1-mb-1994-95-patrice-loko",
+      "indices": [
+        "1994-95",
+        "FRA",
+        "FC Nantes"
+      ],
+      "affichee": "Patrice Loko",
+      "alias": [
+        "Loko"
+      ]
+    },
+    {
+      "id": "l1-mb-1995-96-sonny-anderson",
+      "indices": [
+        "1995-96",
+        "BRA",
+        "AS Monaco"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-mb-1996-97-stephane-guivarc-h",
+      "indices": [
+        "1996-97",
+        "FRA",
+        "Stade rennais FC"
+      ],
+      "affichee": "Stéphane Guivarc'h",
+      "alias": [
+        "Guivarc'h"
+      ]
+    },
+    {
+      "id": "l1-mb-1997-98-stephane-guivarc-h",
+      "indices": [
+        "1997-98",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Stéphane Guivarc'h",
+      "alias": [
+        "Guivarc'h"
+      ]
+    },
+    {
+      "id": "l1-mb-1998-99-sylvain-wiltord",
+      "indices": [
+        "1998-99",
+        "FRA",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Sylvain Wiltord",
+      "alias": [
+        "Wiltord"
+      ]
+    },
+    {
+      "id": "l1-mb-1999-00-sonny-anderson",
+      "indices": [
+        "1999-00",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-mb-2000-01-sonny-anderson",
+      "indices": [
+        "2000-01",
+        "BRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-mb-2001-02-djibril-cisse",
+      "indices": [
+        "2001-02",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Djibril Cissé",
+      "alias": [
+        "Cissé"
+      ]
+    },
+    {
+      "id": "l1-mb-2001-02-pauleta",
+      "indices": [
+        "2001-02",
+        "POR",
+        "Girondins de Bordeaux"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-mb-2002-03-shabani-nonda",
+      "indices": [
+        "2002-03",
+        "COD",
+        "AS Monaco"
+      ],
+      "affichee": "Shabani Nonda",
+      "alias": [
+        "Nonda"
+      ]
+    },
+    {
+      "id": "l1-mb-2003-04-djibril-cisse",
+      "indices": [
+        "2003-04",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Djibril Cissé",
+      "alias": [
+        "Cissé"
+      ]
+    },
+    {
+      "id": "l1-mb-2004-05-alexander-frei",
+      "indices": [
+        "2004-05",
+        "SUI",
+        "Stade rennais FC"
+      ],
+      "affichee": "Alexander Frei",
+      "alias": [
+        "Frei"
+      ]
+    },
+    {
+      "id": "l1-mb-2005-06-pauleta",
+      "indices": [
+        "2005-06",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-mb-2006-07-pauleta",
+      "indices": [
+        "2006-07",
+        "POR",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-mb-2007-08-karim-benzema",
+      "indices": [
+        "2007-08",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "l1-mb-2008-09-andre-pierre-gignac",
+      "indices": [
+        "2008-09",
+        "FRA",
+        "Toulouse FC"
+      ],
+      "affichee": "André-Pierre Gignac",
+      "alias": [
+        "Gignac"
+      ]
+    },
+    {
+      "id": "l1-mb-2009-10-mamadou-niang",
+      "indices": [
+        "2009-10",
+        "SEN",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Mamadou Niang",
+      "alias": [
+        "Niang"
+      ]
+    },
+    {
+      "id": "l1-mb-2010-11-moussa-sow",
+      "indices": [
+        "2010-11",
+        "SEN",
+        "LOSC Lille"
+      ],
+      "affichee": "Moussa Sow",
+      "alias": [
+        "Sow"
+      ]
+    },
+    {
+      "id": "l1-mb-2011-12-olivier-giroud",
+      "indices": [
+        "2011-12",
+        "FRA",
+        "Montpellier HSC"
+      ],
+      "affichee": "Olivier Giroud",
+      "alias": [
+        "Giroud"
+      ]
+    },
+    {
+      "id": "l1-mb-2011-12-nene",
+      "indices": [
+        "2011-12",
+        "BRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nenê",
+      "alias": []
+    },
+    {
+      "id": "l1-mb-2012-13-zlatan-ibrahimovic",
+      "indices": [
+        "2012-13",
+        "SWE",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "l1-mb-2013-14-zlatan-ibrahimovic",
+      "indices": [
+        "2013-14",
+        "SWE",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "l1-mb-2014-15-alexandre-lacazette",
+      "indices": [
+        "2014-15",
+        "FRA",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "id": "l1-mb-2015-16-zlatan-ibrahimovic",
+      "indices": [
+        "2015-16",
+        "SWE",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "l1-mb-2016-17-edinson-cavani",
+      "indices": [
+        "2016-17",
+        "URU",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "l1-mb-2017-18-edinson-cavani",
+      "indices": [
+        "2017-18",
+        "URU",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "l1-mb-2018-19-kylian-mbappe",
+      "indices": [
+        "2018-19",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-mb-2019-20-kylian-mbappe",
+      "indices": [
+        "2019-20",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-mb-2019-20-wissam-ben-yedder",
+      "indices": [
+        "2019-20",
+        "FRA",
+        "AS Monaco"
+      ],
+      "affichee": "Wissam Ben Yedder",
+      "alias": [
+        "Ben Yedder"
+      ]
+    },
+    {
+      "id": "l1-mb-2020-21-kylian-mbappe",
+      "indices": [
+        "2020-21",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-mb-2021-22-kylian-mbappe",
+      "indices": [
+        "2021-22",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-mb-2022-23-kylian-mbappe",
+      "indices": [
+        "2022-23",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-mb-2023-24-kylian-mbappe",
+      "indices": [
+        "2023-24",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-mb-2024-25-ousmane-dembele",
+      "indices": [
+        "2024-25",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "l1-mb-2024-25-mason-greenwood",
+      "indices": [
+        "2024-25",
+        "ENG",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Mason Greenwood",
+      "alias": [
+        "Greenwood"
+      ]
+    },
+    {
+      "id": "l1-mb-2025-26-esteban-lepaul",
+      "indices": [
+        "2025-26",
+        "FRA",
+        "Stade rennais FC"
+      ],
+      "affichee": "Estéban Lepaul",
+      "alias": [
+        "Lepaul"
+      ]
+    }
+  ],
+  "personnes": true
+}

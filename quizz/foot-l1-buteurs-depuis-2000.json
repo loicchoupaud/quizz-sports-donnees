@@ -1,0 +1,593 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-buteurs-depuis-2000",
+  "titre": "Ligue 1 - Meilleurs buteurs depuis 2000 (50)",
+  "type_indice": "Buts, pays",
+  "question": "Cite les 50 meilleurs buteurs du championnat de France de football depuis la saison 1999-2000 (classement au 13 décembre 2026)",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Transfermarkt (Ligue 1, buteurs de 1999-2000 à 2025-26)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (meilleurs buteurs du championnat de France) : même total pour les joueurs dont la carrière commence en 1999 ou après, total inférieur ou égal avant",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "l1-buteur-2000-kylian-mbappe",
+      "indices": [
+        "191",
+        "FRA"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-alexandre-lacazette",
+      "indices": [
+        "161",
+        "FRA"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-wissam-ben-yedder",
+      "indices": [
+        "161",
+        "FRA"
+      ],
+      "affichee": "Wissam Ben Yedder",
+      "alias": [
+        "Ben Yedder",
+        "Yedder"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-pauleta",
+      "indices": [
+        "141",
+        "POR"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-buteur-2000-edinson-cavani",
+      "indices": [
+        "138",
+        "URU"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-bafetimbi-gomis",
+      "indices": [
+        "122",
+        "FRA"
+      ],
+      "affichee": "Bafétimbi Gomis",
+      "alias": [
+        "Gomis"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-zlatan-ibrahimovic",
+      "indices": [
+        "113",
+        "SWE"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-dimitri-payet",
+      "indices": [
+        "103",
+        "FRA"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-jimmy-briand",
+      "indices": [
+        "102",
+        "FRA"
+      ],
+      "affichee": "Jimmy Briand",
+      "alias": [
+        "Briand"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-andre-pierre-gignac",
+      "indices": [
+        "102",
+        "FRA"
+      ],
+      "affichee": "André-Pierre Gignac",
+      "alias": [
+        "Gignac"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-florian-thauvin",
+      "indices": [
+        "102",
+        "FRA"
+      ],
+      "affichee": "Florian Thauvin",
+      "alias": [
+        "Thauvin"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-kevin-gameiro",
+      "indices": [
+        "101",
+        "FRA"
+      ],
+      "affichee": "Kévin Gameiro",
+      "alias": [
+        "Gameiro"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-mamadou-niang",
+      "indices": [
+        "100",
+        "SEN"
+      ],
+      "affichee": "Mamadou Niang",
+      "alias": [
+        "Niang"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-djibril-cisse",
+      "indices": [
+        "96",
+        "FRA"
+      ],
+      "affichee": "Djibril Cissé",
+      "alias": [
+        "Cissé"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-mevlut-erdinc",
+      "indices": [
+        "92",
+        "TUR"
+      ],
+      "affichee": "Mevlüt Erdinç",
+      "alias": [
+        "Erdinç"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-gaetan-laborde",
+      "indices": [
+        "88",
+        "FRA"
+      ],
+      "affichee": "Gaëtan Laborde",
+      "alias": [
+        "Laborde"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-jonathan-david",
+      "indices": [
+        "87",
+        "CAN"
+      ],
+      "affichee": "Jonathan David",
+      "alias": [
+        "David"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-peguy-luyindula",
+      "indices": [
+        "86",
+        "FRA"
+      ],
+      "affichee": "Péguy Luyindula",
+      "alias": [
+        "Luyindula"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-andy-delort",
+      "indices": [
+        "85",
+        "ALG"
+      ],
+      "affichee": "Andy Delort",
+      "alias": [
+        "Delort"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-pierre-alain-frau",
+      "indices": [
+        "83",
+        "FRA"
+      ],
+      "affichee": "Pierre-Alain Frau",
+      "alias": [
+        "Frau"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-neymar",
+      "indices": [
+        "82",
+        "BRA"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-juninho-pernambucano",
+      "indices": [
+        "75",
+        "BRA"
+      ],
+      "affichee": "Juninho Pernambucano",
+      "alias": [
+        "Juninho",
+        "Pernambucano"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-gregory-pujol",
+      "indices": [
+        "75",
+        "FRA"
+      ],
+      "affichee": "Grégory Pujol",
+      "alias": [
+        "Pujol"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-wahbi-khazri",
+      "indices": [
+        "75",
+        "TUN"
+      ],
+      "affichee": "Wahbi Khazri",
+      "alias": [
+        "Khazri"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-amine-gouiri",
+      "indices": [
+        "74",
+        "ALG"
+      ],
+      "affichee": "Amine Gouiri",
+      "alias": [
+        "Gouiri"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-shabani-nonda",
+      "indices": [
+        "73",
+        "COD"
+      ],
+      "affichee": "Shabani Nonda",
+      "alias": [
+        "Nonda"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-ludovic-ajorque",
+      "indices": [
+        "73",
+        "FRA"
+      ],
+      "affichee": "Ludovic Ajorque",
+      "alias": [
+        "Ajorque"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-nolan-roux",
+      "indices": [
+        "73",
+        "FRA"
+      ],
+      "affichee": "Nolan Roux",
+      "alias": [
+        "Roux"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-sonny-anderson",
+      "indices": [
+        "71",
+        "BRA"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-loic-remy",
+      "indices": [
+        "71",
+        "FRA"
+      ],
+      "affichee": "Loïc Rémy",
+      "alias": [
+        "Rémy"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-marama-vahirua",
+      "indices": [
+        "71",
+        "TAH"
+      ],
+      "affichee": "Marama Vahirua",
+      "alias": [
+        "Vahirua"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-toifilou-maoulida",
+      "indices": [
+        "68",
+        "FRA"
+      ],
+      "affichee": "Toifilou Maoulida",
+      "alias": [
+        "Maoulida"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-pierre-emerick-aubameyang",
+      "indices": [
+        "68",
+        "GAB"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-mickael-pagis",
+      "indices": [
+        "67",
+        "FRA"
+      ],
+      "affichee": "Mickaël Pagis",
+      "alias": [
+        "Pagis"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-radamel-falcao",
+      "indices": [
+        "65",
+        "COL"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-romain-hamouma",
+      "indices": [
+        "63",
+        "FRA"
+      ],
+      "affichee": "Romain Hamouma",
+      "alias": [
+        "Hamouma"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-memphis-depay",
+      "indices": [
+        "63",
+        "NED"
+      ],
+      "affichee": "Memphis Depay",
+      "alias": [
+        "Depay"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-remy-cabella",
+      "indices": [
+        "62",
+        "FRA"
+      ],
+      "affichee": "Rémy Cabella",
+      "alias": [
+        "Cabella"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-olivier-monterrubio",
+      "indices": [
+        "62",
+        "FRA"
+      ],
+      "affichee": "Olivier Monterrubio",
+      "alias": [
+        "Monterrubio"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-souleymane-camara",
+      "indices": [
+        "62",
+        "SEN"
+      ],
+      "affichee": "Souleymane Camara",
+      "alias": [
+        "Camara"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-valere-germain",
+      "indices": [
+        "61",
+        "FRA"
+      ],
+      "affichee": "Valère Germain",
+      "alias": [
+        "Germain"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-daniel-moreira",
+      "indices": [
+        "61",
+        "FRA"
+      ],
+      "affichee": "Daniel Moreira",
+      "alias": [
+        "Moreira"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-youssouf-hadji",
+      "indices": [
+        "61",
+        "MAR"
+      ],
+      "affichee": "Youssouf Hadji",
+      "alias": [
+        "Hadji"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-jean-claude-darcheville",
+      "indices": [
+        "60",
+        "FRA"
+      ],
+      "affichee": "Jean-Claude Darcheville",
+      "alias": [
+        "Darcheville"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-martin-terrier",
+      "indices": [
+        "60",
+        "FRA"
+      ],
+      "affichee": "Martin Terrier",
+      "alias": [
+        "Terrier"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-lisandro-lopez",
+      "indices": [
+        "59",
+        "ARG"
+      ],
+      "affichee": "Lisandro López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-ilan",
+      "indices": [
+        "59",
+        "BRA"
+      ],
+      "affichee": "Ilan",
+      "alias": []
+    },
+    {
+      "id": "l1-buteur-2000-karl-toko-ekambi",
+      "indices": [
+        "59",
+        "CMR"
+      ],
+      "affichee": "Karl Toko Ekambi",
+      "alias": [
+        "Toko Ekambi",
+        "Ekambi"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-john-utaka",
+      "indices": [
+        "59",
+        "NGA"
+      ],
+      "affichee": "John Utaka",
+      "alias": [
+        "Utaka"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-elye-wahi",
+      "indices": [
+        "58",
+        "CIV"
+      ],
+      "affichee": "Elye Wahi",
+      "alias": [
+        "Wahi"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-cheick-diabate",
+      "indices": [
+        "58",
+        "MLI"
+      ],
+      "affichee": "Cheick Diabaté",
+      "alias": [
+        "Diabaté"
+      ]
+    },
+    {
+      "id": "l1-buteur-2000-habib-diallo",
+      "indices": [
+        "58",
+        "SEN"
+      ],
+      "affichee": "Habib Diallo",
+      "alias": [
+        "Diallo"
+      ]
+    }
+  ],
+  "personnes": true
+}

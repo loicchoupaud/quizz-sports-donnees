@@ -1,14 +1,14 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-13",
   "sport": "football",
-  "categorie": "championnats",
+  "categorie": "ligue-1",
   "type": "vivant",
   "tolerance_fautes": 0,
   "id": "foot-l1-buteurs",
-  "titre": "Ligue 1 - Meilleurs buteurs de l’histoire (20)",
+  "titre": "Ligue 1 - Meilleurs buteurs de l’histoire (50)",
   "type_indice": "Buts, pays",
-  "question": "Cite les 20 meilleurs buteurs de l’histoire du championnat de France de football (classement au 29 novembre 2026)",
-  "duree_secondes": 300,
+  "question": "Cite les 50 meilleurs buteurs de l’histoire du championnat de France de football (classement au 6 décembre 2026)",
+  "duree_secondes": 900,
   "source": {
     "nom": "Wikipédia FR (meilleurs buteurs du championnat de France)",
     "repli": null,
@@ -234,6 +234,346 @@
       "affichee": "Jean-Pierre Papin",
       "alias": [
         "Papin"
+      ]
+    },
+    {
+      "id": "l1-buteur-jacky-vergnes",
+      "indices": [
+        "153",
+        "FRA"
+      ],
+      "affichee": "Jacky Vergnes",
+      "alias": [
+        "Vergnes"
+      ]
+    },
+    {
+      "id": "l1-buteur-josip-skoblar",
+      "indices": [
+        "151",
+        "YUG"
+      ],
+      "affichee": "Josip Skoblar",
+      "alias": [
+        "Skoblar"
+      ]
+    },
+    {
+      "id": "l1-buteur-lucien-cossou",
+      "indices": [
+        "149",
+        "FRA"
+      ],
+      "affichee": "Lucien Cossou",
+      "alias": [
+        "Cossou"
+      ]
+    },
+    {
+      "id": "l1-buteur-dominique-rocheteau",
+      "indices": [
+        "145",
+        "FRA"
+      ],
+      "affichee": "Dominique Rocheteau",
+      "alias": [
+        "Rocheteau"
+      ]
+    },
+    {
+      "id": "l1-buteur-rachid-mekhloufi",
+      "indices": [
+        "143",
+        "FRA"
+      ],
+      "affichee": "Rachid Mekhloufi",
+      "alias": [
+        "Mekhloufi"
+      ]
+    },
+    {
+      "id": "l1-buteur-pauleta",
+      "indices": [
+        "141",
+        "POR"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "id": "l1-buteur-yvon-douis",
+      "indices": [
+        "140",
+        "FRA"
+      ],
+      "affichee": "Yvon Douis",
+      "alias": [
+        "Douis"
+      ]
+    },
+    {
+      "id": "l1-buteur-stephane-bruey",
+      "indices": [
+        "139",
+        "FRA"
+      ],
+      "affichee": "Stéphane Bruey",
+      "alias": [
+        "Bruey"
+      ]
+    },
+    {
+      "id": "l1-buteur-michel-platini",
+      "indices": [
+        "139",
+        "FRA"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "l1-buteur-sonny-anderson",
+      "indices": [
+        "138",
+        "BRA"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "l1-buteur-edinson-cavani",
+      "indices": [
+        "138",
+        "URU"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "l1-buteur-salif-keita",
+      "indices": [
+        "135",
+        "MLI"
+      ],
+      "affichee": "Salif Keita",
+      "alias": [
+        "Keita"
+      ]
+    },
+    {
+      "id": "l1-buteur-henri-hiltl",
+      "indices": [
+        "134",
+        "AUT"
+      ],
+      "affichee": "Henri Hiltl",
+      "alias": [
+        "Hiltl"
+      ]
+    },
+    {
+      "id": "l1-buteur-hector-de-bourgoing",
+      "indices": [
+        "133",
+        "FRA"
+      ],
+      "affichee": "Hector De Bourgoing",
+      "alias": [
+        "Bourgoing",
+        "De Bourgoing"
+      ]
+    },
+    {
+      "id": "l1-buteur-jacques-foix",
+      "indices": [
+        "132",
+        "FRA"
+      ],
+      "affichee": "Jacques Foix",
+      "alias": [
+        "Foix"
+      ]
+    },
+    {
+      "id": "l1-buteur-yannick-stopyra",
+      "indices": [
+        "132",
+        "FRA"
+      ],
+      "affichee": "Yannick Stopyra",
+      "alias": [
+        "Stopyra"
+      ]
+    },
+    {
+      "id": "l1-buteur-bernard-zenier",
+      "indices": [
+        "130",
+        "FRA"
+      ],
+      "affichee": "Bernard Zénier",
+      "alias": [
+        "Zénier"
+      ]
+    },
+    {
+      "id": "l1-buteur-francois-m-pele",
+      "indices": [
+        "129",
+        "CGO"
+      ],
+      "affichee": "François M'Pelé",
+      "alias": [
+        "M'Pelé"
+      ]
+    },
+    {
+      "id": "l1-buteur-gerard-soler",
+      "indices": [
+        "129",
+        "FRA"
+      ],
+      "affichee": "Gérard Soler",
+      "alias": [
+        "Soler"
+      ]
+    },
+    {
+      "id": "l1-buteur-alberto-muro",
+      "indices": [
+        "128",
+        "ARG"
+      ],
+      "affichee": "Alberto Muro",
+      "alias": [
+        "Muro"
+      ]
+    },
+    {
+      "id": "l1-buteur-jean-grumellon",
+      "indices": [
+        "126",
+        "FRA"
+      ],
+      "affichee": "Jean Grumellon",
+      "alias": [
+        "Grumellon"
+      ]
+    },
+    {
+      "id": "l1-buteur-lilian-laslandes",
+      "indices": [
+        "126",
+        "FRA"
+      ],
+      "affichee": "Lilian Laslandes",
+      "alias": [
+        "Laslandes"
+      ]
+    },
+    {
+      "id": "l1-buteur-joseph-yegba-maya",
+      "indices": [
+        "124",
+        "CMR"
+      ],
+      "affichee": "Joseph Yegba Maya",
+      "alias": [
+        "Maya"
+      ]
+    },
+    {
+      "id": "l1-buteur-bafetimbi-gomis",
+      "indices": [
+        "122",
+        "FRA"
+      ],
+      "affichee": "Bafétimbi Gomis",
+      "alias": [
+        "Gomis"
+      ]
+    },
+    {
+      "id": "l1-buteur-henri-baillot",
+      "indices": [
+        "121",
+        "FRA"
+      ],
+      "affichee": "Henri Baillot",
+      "alias": [
+        "Baillot"
+      ]
+    },
+    {
+      "id": "l1-buteur-rene-gardien",
+      "indices": [
+        "121",
+        "FRA"
+      ],
+      "affichee": "René Gardien",
+      "alias": [
+        "Gardien"
+      ]
+    },
+    {
+      "id": "l1-buteur-ernest-schultz",
+      "indices": [
+        "121",
+        "FRA"
+      ],
+      "affichee": "Ernest Schultz",
+      "alias": [
+        "Schultz"
+      ]
+    },
+    {
+      "id": "l1-buteur-serge-chiesa",
+      "indices": [
+        "120",
+        "FRA"
+      ],
+      "affichee": "Serge Chiesa",
+      "alias": [
+        "Chiesa"
+      ]
+    },
+    {
+      "id": "l1-buteur-francois-felix",
+      "indices": [
+        "120",
+        "FRA"
+      ],
+      "affichee": "François Félix",
+      "alias": [
+        "Félix"
+      ]
+    },
+    {
+      "id": "l1-buteur-jean-vincent",
+      "indices": [
+        "119",
+        "FRA"
+      ],
+      "affichee": "Jean Vincent",
+      "alias": [
+        "Vincent"
+      ]
+    },
+    {
+      "id": "l1-buteur-andre-simonyi",
+      "indices": [
+        "119",
+        "HUN"
+      ],
+      "affichee": "André Simonyi",
+      "alias": [
+        "Simonyi"
       ]
     }
   ],

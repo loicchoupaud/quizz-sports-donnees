@@ -68,9 +68,14 @@
           ]
         },
         {
+          "id": "ligue-1",
+          "nom": "Ligue 1",
+          "sous_titre": "Champions, buteurs"
+        },
+        {
           "id": "championnats",
           "nom": "Championnats",
-          "sous_titre": "Ligue 1, Premier League"
+          "sous_titre": "Premier League"
         },
         {
           "id": "france",
@@ -884,18 +889,34 @@
       "duree_secondes": 300
     },
     {
-      "id": "foot-l1-buteurs",
-      "version": "2026-12-08",
+      "id": "foot-l1-apparitions-50",
+      "version": "2026-12-13",
       "sport": "football",
-      "categorie": "championnats",
-      "titre": "Ligue 1 - Meilleurs buteurs de l’histoire (20)",
-      "duree_secondes": 300
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Joueurs les plus utilisés (50)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-l1-buteurs",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Meilleurs buteurs de l’histoire (50)",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-l1-buteurs-depuis-2000",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Meilleurs buteurs depuis 2000 (50)",
+      "duree_secondes": 900
     },
     {
       "id": "foot-l1-champions",
       "version": "2026-12-08",
       "sport": "football",
-      "categorie": "championnats",
+      "categorie": "ligue-1",
       "titre": "Ligue 1 - Champion de France de chaque saison",
       "duree_secondes": 300
     },
@@ -903,8 +924,24 @@
       "id": "foot-l1-clubs-2026-27",
       "version": "2026-12-08",
       "sport": "football",
-      "categorie": "championnats",
+      "categorie": "ligue-1",
       "titre": "Ligue 1 - Clubs de la saison en cours",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-l1-meilleur-buteur-saison",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Meilleur buteur de chaque saison",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-l1-palmares-clubs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "titre": "Ligue 1 - Palmarès par club",
       "duree_secondes": 300
     },
     {

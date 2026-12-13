@@ -1,0 +1,238 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-palmares-clubs",
+  "type": "fixe",
+  "titre": "Ligue 1 - Palmarès par club",
+  "type_indice": "Titres, années",
+  "question": "Cite les 18 clubs champions de France de football depuis 1932-33 (1992-93 : titre non attribué)",
+  "jusqu_a_edition": "2025-26",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "dérivé du quizz « Ligue 1 - Champion de France de chaque saison » (Wikipédia FR)",
+    "repli": null,
+    "recoupement": "Wikidata (voir ce quizz) et contrôle interne (somme des titres)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "l1-palmares-paris-saint-germain",
+      "indices": [
+        "14",
+        "1985-86, 1993-94, 2012-13, 2013-14, 2014-15, 2015-16, 2017-18, 2018-19, 2019-20, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG"
+      ]
+    },
+    {
+      "id": "l1-palmares-as-saint-etienne",
+      "indices": [
+        "10",
+        "1956-57, 1963-64, 1966-67, 1967-68, 1968-69, 1969-70, 1973-74, 1974-75, 1975-76, 1980-81"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE"
+      ]
+    },
+    {
+      "id": "l1-palmares-olympique-de-marseille",
+      "indices": [
+        "9",
+        "1936-37, 1947-48, 1970-71, 1971-72, 1988-89, 1989-90, 1990-91, 1991-92, 2009-10"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "l1-palmares-as-monaco",
+      "indices": [
+        "8",
+        "1960-61, 1962-63, 1977-78, 1981-82, 1987-88, 1996-97, 1999-00, 2016-17"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "ASM",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "l1-palmares-fc-nantes",
+      "indices": [
+        "8",
+        "1964-65, 1965-66, 1972-73, 1976-77, 1979-80, 1982-83, 1994-95, 2000-01"
+      ],
+      "affichee": "FC Nantes",
+      "alias": [
+        "Nantes"
+      ]
+    },
+    {
+      "id": "l1-palmares-olympique-lyonnais",
+      "indices": [
+        "7",
+        "2001-02, 2002-03, 2003-04, 2004-05, 2005-06, 2006-07, 2007-08"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon",
+        "OL",
+        "Olympique Lyonnais"
+      ]
+    },
+    {
+      "id": "l1-palmares-girondins-de-bordeaux",
+      "indices": [
+        "6",
+        "1949-50, 1983-84, 1984-85, 1986-87, 1998-99, 2008-09"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "Girondins AS Port"
+      ]
+    },
+    {
+      "id": "l1-palmares-stade-de-reims",
+      "indices": [
+        "6",
+        "1948-49, 1952-53, 1954-55, 1957-58, 1959-60, 1961-62"
+      ],
+      "affichee": "Stade de Reims",
+      "alias": [
+        "Reims"
+      ]
+    },
+    {
+      "id": "l1-palmares-losc-lille",
+      "indices": [
+        "5",
+        "1932-33, 1945-46, 1953-54, 2010-11, 2020-21"
+      ],
+      "affichee": "LOSC Lille",
+      "alias": [
+        "Lille",
+        "LOSC",
+        "Lille OSC",
+        "Olympique lillois"
+      ]
+    },
+    {
+      "id": "l1-palmares-ogc-nice",
+      "indices": [
+        "4",
+        "1950-51, 1951-52, 1955-56, 1958-59"
+      ],
+      "affichee": "OGC Nice",
+      "alias": [
+        "Nice"
+      ]
+    },
+    {
+      "id": "l1-palmares-fc-sete",
+      "indices": [
+        "2",
+        "1933-34, 1938-39"
+      ],
+      "affichee": "FC Sète",
+      "alias": [
+        "Sète"
+      ]
+    },
+    {
+      "id": "l1-palmares-fc-sochaux-montbeliard",
+      "indices": [
+        "2",
+        "1934-35, 1937-38"
+      ],
+      "affichee": "FC Sochaux-Montbéliard",
+      "alias": [
+        "Sochaux",
+        "FC Sochaux"
+      ]
+    },
+    {
+      "id": "l1-palmares-aj-auxerre",
+      "indices": [
+        "1",
+        "1995-96"
+      ],
+      "affichee": "AJ Auxerre",
+      "alias": [
+        "Auxerre"
+      ]
+    },
+    {
+      "id": "l1-palmares-co-roubaix-tourcoing",
+      "indices": [
+        "1",
+        "1946-47"
+      ],
+      "affichee": "CO Roubaix-Tourcoing",
+      "alias": [
+        "Roubaix-Tourcoing"
+      ]
+    },
+    {
+      "id": "l1-palmares-montpellier-hsc",
+      "indices": [
+        "1",
+        "2011-12"
+      ],
+      "affichee": "Montpellier HSC",
+      "alias": [
+        "Montpellier",
+        "MHSC",
+        "SO montpelliérain"
+      ]
+    },
+    {
+      "id": "l1-palmares-racing-club-de-france",
+      "indices": [
+        "1",
+        "1935-36"
+      ],
+      "affichee": "Racing Club de France",
+      "alias": [
+        "RC Paris",
+        "Racing Club de Paris",
+        "Racing Paris"
+      ]
+    },
+    {
+      "id": "l1-palmares-rc-lens",
+      "indices": [
+        "1",
+        "1997-98"
+      ],
+      "affichee": "RC Lens",
+      "alias": [
+        "Lens",
+        "Racing Club de Lens"
+      ]
+    },
+    {
+      "id": "l1-palmares-rc-strasbourg-alsace",
+      "indices": [
+        "1",
+        "1978-79"
+      ],
+      "affichee": "RC Strasbourg Alsace",
+      "alias": [
+        "Strasbourg",
+        "RC Strasbourg",
+        "Racing Club de Strasbourg"
+      ]
+    }
+  ]
+}
