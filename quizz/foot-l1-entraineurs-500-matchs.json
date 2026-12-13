@@ -1,0 +1,222 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-l1-entraineurs-500-matchs",
+  "titre": "Ligue 1 - Entraîneurs à plus de 500 matchs",
+  "type_indice": "Matchs, période",
+  "question": "Cite les entraîneurs ayant dirigé plus de 500 matchs de première division du championnat de France (classement au 1er juillet 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Statistiques et records du championnat de France de football)",
+    "repli": null,
+    "recoupement": "article ligue1.com du 6 juin 2023 : aucun total Wikipédia inférieur à celui de 2023",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "l1-entraineur-matchs-guy-roux",
+      "indices": [
+        "894",
+        "1980-2007"
+      ],
+      "affichee": "Guy Roux",
+      "alias": [
+        "Roux"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-kader-firoud",
+      "indices": [
+        "782",
+        "1955-1982"
+      ],
+      "affichee": "Kader Firoud",
+      "alias": [
+        "Firoud",
+        "Abdelkader Firoud"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-claude-puel",
+      "indices": [
+        "670",
+        "1999-2026"
+      ],
+      "affichee": "Claude Puel",
+      "alias": [
+        "Puel"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-albert-batteux",
+      "indices": [
+        "658",
+        "1950-1979"
+      ],
+      "affichee": "Albert Batteux",
+      "alias": [
+        "Batteux"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-jose-arribas",
+      "indices": [
+        "654",
+        "1963-1982"
+      ],
+      "affichee": "José Arribas",
+      "alias": [
+        "Arribas"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-louis-dugauguez",
+      "indices": [
+        "631",
+        "1955-1974"
+      ],
+      "affichee": "Louis Dugauguez",
+      "alias": [
+        "Dugauguez"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-frederic-antonetti",
+      "indices": [
+        "631",
+        "1994-2023"
+      ],
+      "affichee": "Frédéric Antonetti",
+      "alias": [
+        "Antonetti"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-jean-fernandez",
+      "indices": [
+        "603",
+        "1987-2013"
+      ],
+      "affichee": "Jean Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-joel-muller",
+      "indices": [
+        "577",
+        "1989-2006"
+      ],
+      "affichee": "Joël Muller",
+      "alias": [
+        "Muller"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-michel-le-milinaire",
+      "indices": [
+        "570",
+        "1976-1996"
+      ],
+      "affichee": "Michel Le Milinaire",
+      "alias": [
+        "Milinaire",
+        "Le Milinaire"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-jean-snella",
+      "indices": [
+        "567",
+        "1950-1980"
+      ],
+      "affichee": "Jean Snella",
+      "alias": [
+        "Snella"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-aime-jacquet",
+      "indices": [
+        "560",
+        "1975-1991"
+      ],
+      "affichee": "Aimé Jacquet",
+      "alias": [
+        "Jacquet"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-antoine-redin",
+      "indices": [
+        "556",
+        "1970-1986"
+      ],
+      "affichee": "Antoine Redin",
+      "alias": [
+        "Redin"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-antoine-kombouare",
+      "indices": [
+        "551",
+        "2003-2026"
+      ],
+      "affichee": "Antoine Kombouaré",
+      "alias": [
+        "Kombouaré"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-andre-gerard",
+      "indices": [
+        "534",
+        "1949-1972"
+      ],
+      "affichee": "André Gérard",
+      "alias": [
+        "Gérard"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-rolland-courbis",
+      "indices": [
+        "533",
+        "1986-2019"
+      ],
+      "affichee": "Rolland Courbis",
+      "alias": [
+        "Courbis"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-robert-herbin",
+      "indices": [
+        "529",
+        "1972-1990"
+      ],
+      "affichee": "Robert Herbin",
+      "alias": [
+        "Herbin"
+      ]
+    },
+    {
+      "id": "l1-entraineur-matchs-elie-baup",
+      "indices": [
+        "502",
+        "1994-2013"
+      ],
+      "affichee": "Élie Baup",
+      "alias": [
+        "Baup"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}
