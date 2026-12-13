@@ -6,7 +6,7 @@
   "tolerance_fautes": 0,
   "id": "foot-l1-buteurs-depuis-2000",
   "titre": "Ligue 1 - Meilleurs buteurs depuis 2000 (50)",
-  "type_indice": "Buts, pays",
+  "type_indice": "Buts, pays, années en L1",
   "question": "Cite les 50 meilleurs buteurs du championnat de France de football depuis la saison 1999-2000 (classement au 13 décembre 2026)",
   "duree_secondes": 900,
   "source": {
@@ -20,7 +20,8 @@
       "id": "l1-buteur-2000-kylian-mbappe",
       "indices": [
         "191",
-        "FRA"
+        "FRA",
+        "2015-2024"
       ],
       "affichee": "Kylian Mbappé",
       "alias": [
@@ -31,7 +32,8 @@
       "id": "l1-buteur-2000-alexandre-lacazette",
       "indices": [
         "161",
-        "FRA"
+        "FRA",
+        "2010-2025"
       ],
       "affichee": "Alexandre Lacazette",
       "alias": [
@@ -42,7 +44,8 @@
       "id": "l1-buteur-2000-wissam-ben-yedder",
       "indices": [
         "161",
-        "FRA"
+        "FRA",
+        "2010-2024"
       ],
       "affichee": "Wissam Ben Yedder",
       "alias": [
@@ -54,7 +57,8 @@
       "id": "l1-buteur-2000-pauleta",
       "indices": [
         "141",
-        "POR"
+        "POR",
+        "2000-2008"
       ],
       "affichee": "Pauleta",
       "alias": []
@@ -63,7 +67,8 @@
       "id": "l1-buteur-2000-edinson-cavani",
       "indices": [
         "138",
-        "URU"
+        "URU",
+        "2013-2020"
       ],
       "affichee": "Edinson Cavani",
       "alias": [
@@ -74,7 +79,8 @@
       "id": "l1-buteur-2000-bafetimbi-gomis",
       "indices": [
         "122",
-        "FRA"
+        "FRA",
+        "2004-2017"
       ],
       "affichee": "Bafétimbi Gomis",
       "alias": [
@@ -85,7 +91,8 @@
       "id": "l1-buteur-2000-zlatan-ibrahimovic",
       "indices": [
         "113",
-        "SWE"
+        "SWE",
+        "2012-2016"
       ],
       "affichee": "Zlatan Ibrahimović",
       "alias": [
@@ -96,7 +103,8 @@
       "id": "l1-buteur-2000-dimitri-payet",
       "indices": [
         "103",
-        "FRA"
+        "FRA",
+        "2005-2023"
       ],
       "affichee": "Dimitri Payet",
       "alias": [
@@ -107,7 +115,8 @@
       "id": "l1-buteur-2000-jimmy-briand",
       "indices": [
         "102",
-        "FRA"
+        "FRA",
+        "2003-2022"
       ],
       "affichee": "Jimmy Briand",
       "alias": [
@@ -118,7 +127,8 @@
       "id": "l1-buteur-2000-andre-pierre-gignac",
       "indices": [
         "102",
-        "FRA"
+        "FRA",
+        "2006-2015"
       ],
       "affichee": "André-Pierre Gignac",
       "alias": [
@@ -129,7 +139,8 @@
       "id": "l1-buteur-2000-florian-thauvin",
       "indices": [
         "102",
-        "FRA"
+        "FRA",
+        "2012-"
       ],
       "affichee": "Florian Thauvin",
       "alias": [
@@ -140,7 +151,8 @@
       "id": "l1-buteur-2000-kevin-gameiro",
       "indices": [
         "101",
-        "FRA"
+        "FRA",
+        "2005-2024"
       ],
       "affichee": "Kévin Gameiro",
       "alias": [
@@ -151,7 +163,8 @@
       "id": "l1-buteur-2000-mamadou-niang",
       "indices": [
         "100",
-        "SEN"
+        "SEN",
+        "2000-2010"
       ],
       "affichee": "Mamadou Niang",
       "alias": [
@@ -162,7 +175,8 @@
       "id": "l1-buteur-2000-djibril-cisse",
       "indices": [
         "96",
-        "FRA"
+        "FRA",
+        "1999-2015"
       ],
       "affichee": "Djibril Cissé",
       "alias": [
@@ -173,7 +187,8 @@
       "id": "l1-buteur-2000-mevlut-erdinc",
       "indices": [
         "92",
-        "TUR"
+        "TUR",
+        "2005-2017"
       ],
       "affichee": "Mevlüt Erdinç",
       "alias": [
@@ -184,7 +199,8 @@
       "id": "l1-buteur-2000-gaetan-laborde",
       "indices": [
         "88",
-        "FRA"
+        "FRA",
+        "2013-2025"
       ],
       "affichee": "Gaëtan Laborde",
       "alias": [
@@ -195,7 +211,8 @@
       "id": "l1-buteur-2000-jonathan-david",
       "indices": [
         "87",
-        "CAN"
+        "CAN",
+        "2020-2025"
       ],
       "affichee": "Jonathan David",
       "alias": [
@@ -206,7 +223,8 @@
       "id": "l1-buteur-2000-peguy-luyindula",
       "indices": [
         "86",
-        "FRA"
+        "FRA",
+        "1998-2012"
       ],
       "affichee": "Péguy Luyindula",
       "alias": [
@@ -217,7 +235,8 @@
       "id": "l1-buteur-2000-andy-delort",
       "indices": [
         "85",
-        "ALG"
+        "ALG",
+        "2011-2025"
       ],
       "affichee": "Andy Delort",
       "alias": [
@@ -228,7 +247,8 @@
       "id": "l1-buteur-2000-pierre-alain-frau",
       "indices": [
         "83",
-        "FRA"
+        "FRA",
+        "1998-2014"
       ],
       "affichee": "Pierre-Alain Frau",
       "alias": [
@@ -239,7 +259,8 @@
       "id": "l1-buteur-2000-neymar",
       "indices": [
         "82",
-        "BRA"
+        "BRA",
+        "2017-2023"
       ],
       "affichee": "Neymar",
       "alias": [
@@ -251,7 +272,8 @@
       "id": "l1-buteur-2000-juninho-pernambucano",
       "indices": [
         "75",
-        "BRA"
+        "BRA",
+        "2001-2009"
       ],
       "affichee": "Juninho Pernambucano",
       "alias": [
@@ -263,7 +285,8 @@
       "id": "l1-buteur-2000-gregory-pujol",
       "indices": [
         "75",
-        "FRA"
+        "FRA",
+        "2001-2016"
       ],
       "affichee": "Grégory Pujol",
       "alias": [
@@ -274,7 +297,8 @@
       "id": "l1-buteur-2000-wahbi-khazri",
       "indices": [
         "75",
-        "TUN"
+        "TUN",
+        "2012-2025"
       ],
       "affichee": "Wahbi Khazri",
       "alias": [
@@ -285,7 +309,8 @@
       "id": "l1-buteur-2000-amine-gouiri",
       "indices": [
         "74",
-        "ALG"
+        "ALG",
+        "2017-"
       ],
       "affichee": "Amine Gouiri",
       "alias": [
@@ -296,7 +321,8 @@
       "id": "l1-buteur-2000-shabani-nonda",
       "indices": [
         "73",
-        "COD"
+        "COD",
+        "1998-2005"
       ],
       "affichee": "Shabani Nonda",
       "alias": [
@@ -307,7 +333,8 @@
       "id": "l1-buteur-2000-ludovic-ajorque",
       "indices": [
         "73",
-        "FRA"
+        "FRA",
+        "2018-"
       ],
       "affichee": "Ludovic Ajorque",
       "alias": [
@@ -318,7 +345,8 @@
       "id": "l1-buteur-2000-nolan-roux",
       "indices": [
         "73",
-        "FRA"
+        "FRA",
+        "2010-2021"
       ],
       "affichee": "Nolan Roux",
       "alias": [
@@ -329,7 +357,8 @@
       "id": "l1-buteur-2000-sonny-anderson",
       "indices": [
         "71",
-        "BRA"
+        "BRA",
+        "1993-2003"
       ],
       "affichee": "Sonny Anderson",
       "alias": [
@@ -340,7 +369,8 @@
       "id": "l1-buteur-2000-loic-remy",
       "indices": [
         "71",
-        "FRA"
+        "FRA",
+        "2006-2024"
       ],
       "affichee": "Loïc Rémy",
       "alias": [
@@ -351,7 +381,8 @@
       "id": "l1-buteur-2000-marama-vahirua",
       "indices": [
         "71",
-        "TAH"
+        "TAH",
+        "1998-2010"
       ],
       "affichee": "Marama Vahirua",
       "alias": [
@@ -362,7 +393,8 @@
       "id": "l1-buteur-2000-toifilou-maoulida",
       "indices": [
         "68",
-        "FRA"
+        "FRA",
+        "1997-2014"
       ],
       "affichee": "Toifilou Maoulida",
       "alias": [
@@ -373,7 +405,8 @@
       "id": "l1-buteur-2000-pierre-emerick-aubameyang",
       "indices": [
         "68",
-        "GAB"
+        "GAB",
+        "2009-2026"
       ],
       "affichee": "Pierre-Emerick Aubameyang",
       "alias": [
@@ -384,7 +417,8 @@
       "id": "l1-buteur-2000-mickael-pagis",
       "indices": [
         "67",
-        "FRA"
+        "FRA",
+        "2001-2010"
       ],
       "affichee": "Mickaël Pagis",
       "alias": [
@@ -395,7 +429,8 @@
       "id": "l1-buteur-2000-radamel-falcao",
       "indices": [
         "65",
-        "COL"
+        "COL",
+        "2013-2019"
       ],
       "affichee": "Radamel Falcao",
       "alias": [
@@ -406,7 +441,8 @@
       "id": "l1-buteur-2000-romain-hamouma",
       "indices": [
         "63",
-        "FRA"
+        "FRA",
+        "2010-2023"
       ],
       "affichee": "Romain Hamouma",
       "alias": [
@@ -417,7 +453,8 @@
       "id": "l1-buteur-2000-memphis-depay",
       "indices": [
         "63",
-        "NED"
+        "NED",
+        "2017-2021"
       ],
       "affichee": "Memphis Depay",
       "alias": [
@@ -428,7 +465,8 @@
       "id": "l1-buteur-2000-remy-cabella",
       "indices": [
         "62",
-        "FRA"
+        "FRA",
+        "2009-"
       ],
       "affichee": "Rémy Cabella",
       "alias": [
@@ -439,7 +477,8 @@
       "id": "l1-buteur-2000-olivier-monterrubio",
       "indices": [
         "62",
-        "FRA"
+        "FRA",
+        "1996-2011"
       ],
       "affichee": "Olivier Monterrubio",
       "alias": [
@@ -450,7 +489,8 @@
       "id": "l1-buteur-2000-souleymane-camara",
       "indices": [
         "62",
-        "SEN"
+        "SEN",
+        "2001-2020"
       ],
       "affichee": "Souleymane Camara",
       "alias": [
@@ -461,7 +501,8 @@
       "id": "l1-buteur-2000-valere-germain",
       "indices": [
         "61",
-        "FRA"
+        "FRA",
+        "2013-2023"
       ],
       "affichee": "Valère Germain",
       "alias": [
@@ -472,7 +513,8 @@
       "id": "l1-buteur-2000-daniel-moreira",
       "indices": [
         "61",
-        "FRA"
+        "FRA",
+        "1996-2010"
       ],
       "affichee": "Daniel Moreira",
       "alias": [
@@ -483,7 +525,8 @@
       "id": "l1-buteur-2000-youssouf-hadji",
       "indices": [
         "61",
-        "MAR"
+        "MAR",
+        "1998-2017"
       ],
       "affichee": "Youssouf Hadji",
       "alias": [
@@ -494,7 +537,8 @@
       "id": "l1-buteur-2000-jean-claude-darcheville",
       "indices": [
         "60",
-        "FRA"
+        "FRA",
+        "1995-2010"
       ],
       "affichee": "Jean-Claude Darcheville",
       "alias": [
@@ -505,7 +549,8 @@
       "id": "l1-buteur-2000-martin-terrier",
       "indices": [
         "60",
-        "FRA"
+        "FRA",
+        "2016-2024"
       ],
       "affichee": "Martin Terrier",
       "alias": [
@@ -516,7 +561,8 @@
       "id": "l1-buteur-2000-lisandro-lopez",
       "indices": [
         "59",
-        "ARG"
+        "ARG",
+        "2009-2013"
       ],
       "affichee": "Lisandro López",
       "alias": [
@@ -527,7 +573,8 @@
       "id": "l1-buteur-2000-ilan",
       "indices": [
         "59",
-        "BRA"
+        "BRA",
+        "2004-2014"
       ],
       "affichee": "Ilan",
       "alias": []
@@ -536,7 +583,8 @@
       "id": "l1-buteur-2000-karl-toko-ekambi",
       "indices": [
         "59",
-        "CMR"
+        "CMR",
+        "2016-2024"
       ],
       "affichee": "Karl Toko Ekambi",
       "alias": [
@@ -548,7 +596,8 @@
       "id": "l1-buteur-2000-john-utaka",
       "indices": [
         "59",
-        "NGA"
+        "NGA",
+        "2002-2013"
       ],
       "affichee": "John Utaka",
       "alias": [
@@ -559,7 +608,8 @@
       "id": "l1-buteur-2000-elye-wahi",
       "indices": [
         "58",
-        "CIV"
+        "CIV",
+        "2020-"
       ],
       "affichee": "Elye Wahi",
       "alias": [
@@ -570,7 +620,8 @@
       "id": "l1-buteur-2000-cheick-diabate",
       "indices": [
         "58",
-        "MLI"
+        "MLI",
+        "2008-2018"
       ],
       "affichee": "Cheick Diabaté",
       "alias": [
@@ -581,7 +632,8 @@
       "id": "l1-buteur-2000-habib-diallo",
       "indices": [
         "58",
-        "SEN"
+        "SEN",
+        "2016-2026"
       ],
       "affichee": "Habib Diallo",
       "alias": [
