@@ -159,6 +159,14 @@
             {
               "id": "paris-saint-germain",
               "nom": "Paris Saint-Germain"
+            },
+            {
+              "id": "olympique-de-marseille",
+              "nom": "Olympique de Marseille"
+            },
+            {
+              "id": "olympique-lyonnais",
+              "nom": "Olympique lyonnais"
             }
           ]
         },
@@ -518,6 +526,42 @@
       "sous_categorie": "palmares",
       "titre": "Coupe du monde - Vainqueur de chaque édition",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-ol-buteurs-20",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "olympique-lyonnais",
+      "titre": "Olympique lyonnais - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-ol-capes-30",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "olympique-lyonnais",
+      "titre": "Olympique lyonnais - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-om-buteurs-20",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "olympique-de-marseille",
+      "titre": "Olympique de Marseille - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-om-capes-30",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "olympique-de-marseille",
+      "titre": "Olympique de Marseille - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
     },
     {
       "id": "foot-club-psg-buteurs-20",
