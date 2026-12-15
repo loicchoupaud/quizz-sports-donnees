@@ -1,0 +1,536 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-meilleur-buteur-saison",
+  "type": "fixe",
+  "titre": "Premier League - Meilleur buteur de chaque saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur buteur de la Premier League de chaque saison depuis 1992-93 (ex æquo : tous les joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (Premier League Golden Boot)",
+    "repli": null,
+    "recoupement": "infobox de la page de chacune des 34 saisons (joueurs et nombre de buts)",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "pl-mb-1992-93-teddy-sheringham",
+      "indices": [
+        "1992-93",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Teddy Sheringham",
+      "alias": [
+        "Sheringham"
+      ]
+    },
+    {
+      "id": "pl-mb-1993-94-andy-cole",
+      "indices": [
+        "1993-94",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Andy Cole",
+      "alias": [
+        "Cole",
+        "Andrew Cole"
+      ]
+    },
+    {
+      "id": "pl-mb-1994-95-alan-shearer",
+      "indices": [
+        "1994-95",
+        "ENG",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ]
+    },
+    {
+      "id": "pl-mb-1995-96-alan-shearer",
+      "indices": [
+        "1995-96",
+        "ENG",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ]
+    },
+    {
+      "id": "pl-mb-1996-97-alan-shearer",
+      "indices": [
+        "1996-97",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ]
+    },
+    {
+      "id": "pl-mb-1997-98-dion-dublin",
+      "indices": [
+        "1997-98",
+        "ENG",
+        "Coventry City"
+      ],
+      "affichee": "Dion Dublin",
+      "alias": [
+        "Dublin"
+      ]
+    },
+    {
+      "id": "pl-mb-1997-98-michael-owen",
+      "indices": [
+        "1997-98",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Michael Owen",
+      "alias": [
+        "Owen"
+      ]
+    },
+    {
+      "id": "pl-mb-1997-98-chris-sutton",
+      "indices": [
+        "1997-98",
+        "ENG",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Chris Sutton",
+      "alias": [
+        "Sutton"
+      ]
+    },
+    {
+      "id": "pl-mb-1998-99-jimmy-floyd-hasselbaink",
+      "indices": [
+        "1998-99",
+        "NED",
+        "Leeds United"
+      ],
+      "affichee": "Jimmy Floyd Hasselbaink",
+      "alias": [
+        "Hasselbaink",
+        "Jimmy Hasselbaink"
+      ]
+    },
+    {
+      "id": "pl-mb-1998-99-michael-owen",
+      "indices": [
+        "1998-99",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Michael Owen",
+      "alias": [
+        "Owen"
+      ]
+    },
+    {
+      "id": "pl-mb-1998-99-dwight-yorke",
+      "indices": [
+        "1998-99",
+        "TRI",
+        "Manchester United"
+      ],
+      "affichee": "Dwight Yorke",
+      "alias": [
+        "Yorke"
+      ]
+    },
+    {
+      "id": "pl-mb-1999-00-kevin-phillips",
+      "indices": [
+        "1999-00",
+        "ENG",
+        "Sunderland"
+      ],
+      "affichee": "Kevin Phillips",
+      "alias": [
+        "Phillips"
+      ]
+    },
+    {
+      "id": "pl-mb-2000-01-jimmy-floyd-hasselbaink",
+      "indices": [
+        "2000-01",
+        "NED",
+        "Chelsea"
+      ],
+      "affichee": "Jimmy Floyd Hasselbaink",
+      "alias": [
+        "Hasselbaink",
+        "Jimmy Hasselbaink"
+      ]
+    },
+    {
+      "id": "pl-mb-2001-02-thierry-henry",
+      "indices": [
+        "2001-02",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "pl-mb-2002-03-ruud-van-nistelrooy",
+      "indices": [
+        "2002-03",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "pl-mb-2003-04-thierry-henry",
+      "indices": [
+        "2003-04",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "pl-mb-2004-05-thierry-henry",
+      "indices": [
+        "2004-05",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "pl-mb-2005-06-thierry-henry",
+      "indices": [
+        "2005-06",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "pl-mb-2006-07-didier-drogba",
+      "indices": [
+        "2006-07",
+        "CIV",
+        "Chelsea"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "pl-mb-2007-08-cristiano-ronaldo",
+      "indices": [
+        "2007-08",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ]
+    },
+    {
+      "id": "pl-mb-2008-09-nicolas-anelka",
+      "indices": [
+        "2008-09",
+        "FRA",
+        "Chelsea"
+      ],
+      "affichee": "Nicolas Anelka",
+      "alias": [
+        "Anelka"
+      ]
+    },
+    {
+      "id": "pl-mb-2009-10-didier-drogba",
+      "indices": [
+        "2009-10",
+        "CIV",
+        "Chelsea"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "pl-mb-2010-11-dimitar-berbatov",
+      "indices": [
+        "2010-11",
+        "BUL",
+        "Manchester United"
+      ],
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ]
+    },
+    {
+      "id": "pl-mb-2010-11-carlos-tevez",
+      "indices": [
+        "2010-11",
+        "ARG",
+        "Manchester City"
+      ],
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ]
+    },
+    {
+      "id": "pl-mb-2011-12-robin-van-persie",
+      "indices": [
+        "2011-12",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Robin van Persie",
+      "alias": [
+        "van Persie",
+        "Persie"
+      ]
+    },
+    {
+      "id": "pl-mb-2012-13-robin-van-persie",
+      "indices": [
+        "2012-13",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Robin van Persie",
+      "alias": [
+        "van Persie",
+        "Persie"
+      ]
+    },
+    {
+      "id": "pl-mb-2013-14-luis-suarez",
+      "indices": [
+        "2013-14",
+        "URU",
+        "Liverpool"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "pl-mb-2014-15-sergio-aguero",
+      "indices": [
+        "2014-15",
+        "ARG",
+        "Manchester City"
+      ],
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero",
+        "Kun Agüero"
+      ]
+    },
+    {
+      "id": "pl-mb-2015-16-harry-kane",
+      "indices": [
+        "2015-16",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "pl-mb-2016-17-harry-kane",
+      "indices": [
+        "2016-17",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "pl-mb-2017-18-mohamed-salah",
+      "indices": [
+        "2017-18",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "pl-mb-2018-19-pierre-emerick-aubameyang",
+      "indices": [
+        "2018-19",
+        "GAB",
+        "Arsenal"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "pl-mb-2018-19-sadio-mane",
+      "indices": [
+        "2018-19",
+        "SEN",
+        "Liverpool"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "pl-mb-2018-19-mohamed-salah",
+      "indices": [
+        "2018-19",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "pl-mb-2019-20-jamie-vardy",
+      "indices": [
+        "2019-20",
+        "ENG",
+        "Leicester City"
+      ],
+      "affichee": "Jamie Vardy",
+      "alias": [
+        "Vardy"
+      ]
+    },
+    {
+      "id": "pl-mb-2020-21-harry-kane",
+      "indices": [
+        "2020-21",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "pl-mb-2021-22-son-heung-min",
+      "indices": [
+        "2021-22",
+        "KOR",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Son",
+        "Heung-min Son"
+      ]
+    },
+    {
+      "id": "pl-mb-2021-22-mohamed-salah",
+      "indices": [
+        "2021-22",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "pl-mb-2022-23-erling-haaland",
+      "indices": [
+        "2022-23",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "pl-mb-2023-24-erling-haaland",
+      "indices": [
+        "2023-24",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "pl-mb-2024-25-mohamed-salah",
+      "indices": [
+        "2024-25",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "pl-mb-2025-26-erling-haaland",
+      "indices": [
+        "2025-26",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

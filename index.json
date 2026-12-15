@@ -139,7 +139,7 @@
         {
           "id": "premier-league",
           "nom": "Premier League",
-          "sous_titre": "Champions, buteurs",
+          "sous_titre": "Champions, clubs, buteurs, entraîneurs, trophées, équipes types",
           "sous_categories": [
             {
               "id": "palmares",
@@ -148,6 +148,10 @@
             {
               "id": "joueurs-buteurs",
               "nom": "Joueurs et entraîneurs"
+            },
+            {
+              "id": "trophees",
+              "nom": "Trophées"
             }
           ]
         },
@@ -1914,13 +1918,22 @@
       "duree_secondes": 300
     },
     {
-      "id": "foot-pl-buteurs",
-      "version": "2026-12-08",
+      "id": "foot-pl-apparitions-50",
+      "version": "2026-12-15",
       "sport": "football",
       "categorie": "premier-league",
       "sous_categorie": "joueurs-buteurs",
-      "titre": "Premier League - Meilleurs buteurs de l’histoire (20)",
-      "duree_secondes": 300
+      "titre": "Premier League - Joueurs les plus utilisés (50)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-pl-buteurs",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Premier League - Buteurs à 100 buts ou plus",
+      "duree_secondes": 600
     },
     {
       "id": "foot-pl-champions",
@@ -1929,6 +1942,150 @@
       "categorie": "premier-league",
       "sous_categorie": "palmares",
       "titre": "Premier League - Champion de chaque saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-pl-clubs-historique",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "palmares",
+      "titre": "Premier League - Tous les clubs de l’histoire",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-pl-entraineurs-300-matchs",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Premier League - Entraîneurs à 300 matchs ou plus",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-pl-entraineurs-champions",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Premier League - Entraîneur champion de chaque saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-pl-equipes-types-1992-1999",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Équipes types PFA 1992-93 à 1999-00",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-pl-equipes-types-2000-2009",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Équipes types PFA 2000-01 à 2009-10",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-pl-equipes-types-2010-2019",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Équipes types PFA 2010-11 à 2019-20",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-pl-equipes-types-2020-2025",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Équipes types PFA 2020-21 à 2025-26",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-pl-gardien",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Gant d’or (meilleur gardien)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-pl-jeune",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Meilleur jeune PFA",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-pl-joueur",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Joueur de la saison",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-pl-joueurs-du-mois-1994-1999",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Joueur du mois 1994-95 à 1999-00",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-pl-joueurs-du-mois-2000-2009",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Joueur du mois 2000-01 à 2009-10",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-pl-joueurs-du-mois-2010-2019",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Joueur du mois 2010-11 à 2019-20",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-pl-joueurs-du-mois-2020-2025",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "trophees",
+      "titre": "Premier League - Joueur du mois 2020-21 à 2025-26",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-pl-meilleur-buteur-saison",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Premier League - Meilleur buteur de chaque saison",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-pl-palmares-clubs",
+      "version": "2026-12-15",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "palmares",
+      "titre": "Premier League - Palmarès par club depuis 1888-89",
       "duree_secondes": 300
     },
     {

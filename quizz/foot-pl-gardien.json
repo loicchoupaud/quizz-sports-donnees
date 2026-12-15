@@ -1,0 +1,316 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-gardien",
+  "type": "fixe",
+  "titre": "Premier League - Gant d’or (meilleur gardien)",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le gardien qui a reçu le Gant d’or de la Premier League (le plus de matchs sans but encaissé), saison par saison depuis 2004-05 (ex æquo : tous les gardiens)",
+  "source": {
+    "nom": "Wikipédia EN (Premier League Golden Glove)",
+    "recoupement": "aucun (source unique ; contrôles : saisons consécutives jusqu’à 2025-26, clubs et pays connus)",
+    "repli": null,
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "pl-gardien-2004-05-petr-cech",
+      "indices": [
+        "2004-05",
+        "CZE",
+        "Chelsea"
+      ],
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ]
+    },
+    {
+      "id": "pl-gardien-2005-06-pepe-reina",
+      "indices": [
+        "2005-06",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Pepe Reina",
+      "alias": [
+        "Reina"
+      ]
+    },
+    {
+      "id": "pl-gardien-2006-07-pepe-reina",
+      "indices": [
+        "2006-07",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Pepe Reina",
+      "alias": [
+        "Reina"
+      ]
+    },
+    {
+      "id": "pl-gardien-2007-08-pepe-reina",
+      "indices": [
+        "2007-08",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Pepe Reina",
+      "alias": [
+        "Reina"
+      ]
+    },
+    {
+      "id": "pl-gardien-2008-09-edwin-van-der-sar",
+      "indices": [
+        "2008-09",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ]
+    },
+    {
+      "id": "pl-gardien-2009-10-petr-cech",
+      "indices": [
+        "2009-10",
+        "CZE",
+        "Chelsea"
+      ],
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ]
+    },
+    {
+      "id": "pl-gardien-2010-11-joe-hart",
+      "indices": [
+        "2010-11",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Joe Hart",
+      "alias": [
+        "Hart"
+      ]
+    },
+    {
+      "id": "pl-gardien-2011-12-joe-hart",
+      "indices": [
+        "2011-12",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Joe Hart",
+      "alias": [
+        "Hart"
+      ]
+    },
+    {
+      "id": "pl-gardien-2012-13-joe-hart",
+      "indices": [
+        "2012-13",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Joe Hart",
+      "alias": [
+        "Hart"
+      ]
+    },
+    {
+      "id": "pl-gardien-2013-14-petr-cech",
+      "indices": [
+        "2013-14",
+        "CZE",
+        "Chelsea"
+      ],
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ]
+    },
+    {
+      "id": "pl-gardien-2013-14-wojciech-szczesny",
+      "indices": [
+        "2013-14",
+        "POL",
+        "Arsenal"
+      ],
+      "affichee": "Wojciech Szczęsny",
+      "alias": [
+        "Szczęsny"
+      ]
+    },
+    {
+      "id": "pl-gardien-2014-15-joe-hart",
+      "indices": [
+        "2014-15",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Joe Hart",
+      "alias": [
+        "Hart"
+      ]
+    },
+    {
+      "id": "pl-gardien-2015-16-petr-cech",
+      "indices": [
+        "2015-16",
+        "CZE",
+        "Arsenal"
+      ],
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ]
+    },
+    {
+      "id": "pl-gardien-2016-17-thibaut-courtois",
+      "indices": [
+        "2016-17",
+        "BEL",
+        "Chelsea"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "pl-gardien-2017-18-david-de-gea",
+      "indices": [
+        "2017-18",
+        "ESP",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ]
+    },
+    {
+      "id": "pl-gardien-2018-19-alisson",
+      "indices": [
+        "2018-19",
+        "BRA",
+        "Liverpool"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "pl-gardien-2019-20-ederson",
+      "indices": [
+        "2019-20",
+        "BRA",
+        "Manchester City"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "pl-gardien-2020-21-ederson",
+      "indices": [
+        "2020-21",
+        "BRA",
+        "Manchester City"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "pl-gardien-2021-22-alisson",
+      "indices": [
+        "2021-22",
+        "BRA",
+        "Liverpool"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "pl-gardien-2021-22-ederson",
+      "indices": [
+        "2021-22",
+        "BRA",
+        "Manchester City"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "pl-gardien-2022-23-david-de-gea",
+      "indices": [
+        "2022-23",
+        "ESP",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ]
+    },
+    {
+      "id": "pl-gardien-2023-24-david-raya",
+      "indices": [
+        "2023-24",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ]
+    },
+    {
+      "id": "pl-gardien-2024-25-david-raya",
+      "indices": [
+        "2024-25",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ]
+    },
+    {
+      "id": "pl-gardien-2024-25-matz-sels",
+      "indices": [
+        "2024-25",
+        "BEL",
+        "Nottingham Forest"
+      ],
+      "affichee": "Matz Sels",
+      "alias": [
+        "Sels"
+      ]
+    },
+    {
+      "id": "pl-gardien-2025-26-david-raya",
+      "indices": [
+        "2025-26",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

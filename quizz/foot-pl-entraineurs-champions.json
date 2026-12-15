@@ -1,0 +1,410 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-entraineurs-champions",
+  "type": "fixe",
+  "titre": "Premier League - Entraîneur champion de chaque saison",
+  "type_indice": "Saison, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite l’entraîneur champion d’Angleterre de chaque saison depuis 1992-93 (l’entraîneur en poste au 15 mai)",
+  "source": {
+    "nom": "Wikipédia EN (List of Premier League managers : dates de début et de fin de chaque passage)",
+    "repli": null,
+    "recoupement": "club champion de chaque saison identique au quizz « Champion de chaque saison » ; un seul entraîneur titulaire en poste au 15 mai",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "pl-ec-1992-93-alex-ferguson",
+      "indices": [
+        "1992-93",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-1993-94-alex-ferguson",
+      "indices": [
+        "1993-94",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-1994-95-kenny-dalglish",
+      "indices": [
+        "1994-95",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Kenny Dalglish",
+      "alias": [
+        "Dalglish"
+      ]
+    },
+    {
+      "id": "pl-ec-1995-96-alex-ferguson",
+      "indices": [
+        "1995-96",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-1996-97-alex-ferguson",
+      "indices": [
+        "1996-97",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-1997-98-arsene-wenger",
+      "indices": [
+        "1997-98",
+        "Arsenal"
+      ],
+      "affichee": "Arsène Wenger",
+      "alias": [
+        "Wenger"
+      ]
+    },
+    {
+      "id": "pl-ec-1998-99-alex-ferguson",
+      "indices": [
+        "1998-99",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-1999-00-alex-ferguson",
+      "indices": [
+        "1999-00",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-2000-01-alex-ferguson",
+      "indices": [
+        "2000-01",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-2001-02-arsene-wenger",
+      "indices": [
+        "2001-02",
+        "Arsenal"
+      ],
+      "affichee": "Arsène Wenger",
+      "alias": [
+        "Wenger"
+      ]
+    },
+    {
+      "id": "pl-ec-2002-03-alex-ferguson",
+      "indices": [
+        "2002-03",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-2003-04-arsene-wenger",
+      "indices": [
+        "2003-04",
+        "Arsenal"
+      ],
+      "affichee": "Arsène Wenger",
+      "alias": [
+        "Wenger"
+      ]
+    },
+    {
+      "id": "pl-ec-2004-05-jose-mourinho",
+      "indices": [
+        "2004-05",
+        "Chelsea"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "pl-ec-2005-06-jose-mourinho",
+      "indices": [
+        "2005-06",
+        "Chelsea"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "pl-ec-2006-07-alex-ferguson",
+      "indices": [
+        "2006-07",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-2007-08-alex-ferguson",
+      "indices": [
+        "2007-08",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-2008-09-alex-ferguson",
+      "indices": [
+        "2008-09",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-2009-10-carlo-ancelotti",
+      "indices": [
+        "2009-10",
+        "Chelsea"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "pl-ec-2010-11-alex-ferguson",
+      "indices": [
+        "2010-11",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-2011-12-roberto-mancini",
+      "indices": [
+        "2011-12",
+        "Manchester City"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "pl-ec-2012-13-alex-ferguson",
+      "indices": [
+        "2012-13",
+        "Manchester United"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-ec-2013-14-manuel-pellegrini",
+      "indices": [
+        "2013-14",
+        "Manchester City"
+      ],
+      "affichee": "Manuel Pellegrini",
+      "alias": [
+        "Pellegrini"
+      ]
+    },
+    {
+      "id": "pl-ec-2014-15-jose-mourinho",
+      "indices": [
+        "2014-15",
+        "Chelsea"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "pl-ec-2015-16-claudio-ranieri",
+      "indices": [
+        "2015-16",
+        "Leicester City"
+      ],
+      "affichee": "Claudio Ranieri",
+      "alias": [
+        "Ranieri"
+      ]
+    },
+    {
+      "id": "pl-ec-2016-17-antonio-conte",
+      "indices": [
+        "2016-17",
+        "Chelsea"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "pl-ec-2017-18-pep-guardiola",
+      "indices": [
+        "2017-18",
+        "Manchester City"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "pl-ec-2018-19-pep-guardiola",
+      "indices": [
+        "2018-19",
+        "Manchester City"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "pl-ec-2019-20-jurgen-klopp",
+      "indices": [
+        "2019-20",
+        "Liverpool"
+      ],
+      "affichee": "Jürgen Klopp",
+      "alias": [
+        "Klopp"
+      ]
+    },
+    {
+      "id": "pl-ec-2020-21-pep-guardiola",
+      "indices": [
+        "2020-21",
+        "Manchester City"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "pl-ec-2021-22-pep-guardiola",
+      "indices": [
+        "2021-22",
+        "Manchester City"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "pl-ec-2022-23-pep-guardiola",
+      "indices": [
+        "2022-23",
+        "Manchester City"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "pl-ec-2023-24-pep-guardiola",
+      "indices": [
+        "2023-24",
+        "Manchester City"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "pl-ec-2024-25-arne-slot",
+      "indices": [
+        "2024-25",
+        "Liverpool"
+      ],
+      "affichee": "Arne Slot",
+      "alias": [
+        "Slot"
+      ]
+    },
+    {
+      "id": "pl-ec-2025-26-mikel-arteta",
+      "indices": [
+        "2025-26",
+        "Arsenal"
+      ],
+      "affichee": "Mikel Arteta",
+      "alias": [
+        "Arteta"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

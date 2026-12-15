@@ -1,0 +1,1460 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-equipes-types-2010-2019",
+  "type": "fixe",
+  "titre": "Premier League - Équipes types PFA 2010-11 à 2019-20",
+  "type_indice": "Poste, pays, club",
+  "question": "Cite les joueurs de l’équipe type PFA de la Premier League de chaque saison, de 2010-11 à 2019-20 (un joueur sélectionné plusieurs fois apparaît à chaque saison)",
+  "source": {
+    "nom": "Wikipédia EN (PFA Team of the Year, années 1990 à 2020)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 11 joueurs dont 1 gardien par saison, saisons consécutives, pays et clubs connus). Pays = dernière sélection senior de l’infobox Wikipédia du joueur",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "pl-eq-2010-11-edwin-van-der-sar",
+      "indices": [
+        "Gardien",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-bacary-sagna",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Bacary Sagna",
+      "alias": [
+        "Sagna"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-nemanja-vidic",
+      "indices": [
+        "Défenseur",
+        "SRB",
+        "Manchester United"
+      ],
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-vincent-kompany",
+      "indices": [
+        "Défenseur",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Vincent Kompany",
+      "alias": [
+        "Kompany"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-ashley-cole",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Ashley Cole",
+      "alias": [
+        "Cole"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-nani",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Nani",
+      "alias": [],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-samir-nasri",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Samir Nasri",
+      "alias": [
+        "Nasri"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-jack-wilshere",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Jack Wilshere",
+      "alias": [
+        "Wilshere"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-gareth-bale",
+      "indices": [
+        "Milieu",
+        "WAL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-carlos-tevez",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Manchester City"
+      ],
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2010-11-dimitar-berbatov",
+      "indices": [
+        "Attaquant",
+        "BUL",
+        "Manchester United"
+      ],
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "pl-eq-2011-12-joe-hart",
+      "indices": [
+        "Gardien",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Joe Hart",
+      "alias": [
+        "Hart"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-kyle-walker",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-vincent-kompany",
+      "indices": [
+        "Défenseur",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Vincent Kompany",
+      "alias": [
+        "Kompany"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-fabricio-coloccini",
+      "indices": [
+        "Défenseur",
+        "ARG",
+        "Newcastle United"
+      ],
+      "affichee": "Fabricio Coloccini",
+      "alias": [
+        "Coloccini"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-leighton-baines",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Everton"
+      ],
+      "affichee": "Leighton Baines",
+      "alias": [
+        "Baines"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-david-silva",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Manchester City"
+      ],
+      "affichee": "David Silva",
+      "alias": [
+        "Silva"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-yaya-toure",
+      "indices": [
+        "Milieu",
+        "CIV",
+        "Manchester City"
+      ],
+      "affichee": "Yaya Touré",
+      "alias": [
+        "Touré"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-scott-parker",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Scott Parker",
+      "alias": [
+        "Parker"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-gareth-bale",
+      "indices": [
+        "Milieu",
+        "WAL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-robin-van-persie",
+      "indices": [
+        "Attaquant",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Robin van Persie",
+      "alias": [
+        "van Persie",
+        "Persie"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2011-12-wayne-rooney",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "pl-eq-2012-13-david-de-gea",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-pablo-zabaleta",
+      "indices": [
+        "Défenseur",
+        "ARG",
+        "Manchester City"
+      ],
+      "affichee": "Pablo Zabaleta",
+      "alias": [
+        "Zabaleta"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-jan-vertonghen",
+      "indices": [
+        "Défenseur",
+        "BEL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Jan Vertonghen",
+      "alias": [
+        "Vertonghen"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-rio-ferdinand",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-leighton-baines",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Everton"
+      ],
+      "affichee": "Leighton Baines",
+      "alias": [
+        "Baines"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-gareth-bale",
+      "indices": [
+        "Milieu",
+        "WAL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-juan-mata",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Chelsea"
+      ],
+      "affichee": "Juan Mata",
+      "alias": [
+        "Mata"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-michael-carrick",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Michael Carrick",
+      "alias": [
+        "Carrick"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-eden-hazard",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Chelsea"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-robin-van-persie",
+      "indices": [
+        "Attaquant",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Robin van Persie",
+      "alias": [
+        "van Persie",
+        "Persie"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2012-13-luis-suarez",
+      "indices": [
+        "Attaquant",
+        "URU",
+        "Liverpool"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "pl-eq-2013-14-petr-cech",
+      "indices": [
+        "Gardien",
+        "CZE",
+        "Chelsea"
+      ],
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-seamus-coleman",
+      "indices": [
+        "Défenseur",
+        "IRL",
+        "Everton"
+      ],
+      "affichee": "Séamus Coleman",
+      "alias": [
+        "Coleman"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-gary-cahill",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Gary Cahill",
+      "alias": [
+        "Cahill"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-vincent-kompany",
+      "indices": [
+        "Défenseur",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Vincent Kompany",
+      "alias": [
+        "Kompany"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-luke-shaw",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "Luke Shaw",
+      "alias": [
+        "Shaw"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-adam-lallana",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "Adam Lallana",
+      "alias": [
+        "Lallana"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-steven-gerrard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-yaya-toure",
+      "indices": [
+        "Milieu",
+        "CIV",
+        "Manchester City"
+      ],
+      "affichee": "Yaya Touré",
+      "alias": [
+        "Touré"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-eden-hazard",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Chelsea"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-daniel-sturridge",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Daniel Sturridge",
+      "alias": [
+        "Sturridge"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2013-14-luis-suarez",
+      "indices": [
+        "Attaquant",
+        "URU",
+        "Liverpool"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "pl-eq-2014-15-david-de-gea",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-branislav-ivanovic",
+      "indices": [
+        "Défenseur",
+        "SRB",
+        "Chelsea"
+      ],
+      "affichee": "Branislav Ivanović",
+      "alias": [
+        "Ivanović"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-john-terry",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "John Terry",
+      "alias": [
+        "Terry"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-gary-cahill",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Gary Cahill",
+      "alias": [
+        "Cahill"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-ryan-bertrand",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "Ryan Bertrand",
+      "alias": [
+        "Bertrand"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-alexis-sanchez",
+      "indices": [
+        "Milieu",
+        "CHI",
+        "Arsenal"
+      ],
+      "affichee": "Alexis Sánchez",
+      "alias": [
+        "Sánchez"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-nemanja-matic",
+      "indices": [
+        "Milieu",
+        "SRB",
+        "Chelsea"
+      ],
+      "affichee": "Nemanja Matić",
+      "alias": [
+        "Matić"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-philippe-coutinho",
+      "indices": [
+        "Milieu",
+        "BRA",
+        "Liverpool"
+      ],
+      "affichee": "Philippe Coutinho",
+      "alias": [
+        "Coutinho"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-eden-hazard",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Chelsea"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-diego-costa",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "Chelsea"
+      ],
+      "affichee": "Diego Costa",
+      "alias": [
+        "Costa"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2014-15-harry-kane",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "pl-eq-2015-16-david-de-gea",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-hector-bellerin",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "Héctor Bellerín",
+      "alias": [
+        "Bellerín"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-toby-alderweireld",
+      "indices": [
+        "Défenseur",
+        "BEL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Toby Alderweireld",
+      "alias": [
+        "Alderweireld"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-wes-morgan",
+      "indices": [
+        "Défenseur",
+        "JAM",
+        "Leicester City"
+      ],
+      "affichee": "Wes Morgan",
+      "alias": [
+        "Morgan"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-danny-rose",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Danny Rose",
+      "alias": [
+        "Rose"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-riyad-mahrez",
+      "indices": [
+        "Milieu",
+        "ALG",
+        "Leicester City"
+      ],
+      "affichee": "Riyad Mahrez",
+      "alias": [
+        "Mahrez"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-dele-alli",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Dele Alli",
+      "alias": [
+        "Alli"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-n-golo-kante",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Leicester City"
+      ],
+      "affichee": "N'Golo Kanté",
+      "alias": [
+        "Kanté"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-dimitri-payet",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "West Ham United"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-jamie-vardy",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Leicester City"
+      ],
+      "affichee": "Jamie Vardy",
+      "alias": [
+        "Vardy"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2015-16-harry-kane",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "pl-eq-2016-17-david-de-gea",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-kyle-walker",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-gary-cahill",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Gary Cahill",
+      "alias": [
+        "Cahill"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-david-luiz",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Chelsea"
+      ],
+      "affichee": "David Luiz",
+      "alias": [
+        "Luiz"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-danny-rose",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Danny Rose",
+      "alias": [
+        "Rose"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-eden-hazard",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Chelsea"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-dele-alli",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Dele Alli",
+      "alias": [
+        "Alli"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-n-golo-kante",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Chelsea"
+      ],
+      "affichee": "N'Golo Kanté",
+      "alias": [
+        "Kanté"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-sadio-mane",
+      "indices": [
+        "Milieu",
+        "SEN",
+        "Liverpool"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-harry-kane",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2016-17-romelu-lukaku",
+      "indices": [
+        "Attaquant",
+        "BEL",
+        "Everton"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "pl-eq-2017-18-david-de-gea",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-kyle-walker",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-nicolas-otamendi",
+      "indices": [
+        "Défenseur",
+        "ARG",
+        "Manchester City"
+      ],
+      "affichee": "Nicolás Otamendi",
+      "alias": [
+        "Otamendi"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-jan-vertonghen",
+      "indices": [
+        "Défenseur",
+        "BEL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Jan Vertonghen",
+      "alias": [
+        "Vertonghen"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-marcos-alonso",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Chelsea"
+      ],
+      "affichee": "Marcos Alonso",
+      "alias": [
+        "Alonso"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-david-silva",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Manchester City"
+      ],
+      "affichee": "David Silva",
+      "alias": [
+        "Silva"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-christian-eriksen",
+      "indices": [
+        "Milieu",
+        "DEN",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Christian Eriksen",
+      "alias": [
+        "Eriksen"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-kevin-de-bruyne",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-mohamed-salah",
+      "indices": [
+        "Attaquant",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-harry-kane",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2017-18-sergio-aguero",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Manchester City"
+      ],
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero",
+        "Kun Agüero"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "pl-eq-2018-19-ederson",
+      "indices": [
+        "Gardien",
+        "BRA",
+        "Manchester City"
+      ],
+      "affichee": "Ederson",
+      "alias": [],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-trent-alexander-arnold",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-virgil-van-dijk",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Liverpool"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-aymeric-laporte",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Manchester City"
+      ],
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-andy-robertson",
+      "indices": [
+        "Défenseur",
+        "SCO",
+        "Liverpool"
+      ],
+      "affichee": "Andy Robertson",
+      "alias": [
+        "Robertson"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-bernardo-silva",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester City"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-fernandinho",
+      "indices": [
+        "Milieu",
+        "BRA",
+        "Manchester City"
+      ],
+      "affichee": "Fernandinho",
+      "alias": [],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-paul-pogba",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Manchester United"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-raheem-sterling",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-sergio-aguero",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Manchester City"
+      ],
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero",
+        "Kun Agüero"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2018-19-sadio-mane",
+      "indices": [
+        "Attaquant",
+        "SEN",
+        "Liverpool"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "pl-eq-2019-20-nick-pope",
+      "indices": [
+        "Gardien",
+        "ENG",
+        "Burnley"
+      ],
+      "affichee": "Nick Pope",
+      "alias": [
+        "Pope"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-trent-alexander-arnold",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-virgil-van-dijk",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Liverpool"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-caglar-soyuncu",
+      "indices": [
+        "Défenseur",
+        "TUR",
+        "Leicester City"
+      ],
+      "affichee": "Çağlar Söyüncü",
+      "alias": [
+        "Söyüncü"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-andy-robertson",
+      "indices": [
+        "Défenseur",
+        "SCO",
+        "Liverpool"
+      ],
+      "affichee": "Andy Robertson",
+      "alias": [
+        "Robertson"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-kevin-de-bruyne",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-david-silva",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Manchester City"
+      ],
+      "affichee": "David Silva",
+      "alias": [
+        "Silva"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-jordan-henderson",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Jordan Henderson",
+      "alias": [
+        "Henderson"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-jamie-vardy",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Leicester City"
+      ],
+      "affichee": "Jamie Vardy",
+      "alias": [
+        "Vardy"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-pierre-emerick-aubameyang",
+      "indices": [
+        "Attaquant",
+        "GAB",
+        "Arsenal"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "pl-eq-2019-20-sadio-mane",
+      "indices": [
+        "Attaquant",
+        "SEN",
+        "Liverpool"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ],
+      "section": "2019-2020"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

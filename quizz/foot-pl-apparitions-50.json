@@ -1,0 +1,624 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-apparitions-50",
+  "type": "vivant",
+  "titre": "Premier League - Joueurs les plus utilisés (50)",
+  "type_indice": "Matchs, pays, poste",
+  "question": "Cite les 50 joueurs qui ont disputé le plus de matchs de Premier League (classement au 15 décembre 2026)",
+  "source": {
+    "nom": "Transfermarkt (Premier League, joueurs record, matchs de championnat)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (joueurs à plus de 500 matchs), 12 joueurs à 2 matchs près",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "pl-apps-james-milner",
+      "indices": [
+        "658",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "James Milner",
+      "alias": [
+        "Milner"
+      ]
+    },
+    {
+      "id": "pl-apps-gareth-barry",
+      "indices": [
+        "653",
+        "ENG",
+        "Milieu défensif"
+      ],
+      "affichee": "Gareth Barry",
+      "alias": [
+        "Barry"
+      ]
+    },
+    {
+      "id": "pl-apps-ryan-giggs",
+      "indices": [
+        "632",
+        "WAL",
+        "Milieu gauche"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ]
+    },
+    {
+      "id": "pl-apps-frank-lampard",
+      "indices": [
+        "611",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ]
+    },
+    {
+      "id": "pl-apps-david-james",
+      "indices": [
+        "572",
+        "ENG",
+        "Gardien de but"
+      ],
+      "affichee": "David James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "pl-apps-gary-speed",
+      "indices": [
+        "535",
+        "WAL",
+        "Milieu central"
+      ],
+      "affichee": "Gary Speed",
+      "alias": [
+        "Speed"
+      ]
+    },
+    {
+      "id": "pl-apps-emile-heskey",
+      "indices": [
+        "516",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Emile Heskey",
+      "alias": [
+        "Heskey"
+      ]
+    },
+    {
+      "id": "pl-apps-mark-schwarzer",
+      "indices": [
+        "514",
+        "AUS",
+        "Gardien de but"
+      ],
+      "affichee": "Mark Schwarzer",
+      "alias": [
+        "Schwarzer"
+      ]
+    },
+    {
+      "id": "pl-apps-jamie-carragher",
+      "indices": [
+        "508",
+        "ENG",
+        "Défenseur central"
+      ],
+      "affichee": "Jamie Carragher",
+      "alias": [
+        "Carragher"
+      ]
+    },
+    {
+      "id": "pl-apps-rio-ferdinand",
+      "indices": [
+        "504",
+        "ENG",
+        "Défenseur central"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ]
+    },
+    {
+      "id": "pl-apps-steven-gerrard",
+      "indices": [
+        "504",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ]
+    },
+    {
+      "id": "pl-apps-phil-neville",
+      "indices": [
+        "503",
+        "ENG",
+        "Arrière droit"
+      ],
+      "affichee": "Phil Neville",
+      "alias": [
+        "Neville"
+      ]
+    },
+    {
+      "id": "pl-apps-sol-campbell",
+      "indices": [
+        "503",
+        "ENG",
+        "Défenseur central"
+      ],
+      "affichee": "Sol Campbell",
+      "alias": [
+        "Campbell"
+      ]
+    },
+    {
+      "id": "pl-apps-paul-scholes",
+      "indices": [
+        "499",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ]
+    },
+    {
+      "id": "pl-apps-jermain-defoe",
+      "indices": [
+        "496",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Jermain Defoe",
+      "alias": [
+        "Defoe"
+      ]
+    },
+    {
+      "id": "pl-apps-john-terry",
+      "indices": [
+        "492",
+        "ENG",
+        "Défenseur central"
+      ],
+      "affichee": "John Terry",
+      "alias": [
+        "Terry"
+      ]
+    },
+    {
+      "id": "pl-apps-wayne-rooney",
+      "indices": [
+        "491",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    },
+    {
+      "id": "pl-apps-ashley-young",
+      "indices": [
+        "485",
+        "ENG",
+        "Arrière droit"
+      ],
+      "affichee": "Ashley Young",
+      "alias": [
+        "Young"
+      ]
+    },
+    {
+      "id": "pl-apps-michael-carrick",
+      "indices": [
+        "481",
+        "ENG",
+        "Milieu défensif"
+      ],
+      "affichee": "Michael Carrick",
+      "alias": [
+        "Carrick"
+      ]
+    },
+    {
+      "id": "pl-apps-jordan-henderson",
+      "indices": [
+        "472",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "Jordan Henderson",
+      "alias": [
+        "Henderson"
+      ]
+    },
+    {
+      "id": "pl-apps-sylvain-distin",
+      "indices": [
+        "469",
+        "FRA",
+        "Défenseur central"
+      ],
+      "affichee": "Sylvain Distin",
+      "alias": [
+        "Distin"
+      ]
+    },
+    {
+      "id": "pl-apps-peter-crouch",
+      "indices": [
+        "468",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Peter Crouch",
+      "alias": [
+        "Crouch"
+      ]
+    },
+    {
+      "id": "pl-apps-aaron-hughes",
+      "indices": [
+        "455",
+        "NIR",
+        "Défenseur central"
+      ],
+      "affichee": "Aaron Hughes",
+      "alias": [
+        "Hughes"
+      ]
+    },
+    {
+      "id": "pl-apps-shay-given",
+      "indices": [
+        "451",
+        "IRL",
+        "Gardien de but"
+      ],
+      "affichee": "Shay Given",
+      "alias": [
+        "Given"
+      ]
+    },
+    {
+      "id": "pl-apps-brad-friedel",
+      "indices": [
+        "450",
+        "USA",
+        "Gardien de but"
+      ],
+      "affichee": "Brad Friedel",
+      "alias": [
+        "Friedel"
+      ]
+    },
+    {
+      "id": "pl-apps-kyle-walker",
+      "indices": [
+        "446",
+        "ENG",
+        "Arrière droit"
+      ],
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "pl-apps-john-o-shea",
+      "indices": [
+        "446",
+        "IRL",
+        "Défenseur central"
+      ],
+      "affichee": "John O'Shea",
+      "alias": [
+        "O'Shea"
+      ]
+    },
+    {
+      "id": "pl-apps-petr-cech",
+      "indices": [
+        "443",
+        "CZE",
+        "Gardien de but"
+      ],
+      "affichee": "Petr Cech",
+      "alias": [
+        "Cech"
+      ]
+    },
+    {
+      "id": "pl-apps-kevin-davies",
+      "indices": [
+        "442",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Kevin Davies",
+      "alias": [
+        "Davies"
+      ]
+    },
+    {
+      "id": "pl-apps-alan-shearer",
+      "indices": [
+        "441",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ]
+    },
+    {
+      "id": "pl-apps-jussi-jaaskelainen",
+      "indices": [
+        "436",
+        "FIN",
+        "Gardien de but"
+      ],
+      "affichee": "Jussi Jääskeläinen",
+      "alias": [
+        "Jääskeläinen"
+      ]
+    },
+    {
+      "id": "pl-apps-richard-dunne",
+      "indices": [
+        "432",
+        "IRL",
+        "Défenseur central"
+      ],
+      "affichee": "Richard Dunne",
+      "alias": [
+        "Dunne"
+      ]
+    },
+    {
+      "id": "pl-apps-gareth-southgate",
+      "indices": [
+        "426",
+        "ENG",
+        "Défenseur central"
+      ],
+      "affichee": "Gareth Southgate",
+      "alias": [
+        "Southgate"
+      ]
+    },
+    {
+      "id": "pl-apps-james-ward-prowse",
+      "indices": [
+        "422",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "James Ward-Prowse",
+      "alias": [
+        "Ward-Prowse"
+      ]
+    },
+    {
+      "id": "pl-apps-leighton-baines",
+      "indices": [
+        "420",
+        "ENG",
+        "Arrière gauche"
+      ],
+      "affichee": "Leighton Baines",
+      "alias": [
+        "Baines"
+      ]
+    },
+    {
+      "id": "pl-apps-teddy-sheringham",
+      "indices": [
+        "417",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Teddy Sheringham",
+      "alias": [
+        "Sheringham"
+      ]
+    },
+    {
+      "id": "pl-apps-danny-murphy",
+      "indices": [
+        "417",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "Danny Murphy",
+      "alias": [
+        "Murphy"
+      ]
+    },
+    {
+      "id": "pl-apps-aaron-lennon",
+      "indices": [
+        "416",
+        "ENG",
+        "Ailier droit"
+      ],
+      "affichee": "Aaron Lennon",
+      "alias": [
+        "Lennon"
+      ]
+    },
+    {
+      "id": "pl-apps-david-de-gea",
+      "indices": [
+        "415",
+        "ESP",
+        "Gardien de but"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ]
+    },
+    {
+      "id": "pl-apps-andy-cole",
+      "indices": [
+        "414",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Andy Cole",
+      "alias": [
+        "Cole",
+        "Andrew Cole"
+      ]
+    },
+    {
+      "id": "pl-apps-mark-noble",
+      "indices": [
+        "414",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "Mark Noble",
+      "alias": [
+        "Noble"
+      ]
+    },
+    {
+      "id": "pl-apps-danny-welbeck",
+      "indices": [
+        "413",
+        "ENG",
+        "Avant-centre"
+      ],
+      "affichee": "Danny Welbeck",
+      "alias": [
+        "Welbeck"
+      ]
+    },
+    {
+      "id": "pl-apps-nicky-butt",
+      "indices": [
+        "411",
+        "ENG",
+        "Milieu défensif"
+      ],
+      "affichee": "Nicky Butt",
+      "alias": [
+        "Butt"
+      ]
+    },
+    {
+      "id": "pl-apps-stewart-downing",
+      "indices": [
+        "408",
+        "ENG",
+        "Milieu gauche"
+      ],
+      "affichee": "Stewart Downing",
+      "alias": [
+        "Downing"
+      ]
+    },
+    {
+      "id": "pl-apps-kevin-nolan",
+      "indices": [
+        "401",
+        "ENG",
+        "Milieu offensif"
+      ],
+      "affichee": "Kevin Nolan",
+      "alias": [
+        "Nolan"
+      ]
+    },
+    {
+      "id": "pl-apps-gary-neville",
+      "indices": [
+        "400",
+        "ENG",
+        "Arrière droit"
+      ],
+      "affichee": "Gary Neville",
+      "alias": [
+        "Neville"
+      ]
+    },
+    {
+      "id": "pl-apps-tim-howard",
+      "indices": [
+        "399",
+        "USA",
+        "Gardien de but"
+      ],
+      "affichee": "Tim Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "pl-apps-lee-bowyer",
+      "indices": [
+        "397",
+        "ENG",
+        "Milieu central"
+      ],
+      "affichee": "Lee Bowyer",
+      "alias": [
+        "Bowyer"
+      ]
+    },
+    {
+      "id": "pl-apps-theo-walcott",
+      "indices": [
+        "397",
+        "ENG",
+        "Ailier droit"
+      ],
+      "affichee": "Theo Walcott",
+      "alias": [
+        "Walcott"
+      ]
+    },
+    {
+      "id": "pl-apps-raheem-sterling",
+      "indices": [
+        "396",
+        "ENG",
+        "Ailier droit"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

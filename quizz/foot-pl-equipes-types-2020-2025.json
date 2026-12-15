@@ -1,0 +1,877 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-equipes-types-2020-2025",
+  "type": "fixe",
+  "titre": "Premier League - Équipes types PFA 2020-21 à 2025-26",
+  "type_indice": "Poste, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite les joueurs de l’équipe type PFA de la Premier League de chaque saison, de 2020-21 à 2025-26 (un joueur sélectionné plusieurs fois apparaît à chaque saison)",
+  "source": {
+    "nom": "Wikipédia EN (PFA Team of the Year, années 1990 à 2020)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 11 joueurs dont 1 gardien par saison, saisons consécutives, pays et clubs connus). Pays = dernière sélection senior de l’infobox Wikipédia du joueur",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "pl-eq-2020-21-ederson",
+      "indices": [
+        "Gardien",
+        "BRA",
+        "Manchester City"
+      ],
+      "affichee": "Ederson",
+      "alias": [],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-joao-cancelo",
+      "indices": [
+        "Défenseur",
+        "POR",
+        "Manchester City"
+      ],
+      "affichee": "João Cancelo",
+      "alias": [
+        "Cancelo"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-john-stones",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "John Stones",
+      "alias": [
+        "Stones"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-ruben-dias",
+      "indices": [
+        "Défenseur",
+        "POR",
+        "Manchester City"
+      ],
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-luke-shaw",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Luke Shaw",
+      "alias": [
+        "Shaw"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-kevin-de-bruyne",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-ilkay-gundogan",
+      "indices": [
+        "Milieu",
+        "GER",
+        "Manchester City"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-bruno-fernandes",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-harry-kane",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-mohamed-salah",
+      "indices": [
+        "Attaquant",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2020-21-son-heung-min",
+      "indices": [
+        "Attaquant",
+        "KOR",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Son",
+        "Heung-min Son"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-eq-2021-22-alisson-becker",
+      "indices": [
+        "Gardien",
+        "BRA",
+        "Liverpool"
+      ],
+      "affichee": "Alisson Becker",
+      "alias": [
+        "Alisson",
+        "Becker"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-trent-alexander-arnold",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-virgil-van-dijk",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Liverpool"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-antonio-rudiger",
+      "indices": [
+        "Défenseur",
+        "GER",
+        "Chelsea"
+      ],
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-joao-cancelo",
+      "indices": [
+        "Défenseur",
+        "POR",
+        "Manchester City"
+      ],
+      "affichee": "João Cancelo",
+      "alias": [
+        "Cancelo"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-bernardo-silva",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester City"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-thiago",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Thiago",
+      "alias": [],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-kevin-de-bruyne",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-sadio-mane",
+      "indices": [
+        "Attaquant",
+        "SEN",
+        "Liverpool"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2021-22-mohamed-salah",
+      "indices": [
+        "Attaquant",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-eq-2022-23-aaron-ramsdale",
+      "indices": [
+        "Gardien",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Aaron Ramsdale",
+      "alias": [
+        "Ramsdale"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-william-saliba",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-ruben-dias",
+      "indices": [
+        "Défenseur",
+        "POR",
+        "Manchester City"
+      ],
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-john-stones",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "John Stones",
+      "alias": [
+        "Stones"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-kieran-trippier",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Kieran Trippier",
+      "alias": [
+        "Trippier"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-martin-odegaard",
+      "indices": [
+        "Milieu",
+        "NOR",
+        "Arsenal"
+      ],
+      "affichee": "Martin Ødegaard",
+      "alias": [
+        "Ødegaard"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-rodri",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Manchester City"
+      ],
+      "affichee": "Rodri",
+      "alias": [],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-kevin-de-bruyne",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-harry-kane",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-erling-haaland",
+      "indices": [
+        "Attaquant",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2022-23-bukayo-saka",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-eq-2023-24-david-raya",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-kyle-walker",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-gabriel",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Arsenal"
+      ],
+      "affichee": "Gabriel",
+      "alias": [],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-virgil-van-dijk",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Liverpool"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-william-saliba",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-martin-odegaard",
+      "indices": [
+        "Milieu",
+        "NOR",
+        "Arsenal"
+      ],
+      "affichee": "Martin Ødegaard",
+      "alias": [
+        "Ødegaard"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-declan-rice",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-rodri",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Manchester City"
+      ],
+      "affichee": "Rodri",
+      "alias": [],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-ollie-watkins",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Ollie Watkins",
+      "alias": [
+        "Watkins"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-phil-foden",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2023-24-erling-haaland",
+      "indices": [
+        "Attaquant",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-eq-2024-25-matz-sels",
+      "indices": [
+        "Gardien",
+        "BEL",
+        "Nottingham Forest"
+      ],
+      "affichee": "Matz Sels",
+      "alias": [
+        "Sels"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-william-saliba",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-gabriel",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Arsenal"
+      ],
+      "affichee": "Gabriel",
+      "alias": [],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-virgil-van-dijk",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Liverpool"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-milos-kerkez",
+      "indices": [
+        "Défenseur",
+        "HUN",
+        "Bournemouth"
+      ],
+      "affichee": "Milos Kerkez",
+      "alias": [
+        "Kerkez"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-alexis-mac-allister",
+      "indices": [
+        "Milieu",
+        "ARG",
+        "Liverpool"
+      ],
+      "affichee": "Alexis Mac Allister",
+      "alias": [
+        "Allister",
+        "Mac Allister"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-ryan-gravenberch",
+      "indices": [
+        "Milieu",
+        "NED",
+        "Liverpool"
+      ],
+      "affichee": "Ryan Gravenberch",
+      "alias": [
+        "Gravenberch"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-declan-rice",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-mohamed-salah",
+      "indices": [
+        "Attaquant",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-alexander-isak",
+      "indices": [
+        "Attaquant",
+        "SWE",
+        "Newcastle United"
+      ],
+      "affichee": "Alexander Isak",
+      "alias": [
+        "Isak"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2024-25-chris-wood",
+      "indices": [
+        "Attaquant",
+        "NZL",
+        "Nottingham Forest"
+      ],
+      "affichee": "Chris Wood",
+      "alias": [
+        "Wood"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-eq-2025-26-david-raya",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-william-saliba",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-gabriel",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Arsenal"
+      ],
+      "affichee": "Gabriel",
+      "alias": [],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-jurrien-timber",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Jurriën Timber",
+      "alias": [
+        "Timber"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-nico-o-reilly",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Nico O'Reilly",
+      "alias": [
+        "O'Reilly"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-bruno-fernandes",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-rayan-cherki",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Manchester City"
+      ],
+      "affichee": "Rayan Cherki",
+      "alias": [
+        "Cherki"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-declan-rice",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-erling-haaland",
+      "indices": [
+        "Attaquant",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-antoine-semenyo",
+      "indices": [
+        "Attaquant",
+        "GHA",
+        "Bournemouth, Manchester City"
+      ],
+      "affichee": "Antoine Semenyo",
+      "alias": [
+        "Semenyo"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-eq-2025-26-igor-thiago",
+      "indices": [
+        "Attaquant",
+        "BRA",
+        "Brentford"
+      ],
+      "affichee": "Igor Thiago",
+      "alias": [
+        "Thiago"
+      ],
+      "section": "2025-2026"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

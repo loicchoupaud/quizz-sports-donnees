@@ -1,0 +1,1223 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-joueurs-du-mois-2000-2009",
+  "type": "fixe",
+  "titre": "Premier League - Joueur du mois 2000-01 à 2009-10",
+  "type_indice": "Mois, pays, club",
+  "question": "Cite le joueur du mois de la Premier League de chaque mois, de 2000-01 à 2009-10",
+  "source": {
+    "nom": "Wikipédia EN (Premier League Player of the Month)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : au plus un prix par mois sauf prix partagé (†), saisons complètes, clubs et pays connus)",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "pl-jm-2000-08-alan-smith",
+      "indices": [
+        "août",
+        "ENG",
+        "Leeds United"
+      ],
+      "affichee": "Alan Smith",
+      "alias": [
+        "Smith"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2000-09-tim-flowers",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Leicester City"
+      ],
+      "affichee": "Tim Flowers",
+      "alias": [
+        "Flowers"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2000-10-teddy-sheringham",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Teddy Sheringham",
+      "alias": [
+        "Sheringham"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2000-11-paul-robinson",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Leeds United"
+      ],
+      "affichee": "Paul Robinson",
+      "alias": [
+        "Robinson"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2000-12-james-beattie",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "James Beattie",
+      "alias": [
+        "Beattie"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2001-01-robbie-keane",
+      "indices": [
+        "janvier",
+        "IRL",
+        "Leeds United"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2001-02-stuart-pearce",
+      "indices": [
+        "février",
+        "ENG",
+        "West Ham United"
+      ],
+      "affichee": "Stuart Pearce",
+      "alias": [
+        "Pearce"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2001-03-steven-gerrard",
+      "indices": [
+        "mars",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2001-04-gary-mcallister",
+      "indices": [
+        "avril",
+        "SCO",
+        "Liverpool"
+      ],
+      "affichee": "Gary McAllister",
+      "alias": [
+        "McAllister"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-jm-2001-08-louis-saha",
+      "indices": [
+        "août",
+        "FRA",
+        "Fulham"
+      ],
+      "affichee": "Louis Saha",
+      "alias": [
+        "Saha"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2001-09-juan-sebastian-veron",
+      "indices": [
+        "septembre",
+        "ARG",
+        "Manchester United"
+      ],
+      "affichee": "Juan Sebastián Verón",
+      "alias": [
+        "Verón"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2001-10-rio-ferdinand",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Leeds United"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2001-11-danny-murphy",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Danny Murphy",
+      "alias": [
+        "Murphy"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2001-12-ruud-van-nistelrooy",
+      "indices": [
+        "décembre",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2002-01-marcus-bent",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Ipswich Town"
+      ],
+      "affichee": "Marcus Bent",
+      "alias": [
+        "Bent"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2002-02-ruud-van-nistelrooy",
+      "indices": [
+        "février",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2002-03-dennis-bergkamp",
+      "indices": [
+        "mars",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Dennis Bergkamp",
+      "alias": [
+        "Bergkamp"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2002-04-freddie-ljungberg",
+      "indices": [
+        "avril",
+        "SWE",
+        "Arsenal"
+      ],
+      "affichee": "Freddie Ljungberg",
+      "alias": [
+        "Ljungberg"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-jm-2002-08-sylvain-wiltord",
+      "indices": [
+        "août",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Sylvain Wiltord",
+      "alias": [
+        "Wiltord"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2002-09-thierry-henry",
+      "indices": [
+        "septembre",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2002-10-gianfranco-zola",
+      "indices": [
+        "octobre",
+        "ITA",
+        "Chelsea"
+      ],
+      "affichee": "Gianfranco Zola",
+      "alias": [
+        "Zola"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2002-11-james-beattie",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "James Beattie",
+      "alias": [
+        "Beattie"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2002-12-alan-shearer",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2003-01-paul-scholes",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2003-02-robert-pires",
+      "indices": [
+        "février",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Robert Pires",
+      "alias": [
+        "Pires"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2003-03-steven-gerrard",
+      "indices": [
+        "mars",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2003-04-ruud-van-nistelrooy",
+      "indices": [
+        "avril",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-jm-2003-08-teddy-sheringham",
+      "indices": [
+        "août",
+        "ENG",
+        "Portsmouth"
+      ],
+      "affichee": "Teddy Sheringham",
+      "alias": [
+        "Sheringham"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2003-09-frank-lampard",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2003-10-alan-shearer",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2003-11-jay-jay-okocha",
+      "indices": [
+        "novembre",
+        "NGA",
+        "Bolton Wanderers"
+      ],
+      "affichee": "Jay-Jay Okocha",
+      "alias": [
+        "Okocha"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2003-12-paul-scholes",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2004-01-thierry-henry",
+      "indices": [
+        "janvier",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2004-02-dennis-bergkamp",
+      "indices": [
+        "février",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Dennis Bergkamp",
+      "alias": [
+        "Bergkamp"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2004-02-edu",
+      "indices": [
+        "février",
+        "BRA",
+        "Arsenal"
+      ],
+      "affichee": "Edu",
+      "alias": [],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2004-03-mikael-forssell",
+      "indices": [
+        "mars",
+        "FIN",
+        "Birmingham City"
+      ],
+      "affichee": "Mikael Forssell",
+      "alias": [
+        "Forssell"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2004-04-thierry-henry",
+      "indices": [
+        "avril",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-jm-2004-08-jose-antonio-reyes",
+      "indices": [
+        "août",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "José Antonio Reyes",
+      "alias": [
+        "Reyes"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2004-09-ledley-king",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Ledley King",
+      "alias": [
+        "King"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2004-10-andrew-johnson",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Crystal Palace"
+      ],
+      "affichee": "Andrew Johnson",
+      "alias": [
+        "Johnson"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2004-11-arjen-robben",
+      "indices": [
+        "novembre",
+        "NED",
+        "Chelsea"
+      ],
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2004-12-steven-gerrard",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2005-01-john-terry",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "John Terry",
+      "alias": [
+        "Terry"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2005-02-wayne-rooney",
+      "indices": [
+        "février",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2005-03-joe-cole",
+      "indices": [
+        "mars",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Joe Cole",
+      "alias": [
+        "Cole"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2005-04-frank-lampard",
+      "indices": [
+        "avril",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-jm-2005-08-darren-bent",
+      "indices": [
+        "août",
+        "ENG",
+        "Charlton Athletic"
+      ],
+      "affichee": "Darren Bent",
+      "alias": [
+        "Bent"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2005-09-danny-murphy",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Charlton Athletic"
+      ],
+      "affichee": "Danny Murphy",
+      "alias": [
+        "Murphy"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2005-10-frank-lampard",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2005-11-robin-van-persie",
+      "indices": [
+        "novembre",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Robin van Persie",
+      "alias": [
+        "van Persie",
+        "Persie"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2005-12-wayne-rooney",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2006-01-anton-ferdinand",
+      "indices": [
+        "janvier",
+        "ENG",
+        "West Ham United"
+      ],
+      "affichee": "Anton Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2006-02-kevin-nolan",
+      "indices": [
+        "février",
+        "ENG",
+        "Bolton Wanderers"
+      ],
+      "affichee": "Kevin Nolan",
+      "alias": [
+        "Nolan"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2006-03-wayne-rooney",
+      "indices": [
+        "mars",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2006-04-steven-gerrard",
+      "indices": [
+        "avril",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-jm-2006-08-ryan-giggs",
+      "indices": [
+        "août",
+        "WAL",
+        "Manchester United"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2006-09-andrew-johnson",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Everton"
+      ],
+      "affichee": "Andrew Johnson",
+      "alias": [
+        "Johnson"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2006-10-paul-scholes",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2006-11-cristiano-ronaldo",
+      "indices": [
+        "novembre",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2006-12-cristiano-ronaldo",
+      "indices": [
+        "décembre",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2007-01-cesc-fabregas",
+      "indices": [
+        "janvier",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2007-02-ryan-giggs",
+      "indices": [
+        "février",
+        "WAL",
+        "Manchester United"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2007-03-petr-cech",
+      "indices": [
+        "mars",
+        "CZE",
+        "Chelsea"
+      ],
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2007-04-dimitar-berbatov",
+      "indices": [
+        "avril",
+        "BUL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2007-04-robbie-keane",
+      "indices": [
+        "avril",
+        "IRL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-jm-2007-08-micah-richards",
+      "indices": [
+        "août",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Micah Richards",
+      "alias": [
+        "Richards"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2007-09-cesc-fabregas",
+      "indices": [
+        "septembre",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2007-10-wayne-rooney",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2007-11-gabriel-agbonlahor",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Gabriel Agbonlahor",
+      "alias": [
+        "Agbonlahor"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2007-12-roque-santa-cruz",
+      "indices": [
+        "décembre",
+        "PAR",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Roque Santa Cruz",
+      "alias": [
+        "Cruz"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2008-01-cristiano-ronaldo",
+      "indices": [
+        "janvier",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2008-02-fernando-torres",
+      "indices": [
+        "février",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2008-03-cristiano-ronaldo",
+      "indices": [
+        "mars",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2008-04-ashley-young",
+      "indices": [
+        "avril",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Ashley Young",
+      "alias": [
+        "Young"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-jm-2008-08-deco",
+      "indices": [
+        "août",
+        "POR",
+        "Chelsea"
+      ],
+      "affichee": "Deco",
+      "alias": [],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2008-09-ashley-young",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Ashley Young",
+      "alias": [
+        "Young"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2008-10-frank-lampard",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2008-11-nicolas-anelka",
+      "indices": [
+        "novembre",
+        "FRA",
+        "Chelsea"
+      ],
+      "affichee": "Nicolas Anelka",
+      "alias": [
+        "Anelka"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2008-12-ashley-young",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Ashley Young",
+      "alias": [
+        "Young"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2009-01-nemanja-vidic",
+      "indices": [
+        "janvier",
+        "SRB",
+        "Manchester United"
+      ],
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2009-02-phil-jagielka",
+      "indices": [
+        "février",
+        "ENG",
+        "Everton"
+      ],
+      "affichee": "Phil Jagielka",
+      "alias": [
+        "Jagielka"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2009-03-steven-gerrard",
+      "indices": [
+        "mars",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2009-04-andrey-arshavin",
+      "indices": [
+        "avril",
+        "RUS",
+        "Arsenal"
+      ],
+      "affichee": "Andrey Arshavin",
+      "alias": [
+        "Arshavin"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-jm-2009-08-jermain-defoe",
+      "indices": [
+        "août",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Jermain Defoe",
+      "alias": [
+        "Defoe"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-jm-2009-09-fernando-torres",
+      "indices": [
+        "septembre",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-jm-2009-10-robin-van-persie",
+      "indices": [
+        "octobre",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Robin van Persie",
+      "alias": [
+        "van Persie",
+        "Persie"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-jm-2009-11-jimmy-bullard",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Hull City"
+      ],
+      "affichee": "Jimmy Bullard",
+      "alias": [
+        "Bullard"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-jm-2009-12-carlos-tevez",
+      "indices": [
+        "décembre",
+        "ARG",
+        "Manchester City"
+      ],
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-jm-2010-01-wayne-rooney",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-jm-2010-02-mark-schwarzer",
+      "indices": [
+        "février",
+        "AUS",
+        "Fulham"
+      ],
+      "affichee": "Mark Schwarzer",
+      "alias": [
+        "Schwarzer"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-jm-2010-03-florent-malouda",
+      "indices": [
+        "mars",
+        "FRA",
+        "Chelsea"
+      ],
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-jm-2010-04-gareth-bale",
+      "indices": [
+        "avril",
+        "WAL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ],
+      "section": "2009-2010"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

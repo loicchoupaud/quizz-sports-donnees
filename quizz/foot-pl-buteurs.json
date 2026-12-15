@@ -1,20 +1,20 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-15",
   "sport": "football",
   "categorie": "premier-league",
-  "type": "vivant",
   "tolerance_fautes": 0,
   "id": "foot-pl-buteurs",
-  "titre": "Premier League - Meilleurs buteurs de l’histoire (20)",
+  "type": "vivant",
+  "titre": "Premier League - Buteurs à 100 buts ou plus",
   "type_indice": "Buts, pays, années en PL, clubs",
-  "question": "Cite les 20 meilleurs buteurs de l’histoire de la Premier League (classement au 5 décembre 2026)",
-  "duree_secondes": 300,
+  "question": "Cite les 35 joueurs qui ont marqué au moins 100 buts en Premier League (classement au 15 décembre 2026)",
   "source": {
     "nom": "Wikipédia EN (footballers with 100 or more Premier League goals)",
     "repli": null,
     "recoupement": "site de la Premier League (top 10 seulement)",
-    "date_import": "2026-12-08"
+    "date_import": "2026-12-15"
   },
+  "duree_secondes": 600,
   "reponses": [
     {
       "id": "pl-buteur-alan-shearer",
@@ -256,6 +256,19 @@
       ]
     },
     {
+      "id": "pl-buteur-erling-haaland",
+      "indices": [
+        "125",
+        "NOR",
+        "2022-",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
       "id": "pl-buteur-nicolas-anelka",
       "indices": [
         "125",
@@ -269,19 +282,203 @@
       ]
     },
     {
-      "id": "pl-buteur-erling-haaland",
+      "id": "pl-buteur-dwight-yorke",
       "indices": [
-        "124",
-        "NOR",
-        "2022-",
-        "Manchester City"
+        "123",
+        "TRI",
+        "1992-2009",
+        "Aston Villa, Manchester United, Blackburn Rovers, Birmingham City, Sunderland"
       ],
-      "affichee": "Erling Haaland",
+      "affichee": "Dwight Yorke",
       "alias": [
-        "Haaland"
+        "Yorke"
+      ]
+    },
+    {
+      "id": "pl-buteur-raheem-sterling",
+      "indices": [
+        "123",
+        "ENG",
+        "2012-2025",
+        "Liverpool, Manchester City, Chelsea, Arsenal"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "id": "pl-buteur-romelu-lukaku",
+      "indices": [
+        "121",
+        "BEL",
+        "2011-2022",
+        "Chelsea, West Bromwich Albion, Everton, Manchester United"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "id": "pl-buteur-steven-gerrard",
+      "indices": [
+        "120",
+        "ENG",
+        "1998-2015",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ]
+    },
+    {
+      "id": "pl-buteur-ian-wright",
+      "indices": [
+        "113",
+        "ENG",
+        "1992-1999",
+        "Arsenal, West Ham United"
+      ],
+      "affichee": "Ian Wright",
+      "alias": [
+        "Wright"
+      ]
+    },
+    {
+      "id": "pl-buteur-sadio-mane",
+      "indices": [
+        "111",
+        "SEN",
+        "2014-2022",
+        "Southampton, Liverpool"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "pl-buteur-dion-dublin",
+      "indices": [
+        "111",
+        "ENG",
+        "1992-2004",
+        "Manchester United, Coventry City, Aston Villa"
+      ],
+      "affichee": "Dion Dublin",
+      "alias": [
+        "Dublin"
+      ]
+    },
+    {
+      "id": "pl-buteur-emile-heskey",
+      "indices": [
+        "110",
+        "ENG",
+        "1995-2012",
+        "Leicester City, Liverpool, Birmingham City, Wigan Athletic, Aston Villa"
+      ],
+      "affichee": "Emile Heskey",
+      "alias": [
+        "Heskey"
+      ]
+    },
+    {
+      "id": "pl-buteur-ryan-giggs",
+      "indices": [
+        "109",
+        "WAL",
+        "1992-2014",
+        "Manchester United"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ]
+    },
+    {
+      "id": "pl-buteur-peter-crouch",
+      "indices": [
+        "108",
+        "ENG",
+        "2002-2019",
+        "Aston Villa, Southampton, Liverpool, Portsmouth, Tottenham Hotspur, Stoke City, Burnley"
+      ],
+      "affichee": "Peter Crouch",
+      "alias": [
+        "Crouch"
+      ]
+    },
+    {
+      "id": "pl-buteur-paul-scholes",
+      "indices": [
+        "107",
+        "ENG",
+        "1994-2013",
+        "Manchester United"
+      ],
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ]
+    },
+    {
+      "id": "pl-buteur-darren-bent",
+      "indices": [
+        "106",
+        "ENG",
+        "2001-2014",
+        "Ipswich Town, Charlton Athletic, Tottenham Hotspur, Sunderland, Aston Villa, Fulham"
+      ],
+      "affichee": "Darren Bent",
+      "alias": [
+        "Bent"
+      ]
+    },
+    {
+      "id": "pl-buteur-didier-drogba",
+      "indices": [
+        "104",
+        "CIV",
+        "2004-2015",
+        "Chelsea"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "pl-buteur-cristiano-ronaldo",
+      "indices": [
+        "103",
+        "POR",
+        "2003-2022",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ]
+    },
+    {
+      "id": "pl-buteur-matt-le-tissier",
+      "indices": [
+        "100",
+        "ENG",
+        "1992-2002",
+        "Southampton"
+      ],
+      "affichee": "Matt Le Tissier",
+      "alias": [
+        "Tissier",
+        "Le Tissier"
       ]
     }
   ],
-  "personnes": true,
-  "sous_categorie": "joueurs-buteurs"
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
 }

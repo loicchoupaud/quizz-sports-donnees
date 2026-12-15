@@ -1,0 +1,288 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-palmares-clubs",
+  "type": "vivant",
+  "titre": "Premier League - Palmarès par club depuis 1888-89",
+  "type_indice": "Titres, années",
+  "question": "Cite les 24 clubs champions d’Angleterre depuis la création du championnat en 1888-89",
+  "source": {
+    "nom": "Wikipédia FR (palmarès du championnat d’Angleterre)",
+    "repli": null,
+    "recoupement": "champions depuis 1992-93 identiques au quizz « Champion de chaque saison » ; 127 saisons disputées, un champion chacune",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "pl-palmares-liverpool",
+      "indices": [
+        "20",
+        "1900-01, 1905-06, 1921-22, 1922-23, 1946-47, 1963-64, 1965-66, 1972-73, 1975-76, 1976-77, 1978-79, 1979-80, 1981-82, 1982-83, 1983-84, 1985-86, 1987-88, 1989-90, 2019-20, 2024-25"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "pl-palmares-manchester-united",
+      "indices": [
+        "20",
+        "1907-08, 1910-11, 1951-52, 1955-56, 1956-57, 1964-65, 1966-67, 1992-93, 1993-94, 1995-96, 1996-97, 1998-99, 1999-00, 2000-01, 2002-03, 2006-07, 2007-08, 2008-09, 2010-11, 2012-13"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd",
+        "Manchester United FC"
+      ]
+    },
+    {
+      "id": "pl-palmares-arsenal",
+      "indices": [
+        "14",
+        "1930-31, 1932-33, 1933-34, 1934-35, 1937-38, 1947-48, 1952-53, 1970-71, 1988-89, 1990-91, 1997-98, 2001-02, 2003-04, 2025-26"
+      ],
+      "affichee": "Arsenal",
+      "alias": [
+        "Arsenal FC",
+        "Gunners"
+      ]
+    },
+    {
+      "id": "pl-palmares-manchester-city",
+      "indices": [
+        "10",
+        "1936-37, 1967-68, 2011-12, 2013-14, 2017-18, 2018-19, 2020-21, 2021-22, 2022-23, 2023-24"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City",
+        "Manchester City FC"
+      ]
+    },
+    {
+      "id": "pl-palmares-everton",
+      "indices": [
+        "9",
+        "1890-91, 1914-15, 1927-28, 1931-32, 1938-39, 1962-63, 1969-70, 1984-85, 1986-87"
+      ],
+      "affichee": "Everton",
+      "alias": []
+    },
+    {
+      "id": "pl-palmares-aston-villa",
+      "indices": [
+        "7",
+        "1893-94, 1895-96, 1896-97, 1898-99, 1899-00, 1909-10, 1980-81"
+      ],
+      "affichee": "Aston Villa",
+      "alias": [
+        "Villa"
+      ]
+    },
+    {
+      "id": "pl-palmares-chelsea",
+      "indices": [
+        "6",
+        "1954-55, 2004-05, 2005-06, 2009-10, 2014-15, 2016-17"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "pl-palmares-sunderland",
+      "indices": [
+        "6",
+        "1891-92, 1892-93, 1894-95, 1901-02, 1912-13, 1935-36"
+      ],
+      "affichee": "Sunderland",
+      "alias": []
+    },
+    {
+      "id": "pl-palmares-newcastle-united",
+      "indices": [
+        "4",
+        "1904-05, 1906-07, 1908-09, 1926-27"
+      ],
+      "affichee": "Newcastle United",
+      "alias": [
+        "Newcastle"
+      ]
+    },
+    {
+      "id": "pl-palmares-sheffield-wednesday",
+      "indices": [
+        "4",
+        "1902-03, 1903-04, 1928-29, 1929-30"
+      ],
+      "affichee": "Sheffield Wednesday",
+      "alias": [
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "pl-palmares-blackburn-rovers",
+      "indices": [
+        "3",
+        "1911-12, 1913-14, 1994-95"
+      ],
+      "affichee": "Blackburn Rovers",
+      "alias": [
+        "Blackburn"
+      ]
+    },
+    {
+      "id": "pl-palmares-huddersfield-town",
+      "indices": [
+        "3",
+        "1923-24, 1924-25, 1925-26"
+      ],
+      "affichee": "Huddersfield Town",
+      "alias": [
+        "Huddersfield"
+      ]
+    },
+    {
+      "id": "pl-palmares-leeds-united",
+      "indices": [
+        "3",
+        "1968-69, 1973-74, 1991-92"
+      ],
+      "affichee": "Leeds United",
+      "alias": [
+        "Leeds"
+      ]
+    },
+    {
+      "id": "pl-palmares-wolverhampton-wanderers",
+      "indices": [
+        "3",
+        "1953-54, 1957-58, 1958-59"
+      ],
+      "affichee": "Wolverhampton Wanderers",
+      "alias": [
+        "Wolves",
+        "Wolverhampton"
+      ]
+    },
+    {
+      "id": "pl-palmares-burnley",
+      "indices": [
+        "2",
+        "1920-21, 1959-60"
+      ],
+      "affichee": "Burnley",
+      "alias": []
+    },
+    {
+      "id": "pl-palmares-derby-county",
+      "indices": [
+        "2",
+        "1971-72, 1974-75"
+      ],
+      "affichee": "Derby County",
+      "alias": [
+        "Derby"
+      ]
+    },
+    {
+      "id": "pl-palmares-portsmouth",
+      "indices": [
+        "2",
+        "1948-49, 1949-50"
+      ],
+      "affichee": "Portsmouth",
+      "alias": [
+        "Pompey"
+      ]
+    },
+    {
+      "id": "pl-palmares-preston-north-end",
+      "indices": [
+        "2",
+        "1888-89, 1889-90"
+      ],
+      "affichee": "Preston North End",
+      "alias": [
+        "Preston"
+      ]
+    },
+    {
+      "id": "pl-palmares-tottenham-hotspur",
+      "indices": [
+        "2",
+        "1950-51, 1960-61"
+      ],
+      "affichee": "Tottenham Hotspur",
+      "alias": [
+        "Tottenham",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "pl-palmares-ipswich-town",
+      "indices": [
+        "1",
+        "1961-62"
+      ],
+      "affichee": "Ipswich Town",
+      "alias": [
+        "Ipswich"
+      ]
+    },
+    {
+      "id": "pl-palmares-leicester-city",
+      "indices": [
+        "1",
+        "2015-16"
+      ],
+      "affichee": "Leicester City",
+      "alias": [
+        "Leicester"
+      ]
+    },
+    {
+      "id": "pl-palmares-nottingham-forest",
+      "indices": [
+        "1",
+        "1977-78"
+      ],
+      "affichee": "Nottingham Forest",
+      "alias": [
+        "Forest",
+        "Nottingham"
+      ]
+    },
+    {
+      "id": "pl-palmares-sheffield-united",
+      "indices": [
+        "1",
+        "1897-98"
+      ],
+      "affichee": "Sheffield United",
+      "alias": [
+        "Sheffield Utd"
+      ]
+    },
+    {
+      "id": "pl-palmares-west-bromwich-albion",
+      "indices": [
+        "1",
+        "1919-20"
+      ],
+      "affichee": "West Bromwich Albion",
+      "alias": [
+        "West Brom",
+        "WBA"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

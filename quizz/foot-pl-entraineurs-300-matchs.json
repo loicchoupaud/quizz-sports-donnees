@@ -1,0 +1,263 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-entraineurs-300-matchs",
+  "type": "vivant",
+  "titre": "Premier League - Entraîneurs à 300 matchs ou plus",
+  "type_indice": "Matchs, pays, période",
+  "question": "Cite les 20 entraîneurs qui ont dirigé au moins 300 matchs de Premier League (classement au 15 décembre 2026)",
+  "source": {
+    "nom": "Wikipédia EN (List of Premier League managers, entraîneurs à 300 matchs ou plus)",
+    "repli": null,
+    "recoupement": "liste des passages (même page) pour l’identité et l’entraîneur en poste ; source unique pour les totaux",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "pl-entraineur-arsene-wenger",
+      "indices": [
+        "828",
+        "FRA",
+        "1996-2018"
+      ],
+      "affichee": "Arsène Wenger",
+      "alias": [
+        "Wenger"
+      ]
+    },
+    {
+      "id": "pl-entraineur-alex-ferguson",
+      "indices": [
+        "810",
+        "SCO",
+        "1992-2013"
+      ],
+      "affichee": "Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Sir Alex Ferguson"
+      ]
+    },
+    {
+      "id": "pl-entraineur-david-moyes",
+      "indices": [
+        "768",
+        "SCO",
+        "2002-"
+      ],
+      "affichee": "David Moyes",
+      "alias": [
+        "Moyes"
+      ]
+    },
+    {
+      "id": "pl-entraineur-harry-redknapp",
+      "indices": [
+        "641",
+        "ENG",
+        "1994-2015"
+      ],
+      "affichee": "Harry Redknapp",
+      "alias": [
+        "Redknapp"
+      ]
+    },
+    {
+      "id": "pl-entraineur-sam-allardyce",
+      "indices": [
+        "541",
+        "ENG",
+        "2001-2023"
+      ],
+      "affichee": "Sam Allardyce",
+      "alias": [
+        "Allardyce"
+      ]
+    },
+    {
+      "id": "pl-entraineur-steve-bruce",
+      "indices": [
+        "476",
+        "ENG",
+        "2002-2021"
+      ],
+      "affichee": "Steve Bruce",
+      "alias": [
+        "Bruce"
+      ]
+    },
+    {
+      "id": "pl-entraineur-mark-hughes",
+      "indices": [
+        "466",
+        "WAL",
+        "2004-2018"
+      ],
+      "affichee": "Mark Hughes",
+      "alias": [
+        "Hughes"
+      ]
+    },
+    {
+      "id": "pl-entraineur-roy-hodgson",
+      "indices": [
+        "416",
+        "ENG",
+        "1997-2024"
+      ],
+      "affichee": "Roy Hodgson",
+      "alias": [
+        "Hodgson"
+      ]
+    },
+    {
+      "id": "pl-entraineur-pep-guardiola",
+      "indices": [
+        "380",
+        "ESP",
+        "2016-2026"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "pl-entraineur-eddie-howe",
+      "indices": [
+        "369",
+        "ENG",
+        "2015-2026"
+      ],
+      "affichee": "Eddie Howe",
+      "alias": [
+        "Howe"
+      ]
+    },
+    {
+      "id": "pl-entraineur-jose-mourinho",
+      "indices": [
+        "363",
+        "POR",
+        "2004-2021"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "pl-entraineur-martin-o-neill",
+      "indices": [
+        "359",
+        "NIR",
+        "1996-2013"
+      ],
+      "affichee": "Martin O'Neill",
+      "alias": [
+        "O'Neill"
+      ]
+    },
+    {
+      "id": "pl-entraineur-rafael-benitez",
+      "indices": [
+        "359",
+        "ESP",
+        "2004-2022"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "pl-entraineur-sean-dyche",
+      "indices": [
+        "351",
+        "ENG",
+        "2014-2026"
+      ],
+      "affichee": "Sean Dyche",
+      "alias": [
+        "Dyche"
+      ]
+    },
+    {
+      "id": "pl-entraineur-jurgen-klopp",
+      "indices": [
+        "334",
+        "GER",
+        "2015-2024"
+      ],
+      "affichee": "Jürgen Klopp",
+      "alias": [
+        "Klopp"
+      ]
+    },
+    {
+      "id": "pl-entraineur-alan-curbishley",
+      "indices": [
+        "328",
+        "ENG",
+        "1998-2008"
+      ],
+      "affichee": "Alan Curbishley",
+      "alias": [
+        "Curbishley"
+      ]
+    },
+    {
+      "id": "pl-entraineur-tony-pulis",
+      "indices": [
+        "322",
+        "WAL",
+        "2008-2017"
+      ],
+      "affichee": "Tony Pulis",
+      "alias": [
+        "Pulis"
+      ]
+    },
+    {
+      "id": "pl-entraineur-alan-pardew",
+      "indices": [
+        "320",
+        "ENG",
+        "2005-2018"
+      ],
+      "affichee": "Alan Pardew",
+      "alias": [
+        "Pardew"
+      ]
+    },
+    {
+      "id": "pl-entraineur-brendan-rodgers",
+      "indices": [
+        "312",
+        "NIR",
+        "2011-2023"
+      ],
+      "affichee": "Brendan Rodgers",
+      "alias": [
+        "Rodgers"
+      ]
+    },
+    {
+      "id": "pl-entraineur-joe-kinnear",
+      "indices": [
+        "302",
+        "IRL",
+        "1992-2009"
+      ],
+      "affichee": "Joe Kinnear",
+      "alias": [
+        "Kinnear"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

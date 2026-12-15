@@ -1,0 +1,433 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-jeune",
+  "type": "fixe",
+  "titre": "Premier League - Meilleur jeune PFA",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur jeune de l’année élu par les joueurs (PFA Young Player of the Year), saison par saison depuis 1992-93",
+  "source": {
+    "nom": "Wikipédia EN (PFA Young Player of the Year)",
+    "recoupement": "aucun (source unique ; contrôles : saisons consécutives jusqu’à 2025-26, clubs et pays connus)",
+    "repli": null,
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "pl-jeune-1992-93-ryan-giggs",
+      "indices": [
+        "1992-93",
+        "WAL",
+        "Manchester United"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ]
+    },
+    {
+      "id": "pl-jeune-1993-94-andy-cole",
+      "indices": [
+        "1993-94",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Andy Cole",
+      "alias": [
+        "Cole",
+        "Andrew Cole"
+      ]
+    },
+    {
+      "id": "pl-jeune-1994-95-robbie-fowler",
+      "indices": [
+        "1994-95",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Robbie Fowler",
+      "alias": [
+        "Fowler"
+      ]
+    },
+    {
+      "id": "pl-jeune-1995-96-robbie-fowler",
+      "indices": [
+        "1995-96",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Robbie Fowler",
+      "alias": [
+        "Fowler"
+      ]
+    },
+    {
+      "id": "pl-jeune-1996-97-david-beckham",
+      "indices": [
+        "1996-97",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "David Beckham",
+      "alias": [
+        "Beckham"
+      ]
+    },
+    {
+      "id": "pl-jeune-1997-98-michael-owen",
+      "indices": [
+        "1997-98",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Michael Owen",
+      "alias": [
+        "Owen"
+      ]
+    },
+    {
+      "id": "pl-jeune-1998-99-nicolas-anelka",
+      "indices": [
+        "1998-99",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Nicolas Anelka",
+      "alias": [
+        "Anelka"
+      ]
+    },
+    {
+      "id": "pl-jeune-1999-00-harry-kewell",
+      "indices": [
+        "1999-00",
+        "AUS",
+        "Leeds United"
+      ],
+      "affichee": "Harry Kewell",
+      "alias": [
+        "Kewell"
+      ]
+    },
+    {
+      "id": "pl-jeune-2000-01-steven-gerrard",
+      "indices": [
+        "2000-01",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ]
+    },
+    {
+      "id": "pl-jeune-2001-02-craig-bellamy",
+      "indices": [
+        "2001-02",
+        "WAL",
+        "Newcastle United"
+      ],
+      "affichee": "Craig Bellamy",
+      "alias": [
+        "Bellamy"
+      ]
+    },
+    {
+      "id": "pl-jeune-2002-03-jermaine-jenas",
+      "indices": [
+        "2002-03",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Jermaine Jenas",
+      "alias": [
+        "Jenas"
+      ]
+    },
+    {
+      "id": "pl-jeune-2003-04-scott-parker",
+      "indices": [
+        "2003-04",
+        "ENG",
+        "Charlton Athletic, Chelsea"
+      ],
+      "affichee": "Scott Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "pl-jeune-2004-05-wayne-rooney",
+      "indices": [
+        "2004-05",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    },
+    {
+      "id": "pl-jeune-2005-06-wayne-rooney",
+      "indices": [
+        "2005-06",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    },
+    {
+      "id": "pl-jeune-2006-07-cristiano-ronaldo",
+      "indices": [
+        "2006-07",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ]
+    },
+    {
+      "id": "pl-jeune-2007-08-cesc-fabregas",
+      "indices": [
+        "2007-08",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ]
+    },
+    {
+      "id": "pl-jeune-2008-09-ashley-young",
+      "indices": [
+        "2008-09",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Ashley Young",
+      "alias": [
+        "Young"
+      ]
+    },
+    {
+      "id": "pl-jeune-2009-10-james-milner",
+      "indices": [
+        "2009-10",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "James Milner",
+      "alias": [
+        "Milner"
+      ]
+    },
+    {
+      "id": "pl-jeune-2010-11-jack-wilshere",
+      "indices": [
+        "2010-11",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Jack Wilshere",
+      "alias": [
+        "Wilshere"
+      ]
+    },
+    {
+      "id": "pl-jeune-2011-12-kyle-walker",
+      "indices": [
+        "2011-12",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "pl-jeune-2012-13-gareth-bale",
+      "indices": [
+        "2012-13",
+        "WAL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "pl-jeune-2013-14-eden-hazard",
+      "indices": [
+        "2013-14",
+        "BEL",
+        "Chelsea"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "pl-jeune-2014-15-harry-kane",
+      "indices": [
+        "2014-15",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "pl-jeune-2015-16-dele-alli",
+      "indices": [
+        "2015-16",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Dele Alli",
+      "alias": [
+        "Alli"
+      ]
+    },
+    {
+      "id": "pl-jeune-2016-17-dele-alli",
+      "indices": [
+        "2016-17",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Dele Alli",
+      "alias": [
+        "Alli"
+      ]
+    },
+    {
+      "id": "pl-jeune-2017-18-leroy-sane",
+      "indices": [
+        "2017-18",
+        "GER",
+        "Manchester City"
+      ],
+      "affichee": "Leroy Sané",
+      "alias": [
+        "Sané"
+      ]
+    },
+    {
+      "id": "pl-jeune-2018-19-raheem-sterling",
+      "indices": [
+        "2018-19",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "id": "pl-jeune-2019-20-trent-alexander-arnold",
+      "indices": [
+        "2019-20",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ]
+    },
+    {
+      "id": "pl-jeune-2020-21-phil-foden",
+      "indices": [
+        "2020-21",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "pl-jeune-2021-22-phil-foden",
+      "indices": [
+        "2021-22",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "pl-jeune-2022-23-bukayo-saka",
+      "indices": [
+        "2022-23",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "pl-jeune-2023-24-cole-palmer",
+      "indices": [
+        "2023-24",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ]
+    },
+    {
+      "id": "pl-jeune-2024-25-morgan-rogers",
+      "indices": [
+        "2024-25",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Morgan Rogers",
+      "alias": [
+        "Rogers"
+      ]
+    },
+    {
+      "id": "pl-jeune-2025-26-nico-o-reilly",
+      "indices": [
+        "2025-26",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Nico O'Reilly",
+      "alias": [
+        "O'Reilly"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

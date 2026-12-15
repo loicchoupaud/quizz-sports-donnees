@@ -1,0 +1,1456 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-equipes-types-2000-2009",
+  "type": "fixe",
+  "titre": "Premier League - Équipes types PFA 2000-01 à 2009-10",
+  "type_indice": "Poste, pays, club",
+  "question": "Cite les joueurs de l’équipe type PFA de la Premier League de chaque saison, de 2000-01 à 2009-10 (un joueur sélectionné plusieurs fois apparaît à chaque saison)",
+  "source": {
+    "nom": "Wikipédia EN (PFA Team of the Year, années 1990 à 2020)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 11 joueurs dont 1 gardien par saison, saisons consécutives, pays et clubs connus). Pays = dernière sélection senior de l’infobox Wikipédia du joueur",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "pl-eq-2000-01-fabien-barthez",
+      "indices": [
+        "Gardien",
+        "FRA",
+        "Manchester United"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-stephen-carr",
+      "indices": [
+        "Défenseur",
+        "IRL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Stephen Carr",
+      "alias": [
+        "Carr"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-jaap-stam",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Jaap Stam",
+      "alias": [
+        "Stam"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-wes-brown",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wes Brown",
+      "alias": [
+        "Brown"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-sylvinho",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Arsenal"
+      ],
+      "affichee": "Sylvinho",
+      "alias": [],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-steven-gerrard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-roy-keane",
+      "indices": [
+        "Milieu",
+        "IRL",
+        "Manchester United"
+      ],
+      "affichee": "Roy Keane",
+      "alias": [
+        "Keane"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-patrick-vieira",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-ryan-giggs",
+      "indices": [
+        "Milieu",
+        "WAL",
+        "Manchester United"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-teddy-sheringham",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Teddy Sheringham",
+      "alias": [
+        "Sheringham"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2000-01-thierry-henry",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2000-2001"
+    },
+    {
+      "id": "pl-eq-2001-02-shay-given",
+      "indices": [
+        "Gardien",
+        "IRL",
+        "Newcastle United"
+      ],
+      "affichee": "Shay Given",
+      "alias": [
+        "Given"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-steve-finnan",
+      "indices": [
+        "Défenseur",
+        "IRL",
+        "Fulham"
+      ],
+      "affichee": "Steve Finnan",
+      "alias": [
+        "Finnan"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-rio-ferdinand",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Leeds United"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-sami-hyypia",
+      "indices": [
+        "Défenseur",
+        "FIN",
+        "Liverpool"
+      ],
+      "affichee": "Sami Hyypiä",
+      "alias": [
+        "Hyypiä"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-wayne-bridge",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "Wayne Bridge",
+      "alias": [
+        "Bridge"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-robert-pires",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Robert Pires",
+      "alias": [
+        "Pires"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-roy-keane",
+      "indices": [
+        "Milieu",
+        "IRL",
+        "Manchester United"
+      ],
+      "affichee": "Roy Keane",
+      "alias": [
+        "Keane"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-patrick-vieira",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-ryan-giggs",
+      "indices": [
+        "Milieu",
+        "WAL",
+        "Manchester United"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-ruud-van-nistelrooy",
+      "indices": [
+        "Attaquant",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2001-02-thierry-henry",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2001-2002"
+    },
+    {
+      "id": "pl-eq-2002-03-brad-friedel",
+      "indices": [
+        "Gardien",
+        "USA",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Brad Friedel",
+      "alias": [
+        "Friedel"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-stephen-carr",
+      "indices": [
+        "Défenseur",
+        "IRL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Stephen Carr",
+      "alias": [
+        "Carr"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-sol-campbell",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Sol Campbell",
+      "alias": [
+        "Campbell"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-william-gallas",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Chelsea"
+      ],
+      "affichee": "William Gallas",
+      "alias": [
+        "Gallas"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-ashley-cole",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Ashley Cole",
+      "alias": [
+        "Cole"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-robert-pires",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Robert Pires",
+      "alias": [
+        "Pires"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-patrick-vieira",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-paul-scholes",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-kieron-dyer",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Kieron Dyer",
+      "alias": [
+        "Dyer"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-thierry-henry",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2002-03-alan-shearer",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ],
+      "section": "2002-2003"
+    },
+    {
+      "id": "pl-eq-2003-04-tim-howard",
+      "indices": [
+        "Gardien",
+        "USA",
+        "Manchester United"
+      ],
+      "affichee": "Tim Howard",
+      "alias": [
+        "Howard"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-lauren",
+      "indices": [
+        "Défenseur",
+        "CMR",
+        "Arsenal"
+      ],
+      "affichee": "Lauren",
+      "alias": [],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-sol-campbell",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Sol Campbell",
+      "alias": [
+        "Campbell"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-john-terry",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "John Terry",
+      "alias": [
+        "Terry"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-ashley-cole",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Ashley Cole",
+      "alias": [
+        "Cole"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-steven-gerrard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-frank-lampard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-patrick-vieira",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-robert-pires",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Robert Pires",
+      "alias": [
+        "Pires"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-thierry-henry",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2003-04-ruud-van-nistelrooy",
+      "indices": [
+        "Attaquant",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ],
+      "section": "2003-2004"
+    },
+    {
+      "id": "pl-eq-2004-05-petr-cech",
+      "indices": [
+        "Gardien",
+        "CZE",
+        "Chelsea"
+      ],
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-gary-neville",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Gary Neville",
+      "alias": [
+        "Neville"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-john-terry",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "John Terry",
+      "alias": [
+        "Terry"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-rio-ferdinand",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-ashley-cole",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Ashley Cole",
+      "alias": [
+        "Cole"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-shaun-wright-phillips",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Shaun Wright-Phillips",
+      "alias": [
+        "Wright-Phillips"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-steven-gerrard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-frank-lampard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-arjen-robben",
+      "indices": [
+        "Milieu",
+        "NED",
+        "Chelsea"
+      ],
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-andrew-johnson",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Crystal Palace"
+      ],
+      "affichee": "Andrew Johnson",
+      "alias": [
+        "Johnson"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2004-05-thierry-henry",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2004-2005"
+    },
+    {
+      "id": "pl-eq-2005-06-shay-given",
+      "indices": [
+        "Gardien",
+        "IRL",
+        "Newcastle United"
+      ],
+      "affichee": "Shay Given",
+      "alias": [
+        "Given"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-pascal-chimbonda",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Wigan Athletic"
+      ],
+      "affichee": "Pascal Chimbonda",
+      "alias": [
+        "Chimbonda"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-john-terry",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "John Terry",
+      "alias": [
+        "Terry"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-jamie-carragher",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Jamie Carragher",
+      "alias": [
+        "Carragher"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-william-gallas",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Chelsea"
+      ],
+      "affichee": "William Gallas",
+      "alias": [
+        "Gallas"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-cristiano-ronaldo",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-steven-gerrard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-frank-lampard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-joe-cole",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Joe Cole",
+      "alias": [
+        "Cole"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-thierry-henry",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2005-06-wayne-rooney",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ],
+      "section": "2005-2006"
+    },
+    {
+      "id": "pl-eq-2006-07-edwin-van-der-sar",
+      "indices": [
+        "Gardien",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-gary-neville",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Gary Neville",
+      "alias": [
+        "Neville"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-rio-ferdinand",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-nemanja-vidic",
+      "indices": [
+        "Défenseur",
+        "SRB",
+        "Manchester United"
+      ],
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-patrice-evra",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Manchester United"
+      ],
+      "affichee": "Patrice Evra",
+      "alias": [
+        "Evra"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-cristiano-ronaldo",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-steven-gerrard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-paul-scholes",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Paul Scholes",
+      "alias": [
+        "Scholes"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-ryan-giggs",
+      "indices": [
+        "Milieu",
+        "WAL",
+        "Manchester United"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-didier-drogba",
+      "indices": [
+        "Attaquant",
+        "CIV",
+        "Chelsea"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2006-07-dimitar-berbatov",
+      "indices": [
+        "Attaquant",
+        "BUL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ],
+      "section": "2006-2007"
+    },
+    {
+      "id": "pl-eq-2007-08-david-james",
+      "indices": [
+        "Gardien",
+        "ENG",
+        "Portsmouth"
+      ],
+      "affichee": "David James",
+      "alias": [
+        "James"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-bacary-sagna",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Bacary Sagna",
+      "alias": [
+        "Sagna"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-rio-ferdinand",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-nemanja-vidic",
+      "indices": [
+        "Défenseur",
+        "SRB",
+        "Manchester United"
+      ],
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-gael-clichy",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Gaël Clichy",
+      "alias": [
+        "Clichy"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-cristiano-ronaldo",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-steven-gerrard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-cesc-fabregas",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-ashley-young",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Ashley Young",
+      "alias": [
+        "Young"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-emmanuel-adebayor",
+      "indices": [
+        "Attaquant",
+        "TOG",
+        "Arsenal"
+      ],
+      "affichee": "Emmanuel Adebayor",
+      "alias": [
+        "Adebayor"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2007-08-fernando-torres",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ],
+      "section": "2007-2008"
+    },
+    {
+      "id": "pl-eq-2008-09-edwin-van-der-sar",
+      "indices": [
+        "Gardien",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-glen-johnson",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Portsmouth"
+      ],
+      "affichee": "Glen Johnson",
+      "alias": [
+        "Johnson"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-rio-ferdinand",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-nemanja-vidic",
+      "indices": [
+        "Défenseur",
+        "SRB",
+        "Manchester United"
+      ],
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-patrice-evra",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Manchester United"
+      ],
+      "affichee": "Patrice Evra",
+      "alias": [
+        "Evra"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-cristiano-ronaldo",
+      "indices": [
+        "Milieu",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-steven-gerrard",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steven Gerrard",
+      "alias": [
+        "Gerrard"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-ryan-giggs",
+      "indices": [
+        "Milieu",
+        "WAL",
+        "Manchester United"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-ashley-young",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Ashley Young",
+      "alias": [
+        "Young"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-nicolas-anelka",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Chelsea"
+      ],
+      "affichee": "Nicolas Anelka",
+      "alias": [
+        "Anelka"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2008-09-fernando-torres",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "Liverpool"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ],
+      "section": "2008-2009"
+    },
+    {
+      "id": "pl-eq-2009-10-joe-hart",
+      "indices": [
+        "Gardien",
+        "ENG",
+        "Birmingham City"
+      ],
+      "affichee": "Joe Hart",
+      "alias": [
+        "Hart"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-branislav-ivanovic",
+      "indices": [
+        "Défenseur",
+        "SRB",
+        "Chelsea"
+      ],
+      "affichee": "Branislav Ivanović",
+      "alias": [
+        "Ivanović"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-thomas-vermaelen",
+      "indices": [
+        "Défenseur",
+        "BEL",
+        "Arsenal"
+      ],
+      "affichee": "Thomas Vermaelen",
+      "alias": [
+        "Vermaelen"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-richard-dunne",
+      "indices": [
+        "Défenseur",
+        "IRL",
+        "Aston Villa"
+      ],
+      "affichee": "Richard Dunne",
+      "alias": [
+        "Dunne"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-patrice-evra",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "Manchester United"
+      ],
+      "affichee": "Patrice Evra",
+      "alias": [
+        "Evra"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-antonio-valencia",
+      "indices": [
+        "Milieu",
+        "ECU",
+        "Manchester United"
+      ],
+      "affichee": "Antonio Valencia",
+      "alias": [
+        "Valencia"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-cesc-fabregas",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Arsenal"
+      ],
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-darren-fletcher",
+      "indices": [
+        "Milieu",
+        "SCO",
+        "Manchester United"
+      ],
+      "affichee": "Darren Fletcher",
+      "alias": [
+        "Fletcher"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-james-milner",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "James Milner",
+      "alias": [
+        "Milner"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-wayne-rooney",
+      "indices": [
+        "Attaquant",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "pl-eq-2009-10-didier-drogba",
+      "indices": [
+        "Attaquant",
+        "CIV",
+        "Chelsea"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ],
+      "section": "2009-2010"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

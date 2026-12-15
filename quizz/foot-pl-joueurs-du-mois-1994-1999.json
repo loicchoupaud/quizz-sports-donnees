@@ -1,0 +1,767 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-joueurs-du-mois-1994-1999",
+  "type": "fixe",
+  "titre": "Premier League - Joueur du mois 1994-95 à 1999-00",
+  "type_indice": "Mois, pays, club",
+  "question": "Cite le joueur du mois de la Premier League de chaque mois, de 1994-95 à 1999-00 (premier prix en août 1994)",
+  "source": {
+    "nom": "Wikipédia EN (Premier League Player of the Month)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : au plus un prix par mois sauf prix partagé (†), saisons complètes, clubs et pays connus)",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "pl-jm-1994-08-jurgen-klinsmann",
+      "indices": [
+        "août",
+        "GER",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1994-09-rob-lee",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Rob Lee",
+      "alias": [
+        "Lee"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1994-10-paul-ince",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Paul Ince",
+      "alias": [
+        "Ince"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1994-11-alan-shearer",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1994-11-chris-sutton",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Chris Sutton",
+      "alias": [
+        "Sutton"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1994-12-matt-le-tissier",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "Matt Le Tissier",
+      "alias": [
+        "Tissier",
+        "Le Tissier"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1995-01-chris-waddle",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Sheffield Wednesday"
+      ],
+      "affichee": "Chris Waddle",
+      "alias": [
+        "Waddle"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1995-02-duncan-ferguson",
+      "indices": [
+        "février",
+        "SCO",
+        "Everton"
+      ],
+      "affichee": "Duncan Ferguson",
+      "alias": [
+        "Ferguson"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1995-03-tony-yeboah",
+      "indices": [
+        "mars",
+        "GHA",
+        "Leeds United"
+      ],
+      "affichee": "Tony Yeboah",
+      "alias": [
+        "Yeboah"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1995-04-david-seaman",
+      "indices": [
+        "avril",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "David Seaman",
+      "alias": [
+        "Seaman"
+      ],
+      "section": "1994-1995"
+    },
+    {
+      "id": "pl-jm-1995-08-david-ginola",
+      "indices": [
+        "août",
+        "FRA",
+        "Newcastle United"
+      ],
+      "affichee": "David Ginola",
+      "alias": [
+        "Ginola"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1995-09-tony-yeboah",
+      "indices": [
+        "septembre",
+        "GHA",
+        "Leeds United"
+      ],
+      "affichee": "Tony Yeboah",
+      "alias": [
+        "Yeboah"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1995-10-trevor-sinclair",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Queens Park Rangers"
+      ],
+      "affichee": "Trevor Sinclair",
+      "alias": [
+        "Sinclair"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1995-11-rob-lee",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Rob Lee",
+      "alias": [
+        "Lee"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1995-12-robbie-fowler",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Robbie Fowler",
+      "alias": [
+        "Fowler"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1996-01-stan-collymore",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Stan Collymore",
+      "alias": [
+        "Collymore"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1996-01-robbie-fowler",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Robbie Fowler",
+      "alias": [
+        "Fowler"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1996-02-dwight-yorke",
+      "indices": [
+        "février",
+        "TRI",
+        "Aston Villa"
+      ],
+      "affichee": "Dwight Yorke",
+      "alias": [
+        "Yorke"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1996-03-eric-cantona",
+      "indices": [
+        "mars",
+        "FRA",
+        "Manchester United"
+      ],
+      "affichee": "Eric Cantona",
+      "alias": [
+        "Cantona"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1996-04-andrei-kanchelskis",
+      "indices": [
+        "avril",
+        "RUS",
+        "Everton"
+      ],
+      "affichee": "Andrei Kanchelskis",
+      "alias": [
+        "Kanchelskis"
+      ],
+      "section": "1995-1996"
+    },
+    {
+      "id": "pl-jm-1996-08-david-beckham",
+      "indices": [
+        "août",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "David Beckham",
+      "alias": [
+        "Beckham"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1996-09-patrik-berger",
+      "indices": [
+        "septembre",
+        "CZE",
+        "Liverpool"
+      ],
+      "affichee": "Patrik Berger",
+      "alias": [
+        "Berger"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1996-10-matt-le-tissier",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "Matt Le Tissier",
+      "alias": [
+        "Tissier",
+        "Le Tissier"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1996-11-ian-wright",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Ian Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1996-12-gianfranco-zola",
+      "indices": [
+        "décembre",
+        "ITA",
+        "Chelsea"
+      ],
+      "affichee": "Gianfranco Zola",
+      "alias": [
+        "Zola"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1997-01-tim-flowers",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Tim Flowers",
+      "alias": [
+        "Flowers"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1997-02-robbie-earle",
+      "indices": [
+        "février",
+        "JAM",
+        "Wimbledon"
+      ],
+      "affichee": "Robbie Earle",
+      "alias": [
+        "Earle"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1997-03-juninho-paulista",
+      "indices": [
+        "mars",
+        "BRA",
+        "Middlesbrough"
+      ],
+      "affichee": "Juninho Paulista",
+      "alias": [
+        "Juninho",
+        "Paulista"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1997-04-mickey-evans",
+      "indices": [
+        "avril",
+        "IRL",
+        "Southampton"
+      ],
+      "affichee": "Mickey Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "1996-1997"
+    },
+    {
+      "id": "pl-jm-1997-08-dennis-bergkamp",
+      "indices": [
+        "août",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Dennis Bergkamp",
+      "alias": [
+        "Bergkamp"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1997-09-dennis-bergkamp",
+      "indices": [
+        "septembre",
+        "NED",
+        "Arsenal"
+      ],
+      "affichee": "Dennis Bergkamp",
+      "alias": [
+        "Bergkamp"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1997-10-paulo-wanchope",
+      "indices": [
+        "octobre",
+        "CRC",
+        "Derby County"
+      ],
+      "affichee": "Paulo Wanchope",
+      "alias": [
+        "Wanchope"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1997-11-andy-cole",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Andy Cole",
+      "alias": [
+        "Cole",
+        "Andrew Cole"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1997-11-kevin-davies",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Southampton"
+      ],
+      "affichee": "Kevin Davies",
+      "alias": [
+        "Davies"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1997-12-steve-mcmanaman",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Steve McManaman",
+      "alias": [
+        "McManaman"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1998-01-dion-dublin",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Coventry City"
+      ],
+      "affichee": "Dion Dublin",
+      "alias": [
+        "Dublin"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1998-02-chris-sutton",
+      "indices": [
+        "février",
+        "ENG",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Chris Sutton",
+      "alias": [
+        "Sutton"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1998-03-alex-manninger",
+      "indices": [
+        "mars",
+        "AUT",
+        "Arsenal"
+      ],
+      "affichee": "Alex Manninger",
+      "alias": [
+        "Manninger"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1998-04-emmanuel-petit",
+      "indices": [
+        "avril",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Emmanuel Petit",
+      "alias": [
+        "Petit"
+      ],
+      "section": "1997-1998"
+    },
+    {
+      "id": "pl-jm-1998-08-michael-owen",
+      "indices": [
+        "août",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Michael Owen",
+      "alias": [
+        "Owen"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1998-09-alan-shearer",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1998-10-roy-keane",
+      "indices": [
+        "octobre",
+        "IRL",
+        "Manchester United"
+      ],
+      "affichee": "Roy Keane",
+      "alias": [
+        "Keane"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1998-11-dion-dublin",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Dion Dublin",
+      "alias": [
+        "Dublin"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1998-12-david-ginola",
+      "indices": [
+        "décembre",
+        "FRA",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "David Ginola",
+      "alias": [
+        "Ginola"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1999-01-dwight-yorke",
+      "indices": [
+        "janvier",
+        "TRI",
+        "Manchester United"
+      ],
+      "affichee": "Dwight Yorke",
+      "alias": [
+        "Yorke"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1999-02-nicolas-anelka",
+      "indices": [
+        "février",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Nicolas Anelka",
+      "alias": [
+        "Anelka"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1999-03-ray-parlour",
+      "indices": [
+        "mars",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Ray Parlour",
+      "alias": [
+        "Parlour"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1999-04-kevin-campbell",
+      "indices": [
+        "avril",
+        "ENG",
+        "Everton"
+      ],
+      "affichee": "Kevin Campbell",
+      "alias": [
+        "Campbell"
+      ],
+      "section": "1998-1999"
+    },
+    {
+      "id": "pl-jm-1999-08-robbie-keane",
+      "indices": [
+        "août",
+        "IRL",
+        "Coventry City"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ],
+      "section": "1999-2000"
+    },
+    {
+      "id": "pl-jm-1999-09-muzzy-izzet",
+      "indices": [
+        "septembre",
+        "TUR",
+        "Leicester City"
+      ],
+      "affichee": "Muzzy Izzet",
+      "alias": [
+        "Izzet"
+      ],
+      "section": "1999-2000"
+    },
+    {
+      "id": "pl-jm-1999-10-kevin-phillips",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Sunderland"
+      ],
+      "affichee": "Kevin Phillips",
+      "alias": [
+        "Phillips"
+      ],
+      "section": "1999-2000"
+    },
+    {
+      "id": "pl-jm-1999-11-sami-hyypia",
+      "indices": [
+        "novembre",
+        "FIN",
+        "Liverpool"
+      ],
+      "affichee": "Sami Hyypiä",
+      "alias": [
+        "Hyypiä"
+      ],
+      "section": "1999-2000"
+    },
+    {
+      "id": "pl-jm-1999-12-roy-keane",
+      "indices": [
+        "décembre",
+        "IRL",
+        "Manchester United"
+      ],
+      "affichee": "Roy Keane",
+      "alias": [
+        "Keane"
+      ],
+      "section": "1999-2000"
+    },
+    {
+      "id": "pl-jm-2000-01-gareth-southgate",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Gareth Southgate",
+      "alias": [
+        "Southgate"
+      ],
+      "section": "1999-2000"
+    },
+    {
+      "id": "pl-jm-2000-02-paul-merson",
+      "indices": [
+        "février",
+        "ENG",
+        "Aston Villa"
+      ],
+      "affichee": "Paul Merson",
+      "alias": [
+        "Merson"
+      ],
+      "section": "1999-2000"
+    },
+    {
+      "id": "pl-jm-2000-03-dwight-yorke",
+      "indices": [
+        "mars",
+        "TRI",
+        "Manchester United"
+      ],
+      "affichee": "Dwight Yorke",
+      "alias": [
+        "Yorke"
+      ],
+      "section": "1999-2000"
+    },
+    {
+      "id": "pl-jm-2000-04-thierry-henry",
+      "indices": [
+        "avril",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ],
+      "section": "1999-2000"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

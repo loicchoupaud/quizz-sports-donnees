@@ -1,0 +1,414 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-joueur",
+  "type": "fixe",
+  "titre": "Premier League - Joueur de la saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le joueur de la saison de la Premier League, saison par saison depuis 1994-95",
+  "source": {
+    "nom": "Wikipédia EN (Premier League Player of the Season)",
+    "recoupement": "aucun (source unique ; contrôles : saisons consécutives jusqu’à 2025-26, clubs et pays connus)",
+    "repli": null,
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "pl-joueur-1994-95-alan-shearer",
+      "indices": [
+        "1994-95",
+        "ENG",
+        "Blackburn Rovers"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ]
+    },
+    {
+      "id": "pl-joueur-1995-96-peter-schmeichel",
+      "indices": [
+        "1995-96",
+        "DEN",
+        "Manchester United"
+      ],
+      "affichee": "Peter Schmeichel",
+      "alias": [
+        "Schmeichel"
+      ]
+    },
+    {
+      "id": "pl-joueur-1996-97-juninho-paulista",
+      "indices": [
+        "1996-97",
+        "BRA",
+        "Middlesbrough"
+      ],
+      "affichee": "Juninho Paulista",
+      "alias": [
+        "Juninho",
+        "Paulista"
+      ]
+    },
+    {
+      "id": "pl-joueur-1997-98-michael-owen",
+      "indices": [
+        "1997-98",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Michael Owen",
+      "alias": [
+        "Owen"
+      ]
+    },
+    {
+      "id": "pl-joueur-1998-99-dwight-yorke",
+      "indices": [
+        "1998-99",
+        "TRI",
+        "Manchester United"
+      ],
+      "affichee": "Dwight Yorke",
+      "alias": [
+        "Yorke"
+      ]
+    },
+    {
+      "id": "pl-joueur-1999-00-kevin-phillips",
+      "indices": [
+        "1999-00",
+        "ENG",
+        "Sunderland"
+      ],
+      "affichee": "Kevin Phillips",
+      "alias": [
+        "Phillips"
+      ]
+    },
+    {
+      "id": "pl-joueur-2000-01-patrick-vieira",
+      "indices": [
+        "2000-01",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ]
+    },
+    {
+      "id": "pl-joueur-2001-02-freddie-ljungberg",
+      "indices": [
+        "2001-02",
+        "SWE",
+        "Arsenal"
+      ],
+      "affichee": "Freddie Ljungberg",
+      "alias": [
+        "Ljungberg"
+      ]
+    },
+    {
+      "id": "pl-joueur-2002-03-ruud-van-nistelrooy",
+      "indices": [
+        "2002-03",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "pl-joueur-2003-04-thierry-henry",
+      "indices": [
+        "2003-04",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "pl-joueur-2004-05-frank-lampard",
+      "indices": [
+        "2004-05",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ]
+    },
+    {
+      "id": "pl-joueur-2005-06-thierry-henry",
+      "indices": [
+        "2005-06",
+        "FRA",
+        "Arsenal"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "pl-joueur-2006-07-cristiano-ronaldo",
+      "indices": [
+        "2006-07",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ]
+    },
+    {
+      "id": "pl-joueur-2007-08-cristiano-ronaldo",
+      "indices": [
+        "2007-08",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ]
+    },
+    {
+      "id": "pl-joueur-2008-09-nemanja-vidic",
+      "indices": [
+        "2008-09",
+        "SRB",
+        "Manchester United"
+      ],
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ]
+    },
+    {
+      "id": "pl-joueur-2009-10-wayne-rooney",
+      "indices": [
+        "2009-10",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    },
+    {
+      "id": "pl-joueur-2010-11-nemanja-vidic",
+      "indices": [
+        "2010-11",
+        "SRB",
+        "Manchester United"
+      ],
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ]
+    },
+    {
+      "id": "pl-joueur-2011-12-vincent-kompany",
+      "indices": [
+        "2011-12",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Vincent Kompany",
+      "alias": [
+        "Kompany"
+      ]
+    },
+    {
+      "id": "pl-joueur-2012-13-gareth-bale",
+      "indices": [
+        "2012-13",
+        "WAL",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "pl-joueur-2013-14-luis-suarez",
+      "indices": [
+        "2013-14",
+        "URU",
+        "Liverpool"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "pl-joueur-2014-15-eden-hazard",
+      "indices": [
+        "2014-15",
+        "BEL",
+        "Chelsea"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "pl-joueur-2015-16-jamie-vardy",
+      "indices": [
+        "2015-16",
+        "ENG",
+        "Leicester City"
+      ],
+      "affichee": "Jamie Vardy",
+      "alias": [
+        "Vardy"
+      ]
+    },
+    {
+      "id": "pl-joueur-2016-17-n-golo-kante",
+      "indices": [
+        "2016-17",
+        "FRA",
+        "Chelsea"
+      ],
+      "affichee": "N'Golo Kanté",
+      "alias": [
+        "Kanté"
+      ]
+    },
+    {
+      "id": "pl-joueur-2017-18-mohamed-salah",
+      "indices": [
+        "2017-18",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "pl-joueur-2018-19-virgil-van-dijk",
+      "indices": [
+        "2018-19",
+        "NED",
+        "Liverpool"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ]
+    },
+    {
+      "id": "pl-joueur-2019-20-kevin-de-bruyne",
+      "indices": [
+        "2019-20",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ]
+    },
+    {
+      "id": "pl-joueur-2020-21-ruben-dias",
+      "indices": [
+        "2020-21",
+        "POR",
+        "Manchester City"
+      ],
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ]
+    },
+    {
+      "id": "pl-joueur-2021-22-kevin-de-bruyne",
+      "indices": [
+        "2021-22",
+        "BEL",
+        "Manchester City"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ]
+    },
+    {
+      "id": "pl-joueur-2022-23-erling-haaland",
+      "indices": [
+        "2022-23",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "pl-joueur-2023-24-phil-foden",
+      "indices": [
+        "2023-24",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "pl-joueur-2024-25-mohamed-salah",
+      "indices": [
+        "2024-25",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "pl-joueur-2025-26-bruno-fernandes",
+      "indices": [
+        "2025-26",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

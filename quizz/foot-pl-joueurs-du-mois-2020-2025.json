@@ -1,0 +1,718 @@
+{
+  "version": "2026-12-15",
+  "sport": "football",
+  "categorie": "premier-league",
+  "tolerance_fautes": 0,
+  "id": "foot-pl-joueurs-du-mois-2020-2025",
+  "type": "fixe",
+  "titre": "Premier League - Joueur du mois 2020-21 à 2025-26",
+  "type_indice": "Mois, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le joueur du mois de la Premier League de chaque mois, de 2020-21 à 2025-26",
+  "source": {
+    "nom": "Wikipédia EN (Premier League Player of the Month)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : au plus un prix par mois sauf prix partagé (†), saisons complètes, clubs et pays connus)",
+    "date_import": "2026-12-15"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "pl-jm-2020-09-dominic-calvert-lewin",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Everton"
+      ],
+      "affichee": "Dominic Calvert-Lewin",
+      "alias": [
+        "Calvert-Lewin"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2020-10-son-heung-min",
+      "indices": [
+        "octobre",
+        "KOR",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Son",
+        "Heung-min Son"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2020-11-bruno-fernandes",
+      "indices": [
+        "novembre",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2020-12-bruno-fernandes",
+      "indices": [
+        "décembre",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2021-01-ilkay-gundogan",
+      "indices": [
+        "janvier",
+        "GER",
+        "Manchester City"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2021-02-ilkay-gundogan",
+      "indices": [
+        "février",
+        "GER",
+        "Manchester City"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2021-03-kelechi-iheanacho",
+      "indices": [
+        "mars",
+        "NGA",
+        "Leicester City"
+      ],
+      "affichee": "Kelechi Iheanacho",
+      "alias": [
+        "Iheanacho"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2021-04-jesse-lingard",
+      "indices": [
+        "avril",
+        "ENG",
+        "West Ham United"
+      ],
+      "affichee": "Jesse Lingard",
+      "alias": [
+        "Lingard"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2021-05-joe-willock",
+      "indices": [
+        "mai",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Joe Willock",
+      "alias": [
+        "Willock"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "pl-jm-2021-08-michail-antonio",
+      "indices": [
+        "août",
+        "JAM",
+        "West Ham United"
+      ],
+      "affichee": "Michail Antonio",
+      "alias": [
+        "Antonio"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2021-09-cristiano-ronaldo",
+      "indices": [
+        "septembre",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2021-10-mohamed-salah",
+      "indices": [
+        "octobre",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2021-11-trent-alexander-arnold",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Liverpool"
+      ],
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2021-12-raheem-sterling",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Manchester City"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2022-01-david-de-gea",
+      "indices": [
+        "janvier",
+        "ESP",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2022-02-joel-matip",
+      "indices": [
+        "février",
+        "CMR",
+        "Liverpool"
+      ],
+      "affichee": "Joël Matip",
+      "alias": [
+        "Matip"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2022-03-harry-kane",
+      "indices": [
+        "mars",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2022-04-cristiano-ronaldo",
+      "indices": [
+        "avril",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "pl-jm-2022-08-erling-haaland",
+      "indices": [
+        "août",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-jm-2022-09-marcus-rashford",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Marcus Rashford",
+      "alias": [
+        "Rashford"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-jm-2022-10-miguel-almiron",
+      "indices": [
+        "octobre",
+        "PAR",
+        "Newcastle United"
+      ],
+      "affichee": "Miguel Almirón",
+      "alias": [
+        "Almirón"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-jm-2022-12-martin-odegaard",
+      "indices": [
+        "novembre-décembre",
+        "NOR",
+        "Arsenal"
+      ],
+      "affichee": "Martin Ødegaard",
+      "alias": [
+        "Ødegaard"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-jm-2023-01-marcus-rashford",
+      "indices": [
+        "janvier",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Marcus Rashford",
+      "alias": [
+        "Rashford"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-jm-2023-02-marcus-rashford",
+      "indices": [
+        "février",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Marcus Rashford",
+      "alias": [
+        "Rashford"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-jm-2023-03-bukayo-saka",
+      "indices": [
+        "mars",
+        "ENG",
+        "Arsenal"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-jm-2023-04-erling-haaland",
+      "indices": [
+        "avril",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "pl-jm-2023-08-james-maddison",
+      "indices": [
+        "août",
+        "ENG",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "James Maddison",
+      "alias": [
+        "Maddison"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2023-09-son-heung-min",
+      "indices": [
+        "septembre",
+        "KOR",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Son",
+        "Heung-min Son"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2023-10-mohamed-salah",
+      "indices": [
+        "octobre",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2023-11-harry-maguire",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Harry Maguire",
+      "alias": [
+        "Maguire"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2023-12-dominic-solanke",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Bournemouth"
+      ],
+      "affichee": "Dominic Solanke",
+      "alias": [
+        "Solanke"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2024-01-diogo-jota",
+      "indices": [
+        "janvier",
+        "POR",
+        "Liverpool"
+      ],
+      "affichee": "Diogo Jota",
+      "alias": [
+        "Jota"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2024-02-rasmus-hojlund",
+      "indices": [
+        "février",
+        "DEN",
+        "Manchester United"
+      ],
+      "affichee": "Rasmus Højlund",
+      "alias": [
+        "Højlund"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2024-03-rodrigo-muniz",
+      "indices": [
+        "mars",
+        "BRA",
+        "Fulham"
+      ],
+      "affichee": "Rodrigo Muniz",
+      "alias": [
+        "Muniz"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2024-04-cole-palmer",
+      "indices": [
+        "avril",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "pl-jm-2024-08-erling-haaland",
+      "indices": [
+        "août",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2024-09-cole-palmer",
+      "indices": [
+        "septembre",
+        "ENG",
+        "Chelsea"
+      ],
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2024-10-chris-wood",
+      "indices": [
+        "octobre",
+        "NZL",
+        "Nottingham Forest"
+      ],
+      "affichee": "Chris Wood",
+      "alias": [
+        "Wood"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2024-11-mohamed-salah",
+      "indices": [
+        "novembre",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2024-12-alexander-isak",
+      "indices": [
+        "décembre",
+        "SWE",
+        "Newcastle United"
+      ],
+      "affichee": "Alexander Isak",
+      "alias": [
+        "Isak"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2025-01-justin-kluivert",
+      "indices": [
+        "janvier",
+        "NED",
+        "Bournemouth"
+      ],
+      "affichee": "Justin Kluivert",
+      "alias": [
+        "Kluivert"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2025-02-mohamed-salah",
+      "indices": [
+        "février",
+        "EGY",
+        "Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2025-03-bruno-fernandes",
+      "indices": [
+        "mars",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2025-04-alexis-mac-allister",
+      "indices": [
+        "avril",
+        "ARG",
+        "Liverpool"
+      ],
+      "affichee": "Alexis Mac Allister",
+      "alias": [
+        "Allister",
+        "Mac Allister"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "pl-jm-2025-08-jack-grealish",
+      "indices": [
+        "août",
+        "ENG",
+        "Everton"
+      ],
+      "affichee": "Jack Grealish",
+      "alias": [
+        "Grealish"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-jm-2025-09-erling-haaland",
+      "indices": [
+        "septembre",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-jm-2025-10-bryan-mbeumo",
+      "indices": [
+        "octobre",
+        "CMR",
+        "Manchester United"
+      ],
+      "affichee": "Bryan Mbeumo",
+      "alias": [
+        "Mbeumo"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-jm-2025-11-igor-thiago",
+      "indices": [
+        "novembre",
+        "BRA",
+        "Brentford"
+      ],
+      "affichee": "Igor Thiago",
+      "alias": [
+        "Thiago"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-jm-2025-12-dominic-calvert-lewin",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Leeds United"
+      ],
+      "affichee": "Dominic Calvert-Lewin",
+      "alias": [
+        "Calvert-Lewin"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-jm-2026-01-igor-thiago",
+      "indices": [
+        "janvier",
+        "BRA",
+        "Brentford"
+      ],
+      "affichee": "Igor Thiago",
+      "alias": [
+        "Thiago"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-jm-2026-02-antoine-semenyo",
+      "indices": [
+        "février",
+        "GHA",
+        "Manchester City"
+      ],
+      "affichee": "Antoine Semenyo",
+      "alias": [
+        "Semenyo"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-jm-2026-03-bruno-fernandes",
+      "indices": [
+        "mars",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "pl-jm-2026-04-morgan-gibbs-white",
+      "indices": [
+        "avril",
+        "ENG",
+        "Nottingham Forest"
+      ],
+      "affichee": "Morgan Gibbs-White",
+      "alias": [
+        "Gibbs-White"
+      ],
+      "section": "2025-2026"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}
