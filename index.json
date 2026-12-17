@@ -183,6 +183,30 @@
             {
               "id": "as-saint-etienne",
               "nom": "AS Saint-Étienne"
+            },
+            {
+              "id": "manchester-united",
+              "nom": "Manchester United"
+            },
+            {
+              "id": "liverpool",
+              "nom": "Liverpool"
+            },
+            {
+              "id": "arsenal",
+              "nom": "Arsenal"
+            },
+            {
+              "id": "chelsea",
+              "nom": "Chelsea"
+            },
+            {
+              "id": "tottenham-hotspur",
+              "nom": "Tottenham Hotspur"
+            },
+            {
+              "id": "manchester-city",
+              "nom": "Manchester City"
             }
           ]
         },
@@ -544,6 +568,24 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-club-arsenal-buteurs-20",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "arsenal",
+      "titre": "Arsenal - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-arsenal-capes-30",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "arsenal",
+      "titre": "Arsenal - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
       "id": "foot-club-asm-buteurs-20",
       "version": "2026-12-13",
       "sport": "football",
@@ -589,6 +631,42 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-club-chelsea-buteurs-20",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "chelsea",
+      "titre": "Chelsea - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-chelsea-capes-30",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "chelsea",
+      "titre": "Chelsea - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-liverpool-buteurs-20",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "liverpool",
+      "titre": "Liverpool - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-liverpool-capes-30",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "liverpool",
+      "titre": "Liverpool - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
       "id": "foot-club-losc-transferts-10",
       "version": "2026-12-13",
       "sport": "football",
@@ -596,6 +674,42 @@
       "sous_categorie": "losc-lille",
       "titre": "LOSC Lille - Top 10 des transferts (arrivées et départs)",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-mancity-buteurs-20",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "manchester-city",
+      "titre": "Manchester City - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-mancity-capes-10",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "manchester-city",
+      "titre": "Manchester City - Top 10 des joueurs les plus capés",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-manutd-buteurs-20",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "manchester-united",
+      "titre": "Manchester United - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-manutd-capes-30",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "manchester-united",
+      "titre": "Manchester United - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
     },
     {
       "id": "foot-club-ol-buteurs-20",
@@ -659,6 +773,24 @@
       "sous_categorie": "paris-saint-germain",
       "titre": "Paris Saint-Germain - Top 10 des transferts (arrivées et départs)",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-spurs-buteurs-20",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "tottenham-hotspur",
+      "titre": "Tottenham Hotspur - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-spurs-capes-30",
+      "version": "2026-12-16",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "tottenham-hotspur",
+      "titre": "Tottenham Hotspur - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
     },
     {
       "id": "foot-copa-vainqueurs",

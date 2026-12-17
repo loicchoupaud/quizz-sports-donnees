@@ -1,0 +1,142 @@
+{
+  "version": "2026-12-16",
+  "sport": "football",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-club-mancity-capes-10",
+  "titre": "Manchester City - Top 10 des joueurs les plus capés",
+  "type_indice": "Matchs, pays, années au club",
+  "question": "Cite les 10 joueurs ayant disputé le plus de matchs officiels avec Manchester City (classement au 16 décembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (List of Manchester City F.C. records and statistics, 10 premiers)",
+    "repli": null,
+    "recoupement": "source unique (page des records du club) : la liste des joueurs du club donne les mêmes noms mais des totaux périmés pour les joueurs récents",
+    "date_import": "2026-12-16"
+  },
+  "reponses": [
+    {
+      "id": "club-mancity-capes-alan-oakes",
+      "indices": [
+        "680",
+        "ENG",
+        "1959-1976"
+      ],
+      "affichee": "Alan Oakes",
+      "alias": [
+        "Oakes"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-joe-corrigan",
+      "indices": [
+        "603",
+        "ENG",
+        "1967-1983"
+      ],
+      "affichee": "Joe Corrigan",
+      "alias": [
+        "Corrigan"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-mike-doyle",
+      "indices": [
+        "570",
+        "ENG",
+        "1967-1978"
+      ],
+      "affichee": "Mike Doyle",
+      "alias": [
+        "Doyle"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-bert-trautmann",
+      "indices": [
+        "545",
+        "GER",
+        "1949-1964"
+      ],
+      "affichee": "Bert Trautmann",
+      "alias": [
+        "Trautmann"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-colin-bell",
+      "indices": [
+        "501",
+        "ENG",
+        "1966-1979"
+      ],
+      "affichee": "Colin Bell",
+      "alias": [
+        "Bell"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-eric-brook",
+      "indices": [
+        "493",
+        "ENG",
+        "1928-1939"
+      ],
+      "affichee": "Eric Brook",
+      "alias": [
+        "Brook"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-tommy-booth",
+      "indices": [
+        "491",
+        "ENG",
+        "1968-1981"
+      ],
+      "affichee": "Tommy Booth",
+      "alias": [
+        "Booth"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-bernardo-silva",
+      "indices": [
+        "460",
+        "POR",
+        "2017-2026"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-mike-summerbee",
+      "indices": [
+        "452",
+        "ENG",
+        "1965-1975"
+      ],
+      "affichee": "Mike Summerbee",
+      "alias": [
+        "Summerbee"
+      ]
+    },
+    {
+      "id": "club-mancity-capes-paul-power",
+      "indices": [
+        "445",
+        "ENG",
+        "1975-1986"
+      ],
+      "affichee": "Paul Power",
+      "alias": [
+        "Power"
+      ]
+    }
+  ],
+  "categorie": "clubs",
+  "sous_categorie": "manchester-city",
+  "personnes": true
+}

@@ -1,0 +1,299 @@
+{
+  "version": "2026-12-16",
+  "sport": "football",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-club-mancity-buteurs-20",
+  "titre": "Manchester City - Top 20 des meilleurs buteurs",
+  "type_indice": "Buts, pays, années au club",
+  "question": "Cite les 20 meilleurs buteurs de l’histoire de Manchester City toutes compétitions officielles (classement au 16 décembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Transfermarkt (Manchester City, meilleurs buteurs) ; années au club : Wikipédia EN",
+    "repli": null,
+    "recoupement": "Agüero 260 et Haaland 181 identiques à la page des records du club ; Transfermarkt compte moins de buts que Wikipédia pour les joueurs anciens (Hayes 147 contre 152, Brook 145 contre 177)",
+    "date_import": "2026-12-17"
+  },
+  "reponses": [
+    {
+      "id": "club-mancity-buteurs-sergio-aguero",
+      "indices": [
+        "260",
+        "ARG",
+        "2011-2021"
+      ],
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-erling-haaland",
+      "indices": [
+        "181",
+        "NOR",
+        "2022-"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-joe-hayes",
+      "indices": [
+        "147",
+        "ENG",
+        "1953-1965"
+      ],
+      "affichee": "Joe Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-eric-brook",
+      "indices": [
+        "145",
+        "ENG",
+        "1928-1939"
+      ],
+      "affichee": "Eric Brook",
+      "alias": [
+        "Brook"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-colin-bell",
+      "indices": [
+        "140",
+        "ENG",
+        "1966-1979"
+      ],
+      "affichee": "Colin Bell",
+      "alias": [
+        "Bell"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-francis-lee",
+      "indices": [
+        "138",
+        "ENG",
+        "1967-1974"
+      ],
+      "affichee": "Francis Lee",
+      "alias": [
+        "Lee"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-raheem-sterling",
+      "indices": [
+        "131",
+        "ENG",
+        "2015-2022"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-fred-tilson",
+      "indices": [
+        "116",
+        "ENG",
+        "1928-1938"
+      ],
+      "affichee": "Fred Tilson",
+      "alias": [
+        "Tilson"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-phil-foden",
+      "indices": [
+        "114",
+        "ENG",
+        "2017-"
+      ],
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-kevin-de-bruyne",
+      "indices": [
+        "108",
+        "BEL",
+        "2015-2025"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-shaun-goater",
+      "indices": [
+        "102",
+        "BER",
+        "1998-2003"
+      ],
+      "affichee": "Shaun Goater",
+      "alias": [
+        "Goater"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-dennis-tueart",
+      "indices": [
+        "101",
+        "ENG",
+        "1974-1983"
+      ],
+      "affichee": "Dennis Tueart",
+      "alias": [
+        "Tueart"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-tommy-johnson",
+      "indices": [
+        "99",
+        "ENG",
+        "1920-1930"
+      ],
+      "affichee": "Tommy Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-gabriel-jesus",
+      "indices": [
+        "95",
+        "BRA",
+        "2017-2022"
+      ],
+      "affichee": "Gabriel Jesus",
+      "alias": [
+        "Jesus"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-david-white",
+      "indices": [
+        "89",
+        "ENG",
+        "1986-1994"
+      ],
+      "affichee": "David White",
+      "alias": [
+        "White"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-frank-roberts",
+      "indices": [
+        "83",
+        "ENG",
+        "1922-1929"
+      ],
+      "affichee": "Frank Roberts",
+      "alias": [
+        "Roberts"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-alec-herd",
+      "indices": [
+        "82",
+        "SCO",
+        "1933-1948"
+      ],
+      "affichee": "Alec Herd",
+      "alias": [
+        "Herd"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-yaya-toure",
+      "indices": [
+        "82",
+        "CIV",
+        "2010-2018"
+      ],
+      "affichee": "Yaya Touré",
+      "alias": [
+        "Touré"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-riyad-mahrez",
+      "indices": [
+        "78",
+        "ALG",
+        "2018-2023"
+      ],
+      "affichee": "Riyad Mahrez",
+      "alias": [
+        "Mahrez"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-colin-barlow",
+      "indices": [
+        "77",
+        "ENG",
+        "1957-1963"
+      ],
+      "affichee": "Colin Barlow",
+      "alias": [
+        "Barlow"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-david-silva",
+      "indices": [
+        "77",
+        "ESP",
+        "2010-2020"
+      ],
+      "affichee": "David Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-neil-young",
+      "indices": [
+        "77",
+        "ENG",
+        "1961-1971"
+      ],
+      "affichee": "Neil Young",
+      "alias": [
+        "Young"
+      ]
+    },
+    {
+      "id": "club-mancity-buteurs-niall-quinn",
+      "indices": [
+        "77",
+        "IRL",
+        "1990-1996"
+      ],
+      "affichee": "Niall Quinn",
+      "alias": [
+        "Quinn"
+      ]
+    }
+  ],
+  "categorie": "clubs",
+  "sous_categorie": "manchester-city",
+  "personnes": true
+}
