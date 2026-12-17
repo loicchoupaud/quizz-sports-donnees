@@ -171,6 +171,18 @@
             {
               "id": "olympique-lyonnais",
               "nom": "Olympique lyonnais"
+            },
+            {
+              "id": "as-monaco",
+              "nom": "AS Monaco"
+            },
+            {
+              "id": "losc-lille",
+              "nom": "LOSC Lille"
+            },
+            {
+              "id": "as-saint-etienne",
+              "nom": "AS Saint-Étienne"
             }
           ]
         },
@@ -529,6 +541,60 @@
       "categorie": "coupe-du-monde",
       "sous_categorie": "palmares",
       "titre": "Coupe du monde - Vainqueur de chaque édition",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-asm-buteurs-20",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "as-monaco",
+      "titre": "AS Monaco - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-asm-capes-30",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "as-monaco",
+      "titre": "AS Monaco - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-asm-transferts-10",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "as-monaco",
+      "titre": "AS Monaco - Top 10 des transferts (arrivées et départs)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-asse-capes-30",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "as-saint-etienne",
+      "titre": "AS Saint-Étienne - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-asse-transferts-10",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "as-saint-etienne",
+      "titre": "AS Saint-Étienne - Top 10 des transferts (arrivées et départs)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-losc-transferts-10",
+      "version": "2026-12-13",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "losc-lille",
+      "titre": "LOSC Lille - Top 10 des transferts (arrivées et départs)",
       "duree_secondes": 300
     },
     {

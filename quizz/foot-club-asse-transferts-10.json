@@ -1,0 +1,345 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-club-asse-transferts-10",
+  "titre": "AS Saint-Étienne - Top 10 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 10 plus gros transferts entrants et les 10 plus gros transferts sortants de l’AS Saint-Étienne (montants annoncés, au 16 décembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-16"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2020-21-wesley-fofana",
+      "indices": [
+        "2020-21",
+        "35 M€",
+        "Leicester City"
+      ],
+      "affichee": "Wesley Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2019-20-william-saliba",
+      "indices": [
+        "2019-20",
+        "30 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2024-25-mathis-amougou",
+      "indices": [
+        "2024-25",
+        "15 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Mathis Amougou",
+      "alias": [
+        "Amougou"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2013-14-kurt-zouma",
+      "indices": [
+        "2013-14",
+        "14,6 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Kurt Zouma",
+      "alias": [
+        "Zouma"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2013-14-pierre-emerick-aubameyang",
+      "indices": [
+        "2013-14",
+        "13 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2022-23-lucas-gourna-douath",
+      "indices": [
+        "2022-23",
+        "13 M€",
+        "Red Bull Salzbourg"
+      ],
+      "affichee": "Lucas Gourna-Douath",
+      "alias": [
+        "Gourna-Douath"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2009-10-bafetimbi-gomis",
+      "indices": [
+        "2009-10",
+        "13 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Bafétimbi Gomis",
+      "alias": [
+        "Gomis"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2006-07-didier-zokora",
+      "indices": [
+        "2006-07",
+        "12,35 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Didier Zokora",
+      "alias": [
+        "Zokora"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2019-20-remy-cabella",
+      "indices": [
+        "2019-20",
+        "12 M€",
+        "FK Krasnodar"
+      ],
+      "affichee": "Rémy Cabella",
+      "alias": [
+        "Cabella"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2015-16-max-gradel",
+      "indices": [
+        "2015-16",
+        "10 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Max Gradel",
+      "alias": [
+        "Gradel"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2013-14-josuha-guilavogui",
+      "indices": [
+        "2013-14",
+        "10 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Josuha Guilavogui",
+      "alias": [
+        "Guilavogui"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2024-25-lucas-stassin",
+      "indices": [
+        "2024-25",
+        "10 M€",
+        "KVC Westerlo"
+      ],
+      "affichee": "Lucas Stassin",
+      "alias": [
+        "Stassin"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2017-18-lois-diony",
+      "indices": [
+        "2017-18",
+        "10 M€",
+        "Dijon FCO"
+      ],
+      "affichee": "Loïs Diony",
+      "alias": [
+        "Diony"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2015-16-robert-beric",
+      "indices": [
+        "2015-16",
+        "7,5 M€",
+        "Rapid Vienne"
+      ],
+      "affichee": "Robert Berić",
+      "alias": [
+        "Berić"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2018-19-wahbi-khazri",
+      "indices": [
+        "2018-19",
+        "7 M€",
+        "AFC Sunderland"
+      ],
+      "affichee": "Wahbi Khazri",
+      "alias": [
+        "Khazri"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2009-10-gonzalo-bergessio",
+      "indices": [
+        "2009-10",
+        "6,2 M€",
+        "CA San Lorenzo de Almagro"
+      ],
+      "affichee": "Gonzalo Bergessio",
+      "alias": [
+        "Bergessio"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2018-19-remy-cabella",
+      "indices": [
+        "2018-19",
+        "6 M€",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Rémy Cabella",
+      "alias": [
+        "Cabella"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2025-26-pierre-ekwah",
+      "indices": [
+        "2025-26",
+        "6 M€",
+        "AFC Sunderland"
+      ],
+      "affichee": "Pierre Ekwah",
+      "alias": [
+        "Ekwah"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2006-07-ilan",
+      "indices": [
+        "2006-07",
+        "6 M€",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Ilan",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2024-25-zuriko-davitashvili",
+      "indices": [
+        "2024-25",
+        "6 M€",
+        "FC Girondins de Bordeaux"
+      ],
+      "affichee": "Zuriko Davitashvili",
+      "alias": [
+        "Davitashvili"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2013-14-franck-tabanou",
+      "indices": [
+        "2013-14",
+        "5 M€",
+        "Toulouse FC"
+      ],
+      "affichee": "Franck Tabanou",
+      "alias": [
+        "Tabanou"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2013-14-benjamin-corgnet",
+      "indices": [
+        "2013-14",
+        "5 M€",
+        "FC Lorient"
+      ],
+      "affichee": "Benjamin Corgnet",
+      "alias": [
+        "Corgnet"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2017-18-assane-diousse",
+      "indices": [
+        "2017-18",
+        "5 M€",
+        "FC Empoli"
+      ],
+      "affichee": "Assane Dioussé",
+      "alias": [
+        "Dioussé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2009-10-boubacar-sanogo",
+      "indices": [
+        "2009-10",
+        "5 M€",
+        "SV Werder Brême"
+      ],
+      "affichee": "Boubacar Sanogo",
+      "alias": [
+        "Sanogo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2007-08-blaise-matuidi",
+      "indices": [
+        "2007-08",
+        "5 M€",
+        "ESTAC Troyes"
+      ],
+      "affichee": "Blaise Matuidi",
+      "alias": [
+        "Matuidi"
+      ]
+    }
+  ],
+  "categorie": "clubs",
+  "sous_categorie": "as-saint-etienne",
+  "personnes": true
+}

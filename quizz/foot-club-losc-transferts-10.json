@@ -1,0 +1,295 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-club-losc-transferts-10",
+  "titre": "LOSC Lille - Top 10 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 10 plus gros transferts entrants et les 10 plus gros transferts sortants du LOSC Lille (montants annoncés, au 16 décembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-16"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2026-27-ayyoub-bouaddi",
+      "indices": [
+        "2026-27",
+        "95 M€",
+        "Manchester City"
+      ],
+      "affichee": "Ayyoub Bouaddi",
+      "alias": [
+        "Bouaddi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2019-20-nicolas-pepe",
+      "indices": [
+        "2019-20",
+        "80 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Nicolas Pépé",
+      "alias": [
+        "Pépé"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2020-21-victor-osimhen",
+      "indices": [
+        "2020-21",
+        "78,9 M€",
+        "SSC Napoli"
+      ],
+      "affichee": "Victor Osimhen",
+      "alias": [
+        "Osimhen"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2024-25-leny-yoro",
+      "indices": [
+        "2024-25",
+        "62 M€",
+        "Manchester United"
+      ],
+      "affichee": "Leny Yoro",
+      "alias": [
+        "Yoro"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2026-27-matias-fernandez-pardo",
+      "indices": [
+        "2026-27",
+        "60 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Matias Fernandez-Pardo",
+      "alias": [
+        "Fernandez-Pardo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2019-20-rafael-leao",
+      "indices": [
+        "2019-20",
+        "49,5 M€",
+        "AC Milan"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2025-26-lucas-chevalier",
+      "indices": [
+        "2025-26",
+        "40 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Lucas Chevalier",
+      "alias": [
+        "Chevalier"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2022-23-amadou-onana",
+      "indices": [
+        "2022-23",
+        "39,87 M€",
+        "Everton FC"
+      ],
+      "affichee": "Amadou Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2022-23-sven-botman",
+      "indices": [
+        "2022-23",
+        "37 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Sven Botman",
+      "alias": [
+        "Botman"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2012-13-eden-hazard",
+      "indices": [
+        "2012-13",
+        "35 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2025-26-bafode-diakite",
+      "indices": [
+        "2025-26",
+        "35 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Bafodé Diakité",
+      "alias": [
+        "Diakité"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2020-21-jonathan-david",
+      "indices": [
+        "2020-21",
+        "27 M€",
+        "KAA La Gantoise"
+      ],
+      "affichee": "Jonathan David",
+      "alias": [
+        "David"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2019-20-victor-osimhen",
+      "indices": [
+        "2019-20",
+        "22,4 M€",
+        "R Charleroi SC"
+      ],
+      "affichee": "Victor Osimhen",
+      "alias": [
+        "Osimhen"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2018-19-rafael-leao",
+      "indices": [
+        "2018-19",
+        "20,2 M€",
+        "Sporting CP"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2019-20-renato-sanches",
+      "indices": [
+        "2019-20",
+        "20 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Renato Sanches",
+      "alias": [
+        "Sanches"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2019-20-yusuf-yazici",
+      "indices": [
+        "2019-20",
+        "18,5 M€",
+        "Trabzonspor"
+      ],
+      "affichee": "Yusuf Yazıcı",
+      "alias": [
+        "Yazıcı"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2017-18-nicolas-pepe",
+      "indices": [
+        "2017-18",
+        "18 M€",
+        "Angers SCO"
+      ],
+      "affichee": "Nicolas Pépé",
+      "alias": [
+        "Pépé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2026-27-ayase-ueda",
+      "indices": [
+        "2026-27",
+        "15 M€",
+        "Feyenoord Rotterdam"
+      ],
+      "affichee": "Ayase Ueda",
+      "alias": [
+        "Ueda"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2023-24-hakon-arnar-haraldsson",
+      "indices": [
+        "2023-24",
+        "15 M€",
+        "FC Copenhague"
+      ],
+      "affichee": "Hákon Arnar Haraldsson",
+      "alias": [
+        "Haraldsson"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2022-23-mohamed-bayo",
+      "indices": [
+        "2022-23",
+        "14 M€",
+        "Clermont Foot 63"
+      ],
+      "affichee": "Mohamed Bayo",
+      "alias": [
+        "Bayo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2017-18-thiago-maia",
+      "indices": [
+        "2017-18",
+        "14 M€",
+        "Santos FC"
+      ],
+      "affichee": "Thiago Maia",
+      "alias": [
+        "Maia"
+      ]
+    }
+  ],
+  "categorie": "clubs",
+  "sous_categorie": "losc-lille",
+  "personnes": true
+}

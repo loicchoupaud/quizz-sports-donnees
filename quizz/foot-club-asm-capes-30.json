@@ -1,0 +1,378 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-club-asm-capes-30",
+  "titre": "AS Monaco - Top 30 des joueurs les plus capés",
+  "type_indice": "Matchs, pays, années au club",
+  "question": "Cite les 30 joueurs ayant disputé le plus de matchs officiels avec l’AS Monaco (classement au 16 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (joueurs record et meilleurs buteurs du club, toutes compétitions) ; années et pays : Wikipédia FR (Liste des joueurs du club)",
+    "repli": null,
+    "recoupement": "matchs de Transfermarkt et buts comparés à ceux de la liste Wikipédia du club, qui sert aussi aux années et aux pays ; plus capé relu dans la fiche Wikipédia FR du club (même joueur, totaux parfois différents : voir docs/DATA.md §25bis)",
+    "date_import": "2026-12-16"
+  },
+  "reponses": [
+    {
+      "id": "club-asm-capes-jean-luc-ettori",
+      "indices": [
+        "755",
+        "FRA",
+        "1975-1994"
+      ],
+      "affichee": "Jean-Luc Ettori",
+      "alias": [
+        "Ettori"
+      ]
+    },
+    {
+      "id": "club-asm-capes-claude-puel",
+      "indices": [
+        "597",
+        "FRA",
+        "1976-1996"
+      ],
+      "affichee": "Claude Puel",
+      "alias": [
+        "Puel"
+      ]
+    },
+    {
+      "id": "club-asm-capes-jean-petit",
+      "indices": [
+        "421",
+        "FRA",
+        "1969-1982"
+      ],
+      "affichee": "Jean Petit",
+      "alias": [
+        "Petit"
+      ]
+    },
+    {
+      "id": "club-asm-capes-manuel-amoros",
+      "indices": [
+        "349",
+        "FRA",
+        "1980-1989"
+      ],
+      "affichee": "Manuel Amoros",
+      "alias": [
+        "Amoros"
+      ]
+    },
+    {
+      "id": "club-asm-capes-christian-dalger",
+      "indices": [
+        "332",
+        "FRA",
+        "1971-1980"
+      ],
+      "affichee": "Christian Dalger",
+      "alias": [
+        "Dalger"
+      ]
+    },
+    {
+      "id": "club-asm-capes-marcel-dib",
+      "indices": [
+        "326",
+        "FRA",
+        "1985-1993"
+      ],
+      "affichee": "Marcel Dib",
+      "alias": [
+        "Dib"
+      ]
+    },
+    {
+      "id": "club-asm-capes-francois-ludo",
+      "indices": [
+        "318",
+        "FRA",
+        "1953-1963"
+      ],
+      "affichee": "François Ludo",
+      "alias": [
+        "Ludo"
+      ]
+    },
+    {
+      "id": "club-asm-capes-luc-sonor",
+      "indices": [
+        "314",
+        "FRA",
+        "1986-1995"
+      ],
+      "affichee": "Luc Sonor",
+      "alias": [
+        "Sonor"
+      ]
+    },
+    {
+      "id": "club-asm-capes-michel-hidalgo",
+      "indices": [
+        "303",
+        "FRA",
+        "1957-1966"
+      ],
+      "affichee": "Michel Hidalgo",
+      "alias": [
+        "Hidalgo"
+      ]
+    },
+    {
+      "id": "club-asm-capes-armand-forcherio",
+      "indices": [
+        "297",
+        "MON",
+        "1961-1972"
+      ],
+      "affichee": "Armand Forchério",
+      "alias": [
+        "Forchério"
+      ]
+    },
+    {
+      "id": "club-asm-capes-danijel-subasic",
+      "indices": [
+        "292",
+        "CRO",
+        "2012-2020"
+      ],
+      "affichee": "Danijel Subašić",
+      "alias": [
+        "Subašić"
+      ]
+    },
+    {
+      "id": "club-asm-capes-emmanuel-petit",
+      "indices": [
+        "291",
+        "FRA",
+        "1985-1997"
+      ],
+      "affichee": "Emmanuel Petit",
+      "alias": [
+        "Petit"
+      ]
+    },
+    {
+      "id": "club-asm-capes-georges-thomas",
+      "indices": [
+        "291",
+        "FRA",
+        "1955-1964"
+      ],
+      "affichee": "Georges Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "club-asm-capes-franck-dumas",
+      "indices": [
+        "282",
+        "FRA",
+        "1992-1999"
+      ],
+      "affichee": "Franck Dumas",
+      "alias": [
+        "Dumas"
+      ]
+    },
+    {
+      "id": "club-asm-capes-aleksandr-golovin",
+      "indices": [
+        "281",
+        "RUS",
+        "2018-"
+      ],
+      "affichee": "Aleksandr Golovin",
+      "alias": [
+        "Golovin"
+      ]
+    },
+    {
+      "id": "club-asm-capes-alfred-vitalis",
+      "indices": [
+        "279",
+        "FRA",
+        "1971-1983"
+      ],
+      "affichee": "Alfred Vitalis",
+      "alias": [
+        "Vitalis"
+      ]
+    },
+    {
+      "id": "club-asm-capes-delio-onnis",
+      "indices": [
+        "279",
+        "ARG",
+        "1973-1980"
+      ],
+      "affichee": "Delio Onnis",
+      "alias": [
+        "Onnis"
+      ]
+    },
+    {
+      "id": "club-asm-capes-dominique-bijotat",
+      "indices": [
+        "271",
+        "FRA",
+        "1976-1991"
+      ],
+      "affichee": "Dominique Bijotat",
+      "alias": [
+        "Bijotat"
+      ]
+    },
+    {
+      "id": "club-asm-capes-jean-claude-hernandez",
+      "indices": [
+        "268",
+        "FRA",
+        "1960-1968"
+      ],
+      "affichee": "Jean-Claude Hernandez",
+      "alias": [
+        "Hernandez"
+      ]
+    },
+    {
+      "id": "club-asm-capes-ludovic-giuly",
+      "indices": [
+        "268",
+        "FRA",
+        "1998-2012"
+      ],
+      "affichee": "Ludovic Giuly",
+      "alias": [
+        "Giuly"
+      ]
+    },
+    {
+      "id": "club-asm-capes-marcel-nowak",
+      "indices": [
+        "264",
+        "FRA",
+        "1957-1966"
+      ],
+      "affichee": "Marcel Nowak",
+      "alias": [
+        "Nowak"
+      ]
+    },
+    {
+      "id": "club-asm-capes-henri-biancheri",
+      "indices": [
+        "263",
+        "FRA",
+        "1957-1964"
+      ],
+      "affichee": "Henri Biancheri",
+      "alias": [
+        "Biancheri"
+      ]
+    },
+    {
+      "id": "club-asm-capes-georges-casolari",
+      "indices": [
+        "253",
+        "FRA",
+        "1959-1970"
+      ],
+      "affichee": "Georges Casolari",
+      "alias": [
+        "Casolari"
+      ]
+    },
+    {
+      "id": "club-asm-capes-theo",
+      "indices": [
+        "250",
+        "FRA",
+        "1960-1967"
+      ],
+      "affichee": "Théo",
+      "alias": []
+    },
+    {
+      "id": "club-asm-capes-flavio-roma",
+      "indices": [
+        "249",
+        "ITA",
+        "2001-2014"
+      ],
+      "affichee": "Flavio Roma",
+      "alias": [
+        "Roma"
+      ]
+    },
+    {
+      "id": "club-asm-capes-patrick-valery",
+      "indices": [
+        "242",
+        "FRA",
+        "1987-1996"
+      ],
+      "affichee": "Patrick Valéry",
+      "alias": [
+        "Valéry"
+      ]
+    },
+    {
+      "id": "club-asm-capes-gael-givet",
+      "indices": [
+        "234",
+        "FRA",
+        "2000-2007"
+      ],
+      "affichee": "Gaël Givet",
+      "alias": [
+        "Givet"
+      ]
+    },
+    {
+      "id": "club-asm-capes-fabinho",
+      "indices": [
+        "233",
+        "BRA",
+        "2013-2018"
+      ],
+      "affichee": "Fabinho",
+      "alias": []
+    },
+    {
+      "id": "club-asm-capes-andrea-raggi",
+      "indices": [
+        "230",
+        "ITA",
+        "2012-2019"
+      ],
+      "affichee": "Andrea Raggi",
+      "alias": [
+        "Raggi"
+      ]
+    },
+    {
+      "id": "club-asm-capes-bruno-bellone",
+      "indices": [
+        "230",
+        "FRA",
+        "1980-1987"
+      ],
+      "affichee": "Bruno Bellone",
+      "alias": [
+        "Bellone"
+      ]
+    }
+  ],
+  "categorie": "clubs",
+  "sous_categorie": "as-monaco",
+  "personnes": true
+}

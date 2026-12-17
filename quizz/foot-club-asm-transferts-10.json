@@ -1,0 +1,293 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-club-asm-transferts-10",
+  "titre": "AS Monaco - Top 10 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 10 plus gros transferts entrants et les 10 plus gros transferts sortants de l’AS Monaco (montants annoncés, au 16 décembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-16"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2018-19-kylian-mbappe",
+      "indices": [
+        "2018-19",
+        "180 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2022-23-aurelien-tchouameni",
+      "indices": [
+        "2022-23",
+        "80 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Aurélien Tchouaméni",
+      "alias": [
+        "Tchouaméni"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2014-15-james-rodriguez",
+      "indices": [
+        "2014-15",
+        "75 M€",
+        "Real Madrid"
+      ],
+      "affichee": "James Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2018-19-thomas-lemar",
+      "indices": [
+        "2018-19",
+        "72 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Thomas Lemar",
+      "alias": [
+        "Lemar"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2015-16-anthony-martial",
+      "indices": [
+        "2015-16",
+        "60 M€",
+        "Manchester United"
+      ],
+      "affichee": "Anthony Martial",
+      "alias": [
+        "Martial"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2017-18-benjamin-mendy",
+      "indices": [
+        "2017-18",
+        "57,5 M€",
+        "Manchester City"
+      ],
+      "affichee": "Benjamin Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2026-27-maghnes-akliouche",
+      "indices": [
+        "2026-27",
+        "50 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Maghnes Akliouche",
+      "alias": [
+        "Akliouche"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2017-18-bernardo-silva",
+      "indices": [
+        "2017-18",
+        "50 M€",
+        "Manchester City"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2018-19-fabinho",
+      "indices": [
+        "2018-19",
+        "45 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Fabinho",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2019-20-youri-tielemans",
+      "indices": [
+        "2019-20",
+        "45 M€",
+        "Leicester City"
+      ],
+      "affichee": "Youri Tielemans",
+      "alias": [
+        "Tielemans"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2023-24-axel-disasi",
+      "indices": [
+        "2023-24",
+        "45 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Axel Disasi",
+      "alias": [
+        "Disasi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2013-14-james-rodriguez",
+      "indices": [
+        "2013-14",
+        "45 M€",
+        "FC Porto"
+      ],
+      "affichee": "James Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2013-14-radamel-falcao",
+      "indices": [
+        "2013-14",
+        "43 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2019-20-wissam-ben-yedder",
+      "indices": [
+        "2019-20",
+        "40 M€",
+        "Séville FC"
+      ],
+      "affichee": "Wissam Ben Yedder",
+      "alias": [
+        "Yedder"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2023-24-folarin-balogun",
+      "indices": [
+        "2023-24",
+        "30 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Folarin Balogun",
+      "alias": [
+        "Balogun"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2019-20-gelson-martins",
+      "indices": [
+        "2019-20",
+        "30 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Gelson Martins",
+      "alias": [
+        "Martins"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2018-19-aleksandr-golovin",
+      "indices": [
+        "2018-19",
+        "30 M€",
+        "CSKA Moscou"
+      ],
+      "affichee": "Aleksandr Golovin",
+      "alias": [
+        "Golovin"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2017-18-keita-balde",
+      "indices": [
+        "2017-18",
+        "30 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Keita Baldé",
+      "alias": [
+        "Baldé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2013-14-joao-moutinho",
+      "indices": [
+        "2013-14",
+        "25 M€",
+        "FC Porto"
+      ],
+      "affichee": "João Moutinho",
+      "alias": [
+        "Moutinho"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2017-18-youri-tielemans",
+      "indices": [
+        "2017-18",
+        "25 M€",
+        "RSC Anderlecht"
+      ],
+      "affichee": "Youri Tielemans",
+      "alias": [
+        "Tielemans"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2026-27-matthis-abline",
+      "indices": [
+        "2026-27",
+        "25 M€",
+        "FC Nantes"
+      ],
+      "affichee": "Matthis Abline",
+      "alias": [
+        "Abline"
+      ]
+    }
+  ],
+  "categorie": "clubs",
+  "sous_categorie": "as-monaco",
+  "personnes": true
+}

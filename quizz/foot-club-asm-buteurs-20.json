@@ -1,0 +1,262 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-club-asm-buteurs-20",
+  "titre": "AS Monaco - Top 20 des meilleurs buteurs",
+  "type_indice": "Buts, pays, années au club",
+  "question": "Cite les 20 meilleurs buteurs de l’histoire de l’AS Monaco toutes compétitions officielles (classement au 16 décembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Transfermarkt (joueurs record et meilleurs buteurs du club, toutes compétitions) ; années et pays : Wikipédia FR (Liste des joueurs du club)",
+    "repli": null,
+    "recoupement": "matchs de Transfermarkt et buts comparés à ceux de la liste Wikipédia du club, qui sert aussi aux années et aux pays ; plus capé relu dans la fiche Wikipédia FR du club (même joueur, totaux parfois différents : voir docs/DATA.md §25bis)",
+    "date_import": "2026-12-16"
+  },
+  "reponses": [
+    {
+      "id": "club-asm-buteurs-delio-onnis",
+      "indices": [
+        "223",
+        "ARG",
+        "1973-1980"
+      ],
+      "affichee": "Delio Onnis",
+      "alias": [
+        "Onnis"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-wissam-ben-yedder",
+      "indices": [
+        "118",
+        "FRA",
+        "2019-2024"
+      ],
+      "affichee": "Wissam Ben Yedder",
+      "alias": [
+        "Yedder"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-lucien-cossou",
+      "indices": [
+        "114",
+        "FRA",
+        "1959-1965"
+      ],
+      "affichee": "Lucien Cossou",
+      "alias": [
+        "Cossou"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-christian-dalger",
+      "indices": [
+        "90",
+        "FRA",
+        "1971-1980"
+      ],
+      "affichee": "Christian Dalger",
+      "alias": [
+        "Dalger"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-radamel-falcao",
+      "indices": [
+        "83",
+        "COL",
+        "2013-2019"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-victor-ikpeba",
+      "indices": [
+        "77",
+        "NGA",
+        "1993-1999"
+      ],
+      "affichee": "Victor Ikpeba",
+      "alias": [
+        "Ikpeba"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-jean-petit",
+      "indices": [
+        "76",
+        "FRA",
+        "1969-1982"
+      ],
+      "affichee": "Jean Petit",
+      "alias": [
+        "Petit"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-yvon-douis",
+      "indices": [
+        "73",
+        "FRA",
+        "1961-1967"
+      ],
+      "affichee": "Yvon Douis",
+      "alias": [
+        "Douis"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-youri-djorkaeff",
+      "indices": [
+        "68",
+        "FRA",
+        "1991-1995"
+      ],
+      "affichee": "Youri Djorkaeff",
+      "alias": [
+        "Djorkaeff"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-ludovic-giuly",
+      "indices": [
+        "67",
+        "FRA",
+        "1998-2012"
+      ],
+      "affichee": "Ludovic Giuly",
+      "alias": [
+        "Giuly"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-shabani-nonda",
+      "indices": [
+        "67",
+        "COD",
+        "2000-2005"
+      ],
+      "affichee": "Shabani Nonda",
+      "alias": [
+        "Nonda"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-sonny-anderson",
+      "indices": [
+        "67",
+        "BRA",
+        "1994-1997"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-george-weah",
+      "indices": [
+        "66",
+        "LBR",
+        "1988-1992"
+      ],
+      "affichee": "George Weah",
+      "alias": [
+        "Weah"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-david-trezeguet",
+      "indices": [
+        "62",
+        "FRA",
+        "1996-2000"
+      ],
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-serge-roy",
+      "indices": [
+        "62",
+        "FRA",
+        "1957-1962"
+      ],
+      "affichee": "Serge Roy",
+      "alias": [
+        "Roy"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-bernard-genghini",
+      "indices": [
+        "57",
+        "FRA",
+        "1983-1986"
+      ],
+      "affichee": "Bernard Genghini",
+      "alias": [
+        "Genghini"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-bruno-bellone",
+      "indices": [
+        "56",
+        "FRA",
+        "1980-1987"
+      ],
+      "affichee": "Bruno Bellone",
+      "alias": [
+        "Bellone"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-karimou-djibrill",
+      "indices": [
+        "55",
+        "TOG",
+        "1958-1965"
+      ],
+      "affichee": "Karimou Djibrill",
+      "alias": [
+        "Djibrill"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-valere-germain",
+      "indices": [
+        "53",
+        "FRA",
+        "2011-2017"
+      ],
+      "affichee": "Valère Germain",
+      "alias": [
+        "Germain"
+      ]
+    },
+    {
+      "id": "club-asm-buteurs-pierre-dell-oste",
+      "indices": [
+        "48",
+        "FRA",
+        "1967-1972"
+      ],
+      "affichee": "Pierre Dell'Oste",
+      "alias": [
+        "Dell'Oste"
+      ]
+    }
+  ],
+  "categorie": "clubs",
+  "sous_categorie": "as-monaco",
+  "personnes": true
+}

@@ -1,0 +1,382 @@
+{
+  "version": "2026-12-13",
+  "sport": "football",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-club-asse-capes-30",
+  "titre": "AS Saint-Étienne - Top 30 des joueurs les plus capés",
+  "type_indice": "Matchs, pays, années au club",
+  "question": "Cite les 30 joueurs ayant disputé le plus de matchs officiels avec l’AS Saint-Étienne (classement au 16 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (joueurs record du club, matchs toutes compétitions) ; années et pays : Wikipédia FR (Liste des joueurs du club)",
+    "repli": null,
+    "recoupement": "matchs de Transfermarkt comparés à ceux de la liste Wikipédia du club, qui sert aussi aux années et aux pays ; plus capé relu dans la fiche Wikipédia FR du club (même joueur, totaux parfois différents : voir docs/DATA.md §25bis)",
+    "date_import": "2026-12-16"
+  },
+  "reponses": [
+    {
+      "id": "club-asse-capes-rene-domingo",
+      "indices": [
+        "496",
+        "FRA",
+        "1949-1964"
+      ],
+      "affichee": "René Domingo",
+      "alias": [
+        "Domingo"
+      ]
+    },
+    {
+      "id": "club-asse-capes-loic-perrin",
+      "indices": [
+        "471",
+        "FRA",
+        "2003-2020"
+      ],
+      "affichee": "Loïc Perrin",
+      "alias": [
+        "Perrin"
+      ]
+    },
+    {
+      "id": "club-asse-capes-christian-lopez",
+      "indices": [
+        "466",
+        "FRA",
+        "1971-1982"
+      ],
+      "affichee": "Christian Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "club-asse-capes-robert-herbin",
+      "indices": [
+        "464",
+        "FRA",
+        "1957-1975"
+      ],
+      "affichee": "Robert Herbin",
+      "alias": [
+        "Herbin"
+      ]
+    },
+    {
+      "id": "club-asse-capes-gerard-farison",
+      "indices": [
+        "428",
+        "FRA",
+        "1969-1980"
+      ],
+      "affichee": "Gérard Farison",
+      "alias": [
+        "Farison"
+      ]
+    },
+    {
+      "id": "club-asse-capes-herve-revelli",
+      "indices": [
+        "415",
+        "FRA",
+        "1964-1978"
+      ],
+      "affichee": "Hervé Revelli",
+      "alias": [
+        "Revelli"
+      ]
+    },
+    {
+      "id": "club-asse-capes-jean-michel-larque",
+      "indices": [
+        "415",
+        "FRA",
+        "1965-1977"
+      ],
+      "affichee": "Jean-Michel Larqué",
+      "alias": [
+        "Larqué"
+      ]
+    },
+    {
+      "id": "club-asse-capes-gerard-janvion",
+      "indices": [
+        "401",
+        "FRA",
+        "1972-1983"
+      ],
+      "affichee": "Gérard Janvion",
+      "alias": [
+        "Janvion"
+      ]
+    },
+    {
+      "id": "club-asse-capes-ivan-curkovic",
+      "indices": [
+        "399",
+        "YUG",
+        "1972-1981"
+      ],
+      "affichee": "Ivan Ćurković",
+      "alias": [
+        "Ćurković"
+      ]
+    },
+    {
+      "id": "club-asse-capes-jeremie-janot",
+      "indices": [
+        "386",
+        "FRA",
+        "1996-2011"
+      ],
+      "affichee": "Jérémie Janot",
+      "alias": [
+        "Janot"
+      ]
+    },
+    {
+      "id": "club-asse-capes-stephane-ruffier",
+      "indices": [
+        "383",
+        "FRA",
+        "2011-2020"
+      ],
+      "affichee": "Stéphane Ruffier",
+      "alias": [
+        "Ruffier"
+      ]
+    },
+    {
+      "id": "club-asse-capes-jean-castaneda",
+      "indices": [
+        "361",
+        "FRA",
+        "1977-1989"
+      ],
+      "affichee": "Jean Castaneda",
+      "alias": [
+        "Castaneda"
+      ]
+    },
+    {
+      "id": "club-asse-capes-georges-bereta",
+      "indices": [
+        "358",
+        "FRA",
+        "1966-1974"
+      ],
+      "affichee": "Georges Bereta",
+      "alias": [
+        "Bereta"
+      ]
+    },
+    {
+      "id": "club-asse-capes-jacques-santini",
+      "indices": [
+        "344",
+        "FRA",
+        "1971-1981"
+      ],
+      "affichee": "Jacques Santini",
+      "alias": [
+        "Santini"
+      ]
+    },
+    {
+      "id": "club-asse-capes-julien-sable",
+      "indices": [
+        "341",
+        "FRA",
+        "1997-2007"
+      ],
+      "affichee": "Julien Sablé",
+      "alias": [
+        "Sablé"
+      ]
+    },
+    {
+      "id": "club-asse-capes-oswaldo-piazza",
+      "indices": [
+        "325",
+        "ARG",
+        "1972-1979"
+      ],
+      "affichee": "Oswaldo Piazza",
+      "alias": [
+        "Piazza"
+      ]
+    },
+    {
+      "id": "club-asse-capes-romain-hamouma",
+      "indices": [
+        "321",
+        "FRA",
+        "2012-2022"
+      ],
+      "affichee": "Romain Hamouma",
+      "alias": [
+        "Hamouma"
+      ]
+    },
+    {
+      "id": "club-asse-capes-rachid-mekhloufi",
+      "indices": [
+        "317",
+        "FRA",
+        "1954-1968"
+      ],
+      "affichee": "Rachid Mekhloufi",
+      "alias": [
+        "Mekhloufi"
+      ]
+    },
+    {
+      "id": "club-asse-capes-georges-polny",
+      "indices": [
+        "316",
+        "FRA",
+        "1960-1972"
+      ],
+      "affichee": "Georges Polny",
+      "alias": [
+        "Polny"
+      ]
+    },
+    {
+      "id": "club-asse-capes-patrick-revelli",
+      "indices": [
+        "304",
+        "FRA",
+        "1969-1978"
+      ],
+      "affichee": "Patrick Revelli",
+      "alias": [
+        "Revelli"
+      ]
+    },
+    {
+      "id": "club-asse-capes-claude-abbes",
+      "indices": [
+        "299",
+        "FRA",
+        "1952-1962"
+      ],
+      "affichee": "Claude Abbes",
+      "alias": [
+        "Abbes"
+      ]
+    },
+    {
+      "id": "club-asse-capes-rene-ferrier",
+      "indices": [
+        "285",
+        "FRA",
+        "1954-1985"
+      ],
+      "affichee": "René Ferrier",
+      "alias": [
+        "Ferrier"
+      ]
+    },
+    {
+      "id": "club-asse-capes-richard-tylinski",
+      "indices": [
+        "281",
+        "FRA",
+        "1953-1966"
+      ],
+      "affichee": "Richard Tylinski",
+      "alias": [
+        "Tylinski"
+      ]
+    },
+    {
+      "id": "club-asse-capes-francois-wicart",
+      "indices": [
+        "277",
+        "FRA",
+        "1952-1960"
+      ],
+      "affichee": "François Wicart",
+      "alias": [
+        "Wicart"
+      ]
+    },
+    {
+      "id": "club-asse-capes-pierre-repellini",
+      "indices": [
+        "251",
+        "FRA",
+        "1969-1980"
+      ],
+      "affichee": "Pierre Repellini",
+      "alias": [
+        "Repellini"
+      ]
+    },
+    {
+      "id": "club-asse-capes-roland-mitoraj",
+      "indices": [
+        "251",
+        "FRA",
+        "1958-1970"
+      ],
+      "affichee": "Roland Mitoraj",
+      "alias": [
+        "Mitoraj"
+      ]
+    },
+    {
+      "id": "club-asse-capes-manuel-fernandez",
+      "indices": [
+        "248",
+        "ESP",
+        "1948-1955"
+      ],
+      "affichee": "Manuel Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "id": "club-asse-capes-christophe-deguerville",
+      "indices": [
+        "240",
+        "FRA",
+        "1987-2003"
+      ],
+      "affichee": "Christophe Deguerville",
+      "alias": [
+        "Deguerville"
+      ]
+    },
+    {
+      "id": "club-asse-capes-aime-jacquet",
+      "indices": [
+        "235",
+        "FRA",
+        "1960-1973"
+      ],
+      "affichee": "Aimé Jacquet",
+      "alias": [
+        "Jacquet"
+      ]
+    },
+    {
+      "id": "club-asse-capes-moustapha-bayal-sall",
+      "indices": [
+        "233",
+        "SEN",
+        "2006-2016"
+      ],
+      "affichee": "Moustapha Bayal Sall",
+      "alias": [
+        "Sall"
+      ]
+    }
+  ],
+  "categorie": "clubs",
+  "sous_categorie": "as-saint-etienne",
+  "personnes": true
+}
