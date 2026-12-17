@@ -1,0 +1,1313 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-pichichi",
+  "type": "fixe",
+  "titre": "Liga - Pichichi (meilleur buteur de chaque saison)",
+  "type_indice": "Saison, pays, club, buts",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur buteur de la Liga de chaque saison depuis 1928-29 (trophée Pichichi ; ex æquo : tous les joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (Pichichi Trophy)",
+    "repli": null,
+    "recoupement": "colonne « meilleur buteur » du tableau des champions (Wikipédia EN) ; infobox de 93 pages de saison (nom du joueur)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "liga-pichichi-1928-29-paco-bienzobas",
+      "indices": [
+        "1928-29",
+        "ESP",
+        "Real Sociedad",
+        "14"
+      ],
+      "affichee": "Paco Bienzobas",
+      "alias": [
+        "Bienzobas"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1929-30-guillermo-gorostiza",
+      "indices": [
+        "1929-30",
+        "ESP",
+        "Athletic Bilbao",
+        "19"
+      ],
+      "affichee": "Guillermo Gorostiza",
+      "alias": [
+        "Gorostiza"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1930-31-bata",
+      "indices": [
+        "1930-31",
+        "ESP",
+        "Athletic Bilbao",
+        "27"
+      ],
+      "affichee": "Bata",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1931-32-guillermo-gorostiza",
+      "indices": [
+        "1931-32",
+        "ESP",
+        "Athletic Bilbao",
+        "12"
+      ],
+      "affichee": "Guillermo Gorostiza",
+      "alias": [
+        "Gorostiza"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1932-33-manuel-olivares",
+      "indices": [
+        "1932-33",
+        "ESP",
+        "Real Madrid",
+        "16"
+      ],
+      "affichee": "Manuel Olivares",
+      "alias": [
+        "Olivares"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1933-34-isidro-langara",
+      "indices": [
+        "1933-34",
+        "ESP",
+        "Real Oviedo",
+        "27"
+      ],
+      "affichee": "Isidro Lángara",
+      "alias": [
+        "Lángara"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1934-35-isidro-langara",
+      "indices": [
+        "1934-35",
+        "ESP",
+        "Real Oviedo",
+        "26"
+      ],
+      "affichee": "Isidro Lángara",
+      "alias": [
+        "Lángara"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1935-36-isidro-langara",
+      "indices": [
+        "1935-36",
+        "ESP",
+        "Real Oviedo",
+        "27"
+      ],
+      "affichee": "Isidro Lángara",
+      "alias": [
+        "Lángara"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1939-40-victorio-unamuno",
+      "indices": [
+        "1939-40",
+        "ESP",
+        "Athletic Bilbao",
+        "20"
+      ],
+      "affichee": "Victorio Unamuno",
+      "alias": [
+        "Unamuno"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1940-41-pruden",
+      "indices": [
+        "1940-41",
+        "ESP",
+        "Atlético de Madrid",
+        "30"
+      ],
+      "affichee": "Pruden",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1941-42-mundo",
+      "indices": [
+        "1941-42",
+        "ESP",
+        "Valence",
+        "27"
+      ],
+      "affichee": "Mundo",
+      "alias": [
+        "Edmundo Suárez",
+        "Suárez Edmundo",
+        "Edmundo"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1942-43-mariano-martin",
+      "indices": [
+        "1942-43",
+        "ESP",
+        "FC Barcelone",
+        "32"
+      ],
+      "affichee": "Mariano Martín",
+      "alias": [
+        "Martín"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1943-44-mundo",
+      "indices": [
+        "1943-44",
+        "ESP",
+        "Valence",
+        "27"
+      ],
+      "affichee": "Mundo",
+      "alias": [
+        "Edmundo Suárez",
+        "Suárez Edmundo",
+        "Edmundo"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1944-45-telmo-zarra",
+      "indices": [
+        "1944-45",
+        "ESP",
+        "Athletic Bilbao",
+        "19"
+      ],
+      "affichee": "Telmo Zarra",
+      "alias": [
+        "Zarra"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1945-46-telmo-zarra",
+      "indices": [
+        "1945-46",
+        "ESP",
+        "Athletic Bilbao",
+        "24"
+      ],
+      "affichee": "Telmo Zarra",
+      "alias": [
+        "Zarra"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1946-47-telmo-zarra",
+      "indices": [
+        "1946-47",
+        "ESP",
+        "Athletic Bilbao",
+        "34"
+      ],
+      "affichee": "Telmo Zarra",
+      "alias": [
+        "Zarra"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1947-48-pahino",
+      "indices": [
+        "1947-48",
+        "ESP",
+        "Celta Vigo",
+        "23"
+      ],
+      "affichee": "Pahiño",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1948-49-cesar",
+      "indices": [
+        "1948-49",
+        "ESP",
+        "FC Barcelone",
+        "28"
+      ],
+      "affichee": "César",
+      "alias": [
+        "César Rodríguez",
+        "Rodríguez César"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1949-50-telmo-zarra",
+      "indices": [
+        "1949-50",
+        "ESP",
+        "Athletic Bilbao",
+        "25"
+      ],
+      "affichee": "Telmo Zarra",
+      "alias": [
+        "Zarra"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1950-51-telmo-zarra",
+      "indices": [
+        "1950-51",
+        "ESP",
+        "Athletic Bilbao",
+        "38"
+      ],
+      "affichee": "Telmo Zarra",
+      "alias": [
+        "Zarra"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1951-52-pahino",
+      "indices": [
+        "1951-52",
+        "ESP",
+        "Real Madrid",
+        "28"
+      ],
+      "affichee": "Pahiño",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1952-53-telmo-zarra",
+      "indices": [
+        "1952-53",
+        "ESP",
+        "Athletic Bilbao",
+        "24"
+      ],
+      "affichee": "Telmo Zarra",
+      "alias": [
+        "Zarra"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1953-54-alfredo-di-stefano",
+      "indices": [
+        "1953-54",
+        "ARG",
+        "Real Madrid",
+        "27"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1954-55-juan-arza",
+      "indices": [
+        "1954-55",
+        "ESP",
+        "FC Séville",
+        "28"
+      ],
+      "affichee": "Juan Arza",
+      "alias": [
+        "Arza"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1955-56-alfredo-di-stefano",
+      "indices": [
+        "1955-56",
+        "ARG",
+        "Real Madrid",
+        "24"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1956-57-alfredo-di-stefano",
+      "indices": [
+        "1956-57",
+        "ESP",
+        "Real Madrid",
+        "31"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1957-58-ricardo-alos",
+      "indices": [
+        "1957-58",
+        "ESP",
+        "Valence",
+        "19"
+      ],
+      "affichee": "Ricardo Alós",
+      "alias": [
+        "Alós"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1957-58-manuel-badenes",
+      "indices": [
+        "1957-58",
+        "ESP",
+        "Real Valladolid",
+        "19"
+      ],
+      "affichee": "Manuel Badenes",
+      "alias": [
+        "Badenes"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1957-58-alfredo-di-stefano",
+      "indices": [
+        "1957-58",
+        "ESP",
+        "Real Madrid",
+        "19"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1958-59-alfredo-di-stefano",
+      "indices": [
+        "1958-59",
+        "ESP",
+        "Real Madrid",
+        "23"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1959-60-ferenc-puskas",
+      "indices": [
+        "1959-60",
+        "HUN",
+        "Real Madrid",
+        "26"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1960-61-ferenc-puskas",
+      "indices": [
+        "1960-61",
+        "HUN",
+        "Real Madrid",
+        "27"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1961-62-juan-seminario",
+      "indices": [
+        "1961-62",
+        "PER",
+        "Real Saragosse",
+        "25"
+      ],
+      "affichee": "Juan Seminario",
+      "alias": [
+        "Seminario"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1962-63-ferenc-puskas",
+      "indices": [
+        "1962-63",
+        "HUN",
+        "Real Madrid",
+        "26"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1963-64-ferenc-puskas",
+      "indices": [
+        "1963-64",
+        "HUN",
+        "Real Madrid",
+        "20"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1964-65-cayetano-re",
+      "indices": [
+        "1964-65",
+        "PAR",
+        "FC Barcelone",
+        "25"
+      ],
+      "affichee": "Cayetano Ré",
+      "alias": [
+        "Ré"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1965-66-vava-ii",
+      "indices": [
+        "1965-66",
+        "ESP",
+        "Elche",
+        "19"
+      ],
+      "affichee": "Vavá II",
+      "alias": [
+        "II"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1966-67-waldo",
+      "indices": [
+        "1966-67",
+        "BRA",
+        "Valence",
+        "24"
+      ],
+      "affichee": "Waldo",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1967-68-fidel-uriarte",
+      "indices": [
+        "1967-68",
+        "ESP",
+        "Athletic Bilbao",
+        "22"
+      ],
+      "affichee": "Fidel Uriarte",
+      "alias": [
+        "Uriarte"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1968-69-amancio",
+      "indices": [
+        "1968-69",
+        "ESP",
+        "Real Madrid",
+        "14"
+      ],
+      "affichee": "Amancio",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1968-69-jose-eulogio-garate",
+      "indices": [
+        "1968-69",
+        "ESP",
+        "Atlético de Madrid",
+        "14"
+      ],
+      "affichee": "José Eulogio Gárate",
+      "alias": [
+        "Gárate"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1969-70-amancio",
+      "indices": [
+        "1969-70",
+        "ESP",
+        "Real Madrid",
+        "16"
+      ],
+      "affichee": "Amancio",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1969-70-luis-aragones",
+      "indices": [
+        "1969-70",
+        "ESP",
+        "Atlético de Madrid",
+        "16"
+      ],
+      "affichee": "Luis Aragonés",
+      "alias": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1969-70-jose-eulogio-garate",
+      "indices": [
+        "1969-70",
+        "ESP",
+        "Atlético de Madrid",
+        "16"
+      ],
+      "affichee": "José Eulogio Gárate",
+      "alias": [
+        "Gárate"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1970-71-jose-eulogio-garate",
+      "indices": [
+        "1970-71",
+        "ESP",
+        "Atlético de Madrid",
+        "17"
+      ],
+      "affichee": "José Eulogio Gárate",
+      "alias": [
+        "Gárate"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1970-71-carles-rexach",
+      "indices": [
+        "1970-71",
+        "ESP",
+        "FC Barcelone",
+        "17"
+      ],
+      "affichee": "Carles Rexach",
+      "alias": [
+        "Rexach"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1971-72-enrique-porta",
+      "indices": [
+        "1971-72",
+        "ESP",
+        "Granada",
+        "20"
+      ],
+      "affichee": "Enrique Porta",
+      "alias": [
+        "Porta"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1972-73-marianin",
+      "indices": [
+        "1972-73",
+        "ESP",
+        "Real Oviedo",
+        "19"
+      ],
+      "affichee": "Marianín",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1973-74-quini",
+      "indices": [
+        "1973-74",
+        "ESP",
+        "Sporting Gijón",
+        "20"
+      ],
+      "affichee": "Quini",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1974-75-carlos",
+      "indices": [
+        "1974-75",
+        "ESP",
+        "Athletic Bilbao",
+        "19"
+      ],
+      "affichee": "Carlos",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1975-76-quini",
+      "indices": [
+        "1975-76",
+        "ESP",
+        "Sporting Gijón",
+        "21"
+      ],
+      "affichee": "Quini",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1976-77-mario-kempes",
+      "indices": [
+        "1976-77",
+        "ARG",
+        "Valence",
+        "24"
+      ],
+      "affichee": "Mario Kempes",
+      "alias": [
+        "Kempes"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1977-78-mario-kempes",
+      "indices": [
+        "1977-78",
+        "ARG",
+        "Valence",
+        "28"
+      ],
+      "affichee": "Mario Kempes",
+      "alias": [
+        "Kempes"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1978-79-hans-krankl",
+      "indices": [
+        "1978-79",
+        "AUT",
+        "FC Barcelone",
+        "29"
+      ],
+      "affichee": "Hans Krankl",
+      "alias": [
+        "Krankl"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1979-80-quini",
+      "indices": [
+        "1979-80",
+        "ESP",
+        "Sporting Gijón",
+        "24"
+      ],
+      "affichee": "Quini",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1980-81-quini",
+      "indices": [
+        "1980-81",
+        "ESP",
+        "FC Barcelone",
+        "20"
+      ],
+      "affichee": "Quini",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1981-82-quini",
+      "indices": [
+        "1981-82",
+        "ESP",
+        "FC Barcelone",
+        "26"
+      ],
+      "affichee": "Quini",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1982-83-poli-rincon",
+      "indices": [
+        "1982-83",
+        "ESP",
+        "Real Betis",
+        "20"
+      ],
+      "affichee": "Poli Rincón",
+      "alias": [
+        "Rincón"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1983-84-juanito",
+      "indices": [
+        "1983-84",
+        "ESP",
+        "Real Madrid",
+        "17"
+      ],
+      "affichee": "Juanito",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1983-84-jorge-da-silva",
+      "indices": [
+        "1983-84",
+        "URU",
+        "Real Valladolid",
+        "17"
+      ],
+      "affichee": "Jorge da Silva",
+      "alias": [
+        "Silva",
+        "da Silva"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1984-85-hugo-sanchez",
+      "indices": [
+        "1984-85",
+        "MEX",
+        "Atlético de Madrid",
+        "19"
+      ],
+      "affichee": "Hugo Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1985-86-hugo-sanchez",
+      "indices": [
+        "1985-86",
+        "MEX",
+        "Real Madrid",
+        "22"
+      ],
+      "affichee": "Hugo Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1986-87-hugo-sanchez",
+      "indices": [
+        "1986-87",
+        "MEX",
+        "Real Madrid",
+        "34"
+      ],
+      "affichee": "Hugo Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1987-88-hugo-sanchez",
+      "indices": [
+        "1987-88",
+        "MEX",
+        "Real Madrid",
+        "29"
+      ],
+      "affichee": "Hugo Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1988-89-baltazar",
+      "indices": [
+        "1988-89",
+        "BRA",
+        "Atlético de Madrid",
+        "35"
+      ],
+      "affichee": "Baltazar",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1989-90-hugo-sanchez",
+      "indices": [
+        "1989-90",
+        "MEX",
+        "Real Madrid",
+        "38"
+      ],
+      "affichee": "Hugo Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1990-91-emilio-butragueno",
+      "indices": [
+        "1990-91",
+        "ESP",
+        "Real Madrid",
+        "19"
+      ],
+      "affichee": "Emilio Butragueño",
+      "alias": [
+        "Butragueño"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1991-92-manolo",
+      "indices": [
+        "1991-92",
+        "ESP",
+        "Atlético de Madrid",
+        "27"
+      ],
+      "affichee": "Manolo",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1992-93-bebeto",
+      "indices": [
+        "1992-93",
+        "BRA",
+        "Deportivo La Corogne",
+        "29"
+      ],
+      "affichee": "Bebeto",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1993-94-romario",
+      "indices": [
+        "1993-94",
+        "BRA",
+        "FC Barcelone",
+        "30"
+      ],
+      "affichee": "Romário",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1994-95-ivan-zamorano",
+      "indices": [
+        "1994-95",
+        "CHI",
+        "Real Madrid",
+        "28"
+      ],
+      "affichee": "Iván Zamorano",
+      "alias": [
+        "Zamorano"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1995-96-juan-antonio-pizzi",
+      "indices": [
+        "1995-96",
+        "ESP",
+        "Tenerife",
+        "31"
+      ],
+      "affichee": "Juan Antonio Pizzi",
+      "alias": [
+        "Pizzi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1996-97-ronaldo",
+      "indices": [
+        "1996-97",
+        "BRA",
+        "FC Barcelone",
+        "34"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1997-98-christian-vieri",
+      "indices": [
+        "1997-98",
+        "ITA",
+        "Atlético de Madrid",
+        "24"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "id": "liga-pichichi-1998-99-raul",
+      "indices": [
+        "1998-99",
+        "ESP",
+        "Real Madrid",
+        "25"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-1999-00-salva",
+      "indices": [
+        "1999-00",
+        "ESP",
+        "Racing Santander",
+        "27"
+      ],
+      "affichee": "Salva",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-2000-01-raul",
+      "indices": [
+        "2000-01",
+        "ESP",
+        "Real Madrid",
+        "24"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-2001-02-diego-tristan",
+      "indices": [
+        "2001-02",
+        "ESP",
+        "Deportivo La Corogne",
+        "21"
+      ],
+      "affichee": "Diego Tristán",
+      "alias": [
+        "Tristán"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2002-03-roy-makaay",
+      "indices": [
+        "2002-03",
+        "NED",
+        "Deportivo La Corogne",
+        "29"
+      ],
+      "affichee": "Roy Makaay",
+      "alias": [
+        "Makaay"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2003-04-ronaldo",
+      "indices": [
+        "2003-04",
+        "BRA",
+        "Real Madrid",
+        "25"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "liga-pichichi-2004-05-diego-forlan",
+      "indices": [
+        "2004-05",
+        "URU",
+        "Villarreal",
+        "25"
+      ],
+      "affichee": "Diego Forlán",
+      "alias": [
+        "Forlán"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2005-06-samuel-eto-o",
+      "indices": [
+        "2005-06",
+        "CMR",
+        "FC Barcelone",
+        "26"
+      ],
+      "affichee": "Samuel Eto'o",
+      "alias": [
+        "Eto'o"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2006-07-ruud-van-nistelrooy",
+      "indices": [
+        "2006-07",
+        "NED",
+        "Real Madrid",
+        "25"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2007-08-dani-guiza",
+      "indices": [
+        "2007-08",
+        "ESP",
+        "Mallorca",
+        "27"
+      ],
+      "affichee": "Dani Güiza",
+      "alias": [
+        "Güiza"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2008-09-diego-forlan",
+      "indices": [
+        "2008-09",
+        "URU",
+        "Atlético de Madrid",
+        "32"
+      ],
+      "affichee": "Diego Forlán",
+      "alias": [
+        "Forlán"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2009-10-lionel-messi",
+      "indices": [
+        "2009-10",
+        "ARG",
+        "FC Barcelone",
+        "34"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2010-11-cristiano-ronaldo",
+      "indices": [
+        "2010-11",
+        "POR",
+        "Real Madrid",
+        "40"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2011-12-lionel-messi",
+      "indices": [
+        "2011-12",
+        "ARG",
+        "FC Barcelone",
+        "50"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2012-13-lionel-messi",
+      "indices": [
+        "2012-13",
+        "ARG",
+        "FC Barcelone",
+        "46"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2013-14-cristiano-ronaldo",
+      "indices": [
+        "2013-14",
+        "POR",
+        "Real Madrid",
+        "31"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2014-15-cristiano-ronaldo",
+      "indices": [
+        "2014-15",
+        "POR",
+        "Real Madrid",
+        "48"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2015-16-luis-suarez",
+      "indices": [
+        "2015-16",
+        "URU",
+        "FC Barcelone",
+        "40"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2016-17-lionel-messi",
+      "indices": [
+        "2016-17",
+        "ARG",
+        "FC Barcelone",
+        "37"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2017-18-lionel-messi",
+      "indices": [
+        "2017-18",
+        "ARG",
+        "FC Barcelone",
+        "34"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2018-19-lionel-messi",
+      "indices": [
+        "2018-19",
+        "ARG",
+        "FC Barcelone",
+        "36"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2019-20-lionel-messi",
+      "indices": [
+        "2019-20",
+        "ARG",
+        "FC Barcelone",
+        "25"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2020-21-lionel-messi",
+      "indices": [
+        "2020-21",
+        "ARG",
+        "FC Barcelone",
+        "30"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2021-22-karim-benzema",
+      "indices": [
+        "2021-22",
+        "FRA",
+        "Real Madrid",
+        "27"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2022-23-robert-lewandowski",
+      "indices": [
+        "2022-23",
+        "POL",
+        "FC Barcelone",
+        "23"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2023-24-artem-dovbyk",
+      "indices": [
+        "2023-24",
+        "UKR",
+        "Girona",
+        "24"
+      ],
+      "affichee": "Artem Dovbyk",
+      "alias": [
+        "Dovbyk"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2024-25-kylian-mbappe",
+      "indices": [
+        "2024-25",
+        "FRA",
+        "Real Madrid",
+        "31"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "liga-pichichi-2025-26-kylian-mbappe",
+      "indices": [
+        "2025-26",
+        "FRA",
+        "Real Madrid",
+        "25"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

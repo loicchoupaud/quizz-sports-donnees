@@ -1,0 +1,1283 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-equipes-types-2009-2018",
+  "type": "fixe",
+  "titre": "Liga - Équipes types 2009-10 à 2018-19",
+  "type_indice": "Poste, pays, club",
+  "question": "Cite les joueurs de l’équipe type de la Liga de chaque saison, de 2009-10 à 2018-19 (équipe type publiée par la LFP puis LaLiga, pas d’équipe type pour 2017-18 ; un joueur sélectionné plusieurs fois apparaît à chaque saison)",
+  "source": {
+    "nom": "Wikipédia FR (Championnat d’Espagne de football <saison>, Équipe-type) et Wikipédia EN (La Liga Awards, Team of the season)",
+    "repli": null,
+    "recoupement": "FR et EN recoupées pour 2013-14 et 2014-15 (mêmes 11 joueurs) ; 2015-16 : la page FR (prix LFP) et la page EN donnent deux équipes différentes, la page FR est retenue ; autres saisons : source unique (2019-20 et 2020-21 : pays par le drapeau, clubs fournis par Loïc) ; contrôles : 11 joueurs (15 de 2021-22 à 2023-24) dont 1 gardien par saison, pays et clubs connus. Pays = dernière sélection senior de l’infobox Wikipédia EN du joueur (corrections à la main dans foot-liga-pays.json)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "liga-eq-2009-10-victor-valdes",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-carles-puyol",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Carles Puyol",
+      "alias": [
+        "Puyol"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-gerard-pique",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-dani-alves",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-filipe",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Filipe",
+      "alias": [
+        "Filipe Luís",
+        "Filipe Luis"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-xabi-alonso",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-xavi",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Xavi",
+      "alias": [],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-jesus-navas",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Séville"
+      ],
+      "affichee": "Jesús Navas",
+      "alias": [
+        "Navas"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-mata",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Mata",
+      "alias": [
+        "Juan Mata"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2009-10-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2009-2010"
+    },
+    {
+      "id": "liga-eq-2010-11-victor-valdes",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-ricardo-carvalho",
+      "indices": [
+        "Défenseur",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Ricardo Carvalho",
+      "alias": [
+        "Carvalho"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-gerard-pique",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-dani-alves",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-marcelo",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Marcelo",
+      "alias": [],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-xabi-alonso",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-xavi",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Xavi",
+      "alias": [],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-andres-iniesta",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-mesut-ozil",
+      "indices": [
+        "Milieu",
+        "GER",
+        "Real Madrid"
+      ],
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2010-11-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "liga-eq-2011-12-iker-casillas",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-sergio-ramos",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-carles-puyol",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Carles Puyol",
+      "alias": [
+        "Puyol"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-javi-martinez",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Javi Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-xabi-alonso",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-xavi",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Xavi",
+      "alias": [],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-mesut-ozil",
+      "indices": [
+        "Milieu",
+        "GER",
+        "Real Madrid"
+      ],
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-andres-iniesta",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2011-12-falcao",
+      "indices": [
+        "Attaquant",
+        "COL",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Falcao",
+      "alias": [],
+      "section": "2011-2012"
+    },
+    {
+      "id": "liga-eq-2012-13-thibaut-courtois",
+      "indices": [
+        "Gardien",
+        "BEL",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-sergio-ramos",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-diego-godin",
+      "indices": [
+        "Défenseur",
+        "URU",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-juanfran",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Juanfran",
+      "alias": [],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-alberto-de-la-bella",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Real Sociedad"
+      ],
+      "affichee": "Alberto de la Bella",
+      "alias": [
+        "Bella",
+        "de la Bella"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-gabi",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Gabi",
+      "alias": [],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-andres-iniesta",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-isco",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Málaga CF"
+      ],
+      "affichee": "Isco",
+      "alias": [],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2012-13-falcao",
+      "indices": [
+        "Attaquant",
+        "COL",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Falcao",
+      "alias": [],
+      "section": "2012-2013"
+    },
+    {
+      "id": "liga-eq-2013-14-thibaut-courtois",
+      "indices": [
+        "Gardien",
+        "BEL",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-aymeric-laporte",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-diego-godin",
+      "indices": [
+        "Défenseur",
+        "URU",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-juanfran",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Juanfran",
+      "alias": [],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-filipe-luis",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Filipe Luís",
+      "alias": [
+        "Luís"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-ander-iturraspe",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Ander Iturraspe",
+      "alias": [
+        "Iturraspe"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-koke",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Koke",
+      "alias": [],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-gabi",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Gabi",
+      "alias": [],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-ivan-rakitic",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "FC Séville"
+      ],
+      "affichee": "Ivan Rakitić",
+      "alias": [
+        "Rakitić"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-diego-costa",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Costa",
+      "alias": [
+        "Costa"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2013-14-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-eq-2014-15-claudio-bravo",
+      "indices": [
+        "Gardien",
+        "CHI",
+        "FC Barcelone"
+      ],
+      "affichee": "Claudio Bravo",
+      "alias": [
+        "Bravo"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-gerard-pique",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-nicolas-otamendi",
+      "indices": [
+        "Défenseur",
+        "ARG",
+        "Valence"
+      ],
+      "affichee": "Nicolás Otamendi",
+      "alias": [
+        "Otamendi"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-daniel-alves",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Daniel Alves",
+      "alias": [
+        "Alves"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-jordi-alba",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Jordi Alba",
+      "alias": [
+        "Alba"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-grzegorz-krychowiak",
+      "indices": [
+        "Milieu",
+        "POL",
+        "FC Séville"
+      ],
+      "affichee": "Grzegorz Krychowiak",
+      "alias": [
+        "Krychowiak"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-james-rodriguez",
+      "indices": [
+        "Milieu",
+        "COL",
+        "Real Madrid"
+      ],
+      "affichee": "James Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-ivan-rakitic",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "FC Barcelone"
+      ],
+      "affichee": "Ivan Rakitić",
+      "alias": [
+        "Rakitić"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-antoine-griezmann",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2014-15-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-eq-2015-16-jan-oblak",
+      "indices": [
+        "Gardien",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-diego-godin",
+      "indices": [
+        "Défenseur",
+        "URU",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-victor-ruiz",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Villarreal"
+      ],
+      "affichee": "Víctor Ruiz",
+      "alias": [
+        "Ruiz"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-juanfran",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Juanfran",
+      "alias": [],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-filipe-luis",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Filipe Luís",
+      "alias": [
+        "Luís"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-sergio-busquets",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Sergio Busquets",
+      "alias": [
+        "Busquets"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-luka-modric",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "Real Madrid"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-lionel-messi",
+      "indices": [
+        "Milieu",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-antoine-griezmann",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2015-16-luis-suarez",
+      "indices": [
+        "Attaquant",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-eq-2016-17-jan-oblak",
+      "indices": [
+        "Gardien",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-gerard-pique",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-sergio-ramos",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-dani-carvajal",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-filipe-luis",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Filipe Luís",
+      "alias": [
+        "Luís"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-manu-trigueros",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Villarreal"
+      ],
+      "affichee": "Manu Trigueros",
+      "alias": [
+        "Trigueros"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-toni-kroos",
+      "indices": [
+        "Milieu",
+        "GER",
+        "Real Madrid"
+      ],
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-pablo-piatti",
+      "indices": [
+        "Milieu",
+        "ARG",
+        "Espanyol"
+      ],
+      "affichee": "Pablo Piatti",
+      "alias": [
+        "Piatti"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2016-17-luis-suarez",
+      "indices": [
+        "Attaquant",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-eq-2018-19-jan-oblak",
+      "indices": [
+        "Gardien",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-gerard-pique",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-djene-dakonam",
+      "indices": [
+        "Défenseur",
+        "TOG",
+        "Getafe"
+      ],
+      "affichee": "Djené Dakonam",
+      "alias": [
+        "Dakonam"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-jordi-alba",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Jordi Alba",
+      "alias": [
+        "Alba"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-rodri",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Rodri",
+      "alias": [],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-dani-parejo",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Dani Parejo",
+      "alias": [
+        "Parejo"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-ivan-rakitic",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "FC Barcelone"
+      ],
+      "affichee": "Ivan Rakitić",
+      "alias": [
+        "Rakitić"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-pablo-sarabia",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Séville"
+      ],
+      "affichee": "Pablo Sarabia",
+      "alias": [
+        "Sarabia"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-iago-aspas",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Iago Aspas",
+      "alias": [
+        "Aspas"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-eq-2018-19-karim-benzema",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2018-2019"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

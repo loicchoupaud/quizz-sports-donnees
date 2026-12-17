@@ -1,0 +1,601 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-apparitions-50",
+  "type": "vivant",
+  "titre": "Liga - Joueurs les plus utilisés (50)",
+  "type_indice": "Matchs, pays, poste",
+  "question": "Cite les 50 joueurs qui ont disputé le plus de matchs de Liga (classement au 17 décembre 2026)",
+  "source": {
+    "nom": "Transfermarkt (Liga, joueurs record, matchs de championnat)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (30 joueurs les plus utilisés) : 30 joueurs aux mêmes rangs, à 3 matchs près (Koke, Griezmann, Parejo encore en activité : 15 près)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "liga-apps-andoni-zubizarreta",
+      "indices": [
+        "622",
+        "ESP",
+        "Gardien de but"
+      ],
+      "affichee": "Andoni Zubizarreta",
+      "alias": [
+        "Zubizarreta"
+      ]
+    },
+    {
+      "id": "liga-apps-joaquin",
+      "indices": [
+        "622",
+        "ESP",
+        "Ailier droit"
+      ],
+      "affichee": "Joaquín",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-raul-garcia",
+      "indices": [
+        "609",
+        "ESP",
+        "Milieu offensif"
+      ],
+      "affichee": "Raúl García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "id": "liga-apps-antoine-griezmann",
+      "indices": [
+        "564",
+        "FRA",
+        "Deuxième attaquant"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "liga-apps-dani-parejo",
+      "indices": [
+        "558",
+        "ESP",
+        "Milieu central"
+      ],
+      "affichee": "Dani Parejo",
+      "alias": [
+        "Parejo"
+      ]
+    },
+    {
+      "id": "liga-apps-raul",
+      "indices": [
+        "550",
+        "ESP",
+        "Deuxième attaquant"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-eusebio",
+      "indices": [
+        "543",
+        "ESP",
+        "Milieu défensif"
+      ],
+      "affichee": "Eusebio",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-paco-buyo",
+      "indices": [
+        "542",
+        "ESP",
+        "Gardien de but"
+      ],
+      "affichee": "Paco Buyo",
+      "alias": [
+        "Buyo"
+      ]
+    },
+    {
+      "id": "liga-apps-sergio-ramos",
+      "indices": [
+        "536",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "liga-apps-koke",
+      "indices": [
+        "533",
+        "ESP",
+        "Milieu central"
+      ],
+      "affichee": "Koke",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-manolo-sanchis",
+      "indices": [
+        "523",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Manolo Sanchís",
+      "alias": [
+        "Sanchís"
+      ]
+    },
+    {
+      "id": "liga-apps-lionel-messi",
+      "indices": [
+        "520",
+        "ARG",
+        "Ailier droit"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-apps-jesus-navas",
+      "indices": [
+        "516",
+        "ESP",
+        "Milieu droit"
+      ],
+      "affichee": "Jesús Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "liga-apps-iker-casillas",
+      "indices": [
+        "510",
+        "ESP",
+        "Gardien de but"
+      ],
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ]
+    },
+    {
+      "id": "liga-apps-xavi",
+      "indices": [
+        "505",
+        "ESP",
+        "Milieu central"
+      ],
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-miquel-soler",
+      "indices": [
+        "504",
+        "ESP",
+        "Arrière gauche"
+      ],
+      "affichee": "Miquel Soler",
+      "alias": [
+        "Soler"
+      ]
+    },
+    {
+      "id": "liga-apps-fernando-hierro",
+      "indices": [
+        "497",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Fernando Hierro",
+      "alias": [
+        "Hierro"
+      ]
+    },
+    {
+      "id": "liga-apps-jose-mari-bakero",
+      "indices": [
+        "483",
+        "ESP",
+        "Milieu offensif"
+      ],
+      "affichee": "José Mari Bakero",
+      "alias": [
+        "Bakero"
+      ]
+    },
+    {
+      "id": "liga-apps-sergio-busquets",
+      "indices": [
+        "481",
+        "ESP",
+        "Milieu défensif"
+      ],
+      "affichee": "Sergio Busquets",
+      "alias": [
+        "Busquets"
+      ]
+    },
+    {
+      "id": "liga-apps-loren-juarros",
+      "indices": [
+        "481",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Loren Juarros",
+      "alias": [
+        "Juarros"
+      ]
+    },
+    {
+      "id": "liga-apps-joaquin-alonso",
+      "indices": [
+        "479",
+        "ESP",
+        "Milieu offensif"
+      ],
+      "affichee": "Joaquín Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "liga-apps-jose-ramon-esnaola",
+      "indices": [
+        "469",
+        "ESP",
+        "Gardien de but"
+      ],
+      "affichee": "José Ramón Esnaola",
+      "alias": [
+        "Esnaola"
+      ]
+    },
+    {
+      "id": "liga-apps-jose-angel-iribar",
+      "indices": [
+        "466",
+        "ESP",
+        "Gardien de but"
+      ],
+      "affichee": "José Ángel Iribar",
+      "alias": [
+        "Iribar"
+      ]
+    },
+    {
+      "id": "liga-apps-donato",
+      "indices": [
+        "466",
+        "ESP",
+        "Milieu défensif"
+      ],
+      "affichee": "Donato",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-miguel-angel-nadal",
+      "indices": [
+        "463",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Miguel Ángel Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "liga-apps-alberto-gorriz",
+      "indices": [
+        "461",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Alberto Gorriz",
+      "alias": [
+        "Gorriz"
+      ]
+    },
+    {
+      "id": "liga-apps-santillana",
+      "indices": [
+        "461",
+        "ESP",
+        "Avant-centre"
+      ],
+      "affichee": "Santillana",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-jon-andoni-larranaga",
+      "indices": [
+        "460",
+        "ESP",
+        "Libéro"
+      ],
+      "affichee": "Jon Andoni Larrañaga",
+      "alias": [
+        "Larrañaga"
+      ]
+    },
+    {
+      "id": "liga-apps-manolo-jimenez",
+      "indices": [
+        "458",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Manolo Jiménez",
+      "alias": [
+        "Jiménez"
+      ]
+    },
+    {
+      "id": "liga-apps-jesus-mari-zamora",
+      "indices": [
+        "454",
+        "ESP",
+        "Milieu central"
+      ],
+      "affichee": "Jesús Mari Zamora",
+      "alias": [
+        "Zamora"
+      ]
+    },
+    {
+      "id": "liga-apps-cristobal-parralo",
+      "indices": [
+        "454",
+        "ESP",
+        "Arrière droit"
+      ],
+      "affichee": "Cristóbal Parralo",
+      "alias": [
+        "Parralo"
+      ]
+    },
+    {
+      "id": "liga-apps-joseba-etxeberria",
+      "indices": [
+        "452",
+        "ESP",
+        "Ailier droit"
+      ],
+      "affichee": "Joseba Etxeberria",
+      "alias": [
+        "Etxeberria"
+      ]
+    },
+    {
+      "id": "liga-apps-txiki-begiristain",
+      "indices": [
+        "452",
+        "ESP",
+        "Ailier gauche"
+      ],
+      "affichee": "Txiki Begiristain",
+      "alias": [
+        "Begiristain"
+      ]
+    },
+    {
+      "id": "liga-apps-diego-rodriguez",
+      "indices": [
+        "450",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Diego Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "liga-apps-quini",
+      "indices": [
+        "448",
+        "ESP",
+        "Avant-centre"
+      ],
+      "affichee": "Quini",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-pedro-munitis",
+      "indices": [
+        "448",
+        "ESP",
+        "Deuxième attaquant"
+      ],
+      "affichee": "Pedro Munitis",
+      "alias": [
+        "Munitis"
+      ]
+    },
+    {
+      "id": "liga-apps-aritz-aduriz",
+      "indices": [
+        "443",
+        "ESP",
+        "Avant-centre"
+      ],
+      "affichee": "Aritz Aduriz",
+      "alias": [
+        "Aduriz"
+      ]
+    },
+    {
+      "id": "liga-apps-ismael-urzaiz",
+      "indices": [
+        "443",
+        "ESP",
+        "Avant-centre"
+      ],
+      "affichee": "Ismael Urzaiz",
+      "alias": [
+        "Urzaiz"
+      ]
+    },
+    {
+      "id": "liga-apps-andres-iniesta",
+      "indices": [
+        "442",
+        "ESP",
+        "Milieu central"
+      ],
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "liga-apps-miguel-fuentes",
+      "indices": [
+        "439",
+        "ESP",
+        "Arrière droit"
+      ],
+      "affichee": "Miguel Fuentes",
+      "alias": [
+        "Fuentes"
+      ]
+    },
+    {
+      "id": "liga-apps-karim-benzema",
+      "indices": [
+        "439",
+        "FRA",
+        "Avant-centre"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "liga-apps-robert-fernandez",
+      "indices": [
+        "439",
+        "ESP",
+        "Milieu central"
+      ],
+      "affichee": "Robert Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "liga-apps-ivan-rakitic",
+      "indices": [
+        "438",
+        "CRO",
+        "Milieu central"
+      ],
+      "affichee": "Ivan Rakitic",
+      "alias": [
+        "Rakitic"
+      ]
+    },
+    {
+      "id": "liga-apps-paco-gento",
+      "indices": [
+        "437",
+        "ESP",
+        "Ailier gauche"
+      ],
+      "affichee": "Paco Gento",
+      "alias": [
+        "Gento"
+      ]
+    },
+    {
+      "id": "liga-apps-francisco",
+      "indices": [
+        "436",
+        "ESP",
+        "Milieu central"
+      ],
+      "affichee": "Francisco",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-dani-alves",
+      "indices": [
+        "436",
+        "BRA",
+        "Arrière droit"
+      ],
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ]
+    },
+    {
+      "id": "liga-apps-oscar-de-marcos",
+      "indices": [
+        "435",
+        "ESP",
+        "Arrière droit"
+      ],
+      "affichee": "Óscar de Marcos",
+      "alias": [
+        "Marcos",
+        "de Marcos"
+      ]
+    },
+    {
+      "id": "liga-apps-fran",
+      "indices": [
+        "435",
+        "ESP",
+        "Milieu gauche"
+      ],
+      "affichee": "Fran",
+      "alias": []
+    },
+    {
+      "id": "liga-apps-iker-muniain",
+      "indices": [
+        "434",
+        "ESP",
+        "Ailier gauche"
+      ],
+      "affichee": "Iker Muniain",
+      "alias": [
+        "Muniain"
+      ]
+    },
+    {
+      "id": "liga-apps-gallego",
+      "indices": [
+        "433",
+        "ESP",
+        "Défenseur central"
+      ],
+      "affichee": "Gallego",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

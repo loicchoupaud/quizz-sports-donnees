@@ -1,0 +1,1224 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-zamora",
+  "type": "fixe",
+  "titre": "Liga - Trophée Zamora (meilleur gardien)",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le gardien qui a reçu le trophée Zamora (meilleure moyenne de buts encaissés par match), saison par saison depuis 1928-29 (ex æquo : tous les gardiens ; le trophée, créé en 1958-59, a été attribué rétroactivement aux saisons précédentes)",
+  "source": {
+    "nom": "Wikipédia EN (Ricardo Zamora Trophy)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : saisons consécutives de 1928-29 à 2025-26 sauf 1936-39, clubs et pays connus)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "liga-zamora-1928-29-ricardo-zamora",
+      "indices": [
+        "1928-29",
+        "ESP",
+        "Espanyol"
+      ],
+      "affichee": "Ricardo Zamora",
+      "alias": [
+        "Zamora"
+      ]
+    },
+    {
+      "id": "liga-zamora-1929-30-gregorio-blasco",
+      "indices": [
+        "1929-30",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Gregorio Blasco",
+      "alias": [
+        "Blasco"
+      ]
+    },
+    {
+      "id": "liga-zamora-1930-31-tomas-zarraonaindia",
+      "indices": [
+        "1930-31",
+        "ESP",
+        "Arenas Getxo"
+      ],
+      "affichee": "Tomás Zarraonaindia",
+      "alias": [
+        "Zarraonaindia"
+      ]
+    },
+    {
+      "id": "liga-zamora-1931-32-ricardo-zamora",
+      "indices": [
+        "1931-32",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Ricardo Zamora",
+      "alias": [
+        "Zamora"
+      ]
+    },
+    {
+      "id": "liga-zamora-1932-33-ricardo-zamora",
+      "indices": [
+        "1932-33",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Ricardo Zamora",
+      "alias": [
+        "Zamora"
+      ]
+    },
+    {
+      "id": "liga-zamora-1933-34-gregorio-blasco",
+      "indices": [
+        "1933-34",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Gregorio Blasco",
+      "alias": [
+        "Blasco"
+      ]
+    },
+    {
+      "id": "liga-zamora-1934-35-joaquin-urquiaga",
+      "indices": [
+        "1934-35",
+        "ESP",
+        "Real Betis"
+      ],
+      "affichee": "Joaquín Urquiaga",
+      "alias": [
+        "Urquiaga"
+      ]
+    },
+    {
+      "id": "liga-zamora-1935-36-gregorio-blasco",
+      "indices": [
+        "1935-36",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Gregorio Blasco",
+      "alias": [
+        "Blasco"
+      ]
+    },
+    {
+      "id": "liga-zamora-1939-40-fernando-tabales",
+      "indices": [
+        "1939-40",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Fernando Tabales",
+      "alias": [
+        "Tabales"
+      ]
+    },
+    {
+      "id": "liga-zamora-1940-41-jose-maria-echevarria",
+      "indices": [
+        "1940-41",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "José María Echevarría",
+      "alias": [
+        "Echevarría"
+      ]
+    },
+    {
+      "id": "liga-zamora-1941-42-juan-acuna",
+      "indices": [
+        "1941-42",
+        "ESP",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Juan Acuña",
+      "alias": [
+        "Acuña"
+      ]
+    },
+    {
+      "id": "liga-zamora-1942-43-juan-acuna",
+      "indices": [
+        "1942-43",
+        "ESP",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Juan Acuña",
+      "alias": [
+        "Acuña"
+      ]
+    },
+    {
+      "id": "liga-zamora-1943-44-ignacio-eizaguirre",
+      "indices": [
+        "1943-44",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Ignacio Eizaguirre",
+      "alias": [
+        "Eizaguirre"
+      ]
+    },
+    {
+      "id": "liga-zamora-1944-45-ignacio-eizaguirre",
+      "indices": [
+        "1944-45",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Ignacio Eizaguirre",
+      "alias": [
+        "Eizaguirre"
+      ]
+    },
+    {
+      "id": "liga-zamora-1945-46-jose-banon",
+      "indices": [
+        "1945-46",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Bañón",
+      "alias": [
+        "Bañón"
+      ]
+    },
+    {
+      "id": "liga-zamora-1946-47-raimundo-lezama",
+      "indices": [
+        "1946-47",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Raimundo Lezama",
+      "alias": [
+        "Lezama"
+      ]
+    },
+    {
+      "id": "liga-zamora-1947-48-juan-velasco",
+      "indices": [
+        "1947-48",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Juan Velasco",
+      "alias": [
+        "Velasco"
+      ]
+    },
+    {
+      "id": "liga-zamora-1948-49-marcel-domingo",
+      "indices": [
+        "1948-49",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Marcel Domingo",
+      "alias": [
+        "Domingo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1949-50-juan-acuna",
+      "indices": [
+        "1949-50",
+        "ESP",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Juan Acuña",
+      "alias": [
+        "Acuña"
+      ]
+    },
+    {
+      "id": "liga-zamora-1950-51-juan-acuna",
+      "indices": [
+        "1950-51",
+        "ESP",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Juan Acuña",
+      "alias": [
+        "Acuña"
+      ]
+    },
+    {
+      "id": "liga-zamora-1951-52-antoni-ramallets",
+      "indices": [
+        "1951-52",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Antoni Ramallets",
+      "alias": [
+        "Ramallets"
+      ]
+    },
+    {
+      "id": "liga-zamora-1952-53-marcel-domingo",
+      "indices": [
+        "1952-53",
+        "FRA",
+        "Espanyol"
+      ],
+      "affichee": "Marcel Domingo",
+      "alias": [
+        "Domingo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1953-54-luis-menendez-sanchez",
+      "indices": [
+        "1953-54",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Luis Menéndez Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "liga-zamora-1954-55-juan-alonso",
+      "indices": [
+        "1954-55",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Juan Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "liga-zamora-1955-56-antoni-ramallets",
+      "indices": [
+        "1955-56",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Antoni Ramallets",
+      "alias": [
+        "Ramallets"
+      ]
+    },
+    {
+      "id": "liga-zamora-1956-57-antoni-ramallets",
+      "indices": [
+        "1956-57",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Antoni Ramallets",
+      "alias": [
+        "Ramallets"
+      ]
+    },
+    {
+      "id": "liga-zamora-1957-58-gregorio-vergel",
+      "indices": [
+        "1957-58",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Gregorio Vergel",
+      "alias": [
+        "Vergel"
+      ]
+    },
+    {
+      "id": "liga-zamora-1958-59-antoni-ramallets",
+      "indices": [
+        "1958-59",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Antoni Ramallets",
+      "alias": [
+        "Ramallets"
+      ]
+    },
+    {
+      "id": "liga-zamora-1959-60-antoni-ramallets",
+      "indices": [
+        "1959-60",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Antoni Ramallets",
+      "alias": [
+        "Ramallets"
+      ]
+    },
+    {
+      "id": "liga-zamora-1960-61-jose-vicente-train",
+      "indices": [
+        "1960-61",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Vicente Train",
+      "alias": [
+        "Train"
+      ]
+    },
+    {
+      "id": "liga-zamora-1961-62-jose-araquistain",
+      "indices": [
+        "1961-62",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Araquistáin",
+      "alias": [
+        "Araquistáin"
+      ]
+    },
+    {
+      "id": "liga-zamora-1962-63-jose-vicente-train",
+      "indices": [
+        "1962-63",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Vicente Train",
+      "alias": [
+        "Train"
+      ]
+    },
+    {
+      "id": "liga-zamora-1963-64-jose-vicente-train",
+      "indices": [
+        "1963-64",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Vicente Train",
+      "alias": [
+        "Train"
+      ]
+    },
+    {
+      "id": "liga-zamora-1964-65-antonio-betancort",
+      "indices": [
+        "1964-65",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Antonio Betancort",
+      "alias": [
+        "Betancort"
+      ]
+    },
+    {
+      "id": "liga-zamora-1965-66-jose-manuel-pesudo",
+      "indices": [
+        "1965-66",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "José Manuel Pesudo",
+      "alias": [
+        "Pesudo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1966-67-antonio-betancort",
+      "indices": [
+        "1966-67",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Antonio Betancort",
+      "alias": [
+        "Betancort"
+      ]
+    },
+    {
+      "id": "liga-zamora-1967-68-antonio-betancort",
+      "indices": [
+        "1967-68",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Antonio Betancort",
+      "alias": [
+        "Betancort"
+      ]
+    },
+    {
+      "id": "liga-zamora-1968-69-salvador-sadurni",
+      "indices": [
+        "1968-69",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Salvador Sadurní",
+      "alias": [
+        "Sadurní"
+      ]
+    },
+    {
+      "id": "liga-zamora-1969-70-jose-angel-iribar",
+      "indices": [
+        "1969-70",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "José Ángel Iribar",
+      "alias": [
+        "Iribar"
+      ]
+    },
+    {
+      "id": "liga-zamora-1970-71-abelardo-gonzalez",
+      "indices": [
+        "1970-71",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Abelardo González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "liga-zamora-1970-71-roberto-rodriguez-aguirre",
+      "indices": [
+        "1970-71",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Roberto Rodríguez Aguirre",
+      "alias": [
+        "Aguirre"
+      ]
+    },
+    {
+      "id": "liga-zamora-1971-72-juan-antonio-deusto",
+      "indices": [
+        "1971-72",
+        "ESP",
+        "Málaga CF"
+      ],
+      "affichee": "Juan Antonio Deusto",
+      "alias": [
+        "Deusto"
+      ]
+    },
+    {
+      "id": "liga-zamora-1972-73-mariano-garcia-remon",
+      "indices": [
+        "1972-73",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Mariano García Remón",
+      "alias": [
+        "Remón"
+      ]
+    },
+    {
+      "id": "liga-zamora-1972-73-miguel-reina",
+      "indices": [
+        "1972-73",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Miguel Reina",
+      "alias": [
+        "Reina"
+      ]
+    },
+    {
+      "id": "liga-zamora-1973-74-salvador-sadurni",
+      "indices": [
+        "1973-74",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Salvador Sadurni",
+      "alias": [
+        "Sadurni"
+      ]
+    },
+    {
+      "id": "liga-zamora-1974-75-salvador-sadurni",
+      "indices": [
+        "1974-75",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Salvador Sadurni",
+      "alias": [
+        "Sadurni"
+      ]
+    },
+    {
+      "id": "liga-zamora-1974-75-jorge-d-alessandro",
+      "indices": [
+        "1974-75",
+        "ARG",
+        "Salamanca"
+      ],
+      "affichee": "Jorge D'Alessandro",
+      "alias": [
+        "D'Alessandro"
+      ]
+    },
+    {
+      "id": "liga-zamora-1975-76-miguel-angel-gonzalez",
+      "indices": [
+        "1975-76",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Ángel González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "liga-zamora-1976-77-miguel-reina",
+      "indices": [
+        "1976-77",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Miguel Reina",
+      "alias": [
+        "Reina"
+      ]
+    },
+    {
+      "id": "liga-zamora-1976-77-jorge-d-alessandro",
+      "indices": [
+        "1976-77",
+        "ARG",
+        "Salamanca"
+      ],
+      "affichee": "Jorge D'Alessandro",
+      "alias": [
+        "D'Alessandro"
+      ]
+    },
+    {
+      "id": "liga-zamora-1977-78-pedro-maria-artola",
+      "indices": [
+        "1977-78",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pedro María Artola",
+      "alias": [
+        "Artola"
+      ]
+    },
+    {
+      "id": "liga-zamora-1978-79-jose-luis-manzanedo",
+      "indices": [
+        "1978-79",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "José Luis Manzanedo",
+      "alias": [
+        "Manzanedo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1979-80-luis-arconada",
+      "indices": [
+        "1979-80",
+        "ESP",
+        "Real Sociedad"
+      ],
+      "affichee": "Luis Arconada",
+      "alias": [
+        "Arconada"
+      ]
+    },
+    {
+      "id": "liga-zamora-1980-81-luis-arconada",
+      "indices": [
+        "1980-81",
+        "ESP",
+        "Real Sociedad"
+      ],
+      "affichee": "Luis Arconada",
+      "alias": [
+        "Arconada"
+      ]
+    },
+    {
+      "id": "liga-zamora-1981-82-luis-arconada",
+      "indices": [
+        "1981-82",
+        "ESP",
+        "Real Sociedad"
+      ],
+      "affichee": "Luis Arconada",
+      "alias": [
+        "Arconada"
+      ]
+    },
+    {
+      "id": "liga-zamora-1982-83-agustin-rodriguez",
+      "indices": [
+        "1982-83",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Agustín Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "liga-zamora-1983-84-javier-urruticoechea",
+      "indices": [
+        "1983-84",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Javier Urruticoechea",
+      "alias": [
+        "Urruticoechea"
+      ]
+    },
+    {
+      "id": "liga-zamora-1984-85-juan-carlos-ablanedo",
+      "indices": [
+        "1984-85",
+        "ESP",
+        "Sporting Gijón"
+      ],
+      "affichee": "Juan Carlos Ablanedo",
+      "alias": [
+        "Ablanedo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1985-86-juan-carlos-ablanedo",
+      "indices": [
+        "1985-86",
+        "ESP",
+        "Sporting Gijón"
+      ],
+      "affichee": "Juan Carlos Ablanedo",
+      "alias": [
+        "Ablanedo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1986-87-andoni-zubizarreta",
+      "indices": [
+        "1986-87",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Andoni Zubizarreta",
+      "alias": [
+        "Zubizarreta"
+      ]
+    },
+    {
+      "id": "liga-zamora-1987-88-francisco-buyo",
+      "indices": [
+        "1987-88",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Francisco Buyo",
+      "alias": [
+        "Buyo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1988-89-jose-manuel-ochotorena",
+      "indices": [
+        "1988-89",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "José Manuel Ochotorena",
+      "alias": [
+        "Ochotorena"
+      ]
+    },
+    {
+      "id": "liga-zamora-1989-90-juan-carlos-ablanedo",
+      "indices": [
+        "1989-90",
+        "ESP",
+        "Sporting Gijón"
+      ],
+      "affichee": "Juan Carlos Ablanedo",
+      "alias": [
+        "Ablanedo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1990-91-abel-resino",
+      "indices": [
+        "1990-91",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Abel Resino",
+      "alias": [
+        "Resino"
+      ]
+    },
+    {
+      "id": "liga-zamora-1991-92-francisco-buyo",
+      "indices": [
+        "1991-92",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Francisco Buyo",
+      "alias": [
+        "Buyo"
+      ]
+    },
+    {
+      "id": "liga-zamora-1992-93-francisco-liano",
+      "indices": [
+        "1992-93",
+        "ESP",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Francisco Liaño",
+      "alias": [
+        "Liaño"
+      ]
+    },
+    {
+      "id": "liga-zamora-1992-93-santiago-canizares",
+      "indices": [
+        "1992-93",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Santiago Cañizares",
+      "alias": [
+        "Cañizares"
+      ]
+    },
+    {
+      "id": "liga-zamora-1993-94-francisco-liano",
+      "indices": [
+        "1993-94",
+        "ESP",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Francisco Liaño",
+      "alias": [
+        "Liaño"
+      ]
+    },
+    {
+      "id": "liga-zamora-1994-95-pedro-jaro",
+      "indices": [
+        "1994-95",
+        "ESP",
+        "Real Betis"
+      ],
+      "affichee": "Pedro Jaro",
+      "alias": [
+        "Jaro"
+      ]
+    },
+    {
+      "id": "liga-zamora-1995-96-jose-francisco-molina",
+      "indices": [
+        "1995-96",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "José Francisco Molina",
+      "alias": [
+        "Molina"
+      ]
+    },
+    {
+      "id": "liga-zamora-1996-97-jacques-songo-o",
+      "indices": [
+        "1996-97",
+        "CMR",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Jacques Songo'o",
+      "alias": [
+        "Songo'o"
+      ]
+    },
+    {
+      "id": "liga-zamora-1997-98-toni-jimenez",
+      "indices": [
+        "1997-98",
+        "ESP",
+        "Espanyol"
+      ],
+      "affichee": "Toni Jiménez",
+      "alias": [
+        "Jiménez"
+      ]
+    },
+    {
+      "id": "liga-zamora-1998-99-carlos-roa",
+      "indices": [
+        "1998-99",
+        "ARG",
+        "Mallorca"
+      ],
+      "affichee": "Carlos Roa",
+      "alias": [
+        "Roa"
+      ]
+    },
+    {
+      "id": "liga-zamora-1999-00-martin-herrera",
+      "indices": [
+        "1999-00",
+        "ARG",
+        "Alavés"
+      ],
+      "affichee": "Martín Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "liga-zamora-2000-01-santiago-canizares",
+      "indices": [
+        "2000-01",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Santiago Cañizares",
+      "alias": [
+        "Cañizares"
+      ]
+    },
+    {
+      "id": "liga-zamora-2001-02-santiago-canizares",
+      "indices": [
+        "2001-02",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Santiago Cañizares",
+      "alias": [
+        "Cañizares"
+      ]
+    },
+    {
+      "id": "liga-zamora-2002-03-pablo-cavallero",
+      "indices": [
+        "2002-03",
+        "ARG",
+        "Celta Vigo"
+      ],
+      "affichee": "Pablo Cavallero",
+      "alias": [
+        "Cavallero"
+      ]
+    },
+    {
+      "id": "liga-zamora-2003-04-santiago-canizares",
+      "indices": [
+        "2003-04",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Santiago Cañizares",
+      "alias": [
+        "Cañizares"
+      ]
+    },
+    {
+      "id": "liga-zamora-2004-05-victor-valdes",
+      "indices": [
+        "2004-05",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ]
+    },
+    {
+      "id": "liga-zamora-2005-06-jose-manuel-pinto",
+      "indices": [
+        "2005-06",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "José Manuel Pinto",
+      "alias": [
+        "Pinto"
+      ]
+    },
+    {
+      "id": "liga-zamora-2006-07-roberto-abbondanzieri",
+      "indices": [
+        "2006-07",
+        "ARG",
+        "Getafe"
+      ],
+      "affichee": "Roberto Abbondanzieri",
+      "alias": [
+        "Abbondanzieri"
+      ]
+    },
+    {
+      "id": "liga-zamora-2007-08-iker-casillas",
+      "indices": [
+        "2007-08",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ]
+    },
+    {
+      "id": "liga-zamora-2008-09-victor-valdes",
+      "indices": [
+        "2008-09",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ]
+    },
+    {
+      "id": "liga-zamora-2009-10-victor-valdes",
+      "indices": [
+        "2009-10",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ]
+    },
+    {
+      "id": "liga-zamora-2010-11-victor-valdes",
+      "indices": [
+        "2010-11",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ]
+    },
+    {
+      "id": "liga-zamora-2011-12-victor-valdes",
+      "indices": [
+        "2011-12",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ]
+    },
+    {
+      "id": "liga-zamora-2012-13-thibaut-courtois",
+      "indices": [
+        "2012-13",
+        "BEL",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "liga-zamora-2013-14-thibaut-courtois",
+      "indices": [
+        "2013-14",
+        "BEL",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "liga-zamora-2014-15-claudio-bravo",
+      "indices": [
+        "2014-15",
+        "CHI",
+        "FC Barcelone"
+      ],
+      "affichee": "Claudio Bravo",
+      "alias": [
+        "Bravo"
+      ]
+    },
+    {
+      "id": "liga-zamora-2015-16-jan-oblak",
+      "indices": [
+        "2015-16",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "liga-zamora-2016-17-jan-oblak",
+      "indices": [
+        "2016-17",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "liga-zamora-2017-18-jan-oblak",
+      "indices": [
+        "2017-18",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "liga-zamora-2018-19-jan-oblak",
+      "indices": [
+        "2018-19",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "liga-zamora-2019-20-thibaut-courtois",
+      "indices": [
+        "2019-20",
+        "BEL",
+        "Real Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "liga-zamora-2020-21-jan-oblak",
+      "indices": [
+        "2020-21",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "liga-zamora-2021-22-yassine-bounou",
+      "indices": [
+        "2021-22",
+        "MAR",
+        "FC Séville"
+      ],
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "liga-zamora-2022-23-marc-andre-ter-stegen",
+      "indices": [
+        "2022-23",
+        "GER",
+        "FC Barcelone"
+      ],
+      "affichee": "Marc-André ter Stegen",
+      "alias": [
+        "Stegen",
+        "ter Stegen"
+      ]
+    },
+    {
+      "id": "liga-zamora-2023-24-unai-simon",
+      "indices": [
+        "2023-24",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    },
+    {
+      "id": "liga-zamora-2024-25-jan-oblak",
+      "indices": [
+        "2024-25",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "liga-zamora-2025-26-joan-garcia",
+      "indices": [
+        "2025-26",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Joan Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

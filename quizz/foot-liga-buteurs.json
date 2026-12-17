@@ -1,0 +1,409 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-buteurs",
+  "type": "vivant",
+  "titre": "Liga - Meilleurs buteurs de l’histoire (30)",
+  "type_indice": "Buts, pays, années en Liga, clubs",
+  "question": "Cite les 30 meilleurs buteurs de l’histoire de la Liga (classement au 17 décembre 2026 ; ex æquo : tous les joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (List of La Liga top scorers)",
+    "repli": null,
+    "recoupement": "tableau des buteurs de la page « La Liga records and statistics » : mêmes joueurs aux mêmes rangs, buts à 5 près (les deux tableaux Wikipédia divergent légèrement)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "liga-buteur-lionel-messi",
+      "indices": [
+        "474",
+        "ARG",
+        "2004-2021",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-buteur-cristiano-ronaldo",
+      "indices": [
+        "311",
+        "POR",
+        "2009-2018",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "liga-buteur-telmo-zarra",
+      "indices": [
+        "251",
+        "ESP",
+        "1940-1955",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Telmo Zarra",
+      "alias": [
+        "Zarra"
+      ]
+    },
+    {
+      "id": "liga-buteur-karim-benzema",
+      "indices": [
+        "238",
+        "FRA",
+        "2009-2023",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "liga-buteur-hugo-sanchez",
+      "indices": [
+        "234",
+        "MEX",
+        "1981-1994",
+        "Atlético de Madrid, Real Madrid, Rayo Vallecano"
+      ],
+      "affichee": "Hugo Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "liga-buteur-raul",
+      "indices": [
+        "228",
+        "ESP",
+        "1994-2010",
+        "Real Madrid"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "liga-buteur-alfredo-di-stefano",
+      "indices": [
+        "227",
+        "ARG",
+        "1953-1966",
+        "Real Madrid, Espanyol"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "liga-buteur-cesar",
+      "indices": [
+        "221",
+        "ESP",
+        "1940-1960",
+        "Granada, FC Barcelone, Cultural Leonesa, Elche"
+      ],
+      "affichee": "César",
+      "alias": [
+        "César Rodríguez",
+        "Rodríguez César"
+      ]
+    },
+    {
+      "id": "liga-buteur-quini",
+      "indices": [
+        "219",
+        "ESP",
+        "1968-1987",
+        "Sporting Gijón, FC Barcelone"
+      ],
+      "affichee": "Quini",
+      "alias": []
+    },
+    {
+      "id": "liga-buteur-pahino",
+      "indices": [
+        "212",
+        "ESP",
+        "1943-1956",
+        "Celta Vigo, Real Madrid, Deportivo La Corogne"
+      ],
+      "affichee": "Pahiño",
+      "alias": []
+    },
+    {
+      "id": "liga-buteur-antoine-griezmann",
+      "indices": [
+        "205",
+        "FRA",
+        "2010-",
+        "Real Sociedad, Atlético de Madrid, FC Barcelone"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "liga-buteur-mundo",
+      "indices": [
+        "195",
+        "ESP",
+        "1939-1951",
+        "Valence, Alcoyano"
+      ],
+      "affichee": "Mundo",
+      "alias": [
+        "Edmundo Suárez",
+        "Suárez Edmundo",
+        "Edmundo"
+      ]
+    },
+    {
+      "id": "liga-buteur-david-villa",
+      "indices": [
+        "186",
+        "ESP",
+        "2003-2014",
+        "Real Saragosse, Valence, FC Barcelone, Atlético de Madrid"
+      ],
+      "affichee": "David Villa",
+      "alias": [
+        "Villa"
+      ]
+    },
+    {
+      "id": "liga-buteur-santillana",
+      "indices": [
+        "186",
+        "ESP",
+        "1971-1988",
+        "Real Madrid"
+      ],
+      "affichee": "Santillana",
+      "alias": []
+    },
+    {
+      "id": "liga-buteur-guillermo-gorostiza",
+      "indices": [
+        "183",
+        "ESP",
+        "1929-1946",
+        "Athletic Bilbao, Valence"
+      ],
+      "affichee": "Guillermo Gorostiza",
+      "alias": [
+        "Gorostiza"
+      ]
+    },
+    {
+      "id": "liga-buteur-juan-arza",
+      "indices": [
+        "182",
+        "ESP",
+        "1943-1959",
+        "FC Séville"
+      ],
+      "affichee": "Juan Arza",
+      "alias": [
+        "Arza"
+      ]
+    },
+    {
+      "id": "liga-buteur-luis-suarez",
+      "indices": [
+        "179",
+        "URU",
+        "2014-2022",
+        "FC Barcelone, Atlético de Madrid"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "liga-buteur-iago-aspas",
+      "indices": [
+        "171",
+        "ESP",
+        "2012-",
+        "Celta Vigo, FC Séville"
+      ],
+      "affichee": "Iago Aspas",
+      "alias": [
+        "Aspas"
+      ]
+    },
+    {
+      "id": "liga-buteur-samuel-eto-o",
+      "indices": [
+        "162",
+        "CMR",
+        "1998-2009",
+        "Real Madrid, Mallorca, FC Barcelone"
+      ],
+      "affichee": "Samuel Eto'o",
+      "alias": [
+        "Eto'o"
+      ]
+    },
+    {
+      "id": "liga-buteur-luis-aragones",
+      "indices": [
+        "160",
+        "ESP",
+        "1960-1975",
+        "Real Oviedo, Real Betis, Atlético de Madrid"
+      ],
+      "affichee": "Luis Aragonés",
+      "alias": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "liga-buteur-aritz-aduriz",
+      "indices": [
+        "158",
+        "ESP",
+        "2002-2020",
+        "Athletic Bilbao, Mallorca, Valence"
+      ],
+      "affichee": "Aritz Aduriz",
+      "alias": [
+        "Aduriz"
+      ]
+    },
+    {
+      "id": "liga-buteur-ferenc-puskas",
+      "indices": [
+        "156",
+        "HUN",
+        "1958-1966",
+        "Real Madrid"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "liga-buteur-julio-salinas",
+      "indices": [
+        "152",
+        "ESP",
+        "1982-2000",
+        "Athletic Bilbao, Atlético de Madrid, FC Barcelone, Deportivo La Corogne, Sporting Gijón, Alavés"
+      ],
+      "affichee": "Julio Salinas",
+      "alias": [
+        "Salinas"
+      ]
+    },
+    {
+      "id": "liga-buteur-adrian-escudero",
+      "indices": [
+        "150",
+        "ESP",
+        "1945-1958",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Adrián Escudero",
+      "alias": [
+        "Escudero"
+      ]
+    },
+    {
+      "id": "liga-buteur-dani",
+      "indices": [
+        "147",
+        "ESP",
+        "1974-1986",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Dani",
+      "alias": [
+        "Daniel Ruiz",
+        "Daniel Ruiz Bazán"
+      ]
+    },
+    {
+      "id": "liga-buteur-raul-tamudo",
+      "indices": [
+        "146",
+        "ESP",
+        "1996-2013",
+        "Espanyol, Real Sociedad, Rayo Vallecano"
+      ],
+      "affichee": "Raúl Tamudo",
+      "alias": [
+        "Tamudo"
+      ]
+    },
+    {
+      "id": "liga-buteur-silvestre-igoa",
+      "indices": [
+        "140",
+        "ESP",
+        "1941-1956",
+        "Valence, Real Sociedad"
+      ],
+      "affichee": "Silvestre Igoa",
+      "alias": [
+        "Igoa"
+      ]
+    },
+    {
+      "id": "liga-buteur-manuel-badenes",
+      "indices": [
+        "139",
+        "ESP",
+        "1946-1959",
+        "Castellón, FC Barcelone, Valence, Real Valladolid, Sporting Gijón"
+      ],
+      "affichee": "Manuel Badenes",
+      "alias": [
+        "Badenes"
+      ]
+    },
+    {
+      "id": "liga-buteur-juan-araujo",
+      "indices": [
+        "139",
+        "ESP",
+        "1945-1956",
+        "FC Séville"
+      ],
+      "affichee": "Juan Araujo",
+      "alias": [
+        "Araujo"
+      ]
+    },
+    {
+      "id": "liga-buteur-jose-mari-bakero",
+      "indices": [
+        "139",
+        "ESP",
+        "1980-1997",
+        "Real Sociedad, FC Barcelone"
+      ],
+      "affichee": "José Mari Bakero",
+      "alias": [
+        "Bakero"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

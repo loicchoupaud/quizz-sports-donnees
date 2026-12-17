@@ -1,0 +1,1173 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-equipes-types-2019-2025",
+  "type": "fixe",
+  "titre": "Liga - Équipes types 2019-20 à 2025-26",
+  "type_indice": "Poste, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite les joueurs de l’équipe type de la Liga de chaque saison, de 2019-20 à 2025-26 (équipe type publiée par la LFP puis LaLiga, pas d’équipe type pour 2017-18 ; un joueur sélectionné plusieurs fois apparaît à chaque saison)",
+  "source": {
+    "nom": "Wikipédia FR (Championnat d’Espagne de football <saison>, Équipe-type) et Wikipédia EN (La Liga Awards, Team of the season)",
+    "repli": null,
+    "recoupement": "FR et EN recoupées pour 2013-14 et 2014-15 (mêmes 11 joueurs) ; 2015-16 : la page FR (prix LFP) et la page EN donnent deux équipes différentes, la page FR est retenue ; autres saisons : source unique (2019-20 et 2020-21 : pays par le drapeau, clubs fournis par Loïc) ; contrôles : 11 joueurs (15 de 2021-22 à 2023-24) dont 1 gardien par saison, pays et clubs connus. Pays = dernière sélection senior de l’infobox Wikipédia EN du joueur (corrections à la main dans foot-liga-pays.json)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "liga-eq-2019-20-thibaut-courtois",
+      "indices": [
+        "Gardien",
+        "BEL",
+        "Real Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-yuri-berchiche",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Yuri Berchiche",
+      "alias": [
+        "Berchiche"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-diego-carlos",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "FC Séville"
+      ],
+      "affichee": "Diego Carlos",
+      "alias": [
+        "Carlos"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-sergio-ramos",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-jesus-navas",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Séville"
+      ],
+      "affichee": "Jesús Navas",
+      "alias": [
+        "Navas"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-toni-kroos",
+      "indices": [
+        "Milieu",
+        "GER",
+        "Real Madrid"
+      ],
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-casemiro",
+      "indices": [
+        "Milieu",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Casemiro",
+      "alias": [],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-santi-cazorla",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Villarreal"
+      ],
+      "affichee": "Santi Cazorla",
+      "alias": [
+        "Cazorla"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-karim-benzema",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-gerard-moreno",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "Villarreal"
+      ],
+      "affichee": "Gerard Moreno",
+      "alias": [
+        "Moreno"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2019-20-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-eq-2020-21-thibaut-courtois",
+      "indices": [
+        "Gardien",
+        "BEL",
+        "Real Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-jules-kounde",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "FC Séville"
+      ],
+      "affichee": "Jules Koundé",
+      "alias": [
+        "Koundé"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-jordi-alba",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Jordi Alba",
+      "alias": [
+        "Alba"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-javi-galan",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "SD Huesca"
+      ],
+      "affichee": "Javi Galán",
+      "alias": [
+        "Galán"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-frenkie-de-jong",
+      "indices": [
+        "Milieu",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Frenkie de Jong",
+      "alias": [
+        "Jong",
+        "de Jong"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-marcos-llorente",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Marcos Llorente",
+      "alias": [
+        "Llorente"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-luka-modric",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "Real Madrid"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-carlos-soler",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Carlos Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-karim-benzema",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-gerard-moreno",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "Villarreal"
+      ],
+      "affichee": "Gerard Moreno",
+      "alias": [
+        "Moreno"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2020-21-lionel-messi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-eq-2021-22-thibaut-courtois",
+      "indices": [
+        "Gardien",
+        "BEL",
+        "Real Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-marcos-acuna",
+      "indices": [
+        "Défenseur",
+        "ARG",
+        "FC Séville"
+      ],
+      "affichee": "Marcos Acuña",
+      "alias": [
+        "Acuña"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-david-alaba",
+      "indices": [
+        "Défenseur",
+        "AUT",
+        "Real Madrid"
+      ],
+      "affichee": "David Alaba",
+      "alias": [
+        "Alaba"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-jules-kounde",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "FC Séville"
+      ],
+      "affichee": "Jules Koundé",
+      "alias": [
+        "Koundé"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-eder-militao",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Éder Militão",
+      "alias": [
+        "Militão"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-ronald-araujo",
+      "indices": [
+        "Défenseur",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Ronald Araújo",
+      "alias": [
+        "Araújo"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-sergio-canales",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Real Betis"
+      ],
+      "affichee": "Sergio Canales",
+      "alias": [
+        "Canales"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-nabil-fekir",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Real Betis"
+      ],
+      "affichee": "Nabil Fekir",
+      "alias": [
+        "Fekir"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-luka-modric",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "Real Madrid"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-iker-muniain",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Iker Muniain",
+      "alias": [
+        "Muniain"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-pedri",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pedri",
+      "alias": [],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-karim-benzema",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-raul-de-tomas",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "Espanyol"
+      ],
+      "affichee": "Raúl de Tomás",
+      "alias": [
+        "Tomás",
+        "de Tomás"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-joao-felix",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Atlético de Madrid"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2021-22-vinicius-junior",
+      "indices": [
+        "Attaquant",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-eq-2022-23-marc-andre-ter-stegen",
+      "indices": [
+        "Gardien",
+        "GER",
+        "FC Barcelone"
+      ],
+      "affichee": "Marc-André ter Stegen",
+      "alias": [
+        "Stegen",
+        "ter Stegen"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-alejandro-balde",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Alejandro Balde",
+      "alias": [
+        "Balde"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-jules-kounde",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Jules Koundé",
+      "alias": [
+        "Koundé"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-eder-militao",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Éder Militão",
+      "alias": [
+        "Militão"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-david-garcia",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Osasuna"
+      ],
+      "affichee": "David García",
+      "alias": [
+        "García"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-nahuel-molina",
+      "indices": [
+        "Défenseur",
+        "ARG",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Nahuel Molina",
+      "alias": [
+        "Molina"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-gabri-veiga",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Gabri Veiga",
+      "alias": [
+        "Veiga"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-federico-valverde",
+      "indices": [
+        "Milieu",
+        "URU",
+        "Real Madrid"
+      ],
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-mikel-merino",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Real Sociedad"
+      ],
+      "affichee": "Mikel Merino",
+      "alias": [
+        "Merino"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-pedri",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pedri",
+      "alias": [],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-luka-modric",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "Real Madrid"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-antoine-griezmann",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-karim-benzema",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "POL",
+        "FC Barcelone"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2022-23-vinicius-junior",
+      "indices": [
+        "Attaquant",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-eq-2023-24-unai-simon",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-miguel-gutierrez",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Girona"
+      ],
+      "affichee": "Miguel Gutiérrez",
+      "alias": [
+        "Gutiérrez"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-antonio-rudiger",
+      "indices": [
+        "Défenseur",
+        "GER",
+        "Real Madrid"
+      ],
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-ronald-araujo",
+      "indices": [
+        "Défenseur",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Ronald Araújo",
+      "alias": [
+        "Araújo"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-dani-carvajal",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-jude-bellingham",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-federico-valverde",
+      "indices": [
+        "Milieu",
+        "URU",
+        "Real Madrid"
+      ],
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-isco",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Real Betis"
+      ],
+      "affichee": "Isco",
+      "alias": [],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-ilkay-gundogan",
+      "indices": [
+        "Milieu",
+        "GER",
+        "FC Barcelone"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-aleix-garcia",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Girona"
+      ],
+      "affichee": "Aleix García",
+      "alias": [
+        "García"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-antoine-griezmann",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-artem-dovbyk",
+      "indices": [
+        "Attaquant",
+        "UKR",
+        "Girona"
+      ],
+      "affichee": "Artem Dovbyk",
+      "alias": [
+        "Dovbyk"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-savinho",
+      "indices": [
+        "Attaquant",
+        "BRA",
+        "Girona"
+      ],
+      "affichee": "Savinho",
+      "alias": [],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "POL",
+        "FC Barcelone"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2023-24-vinicius-junior",
+      "indices": [
+        "Attaquant",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-eq-2024-25-joan-garcia",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "Espanyol"
+      ],
+      "affichee": "Joan Garcia",
+      "alias": [
+        "Garcia"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-antonio-rudiger",
+      "indices": [
+        "Défenseur",
+        "GER",
+        "Real Madrid"
+      ],
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-inigo-martinez",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Iñigo Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-daniel-vivian",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Daniel Vivian",
+      "alias": [
+        "Vivian"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-alex-baena",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Villarreal"
+      ],
+      "affichee": "Álex Baena",
+      "alias": [
+        "Baena"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-federico-valverde",
+      "indices": [
+        "Milieu",
+        "URU",
+        "Real Madrid"
+      ],
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-jude-bellingham",
+      "indices": [
+        "Milieu",
+        "ENG",
+        "Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-pedri",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pedri",
+      "alias": [],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-raphinha",
+      "indices": [
+        "Attaquant",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Raphinha",
+      "alias": [],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-kylian-mbappe",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2024-25-lamine-yamal",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-eq-2025-26-joan-garcia",
+      "indices": [
+        "Gardien",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Joan Garcia",
+      "alias": [
+        "Garcia"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-santiago-mourino",
+      "indices": [
+        "Défenseur",
+        "URU",
+        "Villarreal"
+      ],
+      "affichee": "Santiago Mouriño",
+      "alias": [
+        "Mouriño"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-eric-garcia",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Eric García",
+      "alias": [
+        "García"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-marcos-llorente",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Marcos Llorente",
+      "alias": [
+        "Llorente"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-carlos-romero",
+      "indices": [
+        "Défenseur",
+        "ESP",
+        "Espanyol"
+      ],
+      "affichee": "Carlos Romero",
+      "alias": [
+        "Romero"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-pedri",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pedri",
+      "alias": [],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-federico-valverde",
+      "indices": [
+        "Milieu",
+        "URU",
+        "Real Madrid"
+      ],
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-aurelien-tchouameni",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Aurélien Tchouaméni",
+      "alias": [
+        "Tchouaméni"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-vedat-muriqi",
+      "indices": [
+        "Attaquant",
+        "KOS",
+        "Mallorca"
+      ],
+      "affichee": "Vedat Muriqi",
+      "alias": [
+        "Muriqi"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-kylian-mbappe",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-eq-2025-26-lamine-yamal",
+      "indices": [
+        "Attaquant",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ],
+      "section": "2025-2026"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

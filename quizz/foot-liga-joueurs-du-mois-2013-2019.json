@@ -1,0 +1,787 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-joueurs-du-mois-2013-2019",
+  "type": "fixe",
+  "titre": "Liga - Joueur du mois 2013-14 à 2019-20",
+  "type_indice": "Mois, pays, club",
+  "question": "Cite le joueur du mois de la Liga de chaque mois, de 2013-14 à 2019-20 (premier prix en septembre 2013)",
+  "source": {
+    "nom": "Wikipédia EN (La Liga Player of the Month)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : un seul prix par mois, au moins 8 mois par saison (7 en 2019-20, Covid), clubs et pays connus)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "liga-jm-2013-09-diego-costa",
+      "indices": [
+        "septembre",
+        "BRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Costa",
+      "alias": [
+        "Costa"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2013-10-koke",
+      "indices": [
+        "octobre",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Koke",
+      "alias": [],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2013-11-cristiano-ronaldo",
+      "indices": [
+        "novembre",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2013-12-carlos-vela",
+      "indices": [
+        "décembre",
+        "MEX",
+        "Real Sociedad"
+      ],
+      "affichee": "Carlos Vela",
+      "alias": [
+        "Vela"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2014-01-ivan-rakitic",
+      "indices": [
+        "janvier",
+        "CRO",
+        "FC Séville"
+      ],
+      "affichee": "Ivan Rakitić",
+      "alias": [
+        "Rakitić"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2014-02-rafinha",
+      "indices": [
+        "février",
+        "BRA",
+        "Celta Vigo"
+      ],
+      "affichee": "Rafinha",
+      "alias": [],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2014-03-keylor-navas",
+      "indices": [
+        "mars",
+        "CRC",
+        "Levante"
+      ],
+      "affichee": "Keylor Navas",
+      "alias": [
+        "Navas"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2014-04-diego-godin",
+      "indices": [
+        "avril",
+        "URU",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2014-05-diego-godin",
+      "indices": [
+        "mai",
+        "URU",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "liga-jm-2014-09-nolito",
+      "indices": [
+        "septembre",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Nolito",
+      "alias": [],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2014-10-karim-benzema",
+      "indices": [
+        "octobre",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2014-11-carlos-vela",
+      "indices": [
+        "novembre",
+        "MEX",
+        "Real Sociedad"
+      ],
+      "affichee": "Carlos Vela",
+      "alias": [
+        "Vela"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2014-12-luciano-vietto",
+      "indices": [
+        "décembre",
+        "ARG",
+        "Villarreal"
+      ],
+      "affichee": "Luciano Vietto",
+      "alias": [
+        "Vietto"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2015-01-antoine-griezmann",
+      "indices": [
+        "janvier",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2015-02-alberto-bueno",
+      "indices": [
+        "février",
+        "ESP",
+        "Rayo Vallecano"
+      ],
+      "affichee": "Alberto Bueno",
+      "alias": [
+        "Bueno"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2015-03-vitolo",
+      "indices": [
+        "mars",
+        "ESP",
+        "FC Séville"
+      ],
+      "affichee": "Vitolo",
+      "alias": [],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2015-04-antoine-griezmann",
+      "indices": [
+        "avril",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2015-05-cristiano-ronaldo",
+      "indices": [
+        "mai",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "liga-jm-2015-09-nolito",
+      "indices": [
+        "septembre",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Nolito",
+      "alias": [],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2015-10-borja-baston",
+      "indices": [
+        "octobre",
+        "ESP",
+        "Eibar"
+      ],
+      "affichee": "Borja Bastón",
+      "alias": [
+        "Bastón"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2015-11-neymar",
+      "indices": [
+        "novembre",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2015-12-lucas-perez",
+      "indices": [
+        "décembre",
+        "ESP",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Lucas Pérez",
+      "alias": [
+        "Pérez"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2016-01-lionel-messi",
+      "indices": [
+        "janvier",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2016-02-miku",
+      "indices": [
+        "février",
+        "VEN",
+        "Rayo Vallecano"
+      ],
+      "affichee": "Miku",
+      "alias": [],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2016-03-aritz-aduriz",
+      "indices": [
+        "mars",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Aritz Aduriz",
+      "alias": [
+        "Aduriz"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2016-04-koke",
+      "indices": [
+        "avril",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Koke",
+      "alias": [],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2016-05-luis-suarez",
+      "indices": [
+        "mai",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "liga-jm-2016-08-jon-ander-serantes",
+      "indices": [
+        "août",
+        "ESP",
+        "Leganés"
+      ],
+      "affichee": "Jon Ander Serantes",
+      "alias": [
+        "Serantes"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2016-09-antoine-griezmann",
+      "indices": [
+        "septembre",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2016-10-iago-aspas",
+      "indices": [
+        "octobre",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Iago Aspas",
+      "alias": [
+        "Aspas"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2016-11-diego-lopez",
+      "indices": [
+        "novembre",
+        "ESP",
+        "Espanyol"
+      ],
+      "affichee": "Diego López",
+      "alias": [
+        "López"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2016-12-florin-andone",
+      "indices": [
+        "décembre",
+        "ROU",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Florin Andone",
+      "alias": [
+        "Andone"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2017-01-steven-nzonzi",
+      "indices": [
+        "janvier",
+        "FRA",
+        "FC Séville"
+      ],
+      "affichee": "Steven Nzonzi",
+      "alias": [
+        "Nzonzi"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2017-02-sergi-enrich",
+      "indices": [
+        "février",
+        "ESP",
+        "Eibar"
+      ],
+      "affichee": "Sergi Enrich",
+      "alias": [
+        "Enrich"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2017-03-antoine-griezmann",
+      "indices": [
+        "mars",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2017-04-lionel-messi",
+      "indices": [
+        "avril",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2017-05-cristiano-ronaldo",
+      "indices": [
+        "mai",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "liga-jm-2017-09-simone-zaza",
+      "indices": [
+        "septembre",
+        "ITA",
+        "Valence"
+      ],
+      "affichee": "Simone Zaza",
+      "alias": [
+        "Zaza"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "liga-jm-2017-10-cedric-bakambu",
+      "indices": [
+        "octobre",
+        "COD",
+        "Villarreal"
+      ],
+      "affichee": "Cédric Bakambu",
+      "alias": [
+        "Bakambu"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "liga-jm-2017-11-iago-aspas",
+      "indices": [
+        "novembre",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Iago Aspas",
+      "alias": [
+        "Aspas"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "liga-jm-2017-12-luis-suarez",
+      "indices": [
+        "décembre",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "liga-jm-2018-01-aritz-aduriz",
+      "indices": [
+        "janvier",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Aritz Aduriz",
+      "alias": [
+        "Aduriz"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "liga-jm-2018-02-antoine-griezmann",
+      "indices": [
+        "février",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "liga-jm-2018-03-rodrigo",
+      "indices": [
+        "mars",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Rodrigo",
+      "alias": [],
+      "section": "2017-2018"
+    },
+    {
+      "id": "liga-jm-2018-04-lionel-messi",
+      "indices": [
+        "avril",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "liga-jm-2018-09-lionel-messi",
+      "indices": [
+        "septembre",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-jm-2018-10-luis-suarez",
+      "indices": [
+        "octobre",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-jm-2018-11-tomas-vaclik",
+      "indices": [
+        "novembre",
+        "CZE",
+        "FC Séville"
+      ],
+      "affichee": "Tomáš Vaclík",
+      "alias": [
+        "Vaclík"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-jm-2018-12-antoine-griezmann",
+      "indices": [
+        "décembre",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-jm-2019-01-inaki-williams",
+      "indices": [
+        "janvier",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Iñaki Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-jm-2019-02-jaime-mata",
+      "indices": [
+        "février",
+        "ESP",
+        "Getafe"
+      ],
+      "affichee": "Jaime Mata",
+      "alias": [
+        "Mata"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-jm-2019-03-lionel-messi",
+      "indices": [
+        "mars",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-jm-2019-04-iago-aspas",
+      "indices": [
+        "avril",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Iago Aspas",
+      "alias": [
+        "Aspas"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "liga-jm-2019-09-martin-odegaard",
+      "indices": [
+        "septembre",
+        "NOR",
+        "Real Sociedad"
+      ],
+      "affichee": "Martin Ødegaard",
+      "alias": [
+        "Ødegaard"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-jm-2019-10-karl-toko-ekambi",
+      "indices": [
+        "octobre",
+        "CMR",
+        "Villarreal"
+      ],
+      "affichee": "Karl Toko Ekambi",
+      "alias": [
+        "Ekambi"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-jm-2019-11-lionel-messi",
+      "indices": [
+        "novembre",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-jm-2019-12-luis-suarez",
+      "indices": [
+        "décembre",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-jm-2020-01-thibaut-courtois",
+      "indices": [
+        "janvier",
+        "BEL",
+        "Real Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-jm-2020-02-lionel-messi",
+      "indices": [
+        "février",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "liga-jm-2020-06-karim-benzema",
+      "indices": [
+        "juin",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2019-2020"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

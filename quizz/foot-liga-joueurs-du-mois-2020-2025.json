@@ -1,0 +1,707 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-joueurs-du-mois-2020-2025",
+  "type": "fixe",
+  "titre": "Liga - Joueur du mois 2020-21 à 2025-26",
+  "type_indice": "Mois, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le joueur du mois de la Liga de chaque mois, de 2020-21 à 2025-26",
+  "source": {
+    "nom": "Wikipédia EN (La Liga Player of the Month)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : un seul prix par mois, au moins 8 mois par saison (7 en 2019-20, Covid), clubs et pays connus)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "liga-jm-2020-09-ansu-fati",
+      "indices": [
+        "septembre",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Ansu Fati",
+      "alias": [
+        "Fati"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2020-10-mikel-oyarzabal",
+      "indices": [
+        "octobre",
+        "ESP",
+        "Real Sociedad"
+      ],
+      "affichee": "Mikel Oyarzabal",
+      "alias": [
+        "Oyarzabal"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2020-11-joao-felix",
+      "indices": [
+        "novembre",
+        "POR",
+        "Atlético de Madrid"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2020-12-iago-aspas",
+      "indices": [
+        "décembre",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Iago Aspas",
+      "alias": [
+        "Aspas"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2021-01-youssef-en-nesyri",
+      "indices": [
+        "janvier",
+        "MAR",
+        "FC Séville"
+      ],
+      "affichee": "Youssef En-Nesyri",
+      "alias": [
+        "En-Nesyri"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2021-02-lionel-messi",
+      "indices": [
+        "février",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2021-03-karim-benzema",
+      "indices": [
+        "mars",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2021-04-fernando",
+      "indices": [
+        "avril",
+        "BRA",
+        "FC Séville"
+      ],
+      "affichee": "Fernando",
+      "alias": [],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2021-05-jan-oblak",
+      "indices": [
+        "mai",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "liga-jm-2021-09-karim-benzema",
+      "indices": [
+        "septembre",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2021-10-robin-le-normand",
+      "indices": [
+        "octobre",
+        "FRA",
+        "Real Sociedad"
+      ],
+      "affichee": "Robin Le Normand",
+      "alias": [
+        "Normand",
+        "Le Normand"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2021-11-vinicius-junior",
+      "indices": [
+        "novembre",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2021-12-juanmi",
+      "indices": [
+        "décembre",
+        "ESP",
+        "Real Betis"
+      ],
+      "affichee": "Juanmi",
+      "alias": [],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2022-01-angel-correa",
+      "indices": [
+        "janvier",
+        "ARG",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Ángel Correa",
+      "alias": [
+        "Correa"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2022-02-thibaut-courtois",
+      "indices": [
+        "février",
+        "BEL",
+        "Real Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2022-03-joao-felix",
+      "indices": [
+        "mars",
+        "POR",
+        "Atlético de Madrid"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2022-04-karim-benzema",
+      "indices": [
+        "avril",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2022-05-vedat-muriqi",
+      "indices": [
+        "mai",
+        "KOS",
+        "Mallorca"
+      ],
+      "affichee": "Vedat Muriqi",
+      "alias": [
+        "Muriqi"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "liga-jm-2022-08-borja-iglesias",
+      "indices": [
+        "août",
+        "ESP",
+        "Real Betis"
+      ],
+      "affichee": "Borja Iglesias",
+      "alias": [
+        "Iglesias"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-jm-2022-09-federico-valverde",
+      "indices": [
+        "septembre",
+        "URU",
+        "Real Madrid"
+      ],
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-jm-2022-10-robert-lewandowski",
+      "indices": [
+        "octobre",
+        "POL",
+        "FC Barcelone"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-jm-2023-01-alexander-sorloth",
+      "indices": [
+        "janvier",
+        "NOR",
+        "Real Sociedad"
+      ],
+      "affichee": "Alexander Sørloth",
+      "alias": [
+        "Sørloth"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-jm-2023-02-gabri-veiga",
+      "indices": [
+        "février",
+        "ESP",
+        "Celta Vigo"
+      ],
+      "affichee": "Gabri Veiga",
+      "alias": [
+        "Veiga"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-jm-2023-03-antoine-griezmann",
+      "indices": [
+        "mars",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-jm-2023-04-youssef-en-nesyri",
+      "indices": [
+        "avril",
+        "MAR",
+        "FC Séville"
+      ],
+      "affichee": "Youssef En-Nesyri",
+      "alias": [
+        "En-Nesyri"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-jm-2023-05-nicolas-jackson",
+      "indices": [
+        "mai",
+        "SEN",
+        "Villarreal"
+      ],
+      "affichee": "Nicolas Jackson",
+      "alias": [
+        "Jackson"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "liga-jm-2023-08-jude-bellingham",
+      "indices": [
+        "août",
+        "ENG",
+        "Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2023-09-takefusa-kubo",
+      "indices": [
+        "septembre",
+        "JPN",
+        "Real Sociedad"
+      ],
+      "affichee": "Takefusa Kubo",
+      "alias": [
+        "Kubo"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2023-10-jude-bellingham",
+      "indices": [
+        "octobre",
+        "ENG",
+        "Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2023-11-antoine-griezmann",
+      "indices": [
+        "novembre",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2023-12-artem-dovbyk",
+      "indices": [
+        "décembre",
+        "UKR",
+        "Girona"
+      ],
+      "affichee": "Artem Dovbyk",
+      "alias": [
+        "Dovbyk"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2024-01-kirian-rodriguez",
+      "indices": [
+        "janvier",
+        "ESP",
+        "UD Las Palmas"
+      ],
+      "affichee": "Kirian Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2024-02-robert-lewandowski",
+      "indices": [
+        "février",
+        "POL",
+        "FC Barcelone"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2024-03-vinicius-junior",
+      "indices": [
+        "mars",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2024-04-isco",
+      "indices": [
+        "avril",
+        "ESP",
+        "Real Betis"
+      ],
+      "affichee": "Isco",
+      "alias": [],
+      "section": "2023-2024"
+    },
+    {
+      "id": "liga-jm-2024-08-raphinha",
+      "indices": [
+        "août",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Raphinha",
+      "alias": [],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2024-09-lamine-yamal",
+      "indices": [
+        "septembre",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2024-10-robert-lewandowski",
+      "indices": [
+        "octobre",
+        "POL",
+        "FC Barcelone"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2024-11-vinicius-junior",
+      "indices": [
+        "novembre",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2024-12-jude-bellingham",
+      "indices": [
+        "décembre",
+        "ENG",
+        "Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2025-01-kylian-mbappe",
+      "indices": [
+        "janvier",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2025-02-oihan-sancet",
+      "indices": [
+        "février",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Oihan Sancet",
+      "alias": [
+        "Sancet"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2025-03-isco",
+      "indices": [
+        "mars",
+        "ESP",
+        "Real Betis"
+      ],
+      "affichee": "Isco",
+      "alias": [],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2025-04-pedri",
+      "indices": [
+        "avril",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pedri",
+      "alias": [],
+      "section": "2024-2025"
+    },
+    {
+      "id": "liga-jm-2025-08-nicolas-pepe",
+      "indices": [
+        "août",
+        "CIV",
+        "Villarreal"
+      ],
+      "affichee": "Nicolas Pépé",
+      "alias": [
+        "Pépé"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-jm-2025-09-kylian-mbappe",
+      "indices": [
+        "septembre",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-jm-2025-10-kylian-mbappe",
+      "indices": [
+        "octobre",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-jm-2025-11-lamine-yamal",
+      "indices": [
+        "novembre",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-jm-2025-12-lamine-yamal",
+      "indices": [
+        "décembre",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-jm-2026-01-vedat-muriqi",
+      "indices": [
+        "janvier",
+        "KOS",
+        "Mallorca"
+      ],
+      "affichee": "Vedat Muriqi",
+      "alias": [
+        "Muriqi"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-jm-2026-02-georges-mikautadze",
+      "indices": [
+        "février",
+        "GEO",
+        "Villarreal"
+      ],
+      "affichee": "Georges Mikautadze",
+      "alias": [
+        "Mikautadze"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-jm-2026-03-carlos-espi",
+      "indices": [
+        "mars",
+        "ESP",
+        "Levante"
+      ],
+      "affichee": "Carlos Espí",
+      "alias": [
+        "Espí"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "liga-jm-2026-04-lamine-yamal",
+      "indices": [
+        "avril",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ],
+      "section": "2025-2026"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

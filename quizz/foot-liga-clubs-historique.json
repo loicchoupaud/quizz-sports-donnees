@@ -1,0 +1,781 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-clubs-historique",
+  "type": "vivant",
+  "titre": "Liga - Tous les clubs de l’histoire",
+  "type_indice": "Saisons, première saison",
+  "question": "Cite les 63 clubs qui ont joué en Liga depuis 1928-29 (saison 2026-27 comprise)",
+  "source": {
+    "nom": "Wikipédia EN (List of La Liga clubs)",
+    "repli": null,
+    "recoupement": "contrôle interne (3 clubs sans relégation = 96 saisons ; 95 titres au total) ; tous les champions présents dans la liste",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "liga-club-athletic-bilbao",
+      "indices": [
+        "96",
+        "1928-29"
+      ],
+      "affichee": "Athletic Bilbao",
+      "alias": [
+        "Athletic Club",
+        "Athletic"
+      ]
+    },
+    {
+      "id": "liga-club-fc-barcelone",
+      "indices": [
+        "96",
+        "1928-29"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "FC Barcelona",
+        "Barcelona",
+        "Barça",
+        "Barca"
+      ]
+    },
+    {
+      "id": "liga-club-real-madrid",
+      "indices": [
+        "96",
+        "1928-29"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF",
+        "Madrid FC",
+        "Real"
+      ]
+    },
+    {
+      "id": "liga-club-valence",
+      "indices": [
+        "92",
+        "1931-32"
+      ],
+      "affichee": "Valence",
+      "alias": [
+        "Valencia",
+        "Valence CF",
+        "Valencia CF"
+      ]
+    },
+    {
+      "id": "liga-club-atletico-de-madrid",
+      "indices": [
+        "90",
+        "1928-29"
+      ],
+      "affichee": "Atlético de Madrid",
+      "alias": [
+        "Atlético Madrid",
+        "Atletico Madrid",
+        "Atlético",
+        "Atleti",
+        "Athletic Madrid",
+        "Athletico Madrid",
+        "Atlético Aviación"
+      ]
+    },
+    {
+      "id": "liga-club-espanyol",
+      "indices": [
+        "90",
+        "1928-29"
+      ],
+      "affichee": "Espanyol",
+      "alias": [
+        "RCD Espanyol",
+        "Espanyol Barcelone"
+      ]
+    },
+    {
+      "id": "liga-club-fc-seville",
+      "indices": [
+        "83",
+        "1934-35"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville FC",
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "liga-club-real-sociedad",
+      "indices": [
+        "80",
+        "1928-29"
+      ],
+      "affichee": "Real Sociedad",
+      "alias": [
+        "Real Sociedad de Saint-Sébastien",
+        "La Real"
+      ]
+    },
+    {
+      "id": "liga-club-celta-vigo",
+      "indices": [
+        "61",
+        "1939-40"
+      ],
+      "affichee": "Celta Vigo",
+      "alias": [
+        "Celta de Vigo",
+        "RC Celta",
+        "Celta"
+      ]
+    },
+    {
+      "id": "liga-club-real-betis",
+      "indices": [
+        "61",
+        "1932-33"
+      ],
+      "affichee": "Real Betis",
+      "alias": [
+        "Betis",
+        "Betis Séville",
+        "Real Betis Balompié"
+      ]
+    },
+    {
+      "id": "liga-club-real-saragosse",
+      "indices": [
+        "58",
+        "1939-40"
+      ],
+      "affichee": "Real Saragosse",
+      "alias": [
+        "Real Zaragoza",
+        "Zaragoza",
+        "Saragosse"
+      ]
+    },
+    {
+      "id": "liga-club-deportivo-la-corogne",
+      "indices": [
+        "47",
+        "1941-42"
+      ],
+      "affichee": "Deportivo La Corogne",
+      "alias": [
+        "Deportivo",
+        "Deportivo La Coruña",
+        "Deportivo A Coruña",
+        "Deportivo de La Corogne",
+        "RC Deportivo",
+        "Depor"
+      ]
+    },
+    {
+      "id": "liga-club-real-valladolid",
+      "indices": [
+        "47",
+        "1948-49"
+      ],
+      "affichee": "Real Valladolid",
+      "alias": [
+        "Valladolid",
+        "Valladolid CF"
+      ]
+    },
+    {
+      "id": "liga-club-osasuna",
+      "indices": [
+        "45",
+        "1935-36"
+      ],
+      "affichee": "Osasuna",
+      "alias": [
+        "CA Osasuna"
+      ]
+    },
+    {
+      "id": "liga-club-racing-santander",
+      "indices": [
+        "45",
+        "1928-29"
+      ],
+      "affichee": "Racing Santander",
+      "alias": [
+        "Racing de Santander"
+      ]
+    },
+    {
+      "id": "liga-club-sporting-gijon",
+      "indices": [
+        "42",
+        "1944-45"
+      ],
+      "affichee": "Sporting Gijón",
+      "alias": [
+        "Sporting de Gijón",
+        "Gijón",
+        "Real Sporting de Gijón"
+      ]
+    },
+    {
+      "id": "liga-club-real-oviedo",
+      "indices": [
+        "39",
+        "1933-34"
+      ],
+      "affichee": "Real Oviedo",
+      "alias": [
+        "Oviedo"
+      ]
+    },
+    {
+      "id": "liga-club-ud-las-palmas",
+      "indices": [
+        "36",
+        "1951-52"
+      ],
+      "affichee": "UD Las Palmas",
+      "alias": [
+        "Las Palmas"
+      ]
+    },
+    {
+      "id": "liga-club-mallorca",
+      "indices": [
+        "33",
+        "1960-61"
+      ],
+      "affichee": "Mallorca",
+      "alias": [
+        "Majorque",
+        "RCD Mallorca",
+        "Real Mallorca"
+      ]
+    },
+    {
+      "id": "liga-club-granada",
+      "indices": [
+        "27",
+        "1941-42"
+      ],
+      "affichee": "Granada",
+      "alias": [
+        "Grenade",
+        "Granada CF"
+      ]
+    },
+    {
+      "id": "liga-club-villarreal",
+      "indices": [
+        "27",
+        "1998-99"
+      ],
+      "affichee": "Villarreal",
+      "alias": [
+        "Villarreal CF"
+      ]
+    },
+    {
+      "id": "liga-club-elche",
+      "indices": [
+        "26",
+        "1959-60"
+      ],
+      "affichee": "Elche",
+      "alias": [
+        "Elche CF"
+      ]
+    },
+    {
+      "id": "liga-club-rayo-vallecano",
+      "indices": [
+        "24",
+        "1977-78"
+      ],
+      "affichee": "Rayo Vallecano",
+      "alias": [
+        "Rayo",
+        "Vallecano"
+      ]
+    },
+    {
+      "id": "liga-club-getafe",
+      "indices": [
+        "22",
+        "2004-05"
+      ],
+      "affichee": "Getafe",
+      "alias": [
+        "Getafe CF"
+      ]
+    },
+    {
+      "id": "liga-club-alaves",
+      "indices": [
+        "21",
+        "1930-31"
+      ],
+      "affichee": "Alavés",
+      "alias": [
+        "Deportivo Alavés",
+        "Alaves"
+      ]
+    },
+    {
+      "id": "liga-club-cd-malaga",
+      "indices": [
+        "20",
+        "1949-50"
+      ],
+      "affichee": "CD Málaga",
+      "alias": [
+        "CD Malaga"
+      ]
+    },
+    {
+      "id": "liga-club-hercules",
+      "indices": [
+        "20",
+        "1935-36"
+      ],
+      "affichee": "Hércules",
+      "alias": [
+        "Hércules CF",
+        "Hercules"
+      ]
+    },
+    {
+      "id": "liga-club-levante",
+      "indices": [
+        "18",
+        "1963-64"
+      ],
+      "affichee": "Levante",
+      "alias": [
+        "Levante UD"
+      ]
+    },
+    {
+      "id": "liga-club-malaga-cf",
+      "indices": [
+        "18",
+        "1949-50"
+      ],
+      "affichee": "Málaga CF",
+      "alias": [
+        "Málaga",
+        "Malaga",
+        "Malaga CF"
+      ]
+    },
+    {
+      "id": "liga-club-real-murcia",
+      "indices": [
+        "18",
+        "1940-41"
+      ],
+      "affichee": "Real Murcia",
+      "alias": [
+        "Real Murcie",
+        "Murcia"
+      ]
+    },
+    {
+      "id": "liga-club-cadiz",
+      "indices": [
+        "16",
+        "1977-78"
+      ],
+      "affichee": "Cádiz",
+      "alias": [
+        "Cadix",
+        "Cadiz",
+        "Cádiz CF"
+      ]
+    },
+    {
+      "id": "liga-club-sabadell",
+      "indices": [
+        "14",
+        "1943-44"
+      ],
+      "affichee": "Sabadell",
+      "alias": [
+        "CE Sabadell"
+      ]
+    },
+    {
+      "id": "liga-club-tenerife",
+      "indices": [
+        "13",
+        "1961-62"
+      ],
+      "affichee": "Tenerife",
+      "alias": [
+        "CD Tenerife"
+      ]
+    },
+    {
+      "id": "liga-club-salamanca",
+      "indices": [
+        "12",
+        "1974-75"
+      ],
+      "affichee": "Salamanca",
+      "alias": [
+        "Salamanque",
+        "UD Salamanca"
+      ]
+    },
+    {
+      "id": "liga-club-castellon",
+      "indices": [
+        "11",
+        "1941-42"
+      ],
+      "affichee": "Castellón",
+      "alias": [
+        "CD Castellón",
+        "Castellon"
+      ]
+    },
+    {
+      "id": "liga-club-cordoba",
+      "indices": [
+        "9",
+        "1962-63"
+      ],
+      "affichee": "Córdoba",
+      "alias": [
+        "Cordoue",
+        "Cordoba",
+        "Córdoba CF"
+      ]
+    },
+    {
+      "id": "liga-club-logrones",
+      "indices": [
+        "9",
+        "1987-88"
+      ],
+      "affichee": "Logroñés",
+      "alias": [
+        "CD Logroñés",
+        "Logrones"
+      ]
+    },
+    {
+      "id": "liga-club-ud-almeria",
+      "indices": [
+        "8",
+        "2007-08"
+      ],
+      "affichee": "UD Almería",
+      "alias": [
+        "Almería",
+        "Almeria",
+        "UD Almeria"
+      ]
+    },
+    {
+      "id": "liga-club-albacete",
+      "indices": [
+        "7",
+        "1991-92"
+      ],
+      "affichee": "Albacete",
+      "alias": [
+        "Albacete Balompié"
+      ]
+    },
+    {
+      "id": "liga-club-arenas-getxo",
+      "indices": [
+        "7",
+        "1928-29"
+      ],
+      "affichee": "Arenas Getxo",
+      "alias": [
+        "Arenas",
+        "Arenas Club de Getxo",
+        "Arenas Club",
+        "Arenas de Getxo"
+      ]
+    },
+    {
+      "id": "liga-club-eibar",
+      "indices": [
+        "7",
+        "2014-15"
+      ],
+      "affichee": "Eibar",
+      "alias": [
+        "SD Eibar"
+      ]
+    },
+    {
+      "id": "liga-club-burgos-cf",
+      "indices": [
+        "6",
+        "1971-72"
+      ],
+      "affichee": "Burgos CF",
+      "alias": [
+        "Burgos CF (1936)",
+        "Burgos"
+      ]
+    },
+    {
+      "id": "liga-club-girona",
+      "indices": [
+        "6",
+        "2017-18"
+      ],
+      "affichee": "Girona",
+      "alias": [
+        "Gérone",
+        "Girona FC"
+      ]
+    },
+    {
+      "id": "liga-club-pontevedra",
+      "indices": [
+        "6",
+        "1963-64"
+      ],
+      "affichee": "Pontevedra",
+      "alias": [
+        "Pontevedra CF"
+      ]
+    },
+    {
+      "id": "liga-club-leganes",
+      "indices": [
+        "5",
+        "2016-17"
+      ],
+      "affichee": "Leganés",
+      "alias": [
+        "CD Leganés",
+        "Leganes"
+      ]
+    },
+    {
+      "id": "liga-club-recreativo-huelva",
+      "indices": [
+        "5",
+        "1978-79"
+      ],
+      "affichee": "Recreativo Huelva",
+      "alias": [
+        "Recreativo",
+        "Recreativo de Huelva",
+        "Recre"
+      ]
+    },
+    {
+      "id": "liga-club-alcoyano",
+      "indices": [
+        "4",
+        "1945-46"
+      ],
+      "affichee": "Alcoyano",
+      "alias": [
+        "CD Alcoyano"
+      ]
+    },
+    {
+      "id": "liga-club-compostela",
+      "indices": [
+        "4",
+        "1994-95"
+      ],
+      "affichee": "Compostela",
+      "alias": [
+        "SD Compostela"
+      ]
+    },
+    {
+      "id": "liga-club-gimnastic",
+      "indices": [
+        "4",
+        "1947-48"
+      ],
+      "affichee": "Gimnàstic",
+      "alias": [
+        "Gimnastic",
+        "Gimnàstic de Tarragona",
+        "Nàstic"
+      ]
+    },
+    {
+      "id": "liga-club-numancia",
+      "indices": [
+        "4",
+        "1999-00"
+      ],
+      "affichee": "Numancia",
+      "alias": [
+        "CD Numancia"
+      ]
+    },
+    {
+      "id": "liga-club-real-union",
+      "indices": [
+        "4",
+        "1928-29"
+      ],
+      "affichee": "Real Unión",
+      "alias": [
+        "Real Unión Irún",
+        "Real Union"
+      ]
+    },
+    {
+      "id": "liga-club-europa",
+      "indices": [
+        "3",
+        "1928-29"
+      ],
+      "affichee": "Europa",
+      "alias": [
+        "CE Europa"
+      ]
+    },
+    {
+      "id": "liga-club-jaen",
+      "indices": [
+        "3",
+        "1953-54"
+      ],
+      "affichee": "Jaén",
+      "alias": [
+        "Real Jaén",
+        "Jaen"
+      ]
+    },
+    {
+      "id": "liga-club-real-burgos",
+      "indices": [
+        "3",
+        "1990-91"
+      ],
+      "affichee": "Real Burgos",
+      "alias": [
+        "Real Burgos CF"
+      ]
+    },
+    {
+      "id": "liga-club-ad-almeria",
+      "indices": [
+        "2",
+        "1979-80"
+      ],
+      "affichee": "AD Almería",
+      "alias": [
+        "AD Almeria"
+      ]
+    },
+    {
+      "id": "liga-club-extremadura",
+      "indices": [
+        "2",
+        "1996-97"
+      ],
+      "affichee": "Extremadura",
+      "alias": [
+        "Extremadura UD"
+      ]
+    },
+    {
+      "id": "liga-club-lleida",
+      "indices": [
+        "2",
+        "1950-51"
+      ],
+      "affichee": "Lleida",
+      "alias": [
+        "UE Lleida",
+        "Lérida"
+      ]
+    },
+    {
+      "id": "liga-club-merida",
+      "indices": [
+        "2",
+        "1995-96"
+      ],
+      "affichee": "Mérida",
+      "alias": [
+        "CP Mérida",
+        "Merida"
+      ]
+    },
+    {
+      "id": "liga-club-sd-huesca",
+      "indices": [
+        "2",
+        "2018-19"
+      ],
+      "affichee": "SD Huesca",
+      "alias": [
+        "Huesca"
+      ]
+    },
+    {
+      "id": "liga-club-atletico-tetuan",
+      "indices": [
+        "1",
+        "1951-52"
+      ],
+      "affichee": "Atlético Tetuán",
+      "alias": [
+        "Atlético de Tetuán",
+        "Atletico Tetuan"
+      ]
+    },
+    {
+      "id": "liga-club-condal",
+      "indices": [
+        "1",
+        "1956-57"
+      ],
+      "affichee": "Condal",
+      "alias": [
+        "CD Condal"
+      ]
+    },
+    {
+      "id": "liga-club-cultural-leonesa",
+      "indices": [
+        "1",
+        "1955-56"
+      ],
+      "affichee": "Cultural Leonesa",
+      "alias": [
+        "Cultural y Deportiva Leonesa"
+      ]
+    },
+    {
+      "id": "liga-club-xerez",
+      "indices": [
+        "1",
+        "2009-10"
+      ],
+      "affichee": "Xerez",
+      "alias": [
+        "Xerez CD"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

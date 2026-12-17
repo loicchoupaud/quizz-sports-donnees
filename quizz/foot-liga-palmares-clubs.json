@@ -1,0 +1,146 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-palmares-clubs",
+  "type": "vivant",
+  "titre": "Liga - Palmarès par club",
+  "type_indice": "Titres, années",
+  "question": "Cite les 9 clubs champions d’Espagne depuis la création du championnat en 1928-29",
+  "source": {
+    "nom": "Wikipédia EN (List of Spanish football champions)",
+    "repli": null,
+    "recoupement": "tableau des titres par club de la même page ; infobox de 93 pages de saison ; 95 saisons jouées, un champion chacune (pas de championnat de 1936 à 1939)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "liga-palmares-real-madrid",
+      "indices": [
+        "36",
+        "1931-32, 1932-33, 1953-54, 1954-55, 1956-57, 1957-58, 1960-61, 1961-62, 1962-63, 1963-64, 1964-65, 1966-67, 1967-68, 1968-69, 1971-72, 1974-75, 1975-76, 1977-78, 1978-79, 1979-80, 1985-86, 1986-87, 1987-88, 1988-89, 1989-90, 1994-95, 1996-97, 2000-01, 2002-03, 2006-07, 2007-08, 2011-12, 2016-17, 2019-20, 2021-22, 2023-24"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF",
+        "Madrid FC",
+        "Real"
+      ]
+    },
+    {
+      "id": "liga-palmares-fc-barcelone",
+      "indices": [
+        "29",
+        "1928-29, 1944-45, 1947-48, 1948-49, 1951-52, 1952-53, 1958-59, 1959-60, 1973-74, 1984-85, 1990-91, 1991-92, 1992-93, 1993-94, 1997-98, 1998-99, 2004-05, 2005-06, 2008-09, 2009-10, 2010-11, 2012-13, 2014-15, 2015-16, 2017-18, 2018-19, 2022-23, 2024-25, 2025-26"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "FC Barcelona",
+        "Barcelona",
+        "Barça",
+        "Barca"
+      ]
+    },
+    {
+      "id": "liga-palmares-atletico-de-madrid",
+      "indices": [
+        "11",
+        "1939-40, 1940-41, 1949-50, 1950-51, 1965-66, 1969-70, 1972-73, 1976-77, 1995-96, 2013-14, 2020-21"
+      ],
+      "affichee": "Atlético de Madrid",
+      "alias": [
+        "Atlético Madrid",
+        "Atletico Madrid",
+        "Atlético",
+        "Atleti",
+        "Athletic Madrid",
+        "Athletico Madrid",
+        "Atlético Aviación"
+      ]
+    },
+    {
+      "id": "liga-palmares-athletic-bilbao",
+      "indices": [
+        "8",
+        "1929-30, 1930-31, 1933-34, 1935-36, 1942-43, 1955-56, 1982-83, 1983-84"
+      ],
+      "affichee": "Athletic Bilbao",
+      "alias": [
+        "Athletic Club",
+        "Athletic"
+      ]
+    },
+    {
+      "id": "liga-palmares-valence",
+      "indices": [
+        "6",
+        "1941-42, 1943-44, 1946-47, 1970-71, 2001-02, 2003-04"
+      ],
+      "affichee": "Valence",
+      "alias": [
+        "Valencia",
+        "Valence CF",
+        "Valencia CF"
+      ]
+    },
+    {
+      "id": "liga-palmares-real-sociedad",
+      "indices": [
+        "2",
+        "1980-81, 1981-82"
+      ],
+      "affichee": "Real Sociedad",
+      "alias": [
+        "Real Sociedad de Saint-Sébastien",
+        "La Real"
+      ]
+    },
+    {
+      "id": "liga-palmares-deportivo-la-corogne",
+      "indices": [
+        "1",
+        "1999-00"
+      ],
+      "affichee": "Deportivo La Corogne",
+      "alias": [
+        "Deportivo",
+        "Deportivo La Coruña",
+        "Deportivo A Coruña",
+        "Deportivo de La Corogne",
+        "RC Deportivo",
+        "Depor"
+      ]
+    },
+    {
+      "id": "liga-palmares-fc-seville",
+      "indices": [
+        "1",
+        "1945-46"
+      ],
+      "affichee": "FC Séville",
+      "alias": [
+        "Séville FC",
+        "Séville",
+        "Sevilla",
+        "Sevilla FC"
+      ]
+    },
+    {
+      "id": "liga-palmares-real-betis",
+      "indices": [
+        "1",
+        "1934-35"
+      ],
+      "affichee": "Real Betis",
+      "alias": [
+        "Betis",
+        "Betis Séville",
+        "Real Betis Balompié"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

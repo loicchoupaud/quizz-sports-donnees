@@ -1,0 +1,238 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-joueur",
+  "type": "fixe",
+  "titre": "Liga - Meilleur joueur de la saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur joueur du championnat d’Espagne élu par LaLiga, saison par saison depuis 2008-09 (premier prix)",
+  "source": {
+    "nom": "Wikipédia FR (Prix LaLiga)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (La Liga Awards) : 11 saisons identiques (joueur et club) ; contrôles : 18 saisons consécutives, clubs et pays connus",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "liga-joueur-2008-09-lionel-messi",
+      "indices": [
+        "2008-09",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2009-10-lionel-messi",
+      "indices": [
+        "2009-10",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2010-11-lionel-messi",
+      "indices": [
+        "2010-11",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2011-12-lionel-messi",
+      "indices": [
+        "2011-12",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2012-13-lionel-messi",
+      "indices": [
+        "2012-13",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2013-14-cristiano-ronaldo",
+      "indices": [
+        "2013-14",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "liga-joueur-2014-15-lionel-messi",
+      "indices": [
+        "2014-15",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2015-16-antoine-griezmann",
+      "indices": [
+        "2015-16",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "liga-joueur-2016-17-lionel-messi",
+      "indices": [
+        "2016-17",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2017-18-lionel-messi",
+      "indices": [
+        "2017-18",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2018-19-lionel-messi",
+      "indices": [
+        "2018-19",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "liga-joueur-2019-20-karim-benzema",
+      "indices": [
+        "2019-20",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "liga-joueur-2020-21-jan-oblak",
+      "indices": [
+        "2020-21",
+        "SVN",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "liga-joueur-2021-22-karim-benzema",
+      "indices": [
+        "2021-22",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "liga-joueur-2022-23-marc-andre-ter-stegen",
+      "indices": [
+        "2022-23",
+        "GER",
+        "FC Barcelone"
+      ],
+      "affichee": "Marc-André ter Stegen",
+      "alias": [
+        "Stegen",
+        "ter Stegen"
+      ]
+    },
+    {
+      "id": "liga-joueur-2023-24-jude-bellingham",
+      "indices": [
+        "2023-24",
+        "ENG",
+        "Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "liga-joueur-2024-25-raphinha",
+      "indices": [
+        "2024-25",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Raphinha",
+      "alias": []
+    },
+    {
+      "id": "liga-joueur-2025-26-lamine-yamal",
+      "indices": [
+        "2025-26",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

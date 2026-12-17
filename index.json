@@ -156,6 +156,25 @@
           ]
         },
         {
+          "id": "liga",
+          "nom": "Liga",
+          "sous_titre": "Champions, clubs, buteurs, entraîneurs, trophées, équipes types",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et clubs"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et entraîneurs"
+            },
+            {
+              "id": "trophees",
+              "nom": "Trophées"
+            }
+          ]
+        },
+        {
           "id": "clubs",
           "nom": "Clubs",
           "sous_titre": "Joueurs les plus capés, buteurs et transferts de chaque club",
@@ -2114,6 +2133,123 @@
       "sous_categorie": "palmares",
       "titre": "Ligue des champions - Vainqueur de chaque saison",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-liga-apparitions-50",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Liga - Joueurs les plus utilisés (50)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-liga-buteurs",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Liga - Meilleurs buteurs de l’histoire (30)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-liga-clubs-historique",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "palmares",
+      "titre": "Liga - Tous les clubs de l’histoire",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-liga-entraineurs-champions",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Liga - Entraîneur champion de chaque saison",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-liga-entraineurs-matchs",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Liga - Entraîneurs les plus utilisés (30)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-liga-equipes-types-2009-2018",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "trophees",
+      "titre": "Liga - Équipes types 2009-10 à 2018-19",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-liga-equipes-types-2019-2025",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "trophees",
+      "titre": "Liga - Équipes types 2019-20 à 2025-26",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-liga-joueur",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "trophees",
+      "titre": "Liga - Meilleur joueur de la saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-liga-joueurs-du-mois-2013-2019",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "trophees",
+      "titre": "Liga - Joueur du mois 2013-14 à 2019-20",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-liga-joueurs-du-mois-2020-2025",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "trophees",
+      "titre": "Liga - Joueur du mois 2020-21 à 2025-26",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-liga-palmares-clubs",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "palmares",
+      "titre": "Liga - Palmarès par club",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-liga-pichichi",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Liga - Pichichi (meilleur buteur de chaque saison)",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-liga-zamora",
+      "version": "2026-12-17",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "trophees",
+      "titre": "Liga - Trophée Zamora (meilleur gardien)",
+      "duree_secondes": 900
     },
     {
       "id": "foot-pl-apparitions-50",

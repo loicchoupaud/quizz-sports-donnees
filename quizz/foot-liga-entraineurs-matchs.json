@@ -1,0 +1,374 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-entraineurs-matchs",
+  "type": "vivant",
+  "titre": "Liga - Entraîneurs les plus utilisés (30)",
+  "type_indice": "Matchs, pays, période",
+  "question": "Cite les 30 entraîneurs qui ont dirigé le plus de matchs de Liga (classement au 17 décembre 2026 ; ex æquo : tous les entraîneurs)",
+  "source": {
+    "nom": "Wikipédia EN (La Liga records and statistics, entraîneurs)",
+    "repli": null,
+    "recoupement": "aucun pour les totaux (source unique) ; noms recoupés avec la liste des entraîneurs titrés",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "liga-entraineur-luis-aragones",
+      "indices": [
+        "756",
+        "ESP",
+        "1974-2004"
+      ],
+      "affichee": "Luis Aragonés",
+      "alias": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "liga-entraineur-javier-irureta",
+      "indices": [
+        "612",
+        "ESP",
+        "1988-2008"
+      ],
+      "affichee": "Javier Irureta",
+      "alias": [
+        "Irureta"
+      ]
+    },
+    {
+      "id": "liga-entraineur-miguel-munoz",
+      "indices": [
+        "608",
+        "ESP",
+        "1958-1982"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-entraineur-ernesto-valverde",
+      "indices": [
+        "594",
+        "ESP",
+        "2003-"
+      ],
+      "affichee": "Ernesto Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "liga-entraineur-manuel-pellegrini",
+      "indices": [
+        "559",
+        "CHI",
+        "2004-"
+      ],
+      "affichee": "Manuel Pellegrini",
+      "alias": [
+        "Pellegrini"
+      ]
+    },
+    {
+      "id": "liga-entraineur-diego-simeone",
+      "indices": [
+        "553",
+        "ARG",
+        "2011-"
+      ],
+      "affichee": "Diego Simeone",
+      "alias": [
+        "Simeone"
+      ]
+    },
+    {
+      "id": "liga-entraineur-victor-fernandez",
+      "indices": [
+        "544",
+        "ESP",
+        "1990-2015"
+      ],
+      "affichee": "Víctor Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "liga-entraineur-joaquin-caparros",
+      "indices": [
+        "517",
+        "ESP",
+        "1999-2025"
+      ],
+      "affichee": "Joaquín Caparrós",
+      "alias": [
+        "Caparrós"
+      ]
+    },
+    {
+      "id": "liga-entraineur-javier-clemente",
+      "indices": [
+        "511",
+        "ESP",
+        "1981-2012"
+      ],
+      "affichee": "Javier Clemente",
+      "alias": [
+        "Clemente"
+      ]
+    },
+    {
+      "id": "liga-entraineur-ferdinand-daucik",
+      "indices": [
+        "488",
+        "SVK",
+        "1950-1971"
+      ],
+      "affichee": "Ferdinand Daučík",
+      "alias": [
+        "Daučík"
+      ]
+    },
+    {
+      "id": "liga-entraineur-john-toshack",
+      "indices": [
+        "480",
+        "WAL",
+        "1985-2004"
+      ],
+      "affichee": "John Toshack",
+      "alias": [
+        "Toshack"
+      ]
+    },
+    {
+      "id": "liga-entraineur-marcelino",
+      "indices": [
+        "479",
+        "ESP",
+        "2006-"
+      ],
+      "affichee": "Marcelino",
+      "alias": []
+    },
+    {
+      "id": "liga-entraineur-jose-luis-mendilibar",
+      "indices": [
+        "468",
+        "ESP",
+        "2005-2023"
+      ],
+      "affichee": "José Luis Mendilibar",
+      "alias": [
+        "Mendilibar"
+      ]
+    },
+    {
+      "id": "liga-entraineur-javier-aguirre",
+      "indices": [
+        "466",
+        "MEX",
+        "2002-2024"
+      ],
+      "affichee": "Javier Aguirre",
+      "alias": [
+        "Aguirre"
+      ]
+    },
+    {
+      "id": "liga-entraineur-marcel-domingo",
+      "indices": [
+        "455",
+        "FRA",
+        "1958-1984"
+      ],
+      "affichee": "Marcel Domingo",
+      "alias": [
+        "Domingo"
+      ]
+    },
+    {
+      "id": "liga-entraineur-ricardo-zamora",
+      "indices": [
+        "417",
+        "ESP",
+        "1939-1962"
+      ],
+      "affichee": "Ricardo Zamora",
+      "alias": [
+        "Zamora"
+      ]
+    },
+    {
+      "id": "liga-entraineur-miguel-angel-lotina",
+      "indices": [
+        "417",
+        "ESP",
+        "1992-2012"
+      ],
+      "affichee": "Miguel Ángel Lotina",
+      "alias": [
+        "Lotina"
+      ]
+    },
+    {
+      "id": "liga-entraineur-jose-maria-maguregui",
+      "indices": [
+        "415",
+        "ESP",
+        "1973-1990"
+      ],
+      "affichee": "José María Maguregui",
+      "alias": [
+        "Maguregui"
+      ]
+    },
+    {
+      "id": "liga-entraineur-lorenzo-serra-ferrer",
+      "indices": [
+        "413",
+        "ESP",
+        "1983-2006"
+      ],
+      "affichee": "Lorenzo Serra Ferrer",
+      "alias": [
+        "Ferrer"
+      ]
+    },
+    {
+      "id": "liga-entraineur-gregorio-manzano",
+      "indices": [
+        "411",
+        "ESP",
+        "1999-2013"
+      ],
+      "affichee": "Gregorio Manzano",
+      "alias": [
+        "Manzano"
+      ]
+    },
+    {
+      "id": "liga-entraineur-unai-emery",
+      "indices": [
+        "410",
+        "ESP",
+        "2007-2022"
+      ],
+      "affichee": "Unai Emery",
+      "alias": [
+        "Emery"
+      ]
+    },
+    {
+      "id": "liga-entraineur-radomir-antic",
+      "indices": [
+        "409",
+        "SRB",
+        "1988-2004"
+      ],
+      "affichee": "Radomir Antić",
+      "alias": [
+        "Antić"
+      ]
+    },
+    {
+      "id": "liga-entraineur-carriega",
+      "indices": [
+        "397",
+        "ESP",
+        "1970-1986"
+      ],
+      "affichee": "Carriega",
+      "alias": []
+    },
+    {
+      "id": "liga-entraineur-novoa",
+      "indices": [
+        "394",
+        "ESP",
+        "1979-1998"
+      ],
+      "affichee": "Novoa",
+      "alias": []
+    },
+    {
+      "id": "liga-entraineur-antonio-barrios",
+      "indices": [
+        "380",
+        "ESP",
+        "1949-1972"
+      ],
+      "affichee": "Antonio Barrios",
+      "alias": [
+        "Barrios"
+      ]
+    },
+    {
+      "id": "liga-entraineur-pasieguito",
+      "indices": [
+        "380",
+        "ESP",
+        "1963-1982"
+      ],
+      "affichee": "Pasieguito",
+      "alias": []
+    },
+    {
+      "id": "liga-entraineur-arsenio-iglesias",
+      "indices": [
+        "363",
+        "ESP",
+        "1971-1996"
+      ],
+      "affichee": "Arsenio Iglesias",
+      "alias": [
+        "Iglesias"
+      ]
+    },
+    {
+      "id": "liga-entraineur-quique-sanchez-flores",
+      "indices": [
+        "363",
+        "ESP",
+        "2004-"
+      ],
+      "affichee": "Quique Sánchez Flores",
+      "alias": [
+        "Flores"
+      ]
+    },
+    {
+      "id": "liga-entraineur-helenio-herrera",
+      "indices": [
+        "359",
+        "ARG",
+        "1948-1981"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "liga-entraineur-fernando-vazquez",
+      "indices": [
+        "357",
+        "ESP",
+        "1995-2013"
+      ],
+      "affichee": "Fernando Vázquez",
+      "alias": [
+        "Vázquez"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

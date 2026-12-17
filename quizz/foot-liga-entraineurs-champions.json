@@ -1,0 +1,1166 @@
+{
+  "version": "2026-12-17",
+  "sport": "football",
+  "categorie": "liga",
+  "tolerance_fautes": 0,
+  "id": "foot-liga-entraineurs-champions",
+  "type": "fixe",
+  "titre": "Liga - Entraîneur champion de chaque saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite l’entraîneur champion d’Espagne de chaque saison depuis 1928-29",
+  "source": {
+    "nom": "Wikipédia EN (List of La Liga winning managers)",
+    "repli": null,
+    "recoupement": "club champion de chaque saison identique au palmarès ; nombre de titres par entraîneur identique au tableau des entraîneurs titrés (même page)",
+    "date_import": "2026-12-17"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "liga-ec-1928-29-roma-forns",
+      "indices": [
+        "1928-29",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Romà Forns",
+      "alias": [
+        "Forns"
+      ]
+    },
+    {
+      "id": "liga-ec-1929-30-fred-pentland",
+      "indices": [
+        "1929-30",
+        "ENG",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Fred Pentland",
+      "alias": [
+        "Pentland"
+      ]
+    },
+    {
+      "id": "liga-ec-1930-31-fred-pentland",
+      "indices": [
+        "1930-31",
+        "ENG",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Fred Pentland",
+      "alias": [
+        "Pentland"
+      ]
+    },
+    {
+      "id": "liga-ec-1931-32-lippo-hertzka",
+      "indices": [
+        "1931-32",
+        "HUN",
+        "Real Madrid"
+      ],
+      "affichee": "Lippo Hertzka",
+      "alias": [
+        "Hertzka"
+      ]
+    },
+    {
+      "id": "liga-ec-1932-33-robert-firth",
+      "indices": [
+        "1932-33",
+        "ENG",
+        "Real Madrid"
+      ],
+      "affichee": "Robert Firth",
+      "alias": [
+        "Firth"
+      ]
+    },
+    {
+      "id": "liga-ec-1933-34-patricio-caicedo",
+      "indices": [
+        "1933-34",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Patricio Caicedo",
+      "alias": [
+        "Caicedo"
+      ]
+    },
+    {
+      "id": "liga-ec-1934-35-patrick-o-connell",
+      "indices": [
+        "1934-35",
+        "IRL",
+        "Real Betis"
+      ],
+      "affichee": "Patrick O'Connell",
+      "alias": [
+        "O'Connell"
+      ]
+    },
+    {
+      "id": "liga-ec-1935-36-william-garbutt",
+      "indices": [
+        "1935-36",
+        "ENG",
+        "Athletic Bilbao"
+      ],
+      "affichee": "William Garbutt",
+      "alias": [
+        "Garbutt"
+      ]
+    },
+    {
+      "id": "liga-ec-1939-40-ricardo-zamora",
+      "indices": [
+        "1939-40",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Ricardo Zamora",
+      "alias": [
+        "Zamora"
+      ]
+    },
+    {
+      "id": "liga-ec-1940-41-ricardo-zamora",
+      "indices": [
+        "1940-41",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Ricardo Zamora",
+      "alias": [
+        "Zamora"
+      ]
+    },
+    {
+      "id": "liga-ec-1941-42-ramon-encinas",
+      "indices": [
+        "1941-42",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Ramón Encinas",
+      "alias": [
+        "Encinas"
+      ]
+    },
+    {
+      "id": "liga-ec-1942-43-juan-urquizu",
+      "indices": [
+        "1942-43",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Juan Urquizu",
+      "alias": [
+        "Urquizu"
+      ]
+    },
+    {
+      "id": "liga-ec-1943-44-eduardo-cubells",
+      "indices": [
+        "1943-44",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Eduardo Cubells",
+      "alias": [
+        "Cubells"
+      ]
+    },
+    {
+      "id": "liga-ec-1944-45-josep-samitier",
+      "indices": [
+        "1944-45",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Josep Samitier",
+      "alias": [
+        "Samitier"
+      ]
+    },
+    {
+      "id": "liga-ec-1945-46-ramon-encinas",
+      "indices": [
+        "1945-46",
+        "ESP",
+        "FC Séville"
+      ],
+      "affichee": "Ramón Encinas",
+      "alias": [
+        "Encinas"
+      ]
+    },
+    {
+      "id": "liga-ec-1946-47-luis-pasarin",
+      "indices": [
+        "1946-47",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Luis Pasarín",
+      "alias": [
+        "Pasarín"
+      ]
+    },
+    {
+      "id": "liga-ec-1947-48-enrique-fernandez",
+      "indices": [
+        "1947-48",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Enrique Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "liga-ec-1948-49-enrique-fernandez",
+      "indices": [
+        "1948-49",
+        "URU",
+        "FC Barcelone"
+      ],
+      "affichee": "Enrique Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "liga-ec-1949-50-helenio-herrera",
+      "indices": [
+        "1949-50",
+        "ARG",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "liga-ec-1950-51-helenio-herrera",
+      "indices": [
+        "1950-51",
+        "ARG",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "liga-ec-1951-52-ferdinand-daucik",
+      "indices": [
+        "1951-52",
+        "CZE",
+        "FC Barcelone"
+      ],
+      "affichee": "Ferdinand Daučík",
+      "alias": [
+        "Daučík"
+      ]
+    },
+    {
+      "id": "liga-ec-1952-53-ferdinand-daucik",
+      "indices": [
+        "1952-53",
+        "CZE",
+        "FC Barcelone"
+      ],
+      "affichee": "Ferdinand Daučík",
+      "alias": [
+        "Daučík"
+      ]
+    },
+    {
+      "id": "liga-ec-1953-54-enrique-fernandez",
+      "indices": [
+        "1953-54",
+        "URU",
+        "Real Madrid"
+      ],
+      "affichee": "Enrique Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "liga-ec-1954-55-jose-villalonga",
+      "indices": [
+        "1954-55",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Villalonga",
+      "alias": [
+        "Villalonga"
+      ]
+    },
+    {
+      "id": "liga-ec-1955-56-ferdinand-daucik",
+      "indices": [
+        "1955-56",
+        "CZE",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Ferdinand Daučík",
+      "alias": [
+        "Daučík"
+      ]
+    },
+    {
+      "id": "liga-ec-1956-57-jose-villalonga",
+      "indices": [
+        "1956-57",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "José Villalonga",
+      "alias": [
+        "Villalonga"
+      ]
+    },
+    {
+      "id": "liga-ec-1957-58-luis-carniglia",
+      "indices": [
+        "1957-58",
+        "ARG",
+        "Real Madrid"
+      ],
+      "affichee": "Luis Carniglia",
+      "alias": [
+        "Carniglia"
+      ]
+    },
+    {
+      "id": "liga-ec-1958-59-helenio-herrera",
+      "indices": [
+        "1958-59",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "liga-ec-1959-60-helenio-herrera",
+      "indices": [
+        "1959-60",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "liga-ec-1960-61-miguel-munoz",
+      "indices": [
+        "1960-61",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1961-62-miguel-munoz",
+      "indices": [
+        "1961-62",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1962-63-miguel-munoz",
+      "indices": [
+        "1962-63",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1963-64-miguel-munoz",
+      "indices": [
+        "1963-64",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1964-65-miguel-munoz",
+      "indices": [
+        "1964-65",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1965-66-domenec-balmanya",
+      "indices": [
+        "1965-66",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Domènec Balmanya",
+      "alias": [
+        "Balmanya"
+      ]
+    },
+    {
+      "id": "liga-ec-1966-67-miguel-munoz",
+      "indices": [
+        "1966-67",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1967-68-miguel-munoz",
+      "indices": [
+        "1967-68",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1968-69-miguel-munoz",
+      "indices": [
+        "1968-69",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1969-70-marcel-domingo",
+      "indices": [
+        "1969-70",
+        "FRA",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Marcel Domingo",
+      "alias": [
+        "Domingo"
+      ]
+    },
+    {
+      "id": "liga-ec-1970-71-alfredo-di-stefano",
+      "indices": [
+        "1970-71",
+        "ARG",
+        "Valence"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "liga-ec-1971-72-miguel-munoz",
+      "indices": [
+        "1971-72",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Miguel Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "liga-ec-1972-73-max-merkel",
+      "indices": [
+        "1972-73",
+        "AUT",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Max Merkel",
+      "alias": [
+        "Merkel"
+      ]
+    },
+    {
+      "id": "liga-ec-1973-74-rinus-michels",
+      "indices": [
+        "1973-74",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Rinus Michels",
+      "alias": [
+        "Michels"
+      ]
+    },
+    {
+      "id": "liga-ec-1974-75-miljan-miljanic",
+      "indices": [
+        "1974-75",
+        "YUG",
+        "Real Madrid"
+      ],
+      "affichee": "Miljan Miljanić",
+      "alias": [
+        "Miljanić"
+      ]
+    },
+    {
+      "id": "liga-ec-1975-76-miljan-miljanic",
+      "indices": [
+        "1975-76",
+        "YUG",
+        "Real Madrid"
+      ],
+      "affichee": "Miljan Miljanić",
+      "alias": [
+        "Miljanić"
+      ]
+    },
+    {
+      "id": "liga-ec-1976-77-luis-aragones",
+      "indices": [
+        "1976-77",
+        "ESP",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Luis Aragonés",
+      "alias": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "liga-ec-1977-78-luis-molowny",
+      "indices": [
+        "1977-78",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Luis Molowny",
+      "alias": [
+        "Molowny"
+      ]
+    },
+    {
+      "id": "liga-ec-1978-79-luis-molowny",
+      "indices": [
+        "1978-79",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Luis Molowny",
+      "alias": [
+        "Molowny"
+      ]
+    },
+    {
+      "id": "liga-ec-1979-80-vujadin-boskov",
+      "indices": [
+        "1979-80",
+        "YUG",
+        "Real Madrid"
+      ],
+      "affichee": "Vujadin Boškov",
+      "alias": [
+        "Boškov"
+      ]
+    },
+    {
+      "id": "liga-ec-1980-81-alberto-ormaetxea",
+      "indices": [
+        "1980-81",
+        "ESP",
+        "Real Sociedad"
+      ],
+      "affichee": "Alberto Ormaetxea",
+      "alias": [
+        "Ormaetxea"
+      ]
+    },
+    {
+      "id": "liga-ec-1981-82-alberto-ormaetxea",
+      "indices": [
+        "1981-82",
+        "ESP",
+        "Real Sociedad"
+      ],
+      "affichee": "Alberto Ormaetxea",
+      "alias": [
+        "Ormaetxea"
+      ]
+    },
+    {
+      "id": "liga-ec-1982-83-javier-clemente",
+      "indices": [
+        "1982-83",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Javier Clemente",
+      "alias": [
+        "Clemente"
+      ]
+    },
+    {
+      "id": "liga-ec-1983-84-javier-clemente",
+      "indices": [
+        "1983-84",
+        "ESP",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Javier Clemente",
+      "alias": [
+        "Clemente"
+      ]
+    },
+    {
+      "id": "liga-ec-1984-85-terry-venables",
+      "indices": [
+        "1984-85",
+        "ENG",
+        "FC Barcelone"
+      ],
+      "affichee": "Terry Venables",
+      "alias": [
+        "Venables"
+      ]
+    },
+    {
+      "id": "liga-ec-1985-86-luis-molowny",
+      "indices": [
+        "1985-86",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Luis Molowny",
+      "alias": [
+        "Molowny"
+      ]
+    },
+    {
+      "id": "liga-ec-1986-87-leo-beenhakker",
+      "indices": [
+        "1986-87",
+        "NED",
+        "Real Madrid"
+      ],
+      "affichee": "Leo Beenhakker",
+      "alias": [
+        "Beenhakker"
+      ]
+    },
+    {
+      "id": "liga-ec-1987-88-leo-beenhakker",
+      "indices": [
+        "1987-88",
+        "NED",
+        "Real Madrid"
+      ],
+      "affichee": "Leo Beenhakker",
+      "alias": [
+        "Beenhakker"
+      ]
+    },
+    {
+      "id": "liga-ec-1988-89-leo-beenhakker",
+      "indices": [
+        "1988-89",
+        "NED",
+        "Real Madrid"
+      ],
+      "affichee": "Leo Beenhakker",
+      "alias": [
+        "Beenhakker"
+      ]
+    },
+    {
+      "id": "liga-ec-1989-90-john-toshack",
+      "indices": [
+        "1989-90",
+        "WAL",
+        "Real Madrid"
+      ],
+      "affichee": "John Toshack",
+      "alias": [
+        "Toshack"
+      ]
+    },
+    {
+      "id": "liga-ec-1990-91-johan-cruyff",
+      "indices": [
+        "1990-91",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff"
+      ]
+    },
+    {
+      "id": "liga-ec-1991-92-johan-cruyff",
+      "indices": [
+        "1991-92",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff"
+      ]
+    },
+    {
+      "id": "liga-ec-1992-93-johan-cruyff",
+      "indices": [
+        "1992-93",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff"
+      ]
+    },
+    {
+      "id": "liga-ec-1993-94-johan-cruyff",
+      "indices": [
+        "1993-94",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff"
+      ]
+    },
+    {
+      "id": "liga-ec-1994-95-jorge-valdano",
+      "indices": [
+        "1994-95",
+        "ARG",
+        "Real Madrid"
+      ],
+      "affichee": "Jorge Valdano",
+      "alias": [
+        "Valdano"
+      ]
+    },
+    {
+      "id": "liga-ec-1995-96-radomir-antic",
+      "indices": [
+        "1995-96",
+        "SCG",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Radomir Antić",
+      "alias": [
+        "Antić"
+      ]
+    },
+    {
+      "id": "liga-ec-1996-97-fabio-capello",
+      "indices": [
+        "1996-97",
+        "ITA",
+        "Real Madrid"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "liga-ec-1997-98-louis-van-gaal",
+      "indices": [
+        "1997-98",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Louis van Gaal",
+      "alias": [
+        "Gaal",
+        "van Gaal"
+      ]
+    },
+    {
+      "id": "liga-ec-1998-99-louis-van-gaal",
+      "indices": [
+        "1998-99",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Louis van Gaal",
+      "alias": [
+        "Gaal",
+        "van Gaal"
+      ]
+    },
+    {
+      "id": "liga-ec-1999-00-javier-irureta",
+      "indices": [
+        "1999-00",
+        "ESP",
+        "Deportivo La Corogne"
+      ],
+      "affichee": "Javier Irureta",
+      "alias": [
+        "Irureta"
+      ]
+    },
+    {
+      "id": "liga-ec-2000-01-vicente-del-bosque",
+      "indices": [
+        "2000-01",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Vicente del Bosque",
+      "alias": [
+        "Bosque",
+        "del Bosque"
+      ]
+    },
+    {
+      "id": "liga-ec-2001-02-rafael-benitez",
+      "indices": [
+        "2001-02",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "liga-ec-2002-03-vicente-del-bosque",
+      "indices": [
+        "2002-03",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Vicente del Bosque",
+      "alias": [
+        "Bosque",
+        "del Bosque"
+      ]
+    },
+    {
+      "id": "liga-ec-2003-04-rafael-benitez",
+      "indices": [
+        "2003-04",
+        "ESP",
+        "Valence"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "liga-ec-2004-05-frank-rijkaard",
+      "indices": [
+        "2004-05",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard"
+      ]
+    },
+    {
+      "id": "liga-ec-2005-06-frank-rijkaard",
+      "indices": [
+        "2005-06",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard"
+      ]
+    },
+    {
+      "id": "liga-ec-2006-07-fabio-capello",
+      "indices": [
+        "2006-07",
+        "ITA",
+        "Real Madrid"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "liga-ec-2007-08-bernd-schuster",
+      "indices": [
+        "2007-08",
+        "GER",
+        "Real Madrid"
+      ],
+      "affichee": "Bernd Schuster",
+      "alias": [
+        "Schuster"
+      ]
+    },
+    {
+      "id": "liga-ec-2008-09-pep-guardiola",
+      "indices": [
+        "2008-09",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "liga-ec-2009-10-pep-guardiola",
+      "indices": [
+        "2009-10",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "liga-ec-2010-11-pep-guardiola",
+      "indices": [
+        "2010-11",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "liga-ec-2011-12-jose-mourinho",
+      "indices": [
+        "2011-12",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "liga-ec-2012-13-tito-vilanova",
+      "indices": [
+        "2012-13",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Tito Vilanova",
+      "alias": [
+        "Vilanova"
+      ]
+    },
+    {
+      "id": "liga-ec-2013-14-diego-simeone",
+      "indices": [
+        "2013-14",
+        "ARG",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Simeone",
+      "alias": [
+        "Simeone"
+      ]
+    },
+    {
+      "id": "liga-ec-2014-15-luis-enrique",
+      "indices": [
+        "2014-15",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    },
+    {
+      "id": "liga-ec-2015-16-luis-enrique",
+      "indices": [
+        "2015-16",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    },
+    {
+      "id": "liga-ec-2016-17-zinedine-zidane",
+      "indices": [
+        "2016-17",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "liga-ec-2017-18-ernesto-valverde",
+      "indices": [
+        "2017-18",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Ernesto Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "liga-ec-2018-19-ernesto-valverde",
+      "indices": [
+        "2018-19",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Ernesto Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "liga-ec-2019-20-zinedine-zidane",
+      "indices": [
+        "2019-20",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "liga-ec-2020-21-diego-simeone",
+      "indices": [
+        "2020-21",
+        "ARG",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Simeone",
+      "alias": [
+        "Simeone"
+      ]
+    },
+    {
+      "id": "liga-ec-2021-22-carlo-ancelotti",
+      "indices": [
+        "2021-22",
+        "ITA",
+        "Real Madrid"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "liga-ec-2022-23-xavi",
+      "indices": [
+        "2022-23",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "liga-ec-2023-24-carlo-ancelotti",
+      "indices": [
+        "2023-24",
+        "ITA",
+        "Real Madrid"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "liga-ec-2024-25-hansi-flick",
+      "indices": [
+        "2024-25",
+        "GER",
+        "FC Barcelone"
+      ],
+      "affichee": "Hansi Flick",
+      "alias": [
+        "Flick"
+      ]
+    },
+    {
+      "id": "liga-ec-2025-26-hansi-flick",
+      "indices": [
+        "2025-26",
+        "GER",
+        "FC Barcelone"
+      ],
+      "affichee": "Hansi Flick",
+      "alias": [
+        "Flick"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}
