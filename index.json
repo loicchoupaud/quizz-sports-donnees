@@ -245,6 +245,30 @@
             {
               "id": "manchester-city",
               "nom": "Manchester City"
+            },
+            {
+              "id": "juventus",
+              "nom": "Juventus"
+            },
+            {
+              "id": "inter",
+              "nom": "Inter Milan"
+            },
+            {
+              "id": "ac-milan",
+              "nom": "AC Milan"
+            },
+            {
+              "id": "napoli",
+              "nom": "Naples"
+            },
+            {
+              "id": "roma",
+              "nom": "AS Rome"
+            },
+            {
+              "id": "lazio",
+              "nom": "Lazio"
             }
           ]
         },
@@ -687,6 +711,60 @@
       "duree_secondes": 600
     },
     {
+      "id": "foot-club-inter-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "inter",
+      "titre": "Inter Milan - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-inter-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "inter",
+      "titre": "Inter Milan - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-juventus-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "juventus",
+      "titre": "Juventus - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-juventus-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "juventus",
+      "titre": "Juventus - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-lazio-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "lazio",
+      "titre": "Lazio - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-lazio-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "lazio",
+      "titre": "Lazio - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
       "id": "foot-club-liverpool-buteurs-20",
       "version": "2026-12-16",
       "sport": "football",
@@ -747,6 +825,42 @@
       "categorie": "clubs",
       "sous_categorie": "manchester-united",
       "titre": "Manchester United - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-milan-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "ac-milan",
+      "titre": "AC Milan - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-milan-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "ac-milan",
+      "titre": "AC Milan - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-napoli-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "napoli",
+      "titre": "Naples - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-napoli-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "napoli",
+      "titre": "Naples - Top 30 des joueurs les plus capés",
       "duree_secondes": 600
     },
     {
@@ -811,6 +925,24 @@
       "sous_categorie": "paris-saint-germain",
       "titre": "Paris Saint-Germain - Top 10 des transferts (arrivées et départs)",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-roma-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "roma",
+      "titre": "AS Rome - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-roma-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "roma",
+      "titre": "AS Rome - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
     },
     {
       "id": "foot-club-spurs-buteurs-20",
