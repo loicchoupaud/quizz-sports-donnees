@@ -196,79 +196,97 @@
         {
           "id": "clubs",
           "nom": "Clubs",
-          "sous_titre": "Joueurs les plus capés, buteurs et transferts de chaque club",
+          "sous_titre": "Joueurs les plus capés, buteurs et transferts de chaque club, par pays",
           "sous_categories": [
             {
-              "id": "paris-saint-germain",
-              "nom": "Paris Saint-Germain"
+              "id": "clubs-france",
+              "nom": "France",
+              "sous_categories": [
+                {
+                  "id": "paris-saint-germain",
+                  "nom": "Paris Saint-Germain"
+                },
+                {
+                  "id": "olympique-de-marseille",
+                  "nom": "Olympique de Marseille"
+                },
+                {
+                  "id": "olympique-lyonnais",
+                  "nom": "Olympique lyonnais"
+                },
+                {
+                  "id": "as-monaco",
+                  "nom": "AS Monaco"
+                },
+                {
+                  "id": "losc-lille",
+                  "nom": "LOSC Lille"
+                },
+                {
+                  "id": "as-saint-etienne",
+                  "nom": "AS Saint-Étienne"
+                }
+              ]
             },
             {
-              "id": "olympique-de-marseille",
-              "nom": "Olympique de Marseille"
+              "id": "clubs-angleterre",
+              "nom": "Angleterre",
+              "sous_categories": [
+                {
+                  "id": "manchester-united",
+                  "nom": "Manchester United"
+                },
+                {
+                  "id": "liverpool",
+                  "nom": "Liverpool"
+                },
+                {
+                  "id": "arsenal",
+                  "nom": "Arsenal"
+                },
+                {
+                  "id": "chelsea",
+                  "nom": "Chelsea"
+                },
+                {
+                  "id": "tottenham-hotspur",
+                  "nom": "Tottenham Hotspur"
+                },
+                {
+                  "id": "manchester-city",
+                  "nom": "Manchester City"
+                }
+              ]
             },
             {
-              "id": "olympique-lyonnais",
-              "nom": "Olympique lyonnais"
-            },
-            {
-              "id": "as-monaco",
-              "nom": "AS Monaco"
-            },
-            {
-              "id": "losc-lille",
-              "nom": "LOSC Lille"
-            },
-            {
-              "id": "as-saint-etienne",
-              "nom": "AS Saint-Étienne"
-            },
-            {
-              "id": "manchester-united",
-              "nom": "Manchester United"
-            },
-            {
-              "id": "liverpool",
-              "nom": "Liverpool"
-            },
-            {
-              "id": "arsenal",
-              "nom": "Arsenal"
-            },
-            {
-              "id": "chelsea",
-              "nom": "Chelsea"
-            },
-            {
-              "id": "tottenham-hotspur",
-              "nom": "Tottenham Hotspur"
-            },
-            {
-              "id": "manchester-city",
-              "nom": "Manchester City"
-            },
-            {
-              "id": "juventus",
-              "nom": "Juventus"
-            },
-            {
-              "id": "inter",
-              "nom": "Inter Milan"
-            },
-            {
-              "id": "ac-milan",
-              "nom": "AC Milan"
-            },
-            {
-              "id": "napoli",
-              "nom": "Naples"
-            },
-            {
-              "id": "roma",
-              "nom": "AS Rome"
-            },
-            {
-              "id": "lazio",
-              "nom": "Lazio"
+              "id": "clubs-italie",
+              "nom": "Italie",
+              "sous_categories": [
+                {
+                  "id": "juventus",
+                  "nom": "Juventus"
+                },
+                {
+                  "id": "inter",
+                  "nom": "Inter Milan"
+                },
+                {
+                  "id": "ac-milan",
+                  "nom": "AC Milan"
+                },
+                {
+                  "id": "napoli",
+                  "nom": "Naples"
+                },
+                {
+                  "id": "roma",
+                  "nom": "AS Rome"
+                },
+                {
+                  "id": "lazio",
+                  "nom": "Lazio"
+                }
+              ]
             }
           ]
         },
