@@ -1,0 +1,381 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-gardien",
+  "type": "fixe",
+  "titre": "Serie A - Meilleur gardien de la saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur gardien de la Serie A de chaque saison depuis 1996-97 (Goalkeeper of the Year)",
+  "source": {
+    "nom": "Wikipédia EN (Serie A Goalkeeper of the Year)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 30 saisons consécutives de 1996-97 à 2025-26, clubs et pays connus)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "seriea-gardien-1996-97-angelo-peruzzi",
+      "indices": [
+        "1996-97",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Angelo Peruzzi",
+      "alias": [
+        "Peruzzi"
+      ]
+    },
+    {
+      "id": "seriea-gardien-1997-98-angelo-peruzzi",
+      "indices": [
+        "1997-98",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Angelo Peruzzi",
+      "alias": [
+        "Peruzzi"
+      ]
+    },
+    {
+      "id": "seriea-gardien-1998-99-gianluigi-buffon",
+      "indices": [
+        "1998-99",
+        "ITA",
+        "Parma"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-1999-00-francesco-toldo",
+      "indices": [
+        "1999-00",
+        "ITA",
+        "Fiorentina"
+      ],
+      "affichee": "Francesco Toldo",
+      "alias": [
+        "Toldo"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2000-01-gianluigi-buffon",
+      "indices": [
+        "2000-01",
+        "ITA",
+        "Parma"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2001-02-gianluigi-buffon",
+      "indices": [
+        "2001-02",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2002-03-gianluigi-buffon",
+      "indices": [
+        "2002-03",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2003-04-gianluigi-buffon",
+      "indices": [
+        "2003-04",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2004-05-gianluigi-buffon",
+      "indices": [
+        "2004-05",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2005-06-gianluigi-buffon",
+      "indices": [
+        "2005-06",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2006-07-angelo-peruzzi",
+      "indices": [
+        "2006-07",
+        "ITA",
+        "Lazio"
+      ],
+      "affichee": "Angelo Peruzzi",
+      "alias": [
+        "Peruzzi"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2007-08-gianluigi-buffon",
+      "indices": [
+        "2007-08",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2008-09-julio-cesar",
+      "indices": [
+        "2008-09",
+        "BRA",
+        "Inter Milan"
+      ],
+      "affichee": "Júlio César",
+      "alias": [
+        "César"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2009-10-julio-cesar",
+      "indices": [
+        "2009-10",
+        "BRA",
+        "Inter Milan"
+      ],
+      "affichee": "Júlio César",
+      "alias": [
+        "César"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2010-11-samir-handanovic",
+      "indices": [
+        "2010-11",
+        "SVN",
+        "Udinese"
+      ],
+      "affichee": "Samir Handanović",
+      "alias": [
+        "Handanović"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2011-12-gianluigi-buffon",
+      "indices": [
+        "2011-12",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2012-13-samir-handanovic",
+      "indices": [
+        "2012-13",
+        "SVN",
+        "Inter Milan"
+      ],
+      "affichee": "Samir Handanović",
+      "alias": [
+        "Handanović"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2013-14-gianluigi-buffon",
+      "indices": [
+        "2013-14",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2014-15-gianluigi-buffon",
+      "indices": [
+        "2014-15",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2015-16-gianluigi-buffon",
+      "indices": [
+        "2015-16",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2016-17-gianluigi-buffon",
+      "indices": [
+        "2016-17",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2017-18-alisson",
+      "indices": [
+        "2017-18",
+        "BRA",
+        "AS Rome"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "seriea-gardien-2018-19-samir-handanovic",
+      "indices": [
+        "2018-19",
+        "SVN",
+        "Inter Milan"
+      ],
+      "affichee": "Samir Handanović",
+      "alias": [
+        "Handanović"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2019-20-gianluigi-donnarumma",
+      "indices": [
+        "2019-20",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2020-21-gianluigi-donnarumma",
+      "indices": [
+        "2020-21",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2021-22-mike-maignan",
+      "indices": [
+        "2021-22",
+        "FRA",
+        "AC Milan"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2022-23-mike-maignan",
+      "indices": [
+        "2022-23",
+        "FRA",
+        "AC Milan"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2023-24-yann-sommer",
+      "indices": [
+        "2023-24",
+        "SUI",
+        "Inter Milan"
+      ],
+      "affichee": "Yann Sommer",
+      "alias": [
+        "Sommer"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2024-25-mile-svilar",
+      "indices": [
+        "2024-25",
+        "SRB",
+        "AS Rome"
+      ],
+      "affichee": "Mile Svilar",
+      "alias": [
+        "Svilar"
+      ]
+    },
+    {
+      "id": "seriea-gardien-2025-26-mile-svilar",
+      "indices": [
+        "2025-26",
+        "SRB",
+        "AS Rome"
+      ],
+      "affichee": "Mile Svilar",
+      "alias": [
+        "Svilar"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

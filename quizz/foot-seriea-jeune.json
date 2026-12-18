@@ -1,0 +1,192 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-jeune",
+  "type": "fixe",
+  "titre": "Serie A - Meilleur jeune de la saison (1996-97 à 2009-10)",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2009-10",
+  "question": "Cite le meilleur jeune joueur de la Serie A de chaque saison, de 1996-97 à 2009-10 (Young Footballer of the Year, prix non décerné depuis)",
+  "source": {
+    "nom": "Wikipédia EN (Serie A Young Footballer of the Year)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 14 saisons consécutives, clubs et pays connus)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "seriea-jeune-1996-97-filippo-inzaghi",
+      "indices": [
+        "1996-97",
+        "ITA",
+        "Atalanta"
+      ],
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "seriea-jeune-1997-98-alessandro-nesta",
+      "indices": [
+        "1997-98",
+        "ITA",
+        "Lazio"
+      ],
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ]
+    },
+    {
+      "id": "seriea-jeune-1998-99-francesco-totti",
+      "indices": [
+        "1998-99",
+        "ITA",
+        "AS Rome"
+      ],
+      "affichee": "Francesco Totti",
+      "alias": [
+        "Totti"
+      ]
+    },
+    {
+      "id": "seriea-jeune-1999-00-roberto-baronio",
+      "indices": [
+        "1999-00",
+        "ITA",
+        "Reggina"
+      ],
+      "affichee": "Roberto Baronio",
+      "alias": [
+        "Baronio"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2000-01-antonio-cassano",
+      "indices": [
+        "2000-01",
+        "ITA",
+        "Bari"
+      ],
+      "affichee": "Antonio Cassano",
+      "alias": [
+        "Cassano"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2001-02-matteo-brighi",
+      "indices": [
+        "2001-02",
+        "ITA",
+        "Bologna"
+      ],
+      "affichee": "Matteo Brighi",
+      "alias": [
+        "Brighi"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2002-03-antonio-cassano",
+      "indices": [
+        "2002-03",
+        "ITA",
+        "AS Rome"
+      ],
+      "affichee": "Antonio Cassano",
+      "alias": [
+        "Cassano"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2003-04-alberto-gilardino",
+      "indices": [
+        "2003-04",
+        "ITA",
+        "Parma"
+      ],
+      "affichee": "Alberto Gilardino",
+      "alias": [
+        "Gilardino"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2004-05-giampaolo-pazzini",
+      "indices": [
+        "2004-05",
+        "ITA",
+        "Fiorentina"
+      ],
+      "affichee": "Giampaolo Pazzini",
+      "alias": [
+        "Pazzini"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2005-06-daniele-de-rossi",
+      "indices": [
+        "2005-06",
+        "ITA",
+        "AS Rome"
+      ],
+      "affichee": "Daniele De Rossi",
+      "alias": [
+        "Rossi",
+        "De Rossi"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2006-07-riccardo-montolivo",
+      "indices": [
+        "2006-07",
+        "ITA",
+        "Fiorentina"
+      ],
+      "affichee": "Riccardo Montolivo",
+      "alias": [
+        "Montolivo"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2007-08-marek-hamsik",
+      "indices": [
+        "2007-08",
+        "SVK",
+        "Naples"
+      ],
+      "affichee": "Marek Hamšík",
+      "alias": [
+        "Hamšík"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2008-09-alexandre-pato",
+      "indices": [
+        "2008-09",
+        "BRA",
+        "AC Milan"
+      ],
+      "affichee": "Alexandre Pato",
+      "alias": [
+        "Pato"
+      ]
+    },
+    {
+      "id": "seriea-jeune-2009-10-javier-pastore",
+      "indices": [
+        "2009-10",
+        "ARG",
+        "Palermo"
+      ],
+      "affichee": "Javier Pastore",
+      "alias": [
+        "Pastore"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

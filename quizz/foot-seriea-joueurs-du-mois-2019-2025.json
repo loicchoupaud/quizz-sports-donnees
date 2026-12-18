@@ -1,0 +1,855 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-joueurs-du-mois-2019-2025",
+  "type": "fixe",
+  "titre": "Serie A - Joueur du mois 2019-20 à 2025-26",
+  "type_indice": "Mois, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le joueur du mois de la Serie A de chaque mois, de 2019-20 à 2025-26 (premier prix en septembre 2019)",
+  "source": {
+    "nom": "Wikipédia EN (Serie A Player of the Month)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : un seul prix par mois, au moins 8 mois par saison (7 en 2019-20, Covid), clubs et pays connus)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "seriea-jm-2019-09-franck-ribery",
+      "indices": [
+        "septembre",
+        "FRA",
+        "Fiorentina"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-jm-2019-10-ciro-immobile",
+      "indices": [
+        "octobre",
+        "ITA",
+        "Lazio"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-jm-2019-11-radja-nainggolan",
+      "indices": [
+        "novembre",
+        "BEL",
+        "Cagliari"
+      ],
+      "affichee": "Radja Nainggolan",
+      "alias": [
+        "Nainggolan"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-jm-2019-12-sergej-milinkovic-savic",
+      "indices": [
+        "décembre",
+        "SRB",
+        "Lazio"
+      ],
+      "affichee": "Sergej Milinković-Savić",
+      "alias": [
+        "Milinković-Savić"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-jm-2020-01-cristiano-ronaldo",
+      "indices": [
+        "janvier",
+        "POR",
+        "Juventus"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-jm-2020-02-luis-alberto",
+      "indices": [
+        "février",
+        "ESP",
+        "Lazio"
+      ],
+      "affichee": "Luis Alberto",
+      "alias": [
+        "Alberto"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-jm-2020-06-alejandro-gomez",
+      "indices": [
+        "juin",
+        "ARG",
+        "Atalanta"
+      ],
+      "affichee": "Alejandro Gómez",
+      "alias": [
+        "Gómez"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-jm-2020-07-paulo-dybala",
+      "indices": [
+        "juillet",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-jm-2020-09-alejandro-gomez",
+      "indices": [
+        "septembre",
+        "ARG",
+        "Atalanta"
+      ],
+      "affichee": "Alejandro Gómez",
+      "alias": [
+        "Gómez"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2020-10-zlatan-ibrahimovic",
+      "indices": [
+        "octobre",
+        "SWE",
+        "AC Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2020-11-cristiano-ronaldo",
+      "indices": [
+        "novembre",
+        "POR",
+        "Juventus"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2020-12-hakan-calhanoglu",
+      "indices": [
+        "décembre",
+        "TUR",
+        "AC Milan"
+      ],
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2021-01-sergej-milinkovic-savic",
+      "indices": [
+        "janvier",
+        "SRB",
+        "Lazio"
+      ],
+      "affichee": "Sergej Milinković-Savić",
+      "alias": [
+        "Milinković-Savić"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2021-02-romelu-lukaku",
+      "indices": [
+        "février",
+        "BEL",
+        "Inter Milan"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2021-03-lorenzo-insigne",
+      "indices": [
+        "mars",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Lorenzo Insigne",
+      "alias": [
+        "Insigne"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2021-04-luis-muriel",
+      "indices": [
+        "avril",
+        "COL",
+        "Atalanta"
+      ],
+      "affichee": "Luis Muriel",
+      "alias": [
+        "Muriel"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2021-05-ruslan-malinovskyi",
+      "indices": [
+        "mai",
+        "UKR",
+        "Atalanta"
+      ],
+      "affichee": "Ruslan Malinovskyi",
+      "alias": [
+        "Malinovskyi"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-jm-2021-09-kalidou-koulibaly",
+      "indices": [
+        "septembre",
+        "SEN",
+        "Naples"
+      ],
+      "affichee": "Kalidou Koulibaly",
+      "alias": [
+        "Koulibaly"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2021-10-giovanni-simeone",
+      "indices": [
+        "octobre",
+        "ARG",
+        "Hellas Vérone"
+      ],
+      "affichee": "Giovanni Simeone",
+      "alias": [
+        "Simeone"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2021-11-hakan-calhanoglu",
+      "indices": [
+        "novembre",
+        "TUR",
+        "Inter Milan"
+      ],
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2021-12-dusan-vlahovic",
+      "indices": [
+        "décembre",
+        "SRB",
+        "Fiorentina"
+      ],
+      "affichee": "Dušan Vlahović",
+      "alias": [
+        "Vlahović"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2022-01-giacomo-raspadori",
+      "indices": [
+        "janvier",
+        "ITA",
+        "Sassuolo"
+      ],
+      "affichee": "Giacomo Raspadori",
+      "alias": [
+        "Raspadori"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2022-02-ruslan-malinovskyi",
+      "indices": [
+        "février",
+        "UKR",
+        "Atalanta"
+      ],
+      "affichee": "Ruslan Malinovskyi",
+      "alias": [
+        "Malinovskyi"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2022-03-victor-osimhen",
+      "indices": [
+        "mars",
+        "NGA",
+        "Naples"
+      ],
+      "affichee": "Victor Osimhen",
+      "alias": [
+        "Osimhen"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2022-04-marcelo-brozovic",
+      "indices": [
+        "avril",
+        "CRO",
+        "Inter Milan"
+      ],
+      "affichee": "Marcelo Brozović",
+      "alias": [
+        "Brozović"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2022-05-sandro-tonali",
+      "indices": [
+        "mai",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Sandro Tonali",
+      "alias": [
+        "Tonali"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-jm-2022-08-khvicha-kvaratskhelia",
+      "indices": [
+        "août",
+        "GEO",
+        "Naples"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2022-09-kim-min-jae",
+      "indices": [
+        "septembre",
+        "KOR",
+        "Naples"
+      ],
+      "affichee": "Kim Min-jae",
+      "alias": [
+        "Min-jae"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2022-10-rafael-leao",
+      "indices": [
+        "octobre",
+        "POR",
+        "AC Milan"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2022-11-moise-kean",
+      "indices": [
+        "novembre",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Moise Kean",
+      "alias": [
+        "Kean"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2023-01-victor-osimhen",
+      "indices": [
+        "janvier",
+        "NGA",
+        "Naples"
+      ],
+      "affichee": "Victor Osimhen",
+      "alias": [
+        "Osimhen"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2023-02-khvicha-kvaratskhelia",
+      "indices": [
+        "février",
+        "GEO",
+        "Naples"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2023-03-khvicha-kvaratskhelia",
+      "indices": [
+        "mars",
+        "GEO",
+        "Naples"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2023-04-rafael-leao",
+      "indices": [
+        "avril",
+        "POR",
+        "AC Milan"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2023-05-boulaye-dia",
+      "indices": [
+        "mai",
+        "SEN",
+        "Salernitana"
+      ],
+      "affichee": "Boulaye Dia",
+      "alias": [
+        "Dia"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-jm-2023-09-rafael-leao",
+      "indices": [
+        "septembre",
+        "POR",
+        "AC Milan"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2023-10-lautaro-martinez",
+      "indices": [
+        "octobre",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2023-11-paulo-dybala",
+      "indices": [
+        "novembre",
+        "ARG",
+        "AS Rome"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2023-12-christian-pulisic",
+      "indices": [
+        "décembre",
+        "USA",
+        "AC Milan"
+      ],
+      "affichee": "Christian Pulisic",
+      "alias": [
+        "Pulisic"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2024-01-dusan-vlahovic",
+      "indices": [
+        "janvier",
+        "SRB",
+        "Juventus"
+      ],
+      "affichee": "Dušan Vlahović",
+      "alias": [
+        "Vlahović"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2024-02-paulo-dybala",
+      "indices": [
+        "février",
+        "ARG",
+        "AS Rome"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2024-03-alessandro-bastoni",
+      "indices": [
+        "mars",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2024-04-paulo-dybala",
+      "indices": [
+        "avril",
+        "ARG",
+        "AS Rome"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2024-05-riccardo-calafiori",
+      "indices": [
+        "mai",
+        "ITA",
+        "Bologna"
+      ],
+      "affichee": "Riccardo Calafiori",
+      "alias": [
+        "Calafiori"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-jm-2024-08-marcus-thuram",
+      "indices": [
+        "août",
+        "FRA",
+        "Inter Milan"
+      ],
+      "affichee": "Marcus Thuram",
+      "alias": [
+        "Thuram"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2024-09-khvicha-kvaratskhelia",
+      "indices": [
+        "septembre",
+        "GEO",
+        "Naples"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2024-10-mateo-retegui",
+      "indices": [
+        "octobre",
+        "ITA",
+        "Atalanta"
+      ],
+      "affichee": "Mateo Retegui",
+      "alias": [
+        "Retegui"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2024-11-moise-kean",
+      "indices": [
+        "novembre",
+        "ITA",
+        "Fiorentina"
+      ],
+      "affichee": "Moise Kean",
+      "alias": [
+        "Kean"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2024-12-paulo-dybala",
+      "indices": [
+        "décembre",
+        "ARG",
+        "AS Rome"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2025-01-frank-anguissa",
+      "indices": [
+        "janvier",
+        "CMR",
+        "Naples"
+      ],
+      "affichee": "Frank Anguissa",
+      "alias": [
+        "Anguissa"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2025-02-randal-kolo-muani",
+      "indices": [
+        "février",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Muani"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2025-03-artem-dovbyk",
+      "indices": [
+        "mars",
+        "UKR",
+        "AS Rome"
+      ],
+      "affichee": "Artem Dovbyk",
+      "alias": [
+        "Dovbyk"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2025-04-scott-mctominay",
+      "indices": [
+        "avril",
+        "SCO",
+        "Naples"
+      ],
+      "affichee": "Scott McTominay",
+      "alias": [
+        "McTominay"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2025-05-khephren-thuram",
+      "indices": [
+        "mai",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Khéphren Thuram",
+      "alias": [
+        "Thuram"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-jm-2025-08-kenan-yildiz",
+      "indices": [
+        "août",
+        "TUR",
+        "Juventus"
+      ],
+      "affichee": "Kenan Yıldız",
+      "alias": [
+        "Yıldız"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2025-09-christian-pulisic",
+      "indices": [
+        "septembre",
+        "USA",
+        "AC Milan"
+      ],
+      "affichee": "Christian Pulisic",
+      "alias": [
+        "Pulisic"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2025-10-frank-anguissa",
+      "indices": [
+        "octobre",
+        "CMR",
+        "Naples"
+      ],
+      "affichee": "Frank Anguissa",
+      "alias": [
+        "Anguissa"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2025-11-jamie-vardy",
+      "indices": [
+        "novembre",
+        "ENG",
+        "Cremonese"
+      ],
+      "affichee": "Jamie Vardy",
+      "alias": [
+        "Vardy"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2025-12-lautaro-martinez",
+      "indices": [
+        "décembre",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2026-01-federico-dimarco",
+      "indices": [
+        "janvier",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Federico Dimarco",
+      "alias": [
+        "Dimarco"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2026-02-donyell-malen",
+      "indices": [
+        "février",
+        "NED",
+        "AS Rome"
+      ],
+      "affichee": "Donyell Malen",
+      "alias": [
+        "Malen"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2026-03-jeremie-boga",
+      "indices": [
+        "mars",
+        "CIV",
+        "Juventus"
+      ],
+      "affichee": "Jérémie Boga",
+      "alias": [
+        "Boga"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2026-04-marcus-thuram",
+      "indices": [
+        "avril",
+        "FRA",
+        "Inter Milan"
+      ],
+      "affichee": "Marcus Thuram",
+      "alias": [
+        "Thuram"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-jm-2026-05-lautaro-martinez",
+      "indices": [
+        "mai",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2025-2026"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

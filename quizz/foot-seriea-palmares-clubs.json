@@ -1,0 +1,149 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-palmares-clubs",
+  "type": "vivant",
+  "titre": "Serie A - Palmarès par club",
+  "type_indice": "Titres, années",
+  "question": "Cite les 12 clubs champions d’Italie depuis la création de la Serie A en 1929-30 (le titre 2004-05, retiré à la Juventus, n’est pas attribué)",
+  "source": {
+    "nom": "Wikipédia EN (List of Italian football champions)",
+    "repli": null,
+    "recoupement": "tableau des titres de la liste des clubs de Serie A ; infobox de 93 pages de saison (club et numéro du titre) ; 94 saisons avec champion (pas de championnat en 1943-44 et 1944-45, 2004-05 non attribué)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "seriea-palmares-juventus",
+      "indices": [
+        "34",
+        "1930-31, 1931-32, 1932-33, 1933-34, 1934-35, 1949-50, 1951-52, 1957-58, 1959-60, 1960-61, 1966-67, 1971-72, 1972-73, 1974-75, 1976-77, 1977-78, 1980-81, 1981-82, 1983-84, 1985-86, 1994-95, 1996-97, 1997-98, 2001-02, 2002-03, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve"
+      ]
+    },
+    {
+      "id": "seriea-palmares-inter-milan",
+      "indices": [
+        "19",
+        "1929-30, 1937-38, 1939-40, 1952-53, 1953-54, 1962-63, 1964-65, 1965-66, 1970-71, 1979-80, 1988-89, 2005-06, 2006-07, 2007-08, 2008-09, 2009-10, 2020-21, 2023-24, 2025-26"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "Ambrosiana-Inter",
+        "FC Internazionale"
+      ]
+    },
+    {
+      "id": "seriea-palmares-ac-milan",
+      "indices": [
+        "16",
+        "1950-51, 1954-55, 1956-57, 1958-59, 1961-62, 1967-68, 1978-79, 1987-88, 1991-92, 1992-93, 1993-94, 1995-96, 1998-99, 2003-04, 2010-11, 2021-22"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "seriea-palmares-torino",
+      "indices": [
+        "6",
+        "1942-43, 1945-46, 1946-47, 1947-48, 1948-49, 1975-76"
+      ],
+      "affichee": "Torino",
+      "alias": []
+    },
+    {
+      "id": "seriea-palmares-bologna",
+      "indices": [
+        "5",
+        "1935-36, 1936-37, 1938-39, 1940-41, 1963-64"
+      ],
+      "affichee": "Bologna",
+      "alias": []
+    },
+    {
+      "id": "seriea-palmares-naples",
+      "indices": [
+        "4",
+        "1986-87, 1989-90, 2022-23, 2024-25"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli"
+      ]
+    },
+    {
+      "id": "seriea-palmares-as-rome",
+      "indices": [
+        "3",
+        "1941-42, 1982-83, 2000-01"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma"
+      ]
+    },
+    {
+      "id": "seriea-palmares-fiorentina",
+      "indices": [
+        "2",
+        "1955-56, 1968-69"
+      ],
+      "affichee": "Fiorentina",
+      "alias": []
+    },
+    {
+      "id": "seriea-palmares-lazio",
+      "indices": [
+        "2",
+        "1973-74, 1999-00"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Lazio Rome"
+      ]
+    },
+    {
+      "id": "seriea-palmares-cagliari",
+      "indices": [
+        "1",
+        "1969-70"
+      ],
+      "affichee": "Cagliari",
+      "alias": []
+    },
+    {
+      "id": "seriea-palmares-hellas-verone",
+      "indices": [
+        "1",
+        "1984-85"
+      ],
+      "affichee": "Hellas Vérone",
+      "alias": [
+        "Hellas Verona"
+      ]
+    },
+    {
+      "id": "seriea-palmares-sampdoria",
+      "indices": [
+        "1",
+        "1990-91"
+      ],
+      "affichee": "Sampdoria",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "palmares"
+}

@@ -175,6 +175,25 @@
           ]
         },
         {
+          "id": "serie-a",
+          "nom": "Serie A",
+          "sous_titre": "Champions, clubs, buteurs, entraîneurs, trophées, équipes types",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et clubs"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et entraîneurs"
+            },
+            {
+              "id": "trophees",
+              "nom": "Trophées"
+            }
+          ]
+        },
+        {
           "id": "clubs",
           "nom": "Clubs",
           "sous_titre": "Joueurs les plus capés, buteurs et transferts de chaque club",
@@ -2420,6 +2439,114 @@
       "categorie": "premier-league",
       "sous_categorie": "palmares",
       "titre": "Premier League - Palmarès par club depuis 1888-89",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-seriea-apparitions-50",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Serie A - Joueurs les plus utilisés (50)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-seriea-buteurs",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Serie A - Meilleurs buteurs de l’histoire (30)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-seriea-capocannoniere",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Serie A - Capocannoniere (meilleur buteur de chaque saison)",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-seriea-clubs-historique",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "palmares",
+      "titre": "Serie A - Tous les clubs de l’histoire",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-seriea-entraineurs-champions",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Serie A - Entraîneur champion de chaque saison",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-seriea-equipes-types-2010-2017",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "trophees",
+      "titre": "Serie A - Équipes types 2010-11 à 2017-18",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-seriea-equipes-types-2018-2025",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "trophees",
+      "titre": "Serie A - Équipes types 2018-19 à 2025-26",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-seriea-gardien",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "trophees",
+      "titre": "Serie A - Meilleur gardien de la saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-seriea-jeune",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "trophees",
+      "titre": "Serie A - Meilleur jeune de la saison (1996-97 à 2009-10)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-seriea-joueur",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "trophees",
+      "titre": "Serie A - Meilleur joueur de la saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-seriea-joueurs-du-mois-2019-2025",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "trophees",
+      "titre": "Serie A - Joueur du mois 2019-20 à 2025-26",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-seriea-palmares-clubs",
+      "version": "2026-12-18",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "palmares",
+      "titre": "Serie A - Palmarès par club",
       "duree_secondes": 300
     },
     {

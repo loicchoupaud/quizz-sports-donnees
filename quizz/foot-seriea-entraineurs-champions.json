@@ -1,0 +1,1151 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-entraineurs-champions",
+  "type": "fixe",
+  "titre": "Serie A - Entraîneur champion de chaque saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite l’entraîneur champion d’Italie de chaque saison depuis 1929-30 (2004-05 : titre retiré à la Juventus, non attribué)",
+  "source": {
+    "nom": "Wikipédia EN (List of Serie A winning managers)",
+    "repli": null,
+    "recoupement": "club champion de chaque saison identique au palmarès ; nombre de titres de 10 entraîneurs identique au tableau des entraîneurs titrés (même page)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "seriea-ec-1929-30-arpad-weisz",
+      "indices": [
+        "1929-30",
+        "HUN",
+        "Inter Milan"
+      ],
+      "affichee": "Árpád Weisz",
+      "alias": [
+        "Weisz"
+      ]
+    },
+    {
+      "id": "seriea-ec-1930-31-carlo-carcano",
+      "indices": [
+        "1930-31",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Carlo Carcano",
+      "alias": [
+        "Carcano"
+      ]
+    },
+    {
+      "id": "seriea-ec-1931-32-carlo-carcano",
+      "indices": [
+        "1931-32",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Carlo Carcano",
+      "alias": [
+        "Carcano"
+      ]
+    },
+    {
+      "id": "seriea-ec-1932-33-carlo-carcano",
+      "indices": [
+        "1932-33",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Carlo Carcano",
+      "alias": [
+        "Carcano"
+      ]
+    },
+    {
+      "id": "seriea-ec-1933-34-carlo-carcano",
+      "indices": [
+        "1933-34",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Carlo Carcano",
+      "alias": [
+        "Carcano"
+      ]
+    },
+    {
+      "id": "seriea-ec-1934-35-carlo-bigatto",
+      "indices": [
+        "1934-35",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Carlo Bigatto",
+      "alias": [
+        "Bigatto"
+      ]
+    },
+    {
+      "id": "seriea-ec-1935-36-arpad-weisz",
+      "indices": [
+        "1935-36",
+        "HUN",
+        "Bologna"
+      ],
+      "affichee": "Árpád Weisz",
+      "alias": [
+        "Weisz"
+      ]
+    },
+    {
+      "id": "seriea-ec-1936-37-arpad-weisz",
+      "indices": [
+        "1936-37",
+        "HUN",
+        "Bologna"
+      ],
+      "affichee": "Árpád Weisz",
+      "alias": [
+        "Weisz"
+      ]
+    },
+    {
+      "id": "seriea-ec-1937-38-armando-castellazzi",
+      "indices": [
+        "1937-38",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Armando Castellazzi",
+      "alias": [
+        "Castellazzi"
+      ]
+    },
+    {
+      "id": "seriea-ec-1938-39-hermann-felsner",
+      "indices": [
+        "1938-39",
+        "AUT",
+        "Bologna"
+      ],
+      "affichee": "Hermann Felsner",
+      "alias": [
+        "Felsner"
+      ]
+    },
+    {
+      "id": "seriea-ec-1939-40-giuseppe-peruchetti",
+      "indices": [
+        "1939-40",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Giuseppe Peruchetti",
+      "alias": [
+        "Peruchetti"
+      ]
+    },
+    {
+      "id": "seriea-ec-1940-41-hermann-felsner",
+      "indices": [
+        "1940-41",
+        "AUT",
+        "Bologna"
+      ],
+      "affichee": "Hermann Felsner",
+      "alias": [
+        "Felsner"
+      ]
+    },
+    {
+      "id": "seriea-ec-1941-42-alfred-schaffer",
+      "indices": [
+        "1941-42",
+        "HUN",
+        "AS Rome"
+      ],
+      "affichee": "Alfréd Schaffer",
+      "alias": [
+        "Schaffer"
+      ]
+    },
+    {
+      "id": "seriea-ec-1942-43-andras-kuttik",
+      "indices": [
+        "1942-43",
+        "HUN",
+        "Torino"
+      ],
+      "affichee": "András Kuttik",
+      "alias": [
+        "Kuttik"
+      ]
+    },
+    {
+      "id": "seriea-ec-1945-46-luigi-ferrero",
+      "indices": [
+        "1945-46",
+        "ITA",
+        "Torino"
+      ],
+      "affichee": "Luigi Ferrero",
+      "alias": [
+        "Ferrero"
+      ]
+    },
+    {
+      "id": "seriea-ec-1946-47-luigi-ferrero",
+      "indices": [
+        "1946-47",
+        "ITA",
+        "Torino"
+      ],
+      "affichee": "Luigi Ferrero",
+      "alias": [
+        "Ferrero"
+      ]
+    },
+    {
+      "id": "seriea-ec-1947-48-mario-sperone",
+      "indices": [
+        "1947-48",
+        "ITA",
+        "Torino"
+      ],
+      "affichee": "Mario Sperone",
+      "alias": [
+        "Sperone"
+      ]
+    },
+    {
+      "id": "seriea-ec-1948-49-leslie-lievesley",
+      "indices": [
+        "1948-49",
+        "ENG",
+        "Torino"
+      ],
+      "affichee": "Leslie Lievesley",
+      "alias": [
+        "Lievesley"
+      ]
+    },
+    {
+      "id": "seriea-ec-1949-50-jesse-carver",
+      "indices": [
+        "1949-50",
+        "ENG",
+        "Juventus"
+      ],
+      "affichee": "Jesse Carver",
+      "alias": [
+        "Carver"
+      ]
+    },
+    {
+      "id": "seriea-ec-1950-51-lajos-czeizler",
+      "indices": [
+        "1950-51",
+        "HUN",
+        "AC Milan"
+      ],
+      "affichee": "Lajos Czeizler",
+      "alias": [
+        "Czeizler"
+      ]
+    },
+    {
+      "id": "seriea-ec-1951-52-gyorgy-sarosi",
+      "indices": [
+        "1951-52",
+        "HUN",
+        "Juventus"
+      ],
+      "affichee": "György Sárosi",
+      "alias": [
+        "Sárosi"
+      ]
+    },
+    {
+      "id": "seriea-ec-1952-53-alfredo-foni",
+      "indices": [
+        "1952-53",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Alfredo Foni",
+      "alias": [
+        "Foni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1953-54-alfredo-foni",
+      "indices": [
+        "1953-54",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Alfredo Foni",
+      "alias": [
+        "Foni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1954-55-ettore-puricelli",
+      "indices": [
+        "1954-55",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Ettore Puricelli",
+      "alias": [
+        "Puricelli"
+      ]
+    },
+    {
+      "id": "seriea-ec-1955-56-fulvio-bernardini",
+      "indices": [
+        "1955-56",
+        "ITA",
+        "Fiorentina"
+      ],
+      "affichee": "Fulvio Bernardini",
+      "alias": [
+        "Bernardini"
+      ]
+    },
+    {
+      "id": "seriea-ec-1956-57-giuseppe-viani",
+      "indices": [
+        "1956-57",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Giuseppe Viani",
+      "alias": [
+        "Viani"
+      ]
+    },
+    {
+      "id": "seriea-ec-1957-58-ljubisa-brocic",
+      "indices": [
+        "1957-58",
+        "YUG",
+        "Juventus"
+      ],
+      "affichee": "Ljubiša Broćić",
+      "alias": [
+        "Broćić"
+      ]
+    },
+    {
+      "id": "seriea-ec-1958-59-giuseppe-viani",
+      "indices": [
+        "1958-59",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Giuseppe Viani",
+      "alias": [
+        "Viani"
+      ]
+    },
+    {
+      "id": "seriea-ec-1959-60-carlo-parola",
+      "indices": [
+        "1959-60",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Carlo Parola",
+      "alias": [
+        "Parola"
+      ]
+    },
+    {
+      "id": "seriea-ec-1960-61-carlo-parola",
+      "indices": [
+        "1960-61",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Carlo Parola",
+      "alias": [
+        "Parola"
+      ]
+    },
+    {
+      "id": "seriea-ec-1961-62-nereo-rocco",
+      "indices": [
+        "1961-62",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Nereo Rocco",
+      "alias": [
+        "Rocco"
+      ]
+    },
+    {
+      "id": "seriea-ec-1962-63-helenio-herrera",
+      "indices": [
+        "1962-63",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "seriea-ec-1963-64-fulvio-bernardini",
+      "indices": [
+        "1963-64",
+        "ITA",
+        "Bologna"
+      ],
+      "affichee": "Fulvio Bernardini",
+      "alias": [
+        "Bernardini"
+      ]
+    },
+    {
+      "id": "seriea-ec-1964-65-helenio-herrera",
+      "indices": [
+        "1964-65",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "seriea-ec-1965-66-helenio-herrera",
+      "indices": [
+        "1965-66",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Helenio Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "seriea-ec-1966-67-heriberto-herrera",
+      "indices": [
+        "1966-67",
+        "PAR",
+        "Juventus"
+      ],
+      "affichee": "Heriberto Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "seriea-ec-1967-68-nereo-rocco",
+      "indices": [
+        "1967-68",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Nereo Rocco",
+      "alias": [
+        "Rocco"
+      ]
+    },
+    {
+      "id": "seriea-ec-1968-69-bruno-pesaola",
+      "indices": [
+        "1968-69",
+        "ITA",
+        "Fiorentina"
+      ],
+      "affichee": "Bruno Pesaola",
+      "alias": [
+        "Pesaola"
+      ]
+    },
+    {
+      "id": "seriea-ec-1969-70-manlio-scopigno",
+      "indices": [
+        "1969-70",
+        "ITA",
+        "Cagliari"
+      ],
+      "affichee": "Manlio Scopigno",
+      "alias": [
+        "Scopigno"
+      ]
+    },
+    {
+      "id": "seriea-ec-1970-71-giovanni-invernizzi",
+      "indices": [
+        "1970-71",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Giovanni Invernizzi",
+      "alias": [
+        "Invernizzi"
+      ]
+    },
+    {
+      "id": "seriea-ec-1971-72-cestmir-vycpalek",
+      "indices": [
+        "1971-72",
+        "CZE",
+        "Juventus"
+      ],
+      "affichee": "Čestmír Vycpálek",
+      "alias": [
+        "Vycpálek"
+      ]
+    },
+    {
+      "id": "seriea-ec-1972-73-cestmir-vycpalek",
+      "indices": [
+        "1972-73",
+        "CZE",
+        "Juventus"
+      ],
+      "affichee": "Čestmír Vycpálek",
+      "alias": [
+        "Vycpálek"
+      ]
+    },
+    {
+      "id": "seriea-ec-1973-74-tommaso-maestrelli",
+      "indices": [
+        "1973-74",
+        "ITA",
+        "Lazio"
+      ],
+      "affichee": "Tommaso Maestrelli",
+      "alias": [
+        "Maestrelli"
+      ]
+    },
+    {
+      "id": "seriea-ec-1974-75-carlo-parola",
+      "indices": [
+        "1974-75",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Carlo Parola",
+      "alias": [
+        "Parola"
+      ]
+    },
+    {
+      "id": "seriea-ec-1975-76-luigi-radice",
+      "indices": [
+        "1975-76",
+        "ITA",
+        "Torino"
+      ],
+      "affichee": "Luigi Radice",
+      "alias": [
+        "Radice"
+      ]
+    },
+    {
+      "id": "seriea-ec-1976-77-giovanni-trapattoni",
+      "indices": [
+        "1976-77",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1977-78-giovanni-trapattoni",
+      "indices": [
+        "1977-78",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1978-79-nils-liedholm",
+      "indices": [
+        "1978-79",
+        "SWE",
+        "AC Milan"
+      ],
+      "affichee": "Nils Liedholm",
+      "alias": [
+        "Liedholm"
+      ]
+    },
+    {
+      "id": "seriea-ec-1979-80-eugenio-bersellini",
+      "indices": [
+        "1979-80",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Eugenio Bersellini",
+      "alias": [
+        "Bersellini"
+      ]
+    },
+    {
+      "id": "seriea-ec-1980-81-giovanni-trapattoni",
+      "indices": [
+        "1980-81",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1981-82-giovanni-trapattoni",
+      "indices": [
+        "1981-82",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1982-83-nils-liedholm",
+      "indices": [
+        "1982-83",
+        "SWE",
+        "AS Rome"
+      ],
+      "affichee": "Nils Liedholm",
+      "alias": [
+        "Liedholm"
+      ]
+    },
+    {
+      "id": "seriea-ec-1983-84-giovanni-trapattoni",
+      "indices": [
+        "1983-84",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1984-85-osvaldo-bagnoli",
+      "indices": [
+        "1984-85",
+        "ITA",
+        "Hellas Vérone"
+      ],
+      "affichee": "Osvaldo Bagnoli",
+      "alias": [
+        "Bagnoli"
+      ]
+    },
+    {
+      "id": "seriea-ec-1985-86-giovanni-trapattoni",
+      "indices": [
+        "1985-86",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1986-87-ottavio-bianchi",
+      "indices": [
+        "1986-87",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Ottavio Bianchi",
+      "alias": [
+        "Bianchi"
+      ]
+    },
+    {
+      "id": "seriea-ec-1987-88-arrigo-sacchi",
+      "indices": [
+        "1987-88",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Arrigo Sacchi",
+      "alias": [
+        "Sacchi"
+      ]
+    },
+    {
+      "id": "seriea-ec-1988-89-giovanni-trapattoni",
+      "indices": [
+        "1988-89",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1989-90-alberto-bigon",
+      "indices": [
+        "1989-90",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Alberto Bigon",
+      "alias": [
+        "Bigon"
+      ]
+    },
+    {
+      "id": "seriea-ec-1990-91-vujadin-boskov",
+      "indices": [
+        "1990-91",
+        "YUG",
+        "Sampdoria"
+      ],
+      "affichee": "Vujadin Boškov",
+      "alias": [
+        "Boškov"
+      ]
+    },
+    {
+      "id": "seriea-ec-1991-92-fabio-capello",
+      "indices": [
+        "1991-92",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "seriea-ec-1992-93-fabio-capello",
+      "indices": [
+        "1992-93",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "seriea-ec-1993-94-fabio-capello",
+      "indices": [
+        "1993-94",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "seriea-ec-1994-95-marcello-lippi",
+      "indices": [
+        "1994-95",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Marcello Lippi",
+      "alias": [
+        "Lippi"
+      ]
+    },
+    {
+      "id": "seriea-ec-1995-96-fabio-capello",
+      "indices": [
+        "1995-96",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "seriea-ec-1996-97-marcello-lippi",
+      "indices": [
+        "1996-97",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Marcello Lippi",
+      "alias": [
+        "Lippi"
+      ]
+    },
+    {
+      "id": "seriea-ec-1997-98-marcello-lippi",
+      "indices": [
+        "1997-98",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Marcello Lippi",
+      "alias": [
+        "Lippi"
+      ]
+    },
+    {
+      "id": "seriea-ec-1998-99-alberto-zaccheroni",
+      "indices": [
+        "1998-99",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Alberto Zaccheroni",
+      "alias": [
+        "Zaccheroni"
+      ]
+    },
+    {
+      "id": "seriea-ec-1999-00-sven-goran-eriksson",
+      "indices": [
+        "1999-00",
+        "SWE",
+        "Lazio"
+      ],
+      "affichee": "Sven-Göran Eriksson",
+      "alias": [
+        "Eriksson"
+      ]
+    },
+    {
+      "id": "seriea-ec-2000-01-fabio-capello",
+      "indices": [
+        "2000-01",
+        "ITA",
+        "AS Rome"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "seriea-ec-2001-02-marcello-lippi",
+      "indices": [
+        "2001-02",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Marcello Lippi",
+      "alias": [
+        "Lippi"
+      ]
+    },
+    {
+      "id": "seriea-ec-2002-03-marcello-lippi",
+      "indices": [
+        "2002-03",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Marcello Lippi",
+      "alias": [
+        "Lippi"
+      ]
+    },
+    {
+      "id": "seriea-ec-2003-04-carlo-ancelotti",
+      "indices": [
+        "2003-04",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "seriea-ec-2005-06-roberto-mancini",
+      "indices": [
+        "2005-06",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "seriea-ec-2006-07-roberto-mancini",
+      "indices": [
+        "2006-07",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "seriea-ec-2007-08-roberto-mancini",
+      "indices": [
+        "2007-08",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "seriea-ec-2008-09-jose-mourinho",
+      "indices": [
+        "2008-09",
+        "POR",
+        "Inter Milan"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "seriea-ec-2009-10-jose-mourinho",
+      "indices": [
+        "2009-10",
+        "POR",
+        "Inter Milan"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "seriea-ec-2010-11-massimiliano-allegri",
+      "indices": [
+        "2010-11",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "seriea-ec-2011-12-antonio-conte",
+      "indices": [
+        "2011-12",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "seriea-ec-2012-13-antonio-conte",
+      "indices": [
+        "2012-13",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "seriea-ec-2013-14-antonio-conte",
+      "indices": [
+        "2013-14",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "seriea-ec-2014-15-massimiliano-allegri",
+      "indices": [
+        "2014-15",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "seriea-ec-2015-16-massimiliano-allegri",
+      "indices": [
+        "2015-16",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "seriea-ec-2016-17-massimiliano-allegri",
+      "indices": [
+        "2016-17",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "seriea-ec-2017-18-massimiliano-allegri",
+      "indices": [
+        "2017-18",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "seriea-ec-2018-19-massimiliano-allegri",
+      "indices": [
+        "2018-19",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "seriea-ec-2019-20-maurizio-sarri",
+      "indices": [
+        "2019-20",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Maurizio Sarri",
+      "alias": [
+        "Sarri"
+      ]
+    },
+    {
+      "id": "seriea-ec-2020-21-antonio-conte",
+      "indices": [
+        "2020-21",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "seriea-ec-2021-22-stefano-pioli",
+      "indices": [
+        "2021-22",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Stefano Pioli",
+      "alias": [
+        "Pioli"
+      ]
+    },
+    {
+      "id": "seriea-ec-2022-23-luciano-spalletti",
+      "indices": [
+        "2022-23",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Luciano Spalletti",
+      "alias": [
+        "Spalletti"
+      ]
+    },
+    {
+      "id": "seriea-ec-2023-24-simone-inzaghi",
+      "indices": [
+        "2023-24",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Simone Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "seriea-ec-2024-25-antonio-conte",
+      "indices": [
+        "2024-25",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "seriea-ec-2025-26-cristian-chivu",
+      "indices": [
+        "2025-26",
+        "ROU",
+        "Inter Milan"
+      ],
+      "affichee": "Cristian Chivu",
+      "alias": [
+        "Chivu"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

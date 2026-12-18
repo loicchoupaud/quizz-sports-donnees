@@ -1,0 +1,657 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-clubs-historique",
+  "type": "vivant",
+  "titre": "Serie A - Tous les clubs de l’histoire",
+  "type_indice": "Saisons, première saison",
+  "question": "Cite les 68 clubs qui ont joué en Serie A depuis 1929-30 (saison 2026-27 comprise)",
+  "source": {
+    "nom": "Wikipédia EN (List of Serie A clubs)",
+    "repli": null,
+    "recoupement": "contrôle interne (Inter Milan jamais relégué = 95 saisons) ; tous les champions présents dans la liste",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "seriea-club-inter-milan",
+      "indices": [
+        "95",
+        "1929-30"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "Ambrosiana-Inter",
+        "FC Internazionale"
+      ]
+    },
+    {
+      "id": "seriea-club-as-rome",
+      "indices": [
+        "94",
+        "1929-30"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma"
+      ]
+    },
+    {
+      "id": "seriea-club-juventus",
+      "indices": [
+        "94",
+        "1929-30"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve"
+      ]
+    },
+    {
+      "id": "seriea-club-ac-milan",
+      "indices": [
+        "93",
+        "1929-30"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "seriea-club-fiorentina",
+      "indices": [
+        "89",
+        "1931-32"
+      ],
+      "affichee": "Fiorentina",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-lazio",
+      "indices": [
+        "84",
+        "1929-30"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Lazio Rome"
+      ]
+    },
+    {
+      "id": "seriea-club-torino",
+      "indices": [
+        "83",
+        "1929-30"
+      ],
+      "affichee": "Torino",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-naples",
+      "indices": [
+        "81",
+        "1929-30"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli"
+      ]
+    },
+    {
+      "id": "seriea-club-bologna",
+      "indices": [
+        "80",
+        "1929-30"
+      ],
+      "affichee": "Bologna",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-atalanta",
+      "indices": [
+        "66",
+        "1937-38"
+      ],
+      "affichee": "Atalanta",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-sampdoria",
+      "indices": [
+        "66",
+        "1946-47"
+      ],
+      "affichee": "Sampdoria",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-genoa",
+      "indices": [
+        "59",
+        "1929-30"
+      ],
+      "affichee": "Genoa",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-udinese",
+      "indices": [
+        "54",
+        "1950-51"
+      ],
+      "affichee": "Udinese",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-cagliari",
+      "indices": [
+        "46",
+        "1964-65"
+      ],
+      "affichee": "Cagliari",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-hellas-verone",
+      "indices": [
+        "35",
+        "1957-58"
+      ],
+      "affichee": "Hellas Vérone",
+      "alias": [
+        "Hellas Verona"
+      ]
+    },
+    {
+      "id": "seriea-club-bari",
+      "indices": [
+        "30",
+        "1931-32"
+      ],
+      "affichee": "Bari",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-parma",
+      "indices": [
+        "30",
+        "1990-91"
+      ],
+      "affichee": "Parma",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-vicenza",
+      "indices": [
+        "30",
+        "1942-43"
+      ],
+      "affichee": "Vicenza",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-palermo",
+      "indices": [
+        "29",
+        "1932-33"
+      ],
+      "affichee": "Palermo",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-triestina",
+      "indices": [
+        "26",
+        "1929-30"
+      ],
+      "affichee": "Triestina",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-brescia",
+      "indices": [
+        "23",
+        "1929-30"
+      ],
+      "affichee": "Brescia",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-lecce",
+      "indices": [
+        "21",
+        "1985-86"
+      ],
+      "affichee": "Lecce",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-spal",
+      "indices": [
+        "19",
+        "1951-52"
+      ],
+      "affichee": "SPAL",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-livorno",
+      "indices": [
+        "18",
+        "1929-30"
+      ],
+      "affichee": "Livorno",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-catania",
+      "indices": [
+        "17",
+        "1954-55"
+      ],
+      "affichee": "Catania",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-chievo-verone",
+      "indices": [
+        "17",
+        "2001-02"
+      ],
+      "affichee": "Chievo Vérone",
+      "alias": [
+        "Chievo",
+        "Chievo Verona",
+        "ChievoVerona"
+      ]
+    },
+    {
+      "id": "seriea-club-empoli",
+      "indices": [
+        "17",
+        "1986-87"
+      ],
+      "affichee": "Empoli",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-ascoli",
+      "indices": [
+        "16",
+        "1974-75"
+      ],
+      "affichee": "Ascoli",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-como",
+      "indices": [
+        "16",
+        "1949-50"
+      ],
+      "affichee": "Como",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-padova",
+      "indices": [
+        "16",
+        "1929-30"
+      ],
+      "affichee": "Padova",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-venezia",
+      "indices": [
+        "14",
+        "1939-40"
+      ],
+      "affichee": "Venezia",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-alessandria",
+      "indices": [
+        "13",
+        "1929-30"
+      ],
+      "affichee": "Alessandria",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-cesena",
+      "indices": [
+        "13",
+        "1973-74"
+      ],
+      "affichee": "Cesena",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-modena",
+      "indices": [
+        "13",
+        "1929-30"
+      ],
+      "affichee": "Modena",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-novara",
+      "indices": [
+        "13",
+        "1936-37"
+      ],
+      "affichee": "Novara",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-perugia",
+      "indices": [
+        "13",
+        "1975-76"
+      ],
+      "affichee": "Perugia",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-sassuolo",
+      "indices": [
+        "13",
+        "2013-14"
+      ],
+      "affichee": "Sassuolo",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-pro-patria",
+      "indices": [
+        "12",
+        "1929-30"
+      ],
+      "affichee": "Pro Patria",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-foggia",
+      "indices": [
+        "11",
+        "1964-65"
+      ],
+      "affichee": "Foggia",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-avellino",
+      "indices": [
+        "10",
+        "1978-79"
+      ],
+      "affichee": "Avellino",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-cremonese",
+      "indices": [
+        "9",
+        "1929-30"
+      ],
+      "affichee": "Cremonese",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-reggina",
+      "indices": [
+        "9",
+        "1999-00"
+      ],
+      "affichee": "Reggina",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-siena",
+      "indices": [
+        "9",
+        "2003-04"
+      ],
+      "affichee": "Siena",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-lucchese",
+      "indices": [
+        "8",
+        "1936-37"
+      ],
+      "affichee": "Lucchese",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-piacenza",
+      "indices": [
+        "8",
+        "1993-94"
+      ],
+      "affichee": "Piacenza",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-pisa",
+      "indices": [
+        "8",
+        "1968-69"
+      ],
+      "affichee": "Pisa",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-sampierdarenese",
+      "indices": [
+        "8",
+        "1934-35"
+      ],
+      "affichee": "Sampierdarenese",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-catanzaro",
+      "indices": [
+        "7",
+        "1971-72"
+      ],
+      "affichee": "Catanzaro",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-mantova",
+      "indices": [
+        "7",
+        "1961-62"
+      ],
+      "affichee": "Mantova",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-pescara",
+      "indices": [
+        "7",
+        "1977-78"
+      ],
+      "affichee": "Pescara",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-varese",
+      "indices": [
+        "7",
+        "1964-65"
+      ],
+      "affichee": "Varese",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-pro-vercelli",
+      "indices": [
+        "6",
+        "1929-30"
+      ],
+      "affichee": "Pro Vercelli",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-messina",
+      "indices": [
+        "5",
+        "1963-64"
+      ],
+      "affichee": "Messina",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-salernitana",
+      "indices": [
+        "5",
+        "1947-48"
+      ],
+      "affichee": "Salernitana",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-casale",
+      "indices": [
+        "4",
+        "1930-31"
+      ],
+      "affichee": "Casale",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-frosinone",
+      "indices": [
+        "4",
+        "2015-16"
+      ],
+      "affichee": "Frosinone",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-monza",
+      "indices": [
+        "4",
+        "2022-23"
+      ],
+      "affichee": "Monza",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-crotone",
+      "indices": [
+        "3",
+        "2016-17"
+      ],
+      "affichee": "Crotone",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-lecco",
+      "indices": [
+        "3",
+        "1960-61"
+      ],
+      "affichee": "Lecco",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-legnano",
+      "indices": [
+        "3",
+        "1930-31"
+      ],
+      "affichee": "Legnano",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-reggiana",
+      "indices": [
+        "3",
+        "1993-94"
+      ],
+      "affichee": "Reggiana",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-spezia",
+      "indices": [
+        "3",
+        "2020-21"
+      ],
+      "affichee": "Spezia",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-ancona",
+      "indices": [
+        "2",
+        "1992-93"
+      ],
+      "affichee": "Ancona",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-benevento",
+      "indices": [
+        "2",
+        "2017-18"
+      ],
+      "affichee": "Benevento",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-ternana",
+      "indices": [
+        "2",
+        "1972-73"
+      ],
+      "affichee": "Ternana",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-carpi",
+      "indices": [
+        "1",
+        "2015-16"
+      ],
+      "affichee": "Carpi",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-pistoiese",
+      "indices": [
+        "1",
+        "1980-81"
+      ],
+      "affichee": "Pistoiese",
+      "alias": []
+    },
+    {
+      "id": "seriea-club-treviso",
+      "indices": [
+        "1",
+        "2005-06"
+      ],
+      "affichee": "Treviso",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "palmares"
+}

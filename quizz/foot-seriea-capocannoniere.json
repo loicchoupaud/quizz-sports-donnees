@@ -1,0 +1,1407 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-capocannoniere",
+  "type": "fixe",
+  "titre": "Serie A - Capocannoniere (meilleur buteur de chaque saison)",
+  "type_indice": "Saison, pays, club, buts",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur buteur de la Serie A de chaque saison depuis 1929-30 (capocannoniere ; ex æquo : tous les joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (Capocannoniere)",
+    "repli": null,
+    "recoupement": "colonne « meilleur buteur » du tableau des champions (Wikipédia EN) ; infobox de 94 pages de saison (nom et total de buts) ; 4 saisons où le tableau des champions donne un autre total (1930-31, 1933-34, 1934-35, 1954-55) : le total du capocannoniere, confirmé par l’infobox, est retenu",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "seriea-capocannoniere-1929-30-giuseppe-meazza",
+      "indices": [
+        "1929-30",
+        "ITA",
+        "Inter Milan",
+        "31"
+      ],
+      "affichee": "Giuseppe Meazza",
+      "alias": [
+        "Meazza"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1930-31-rodolfo-volk",
+      "indices": [
+        "1930-31",
+        "ITA",
+        "AS Rome",
+        "28"
+      ],
+      "affichee": "Rodolfo Volk",
+      "alias": [
+        "Volk"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1931-32-pedro-petrone",
+      "indices": [
+        "1931-32",
+        "URU",
+        "Fiorentina",
+        "25"
+      ],
+      "affichee": "Pedro Petrone",
+      "alias": [
+        "Petrone"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1931-32-angelo-schiavio",
+      "indices": [
+        "1931-32",
+        "ITA",
+        "Bologna",
+        "25"
+      ],
+      "affichee": "Angelo Schiavio",
+      "alias": [
+        "Schiavio"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1932-33-felice-borel",
+      "indices": [
+        "1932-33",
+        "ITA",
+        "Juventus",
+        "29"
+      ],
+      "affichee": "Felice Borel",
+      "alias": [
+        "Borel"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1933-34-felice-borel",
+      "indices": [
+        "1933-34",
+        "ITA",
+        "Juventus",
+        "32"
+      ],
+      "affichee": "Felice Borel",
+      "alias": [
+        "Borel"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1934-35-enrique-guaita",
+      "indices": [
+        "1934-35",
+        "ITA",
+        "AS Rome",
+        "28"
+      ],
+      "affichee": "Enrique Guaita",
+      "alias": [
+        "Guaita"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1935-36-giuseppe-meazza",
+      "indices": [
+        "1935-36",
+        "ITA",
+        "Inter Milan",
+        "25"
+      ],
+      "affichee": "Giuseppe Meazza",
+      "alias": [
+        "Meazza"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1936-37-silvio-piola",
+      "indices": [
+        "1936-37",
+        "ITA",
+        "Lazio",
+        "21"
+      ],
+      "affichee": "Silvio Piola",
+      "alias": [
+        "Piola"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1937-38-giuseppe-meazza",
+      "indices": [
+        "1937-38",
+        "ITA",
+        "Inter Milan",
+        "20"
+      ],
+      "affichee": "Giuseppe Meazza",
+      "alias": [
+        "Meazza"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1938-39-aldo-boffi",
+      "indices": [
+        "1938-39",
+        "ITA",
+        "AC Milan",
+        "19"
+      ],
+      "affichee": "Aldo Boffi",
+      "alias": [
+        "Boffi"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1938-39-ettore-puricelli",
+      "indices": [
+        "1938-39",
+        "URU",
+        "Bologna",
+        "19"
+      ],
+      "affichee": "Ettore Puricelli",
+      "alias": [
+        "Puricelli"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1939-40-aldo-boffi",
+      "indices": [
+        "1939-40",
+        "ITA",
+        "AC Milan",
+        "24"
+      ],
+      "affichee": "Aldo Boffi",
+      "alias": [
+        "Boffi"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1940-41-ettore-puricelli",
+      "indices": [
+        "1940-41",
+        "ITA",
+        "Bologna",
+        "22"
+      ],
+      "affichee": "Ettore Puricelli",
+      "alias": [
+        "Puricelli"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1941-42-aldo-boffi",
+      "indices": [
+        "1941-42",
+        "ITA",
+        "AC Milan",
+        "22"
+      ],
+      "affichee": "Aldo Boffi",
+      "alias": [
+        "Boffi"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1942-43-silvio-piola",
+      "indices": [
+        "1942-43",
+        "ITA",
+        "Lazio",
+        "21"
+      ],
+      "affichee": "Silvio Piola",
+      "alias": [
+        "Piola"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1945-46-guglielmo-gabetto",
+      "indices": [
+        "1945-46",
+        "ITA",
+        "Torino",
+        "22"
+      ],
+      "affichee": "Guglielmo Gabetto",
+      "alias": [
+        "Gabetto"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1946-47-valentino-mazzola",
+      "indices": [
+        "1946-47",
+        "ITA",
+        "Torino",
+        "29"
+      ],
+      "affichee": "Valentino Mazzola",
+      "alias": [
+        "Mazzola"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1947-48-giampiero-boniperti",
+      "indices": [
+        "1947-48",
+        "ITA",
+        "Juventus",
+        "27"
+      ],
+      "affichee": "Giampiero Boniperti",
+      "alias": [
+        "Boniperti"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1948-49-istvan-nyers",
+      "indices": [
+        "1948-49",
+        "HUN",
+        "Inter Milan",
+        "26"
+      ],
+      "affichee": "István Nyers",
+      "alias": [
+        "Nyers"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1949-50-gunnar-nordahl",
+      "indices": [
+        "1949-50",
+        "SWE",
+        "AC Milan",
+        "35"
+      ],
+      "affichee": "Gunnar Nordahl",
+      "alias": [
+        "Nordahl"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1950-51-gunnar-nordahl",
+      "indices": [
+        "1950-51",
+        "SWE",
+        "AC Milan",
+        "34"
+      ],
+      "affichee": "Gunnar Nordahl",
+      "alias": [
+        "Nordahl"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1951-52-john-hansen",
+      "indices": [
+        "1951-52",
+        "DEN",
+        "Juventus",
+        "30"
+      ],
+      "affichee": "John Hansen",
+      "alias": [
+        "Hansen"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1952-53-gunnar-nordahl",
+      "indices": [
+        "1952-53",
+        "SWE",
+        "AC Milan",
+        "26"
+      ],
+      "affichee": "Gunnar Nordahl",
+      "alias": [
+        "Nordahl"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1953-54-gunnar-nordahl",
+      "indices": [
+        "1953-54",
+        "SWE",
+        "AC Milan",
+        "23"
+      ],
+      "affichee": "Gunnar Nordahl",
+      "alias": [
+        "Nordahl"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1954-55-gunnar-nordahl",
+      "indices": [
+        "1954-55",
+        "SWE",
+        "AC Milan",
+        "27"
+      ],
+      "affichee": "Gunnar Nordahl",
+      "alias": [
+        "Nordahl"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1955-56-gino-pivatelli",
+      "indices": [
+        "1955-56",
+        "ITA",
+        "Bologna",
+        "29"
+      ],
+      "affichee": "Gino Pivatelli",
+      "alias": [
+        "Pivatelli"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1956-57-dino-da-costa",
+      "indices": [
+        "1956-57",
+        "BRA",
+        "AS Rome",
+        "22"
+      ],
+      "affichee": "Dino da Costa",
+      "alias": [
+        "Costa",
+        "da Costa"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1957-58-john-charles",
+      "indices": [
+        "1957-58",
+        "WAL",
+        "Juventus",
+        "28"
+      ],
+      "affichee": "John Charles",
+      "alias": [
+        "Charles"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1958-59-antonio-valentin-angelillo",
+      "indices": [
+        "1958-59",
+        "ARG",
+        "Inter Milan",
+        "33"
+      ],
+      "affichee": "Antonio Valentín Angelillo",
+      "alias": [
+        "Angelillo"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1959-60-omar-sivori",
+      "indices": [
+        "1959-60",
+        "ARG",
+        "Juventus",
+        "28"
+      ],
+      "affichee": "Omar Sívori",
+      "alias": [
+        "Sívori"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1960-61-sergio-brighenti",
+      "indices": [
+        "1960-61",
+        "ITA",
+        "Sampdoria",
+        "27"
+      ],
+      "affichee": "Sergio Brighenti",
+      "alias": [
+        "Brighenti"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1961-62-jose-altafini",
+      "indices": [
+        "1961-62",
+        "ITA",
+        "AC Milan",
+        "22"
+      ],
+      "affichee": "José Altafini",
+      "alias": [
+        "Altafini"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1961-62-aurelio-milani",
+      "indices": [
+        "1961-62",
+        "ITA",
+        "Fiorentina",
+        "22"
+      ],
+      "affichee": "Aurelio Milani",
+      "alias": [
+        "Milani"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1962-63-pedro-manfredini",
+      "indices": [
+        "1962-63",
+        "ARG",
+        "AS Rome",
+        "19"
+      ],
+      "affichee": "Pedro Manfredini",
+      "alias": [
+        "Manfredini"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1962-63-harald-nielsen",
+      "indices": [
+        "1962-63",
+        "DEN",
+        "Bologna",
+        "19"
+      ],
+      "affichee": "Harald Nielsen",
+      "alias": [
+        "Nielsen"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1963-64-harald-nielsen",
+      "indices": [
+        "1963-64",
+        "DEN",
+        "Bologna",
+        "21"
+      ],
+      "affichee": "Harald Nielsen",
+      "alias": [
+        "Nielsen"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1964-65-sandro-mazzola",
+      "indices": [
+        "1964-65",
+        "ITA",
+        "Inter Milan",
+        "17"
+      ],
+      "affichee": "Sandro Mazzola",
+      "alias": [
+        "Mazzola"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1964-65-alberto-orlando",
+      "indices": [
+        "1964-65",
+        "ITA",
+        "Fiorentina",
+        "17"
+      ],
+      "affichee": "Alberto Orlando",
+      "alias": [
+        "Orlando"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1965-66-luis-vinicio",
+      "indices": [
+        "1965-66",
+        "BRA",
+        "Vicenza",
+        "25"
+      ],
+      "affichee": "Luís Vinício",
+      "alias": [
+        "Vinício"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1966-67-gigi-riva",
+      "indices": [
+        "1966-67",
+        "ITA",
+        "Cagliari",
+        "18"
+      ],
+      "affichee": "Gigi Riva",
+      "alias": [
+        "Riva"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1967-68-pierino-prati",
+      "indices": [
+        "1967-68",
+        "ITA",
+        "AC Milan",
+        "15"
+      ],
+      "affichee": "Pierino Prati",
+      "alias": [
+        "Prati"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1968-69-gigi-riva",
+      "indices": [
+        "1968-69",
+        "ITA",
+        "Cagliari",
+        "21"
+      ],
+      "affichee": "Gigi Riva",
+      "alias": [
+        "Riva"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1969-70-gigi-riva",
+      "indices": [
+        "1969-70",
+        "ITA",
+        "Cagliari",
+        "21"
+      ],
+      "affichee": "Gigi Riva",
+      "alias": [
+        "Riva"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1970-71-roberto-boninsegna",
+      "indices": [
+        "1970-71",
+        "ITA",
+        "Inter Milan",
+        "24"
+      ],
+      "affichee": "Roberto Boninsegna",
+      "alias": [
+        "Boninsegna"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1971-72-roberto-boninsegna",
+      "indices": [
+        "1971-72",
+        "ITA",
+        "Inter Milan",
+        "22"
+      ],
+      "affichee": "Roberto Boninsegna",
+      "alias": [
+        "Boninsegna"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1972-73-paolino-pulici",
+      "indices": [
+        "1972-73",
+        "ITA",
+        "Torino",
+        "17"
+      ],
+      "affichee": "Paolino Pulici",
+      "alias": [
+        "Pulici"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1972-73-gianni-rivera",
+      "indices": [
+        "1972-73",
+        "ITA",
+        "AC Milan",
+        "17"
+      ],
+      "affichee": "Gianni Rivera",
+      "alias": [
+        "Rivera"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1972-73-giuseppe-savoldi",
+      "indices": [
+        "1972-73",
+        "ITA",
+        "Bologna",
+        "17"
+      ],
+      "affichee": "Giuseppe Savoldi",
+      "alias": [
+        "Savoldi"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1973-74-giorgio-chinaglia",
+      "indices": [
+        "1973-74",
+        "ITA",
+        "Lazio",
+        "24"
+      ],
+      "affichee": "Giorgio Chinaglia",
+      "alias": [
+        "Chinaglia"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1974-75-paolino-pulici",
+      "indices": [
+        "1974-75",
+        "ITA",
+        "Torino",
+        "18"
+      ],
+      "affichee": "Paolino Pulici",
+      "alias": [
+        "Pulici"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1975-76-paolino-pulici",
+      "indices": [
+        "1975-76",
+        "ITA",
+        "Torino",
+        "21"
+      ],
+      "affichee": "Paolino Pulici",
+      "alias": [
+        "Pulici"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1976-77-francesco-graziani",
+      "indices": [
+        "1976-77",
+        "ITA",
+        "Torino",
+        "21"
+      ],
+      "affichee": "Francesco Graziani",
+      "alias": [
+        "Graziani"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1977-78-paolo-rossi",
+      "indices": [
+        "1977-78",
+        "ITA",
+        "Vicenza",
+        "24"
+      ],
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1978-79-bruno-giordano",
+      "indices": [
+        "1978-79",
+        "ITA",
+        "Lazio",
+        "19"
+      ],
+      "affichee": "Bruno Giordano",
+      "alias": [
+        "Giordano"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1979-80-roberto-bettega",
+      "indices": [
+        "1979-80",
+        "ITA",
+        "Juventus",
+        "16"
+      ],
+      "affichee": "Roberto Bettega",
+      "alias": [
+        "Bettega"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1980-81-roberto-pruzzo",
+      "indices": [
+        "1980-81",
+        "ITA",
+        "AS Rome",
+        "18"
+      ],
+      "affichee": "Roberto Pruzzo",
+      "alias": [
+        "Pruzzo"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1981-82-roberto-pruzzo",
+      "indices": [
+        "1981-82",
+        "ITA",
+        "AS Rome",
+        "15"
+      ],
+      "affichee": "Roberto Pruzzo",
+      "alias": [
+        "Pruzzo"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1982-83-michel-platini",
+      "indices": [
+        "1982-83",
+        "FRA",
+        "Juventus",
+        "16"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1983-84-michel-platini",
+      "indices": [
+        "1983-84",
+        "FRA",
+        "Juventus",
+        "20"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1984-85-michel-platini",
+      "indices": [
+        "1984-85",
+        "FRA",
+        "Juventus",
+        "18"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1985-86-roberto-pruzzo",
+      "indices": [
+        "1985-86",
+        "ITA",
+        "AS Rome",
+        "19"
+      ],
+      "affichee": "Roberto Pruzzo",
+      "alias": [
+        "Pruzzo"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1986-87-pietro-paolo-virdis",
+      "indices": [
+        "1986-87",
+        "ITA",
+        "AC Milan",
+        "17"
+      ],
+      "affichee": "Pietro Paolo Virdis",
+      "alias": [
+        "Virdis"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1987-88-diego-maradona",
+      "indices": [
+        "1987-88",
+        "ARG",
+        "Naples",
+        "15"
+      ],
+      "affichee": "Diego Maradona",
+      "alias": [
+        "Maradona"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1988-89-aldo-serena",
+      "indices": [
+        "1988-89",
+        "ITA",
+        "Inter Milan",
+        "22"
+      ],
+      "affichee": "Aldo Serena",
+      "alias": [
+        "Serena"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1989-90-marco-van-basten",
+      "indices": [
+        "1989-90",
+        "NED",
+        "AC Milan",
+        "19"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Basten",
+        "van Basten"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1990-91-gianluca-vialli",
+      "indices": [
+        "1990-91",
+        "ITA",
+        "Sampdoria",
+        "19"
+      ],
+      "affichee": "Gianluca Vialli",
+      "alias": [
+        "Vialli"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1991-92-marco-van-basten",
+      "indices": [
+        "1991-92",
+        "NED",
+        "AC Milan",
+        "25"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Basten",
+        "van Basten"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1992-93-giuseppe-signori",
+      "indices": [
+        "1992-93",
+        "ITA",
+        "Lazio",
+        "26"
+      ],
+      "affichee": "Giuseppe Signori",
+      "alias": [
+        "Signori"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1993-94-giuseppe-signori",
+      "indices": [
+        "1993-94",
+        "ITA",
+        "Lazio",
+        "23"
+      ],
+      "affichee": "Giuseppe Signori",
+      "alias": [
+        "Signori"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1994-95-gabriel-batistuta",
+      "indices": [
+        "1994-95",
+        "ARG",
+        "Fiorentina",
+        "26"
+      ],
+      "affichee": "Gabriel Batistuta",
+      "alias": [
+        "Batistuta"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1995-96-igor-protti",
+      "indices": [
+        "1995-96",
+        "ITA",
+        "Bari",
+        "24"
+      ],
+      "affichee": "Igor Protti",
+      "alias": [
+        "Protti"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1995-96-giuseppe-signori",
+      "indices": [
+        "1995-96",
+        "ITA",
+        "Lazio",
+        "24"
+      ],
+      "affichee": "Giuseppe Signori",
+      "alias": [
+        "Signori"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1996-97-filippo-inzaghi",
+      "indices": [
+        "1996-97",
+        "ITA",
+        "Atalanta",
+        "24"
+      ],
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1997-98-oliver-bierhoff",
+      "indices": [
+        "1997-98",
+        "GER",
+        "Udinese",
+        "27"
+      ],
+      "affichee": "Oliver Bierhoff",
+      "alias": [
+        "Bierhoff"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1998-99-marcio-amoroso",
+      "indices": [
+        "1998-99",
+        "BRA",
+        "Udinese",
+        "22"
+      ],
+      "affichee": "Márcio Amoroso",
+      "alias": [
+        "Amoroso"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-1999-00-andriy-shevchenko",
+      "indices": [
+        "1999-00",
+        "UKR",
+        "AC Milan",
+        "24"
+      ],
+      "affichee": "Andriy Shevchenko",
+      "alias": [
+        "Shevchenko"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2000-01-hernan-crespo",
+      "indices": [
+        "2000-01",
+        "ARG",
+        "Lazio",
+        "26"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2001-02-dario-hubner",
+      "indices": [
+        "2001-02",
+        "ITA",
+        "Piacenza",
+        "24"
+      ],
+      "affichee": "Dario Hübner",
+      "alias": [
+        "Hübner"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2001-02-david-trezeguet",
+      "indices": [
+        "2001-02",
+        "FRA",
+        "Juventus",
+        "24"
+      ],
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2002-03-christian-vieri",
+      "indices": [
+        "2002-03",
+        "ITA",
+        "Inter Milan",
+        "24"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2003-04-andriy-shevchenko",
+      "indices": [
+        "2003-04",
+        "UKR",
+        "AC Milan",
+        "24"
+      ],
+      "affichee": "Andriy Shevchenko",
+      "alias": [
+        "Shevchenko"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2004-05-cristiano-lucarelli",
+      "indices": [
+        "2004-05",
+        "ITA",
+        "Livorno",
+        "24"
+      ],
+      "affichee": "Cristiano Lucarelli",
+      "alias": [
+        "Lucarelli"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2005-06-luca-toni",
+      "indices": [
+        "2005-06",
+        "ITA",
+        "Fiorentina",
+        "31"
+      ],
+      "affichee": "Luca Toni",
+      "alias": [
+        "Toni"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2006-07-francesco-totti",
+      "indices": [
+        "2006-07",
+        "ITA",
+        "AS Rome",
+        "26"
+      ],
+      "affichee": "Francesco Totti",
+      "alias": [
+        "Totti"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2007-08-alessandro-del-piero",
+      "indices": [
+        "2007-08",
+        "ITA",
+        "Juventus",
+        "21"
+      ],
+      "affichee": "Alessandro Del Piero",
+      "alias": [
+        "Piero",
+        "Del Piero"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2008-09-zlatan-ibrahimovic",
+      "indices": [
+        "2008-09",
+        "SWE",
+        "Inter Milan",
+        "25"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2009-10-antonio-di-natale",
+      "indices": [
+        "2009-10",
+        "ITA",
+        "Udinese",
+        "29"
+      ],
+      "affichee": "Antonio Di Natale",
+      "alias": [
+        "Natale",
+        "Di Natale"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2010-11-antonio-di-natale",
+      "indices": [
+        "2010-11",
+        "ITA",
+        "Udinese",
+        "28"
+      ],
+      "affichee": "Antonio Di Natale",
+      "alias": [
+        "Natale",
+        "Di Natale"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2011-12-zlatan-ibrahimovic",
+      "indices": [
+        "2011-12",
+        "SWE",
+        "AC Milan",
+        "28"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2012-13-edinson-cavani",
+      "indices": [
+        "2012-13",
+        "URU",
+        "Naples",
+        "29"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2013-14-ciro-immobile",
+      "indices": [
+        "2013-14",
+        "ITA",
+        "Torino",
+        "22"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2014-15-mauro-icardi",
+      "indices": [
+        "2014-15",
+        "ARG",
+        "Inter Milan",
+        "22"
+      ],
+      "affichee": "Mauro Icardi",
+      "alias": [
+        "Icardi"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2014-15-luca-toni",
+      "indices": [
+        "2014-15",
+        "ITA",
+        "Hellas Vérone",
+        "22"
+      ],
+      "affichee": "Luca Toni",
+      "alias": [
+        "Toni"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2015-16-gonzalo-higuain",
+      "indices": [
+        "2015-16",
+        "ARG",
+        "Naples",
+        "36"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2016-17-edin-dzeko",
+      "indices": [
+        "2016-17",
+        "BIH",
+        "AS Rome",
+        "29"
+      ],
+      "affichee": "Edin Džeko",
+      "alias": [
+        "Džeko"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2017-18-mauro-icardi",
+      "indices": [
+        "2017-18",
+        "ARG",
+        "Inter Milan",
+        "29"
+      ],
+      "affichee": "Mauro Icardi",
+      "alias": [
+        "Icardi"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2017-18-ciro-immobile",
+      "indices": [
+        "2017-18",
+        "ITA",
+        "Lazio",
+        "29"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2018-19-fabio-quagliarella",
+      "indices": [
+        "2018-19",
+        "ITA",
+        "Sampdoria",
+        "26"
+      ],
+      "affichee": "Fabio Quagliarella",
+      "alias": [
+        "Quagliarella"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2019-20-ciro-immobile",
+      "indices": [
+        "2019-20",
+        "ITA",
+        "Lazio",
+        "36"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2020-21-cristiano-ronaldo",
+      "indices": [
+        "2020-21",
+        "POR",
+        "Juventus",
+        "29"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2021-22-ciro-immobile",
+      "indices": [
+        "2021-22",
+        "ITA",
+        "Lazio",
+        "27"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2022-23-victor-osimhen",
+      "indices": [
+        "2022-23",
+        "NGA",
+        "Naples",
+        "26"
+      ],
+      "affichee": "Victor Osimhen",
+      "alias": [
+        "Osimhen"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2023-24-lautaro-martinez",
+      "indices": [
+        "2023-24",
+        "ARG",
+        "Inter Milan",
+        "24"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2024-25-mateo-retegui",
+      "indices": [
+        "2024-25",
+        "ITA",
+        "Atalanta",
+        "25"
+      ],
+      "affichee": "Mateo Retegui",
+      "alias": [
+        "Retegui"
+      ]
+    },
+    {
+      "id": "seriea-capocannoniere-2025-26-lautaro-martinez",
+      "indices": [
+        "2025-26",
+        "ARG",
+        "Inter Milan",
+        "17"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

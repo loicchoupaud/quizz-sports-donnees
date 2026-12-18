@@ -1,0 +1,389 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-joueur",
+  "type": "fixe",
+  "titre": "Serie A - Meilleur joueur de la saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur joueur de la Serie A de chaque saison depuis 1996-97 (Footballer of the Year, prix de l’AIC puis de la Lega Serie A ; 2002-03 : deux lauréats ex æquo)",
+  "source": {
+    "nom": "Wikipédia EN (Serie A Footballer of the Year)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 30 saisons consécutives de 1996-97 à 2025-26 dont 2002-03 à deux lauréats, clubs et pays connus)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "seriea-joueur-1996-97-roberto-mancini",
+      "indices": [
+        "1996-97",
+        "ITA",
+        "Sampdoria"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "seriea-joueur-1997-98-ronaldo",
+      "indices": [
+        "1997-98",
+        "BRA",
+        "Inter Milan"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "seriea-joueur-1998-99-christian-vieri",
+      "indices": [
+        "1998-99",
+        "ITA",
+        "Lazio"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "id": "seriea-joueur-1999-00-francesco-totti",
+      "indices": [
+        "1999-00",
+        "ITA",
+        "AS Rome"
+      ],
+      "affichee": "Francesco Totti",
+      "alias": [
+        "Totti"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2000-01-zinedine-zidane",
+      "indices": [
+        "2000-01",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2001-02-david-trezeguet",
+      "indices": [
+        "2001-02",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2002-03-pavel-nedved",
+      "indices": [
+        "2002-03",
+        "CZE",
+        "Juventus"
+      ],
+      "affichee": "Pavel Nedvěd",
+      "alias": [
+        "Nedvěd"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2002-03-francesco-totti",
+      "indices": [
+        "2002-03",
+        "ITA",
+        "AS Rome"
+      ],
+      "affichee": "Francesco Totti",
+      "alias": [
+        "Totti"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2003-04-kaka",
+      "indices": [
+        "2003-04",
+        "BRA",
+        "AC Milan"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "seriea-joueur-2004-05-alberto-gilardino",
+      "indices": [
+        "2004-05",
+        "ITA",
+        "Parma"
+      ],
+      "affichee": "Alberto Gilardino",
+      "alias": [
+        "Gilardino"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2005-06-fabio-cannavaro",
+      "indices": [
+        "2005-06",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Fabio Cannavaro",
+      "alias": [
+        "Cannavaro"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2006-07-kaka",
+      "indices": [
+        "2006-07",
+        "BRA",
+        "AC Milan"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "seriea-joueur-2007-08-zlatan-ibrahimovic",
+      "indices": [
+        "2007-08",
+        "SWE",
+        "Inter Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2008-09-zlatan-ibrahimovic",
+      "indices": [
+        "2008-09",
+        "SWE",
+        "Inter Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2009-10-diego-milito",
+      "indices": [
+        "2009-10",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Diego Milito",
+      "alias": [
+        "Milito"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2010-11-zlatan-ibrahimovic",
+      "indices": [
+        "2010-11",
+        "SWE",
+        "AC Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2011-12-andrea-pirlo",
+      "indices": [
+        "2011-12",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2012-13-andrea-pirlo",
+      "indices": [
+        "2012-13",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2013-14-andrea-pirlo",
+      "indices": [
+        "2013-14",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2014-15-carlos-tevez",
+      "indices": [
+        "2014-15",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2015-16-leonardo-bonucci",
+      "indices": [
+        "2015-16",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2016-17-gianluigi-buffon",
+      "indices": [
+        "2016-17",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2017-18-mauro-icardi",
+      "indices": [
+        "2017-18",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Mauro Icardi",
+      "alias": [
+        "Icardi"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2018-19-cristiano-ronaldo",
+      "indices": [
+        "2018-19",
+        "POR",
+        "Juventus"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2019-20-cristiano-ronaldo",
+      "indices": [
+        "2019-20",
+        "POR",
+        "Juventus"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2020-21-romelu-lukaku",
+      "indices": [
+        "2020-21",
+        "BEL",
+        "Inter Milan"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2021-22-rafael-leao",
+      "indices": [
+        "2021-22",
+        "POR",
+        "AC Milan"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2022-23-victor-osimhen",
+      "indices": [
+        "2022-23",
+        "NGA",
+        "Naples"
+      ],
+      "affichee": "Victor Osimhen",
+      "alias": [
+        "Osimhen"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2023-24-lautaro-martinez",
+      "indices": [
+        "2023-24",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2024-25-scott-mctominay",
+      "indices": [
+        "2024-25",
+        "SCO",
+        "Naples"
+      ],
+      "affichee": "Scott McTominay",
+      "alias": [
+        "McTominay"
+      ]
+    },
+    {
+      "id": "seriea-joueur-2025-26-federico-dimarco",
+      "indices": [
+        "2025-26",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Federico Dimarco",
+      "alias": [
+        "Dimarco"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

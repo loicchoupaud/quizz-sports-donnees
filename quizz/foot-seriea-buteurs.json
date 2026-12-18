@@ -1,0 +1,414 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-buteurs",
+  "type": "vivant",
+  "titre": "Serie A - Meilleurs buteurs de l’histoire (30)",
+  "type_indice": "Buts, pays, années en Serie A, clubs",
+  "question": "Cite les 30 meilleurs buteurs de l’histoire de la Serie A (classement au 18 décembre 2026 ; ex æquo : tous les joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (List of Serie A players with 100 or more goals)",
+    "repli": null,
+    "recoupement": "contrôle interne (somme des buts par club = total ; Sívori : la liste donne 125 buts à la Juventus, sa page Wikipédia EN 135, soit 147 avec Naples, le total retenu) ; aucun second classement (source unique)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "seriea-buteur-silvio-piola",
+      "indices": [
+        "274",
+        "ITA",
+        "1929-1954",
+        "Pro Vercelli, Lazio, Juventus, Novara"
+      ],
+      "affichee": "Silvio Piola",
+      "alias": [
+        "Piola"
+      ]
+    },
+    {
+      "id": "seriea-buteur-francesco-totti",
+      "indices": [
+        "250",
+        "ITA",
+        "1992-2017",
+        "AS Rome"
+      ],
+      "affichee": "Francesco Totti",
+      "alias": [
+        "Totti"
+      ]
+    },
+    {
+      "id": "seriea-buteur-gunnar-nordahl",
+      "indices": [
+        "225",
+        "SWE",
+        "1949-1958",
+        "AC Milan, AS Rome"
+      ],
+      "affichee": "Gunnar Nordahl",
+      "alias": [
+        "Nordahl"
+      ]
+    },
+    {
+      "id": "seriea-buteur-giuseppe-meazza",
+      "indices": [
+        "216",
+        "ITA",
+        "1929-1947",
+        "Inter Milan, AC Milan, Juventus"
+      ],
+      "affichee": "Giuseppe Meazza",
+      "alias": [
+        "Meazza"
+      ]
+    },
+    {
+      "id": "seriea-buteur-jose-altafini",
+      "indices": [
+        "216",
+        "BRA",
+        "1958-1976",
+        "AC Milan, Naples, Juventus"
+      ],
+      "affichee": "José Altafini",
+      "alias": [
+        "Altafini"
+      ]
+    },
+    {
+      "id": "seriea-buteur-antonio-di-natale",
+      "indices": [
+        "209",
+        "ITA",
+        "2002-2016",
+        "Empoli, Udinese"
+      ],
+      "affichee": "Antonio Di Natale",
+      "alias": [
+        "Natale",
+        "Di Natale"
+      ]
+    },
+    {
+      "id": "seriea-buteur-roberto-baggio",
+      "indices": [
+        "205",
+        "ITA",
+        "1985-2004",
+        "Fiorentina, Juventus, AC Milan, Bologna, Inter Milan, Brescia"
+      ],
+      "affichee": "Roberto Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "seriea-buteur-ciro-immobile",
+      "indices": [
+        "201",
+        "ITA",
+        "2009-2026",
+        "Juventus, Genoa, Torino, Lazio, Bologna"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "seriea-buteur-kurt-hamrin",
+      "indices": [
+        "190",
+        "SWE",
+        "1956-1971",
+        "Juventus, Padova, Fiorentina, AC Milan, Naples"
+      ],
+      "affichee": "Kurt Hamrin",
+      "alias": [
+        "Hamrin"
+      ]
+    },
+    {
+      "id": "seriea-buteur-giuseppe-signori",
+      "indices": [
+        "188",
+        "ITA",
+        "1991-2004",
+        "Foggia, Lazio, Sampdoria, Bologna"
+      ],
+      "affichee": "Giuseppe Signori",
+      "alias": [
+        "Signori"
+      ]
+    },
+    {
+      "id": "seriea-buteur-alessandro-del-piero",
+      "indices": [
+        "188",
+        "ITA",
+        "1993-2012",
+        "Juventus"
+      ],
+      "affichee": "Alessandro Del Piero",
+      "alias": [
+        "Piero",
+        "Del Piero"
+      ]
+    },
+    {
+      "id": "seriea-buteur-alberto-gilardino",
+      "indices": [
+        "188",
+        "ITA",
+        "1999-2017",
+        "Piacenza, Hellas Vérone, Parma, AC Milan, Fiorentina, Genoa, Bologna, Palermo, Empoli, Pescara"
+      ],
+      "affichee": "Alberto Gilardino",
+      "alias": [
+        "Gilardino"
+      ]
+    },
+    {
+      "id": "seriea-buteur-gabriel-batistuta",
+      "indices": [
+        "183",
+        "ARG",
+        "1991-2003",
+        "Fiorentina, AS Rome, Inter Milan"
+      ],
+      "affichee": "Gabriel Batistuta",
+      "alias": [
+        "Batistuta"
+      ]
+    },
+    {
+      "id": "seriea-buteur-fabio-quagliarella",
+      "indices": [
+        "182",
+        "ITA",
+        "1999-2023",
+        "Sampdoria, Udinese, Juventus, Torino, Naples, Ascoli"
+      ],
+      "affichee": "Fabio Quagliarella",
+      "alias": [
+        "Quagliarella"
+      ]
+    },
+    {
+      "id": "seriea-buteur-giampiero-boniperti",
+      "indices": [
+        "178",
+        "ITA",
+        "1946-1961",
+        "Juventus"
+      ],
+      "affichee": "Giampiero Boniperti",
+      "alias": [
+        "Boniperti"
+      ]
+    },
+    {
+      "id": "seriea-buteur-amedeo-amadei",
+      "indices": [
+        "174",
+        "ITA",
+        "1936-1956",
+        "AS Rome, Inter Milan, Naples"
+      ],
+      "affichee": "Amedeo Amadei",
+      "alias": [
+        "Amadei"
+      ]
+    },
+    {
+      "id": "seriea-buteur-giuseppe-savoldi",
+      "indices": [
+        "168",
+        "ITA",
+        "1965-1980",
+        "Atalanta, Bologna, Naples"
+      ],
+      "affichee": "Giuseppe Savoldi",
+      "alias": [
+        "Savoldi"
+      ]
+    },
+    {
+      "id": "seriea-buteur-guglielmo-gabetto",
+      "indices": [
+        "164",
+        "ITA",
+        "1934-1949",
+        "Juventus, Torino"
+      ],
+      "affichee": "Guglielmo Gabetto",
+      "alias": [
+        "Gabetto"
+      ]
+    },
+    {
+      "id": "seriea-buteur-roberto-boninsegna",
+      "indices": [
+        "162",
+        "ITA",
+        "1965-1979",
+        "Varese, Cagliari, Inter Milan, Juventus"
+      ],
+      "affichee": "Roberto Boninsegna",
+      "alias": [
+        "Boninsegna"
+      ]
+    },
+    {
+      "id": "seriea-buteur-luca-toni",
+      "indices": [
+        "157",
+        "ITA",
+        "2000-2016",
+        "Vicenza, Brescia, Palermo, Fiorentina, AS Rome, Genoa, Juventus, Hellas Vérone"
+      ],
+      "affichee": "Luca Toni",
+      "alias": [
+        "Toni"
+      ]
+    },
+    {
+      "id": "seriea-buteur-zlatan-ibrahimovic",
+      "indices": [
+        "156",
+        "SWE",
+        "2004-2023",
+        "Juventus, Inter Milan, AC Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "seriea-buteur-gigi-riva",
+      "indices": [
+        "156",
+        "ITA",
+        "1964-1976",
+        "Cagliari"
+      ],
+      "affichee": "Gigi Riva",
+      "alias": [
+        "Riva"
+      ]
+    },
+    {
+      "id": "seriea-buteur-filippo-inzaghi",
+      "indices": [
+        "156",
+        "ITA",
+        "1995-2012",
+        "Parma, Atalanta, Juventus, AC Milan"
+      ],
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "seriea-buteur-roberto-mancini",
+      "indices": [
+        "156",
+        "ITA",
+        "1981-2000",
+        "Bologna, Sampdoria, Lazio"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "seriea-buteur-luis-vinicio",
+      "indices": [
+        "155",
+        "BRA",
+        "1955-1968",
+        "Naples, Bologna, Vicenza, Inter Milan"
+      ],
+      "affichee": "Luís Vinício",
+      "alias": [
+        "Vinício"
+      ]
+    },
+    {
+      "id": "seriea-buteur-carlo-reguzzoni",
+      "indices": [
+        "155",
+        "ITA",
+        "1929-1948",
+        "Pro Patria, Bologna"
+      ],
+      "affichee": "Carlo Reguzzoni",
+      "alias": [
+        "Reguzzoni"
+      ]
+    },
+    {
+      "id": "seriea-buteur-istvan-nyers",
+      "indices": [
+        "153",
+        "HUN",
+        "1948-1956",
+        "Inter Milan, AS Rome"
+      ],
+      "affichee": "István Nyers",
+      "alias": [
+        "Nyers"
+      ]
+    },
+    {
+      "id": "seriea-buteur-hernan-crespo",
+      "indices": [
+        "153",
+        "ARG",
+        "1996-2012",
+        "Parma, Lazio, Inter Milan, AC Milan, Genoa"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "id": "seriea-buteur-adriano-bassetto",
+      "indices": [
+        "149",
+        "ITA",
+        "1946-1958",
+        "Sampdoria, Atalanta, Vicenza"
+      ],
+      "affichee": "Adriano Bassetto",
+      "alias": [
+        "Bassetto"
+      ]
+    },
+    {
+      "id": "seriea-buteur-omar-sivori",
+      "indices": [
+        "147",
+        "ARG",
+        "1957-1969",
+        "Juventus, Naples"
+      ],
+      "affichee": "Omar Sívori",
+      "alias": [
+        "Sívori"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

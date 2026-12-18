@@ -1,0 +1,1169 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-equipes-types-2018-2025",
+  "type": "fixe",
+  "titre": "Serie A - Équipes types 2018-19 à 2025-26",
+  "type_indice": "Poste, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite les joueurs de l’équipe type de la Serie A de chaque saison, de 2018-19 à 2025-26 (Team of the Year ; un joueur sélectionné plusieurs fois apparaît à chaque saison ; en cas d’ex æquo à un poste, les deux joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (Serie A Team of the Year)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : au moins 11 joueurs dont 1 gardien par saison, clubs et pays connus)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "seriea-eq-2018-19-samir-handanovic",
+      "indices": [
+        "Gardien",
+        "SVN",
+        "Inter Milan"
+      ],
+      "affichee": "Samir Handanović",
+      "alias": [
+        "Handanović"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-joao-cancelo",
+      "indices": [
+        "Défenseur",
+        "POR",
+        "Juventus"
+      ],
+      "affichee": "João Cancelo",
+      "alias": [
+        "Cancelo"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-kalidou-koulibaly",
+      "indices": [
+        "Défenseur",
+        "SEN",
+        "Naples"
+      ],
+      "affichee": "Kalidou Koulibaly",
+      "alias": [
+        "Koulibaly"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-giorgio-chiellini",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-aleksandar-kolarov",
+      "indices": [
+        "Défenseur",
+        "SRB",
+        "AS Rome"
+      ],
+      "affichee": "Aleksandar Kolarov",
+      "alias": [
+        "Kolarov"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Cagliari"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-miralem-pjanic",
+      "indices": [
+        "Milieu",
+        "BIH",
+        "Juventus"
+      ],
+      "affichee": "Miralem Pjanić",
+      "alias": [
+        "Pjanić"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-josip-ilicic",
+      "indices": [
+        "Milieu",
+        "SVN",
+        "Atalanta"
+      ],
+      "affichee": "Josip Iličić",
+      "alias": [
+        "Iličić"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-fabio-quagliarella",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Sampdoria"
+      ],
+      "affichee": "Fabio Quagliarella",
+      "alias": [
+        "Quagliarella"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-duvan-zapata",
+      "indices": [
+        "Attaquant",
+        "COL",
+        "Atalanta"
+      ],
+      "affichee": "Duván Zapata",
+      "alias": [
+        "Zapata"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2018-19-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Juventus"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "seriea-eq-2019-20-gianluigi-donnarumma",
+      "indices": [
+        "Gardien",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-robin-gosens",
+      "indices": [
+        "Défenseur",
+        "GER",
+        "Atalanta"
+      ],
+      "affichee": "Robin Gosens",
+      "alias": [
+        "Gosens"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-stefan-de-vrij",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Inter Milan"
+      ],
+      "affichee": "Stefan de Vrij",
+      "alias": [
+        "Vrij",
+        "de Vrij"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-leonardo-bonucci",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-theo-hernandez",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "AC Milan"
+      ],
+      "affichee": "Théo Hernandez",
+      "alias": [
+        "Hernandez"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-alejandro-gomez",
+      "indices": [
+        "Milieu",
+        "ARG",
+        "Atalanta"
+      ],
+      "affichee": "Alejandro Gómez",
+      "alias": [
+        "Gómez"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-luis-alberto",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Lazio"
+      ],
+      "affichee": "Luis Alberto",
+      "alias": [
+        "Alberto"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-paulo-dybala",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-ciro-immobile",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Lazio"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2019-20-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Juventus"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2019-2020"
+    },
+    {
+      "id": "seriea-eq-2020-21-gianluigi-donnarumma",
+      "indices": [
+        "Gardien",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-achraf-hakimi",
+      "indices": [
+        "Défenseur",
+        "MAR",
+        "Inter Milan"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-stefan-de-vrij",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Inter Milan"
+      ],
+      "affichee": "Stefan de Vrij",
+      "alias": [
+        "Vrij",
+        "de Vrij"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-alessandro-bastoni",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-theo-hernandez",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "AC Milan"
+      ],
+      "affichee": "Théo Hernandez",
+      "alias": [
+        "Hernandez"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-franck-kessie",
+      "indices": [
+        "Milieu",
+        "CIV",
+        "AC Milan"
+      ],
+      "affichee": "Franck Kessié",
+      "alias": [
+        "Kessié"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-federico-chiesa",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Federico Chiesa",
+      "alias": [
+        "Chiesa"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-luis-muriel",
+      "indices": [
+        "Attaquant",
+        "COL",
+        "Atalanta"
+      ],
+      "affichee": "Luis Muriel",
+      "alias": [
+        "Muriel"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-romelu-lukaku",
+      "indices": [
+        "Attaquant",
+        "BEL",
+        "Inter Milan"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2020-21-cristiano-ronaldo",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "Juventus"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "seriea-eq-2021-22-mike-maignan",
+      "indices": [
+        "Gardien",
+        "FRA",
+        "AC Milan"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-giovanni-di-lorenzo",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Giovanni Di Lorenzo",
+      "alias": [
+        "Lorenzo",
+        "Di Lorenzo"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-bremer",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Torino"
+      ],
+      "affichee": "Bremer",
+      "alias": [],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-fikayo-tomori",
+      "indices": [
+        "Défenseur",
+        "ENG",
+        "AC Milan"
+      ],
+      "affichee": "Fikayo Tomori",
+      "alias": [
+        "Tomori"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-theo-hernandez",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "AC Milan"
+      ],
+      "affichee": "Théo Hernandez",
+      "alias": [
+        "Hernandez"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-marcelo-brozovic",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "Inter Milan"
+      ],
+      "affichee": "Marcelo Brozović",
+      "alias": [
+        "Brozović"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-sergej-milinkovic-savic",
+      "indices": [
+        "Milieu",
+        "SRB",
+        "Lazio"
+      ],
+      "affichee": "Sergej Milinković-Savić",
+      "alias": [
+        "Milinković-Savić"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-ciro-immobile",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Lazio"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-rafael-leao",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "AC Milan"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2021-22-dusan-vlahovic",
+      "indices": [
+        "Attaquant",
+        "SRB",
+        "Fiorentina, Juventus"
+      ],
+      "affichee": "Dušan Vlahović",
+      "alias": [
+        "Vlahović"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "seriea-eq-2022-23-mike-maignan",
+      "indices": [
+        "Gardien",
+        "FRA",
+        "AC Milan"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-giovanni-di-lorenzo",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Giovanni Di Lorenzo",
+      "alias": [
+        "Lorenzo",
+        "Di Lorenzo"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-alessandro-bastoni",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-kim-min-jae",
+      "indices": [
+        "Défenseur",
+        "KOR",
+        "Naples"
+      ],
+      "affichee": "Kim Min-jae",
+      "alias": [
+        "Min-jae"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-theo-hernandez",
+      "indices": [
+        "Défenseur",
+        "FRA",
+        "AC Milan"
+      ],
+      "affichee": "Théo Hernandez",
+      "alias": [
+        "Hernandez"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-hakan-calhanoglu",
+      "indices": [
+        "Milieu",
+        "TUR",
+        "Inter Milan"
+      ],
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-stanislav-lobotka",
+      "indices": [
+        "Milieu",
+        "SVK",
+        "Naples"
+      ],
+      "affichee": "Stanislav Lobotka",
+      "alias": [
+        "Lobotka"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-khvicha-kvaratskhelia",
+      "indices": [
+        "Attaquant",
+        "GEO",
+        "Naples"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-rafael-leao",
+      "indices": [
+        "Attaquant",
+        "POR",
+        "AC Milan"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2022-23-victor-osimhen",
+      "indices": [
+        "Attaquant",
+        "NGA",
+        "Naples"
+      ],
+      "affichee": "Victor Osimhen",
+      "alias": [
+        "Osimhen"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "seriea-eq-2023-24-yann-sommer",
+      "indices": [
+        "Gardien",
+        "SUI",
+        "Inter Milan"
+      ],
+      "affichee": "Yann Sommer",
+      "alias": [
+        "Sommer"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-raoul-bellanova",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Torino"
+      ],
+      "affichee": "Raoul Bellanova",
+      "alias": [
+        "Bellanova"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-alessandro-bastoni",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-riccardo-calafiori",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Bologna"
+      ],
+      "affichee": "Riccardo Calafiori",
+      "alias": [
+        "Calafiori"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-federico-dimarco",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Federico Dimarco",
+      "alias": [
+        "Dimarco"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-hakan-calhanoglu",
+      "indices": [
+        "Milieu",
+        "TUR",
+        "Inter Milan"
+      ],
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-teun-koopmeiners",
+      "indices": [
+        "Milieu",
+        "NED",
+        "Atalanta"
+      ],
+      "affichee": "Teun Koopmeiners",
+      "alias": [
+        "Koopmeiners"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-joshua-zirkzee",
+      "indices": [
+        "Attaquant",
+        "NED",
+        "Bologna"
+      ],
+      "affichee": "Joshua Zirkzee",
+      "alias": [
+        "Zirkzee"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-lautaro-martinez",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2023-24-marcus-thuram",
+      "indices": [
+        "Attaquant",
+        "FRA",
+        "Inter Milan"
+      ],
+      "affichee": "Marcus Thuram",
+      "alias": [
+        "Thuram"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "seriea-eq-2024-25-mile-svilar",
+      "indices": [
+        "Gardien",
+        "SRB",
+        "AS Rome"
+      ],
+      "affichee": "Mile Svilar",
+      "alias": [
+        "Svilar"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-denzel-dumfries",
+      "indices": [
+        "Défenseur",
+        "NED",
+        "Inter Milan"
+      ],
+      "affichee": "Denzel Dumfries",
+      "alias": [
+        "Dumfries"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-amir-rrahmani",
+      "indices": [
+        "Défenseur",
+        "KOS",
+        "Naples"
+      ],
+      "affichee": "Amir Rrahmani",
+      "alias": [
+        "Rrahmani"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-alessandro-bastoni",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-federico-dimarco",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Federico Dimarco",
+      "alias": [
+        "Dimarco"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-tijjani-reijnders",
+      "indices": [
+        "Milieu",
+        "NED",
+        "AC Milan"
+      ],
+      "affichee": "Tijjani Reijnders",
+      "alias": [
+        "Reijnders"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-scott-mctominay",
+      "indices": [
+        "Milieu",
+        "SCO",
+        "Naples"
+      ],
+      "affichee": "Scott McTominay",
+      "alias": [
+        "McTominay"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-lautaro-martinez",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-mateo-retegui",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Atalanta"
+      ],
+      "affichee": "Mateo Retegui",
+      "alias": [
+        "Retegui"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2024-25-moise-kean",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Fiorentina"
+      ],
+      "affichee": "Moise Kean",
+      "alias": [
+        "Kean"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "seriea-eq-2025-26-mile-svilar",
+      "indices": [
+        "Gardien",
+        "SRB",
+        "AS Rome"
+      ],
+      "affichee": "Mile Svilar",
+      "alias": [
+        "Svilar"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-marco-palestra",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Cagliari"
+      ],
+      "affichee": "Marco Palestra",
+      "alias": [
+        "Palestra"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-manuel-akanji",
+      "indices": [
+        "Défenseur",
+        "SUI",
+        "Inter Milan"
+      ],
+      "affichee": "Manuel Akanji",
+      "alias": [
+        "Akanji"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-alessandro-bastoni",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-federico-dimarco",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Federico Dimarco",
+      "alias": [
+        "Dimarco"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-hakan-calhanoglu",
+      "indices": [
+        "Milieu",
+        "TUR",
+        "Inter Milan"
+      ],
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-luka-modric",
+      "indices": [
+        "Milieu",
+        "CRO",
+        "AC Milan"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-scott-mctominay",
+      "indices": [
+        "Milieu",
+        "SCO",
+        "Naples"
+      ],
+      "affichee": "Scott McTominay",
+      "alias": [
+        "McTominay"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-lautaro-martinez",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-donyell-malen",
+      "indices": [
+        "Attaquant",
+        "NED",
+        "AS Rome"
+      ],
+      "affichee": "Donyell Malen",
+      "alias": [
+        "Malen"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "seriea-eq-2025-26-nico-paz",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Como"
+      ],
+      "affichee": "Nico Paz",
+      "alias": [
+        "Paz"
+      ],
+      "section": "2025-2026"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

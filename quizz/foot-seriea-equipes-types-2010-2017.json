@@ -1,0 +1,1194 @@
+{
+  "version": "2026-12-18",
+  "sport": "football",
+  "categorie": "serie-a",
+  "tolerance_fautes": 0,
+  "id": "foot-seriea-equipes-types-2010-2017",
+  "type": "fixe",
+  "titre": "Serie A - Équipes types 2010-11 à 2017-18",
+  "type_indice": "Poste, pays, club",
+  "question": "Cite les joueurs de l’équipe type de la Serie A de chaque saison, de 2010-11 à 2017-18 (Team of the Year ; un joueur sélectionné plusieurs fois apparaît à chaque saison ; en cas d’ex æquo à un poste, les deux joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (Serie A Team of the Year)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : au moins 11 joueurs dont 1 gardien par saison, clubs et pays connus)",
+    "date_import": "2026-12-18"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "seriea-eq-2010-11-samir-handanovic",
+      "indices": [
+        "Gardien",
+        "SVN",
+        "Udinese"
+      ],
+      "affichee": "Samir Handanović",
+      "alias": [
+        "Handanović"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-christian-maggio",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Christian Maggio",
+      "alias": [
+        "Maggio"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-thiago-silva",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "AC Milan"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-alessandro-nesta",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-andrea-ranocchia",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Andrea Ranocchia",
+      "alias": [
+        "Ranocchia"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-pablo-armero",
+      "indices": [
+        "Défenseur",
+        "COL",
+        "Udinese"
+      ],
+      "affichee": "Pablo Armero",
+      "alias": [
+        "Armero"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-marek-hamsik",
+      "indices": [
+        "Milieu",
+        "SVK",
+        "Naples"
+      ],
+      "affichee": "Marek Hamšík",
+      "alias": [
+        "Hamšík"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-thiago-motta",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Thiago Motta",
+      "alias": [
+        "Motta"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-claudio-marchisio",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Claudio Marchisio",
+      "alias": [
+        "Marchisio"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-kevin-prince-boateng",
+      "indices": [
+        "Milieu",
+        "GHA",
+        "AC Milan"
+      ],
+      "affichee": "Kevin-Prince Boateng",
+      "alias": [
+        "Boateng"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-edinson-cavani",
+      "indices": [
+        "Attaquant",
+        "URU",
+        "Naples"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-antonio-di-natale",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Udinese"
+      ],
+      "affichee": "Antonio Di Natale",
+      "alias": [
+        "Natale",
+        "Di Natale"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2010-11-zlatan-ibrahimovic",
+      "indices": [
+        "Attaquant",
+        "SWE",
+        "AC Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ],
+      "section": "2010-2011"
+    },
+    {
+      "id": "seriea-eq-2011-12-gianluigi-buffon",
+      "indices": [
+        "Gardien",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-christian-maggio",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Christian Maggio",
+      "alias": [
+        "Maggio"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-thiago-silva",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "AC Milan"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-andrea-barzagli",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Barzagli",
+      "alias": [
+        "Barzagli"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-federico-balzaretti",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Palermo"
+      ],
+      "affichee": "Federico Balzaretti",
+      "alias": [
+        "Balzaretti"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-claudio-marchisio",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Claudio Marchisio",
+      "alias": [
+        "Marchisio"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-andrea-pirlo",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-antonio-nocerino",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Antonio Nocerino",
+      "alias": [
+        "Nocerino"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-edinson-cavani",
+      "indices": [
+        "Attaquant",
+        "URU",
+        "Naples"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-antonio-di-natale",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Udinese"
+      ],
+      "affichee": "Antonio Di Natale",
+      "alias": [
+        "Natale",
+        "Di Natale"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2011-12-zlatan-ibrahimovic",
+      "indices": [
+        "Attaquant",
+        "SWE",
+        "AC Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ],
+      "section": "2011-2012"
+    },
+    {
+      "id": "seriea-eq-2012-13-samir-handanovic",
+      "indices": [
+        "Gardien",
+        "SVN",
+        "Inter Milan"
+      ],
+      "affichee": "Samir Handanović",
+      "alias": [
+        "Handanović"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-christian-maggio",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Naples"
+      ],
+      "affichee": "Christian Maggio",
+      "alias": [
+        "Maggio"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-andrea-barzagli",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Barzagli",
+      "alias": [
+        "Barzagli"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-giorgio-chiellini",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-mattia-de-sciglio",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Mattia De Sciglio",
+      "alias": [
+        "Sciglio",
+        "De Sciglio"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-arturo-vidal",
+      "indices": [
+        "Milieu",
+        "CHI",
+        "Juventus"
+      ],
+      "affichee": "Arturo Vidal",
+      "alias": [
+        "Vidal"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-andrea-pirlo",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-borja-valero",
+      "indices": [
+        "Milieu",
+        "ESP",
+        "Fiorentina"
+      ],
+      "affichee": "Borja Valero",
+      "alias": [
+        "Valero"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-edinson-cavani",
+      "indices": [
+        "Attaquant",
+        "URU",
+        "Naples"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-antonio-di-natale",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Udinese"
+      ],
+      "affichee": "Antonio Di Natale",
+      "alias": [
+        "Natale",
+        "Di Natale"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2012-13-mario-balotelli",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "AC Milan"
+      ],
+      "affichee": "Mario Balotelli",
+      "alias": [
+        "Balotelli"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "seriea-eq-2013-14-gianluigi-buffon",
+      "indices": [
+        "Gardien",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-matteo-darmian",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Torino"
+      ],
+      "affichee": "Matteo Darmian",
+      "alias": [
+        "Darmian"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-andrea-barzagli",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Barzagli",
+      "alias": [
+        "Barzagli"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-medhi-benatia",
+      "indices": [
+        "Défenseur",
+        "MAR",
+        "AS Rome"
+      ],
+      "affichee": "Medhi Benatia",
+      "alias": [
+        "Benatia"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-kwadwo-asamoah",
+      "indices": [
+        "Défenseur",
+        "GHA",
+        "Juventus"
+      ],
+      "affichee": "Kwadwo Asamoah",
+      "alias": [
+        "Asamoah"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-arturo-vidal",
+      "indices": [
+        "Milieu",
+        "CHI",
+        "Juventus"
+      ],
+      "affichee": "Arturo Vidal",
+      "alias": [
+        "Vidal"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-andrea-pirlo",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-paul-pogba",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-ciro-immobile",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Torino"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-gonzalo-higuain",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Naples"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2013-14-carlos-tevez",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "seriea-eq-2014-15-gianluigi-buffon",
+      "indices": [
+        "Gardien",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-matteo-darmian",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Torino"
+      ],
+      "affichee": "Matteo Darmian",
+      "alias": [
+        "Darmian"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-leonardo-bonucci",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-daniele-rugani",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Empoli"
+      ],
+      "affichee": "Daniele Rugani",
+      "alias": [
+        "Rugani"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-giorgio-chiellini",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-radja-nainggolan",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "AS Rome"
+      ],
+      "affichee": "Radja Nainggolan",
+      "alias": [
+        "Nainggolan"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-andrea-pirlo",
+      "indices": [
+        "Milieu",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-paul-pogba",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-mauro-icardi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Mauro Icardi",
+      "alias": [
+        "Icardi"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-luca-toni",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Hellas Vérone"
+      ],
+      "affichee": "Luca Toni",
+      "alias": [
+        "Toni"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2014-15-carlos-tevez",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Carlos Tevez",
+      "alias": [
+        "Tevez"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "seriea-eq-2015-16-gianluigi-buffon",
+      "indices": [
+        "Gardien",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-kalidou-koulibaly",
+      "indices": [
+        "Défenseur",
+        "SEN",
+        "Naples"
+      ],
+      "affichee": "Kalidou Koulibaly",
+      "alias": [
+        "Koulibaly"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-leonardo-bonucci",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-andrea-barzagli",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Andrea Barzagli",
+      "alias": [
+        "Barzagli"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-giorgio-chiellini",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-radja-nainggolan",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "AS Rome"
+      ],
+      "affichee": "Radja Nainggolan",
+      "alias": [
+        "Nainggolan"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-miralem-pjanic",
+      "indices": [
+        "Milieu",
+        "BIH",
+        "AS Rome"
+      ],
+      "affichee": "Miralem Pjanić",
+      "alias": [
+        "Pjanić"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-paul-pogba",
+      "indices": [
+        "Milieu",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-marek-hamsik",
+      "indices": [
+        "Milieu",
+        "SVK",
+        "Naples"
+      ],
+      "affichee": "Marek Hamšík",
+      "alias": [
+        "Hamšík"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-paulo-dybala",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2015-16-gonzalo-higuain",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Naples"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "seriea-eq-2016-17-gianluigi-buffon",
+      "indices": [
+        "Gardien",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-dani-alves",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Juventus"
+      ],
+      "affichee": "Dani Alves",
+      "alias": [
+        "Alves"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-leonardo-bonucci",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-kalidou-koulibaly",
+      "indices": [
+        "Défenseur",
+        "SEN",
+        "Naples"
+      ],
+      "affichee": "Kalidou Koulibaly",
+      "alias": [
+        "Koulibaly"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-alex-sandro",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Juventus"
+      ],
+      "affichee": "Alex Sandro",
+      "alias": [
+        "Sandro"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-radja-nainggolan",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "AS Rome"
+      ],
+      "affichee": "Radja Nainggolan",
+      "alias": [
+        "Nainggolan"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-miralem-pjanic",
+      "indices": [
+        "Milieu",
+        "BIH",
+        "Juventus"
+      ],
+      "affichee": "Miralem Pjanić",
+      "alias": [
+        "Pjanić"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-marek-hamsik",
+      "indices": [
+        "Milieu",
+        "SVK",
+        "Naples"
+      ],
+      "affichee": "Marek Hamšík",
+      "alias": [
+        "Hamšík"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-dries-mertens",
+      "indices": [
+        "Attaquant",
+        "BEL",
+        "Naples"
+      ],
+      "affichee": "Dries Mertens",
+      "alias": [
+        "Mertens"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-gonzalo-higuain",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2016-17-paulo-dybala",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "seriea-eq-2017-18-alisson",
+      "indices": [
+        "Gardien",
+        "BRA",
+        "AS Rome"
+      ],
+      "affichee": "Alisson",
+      "alias": [],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-joao-cancelo",
+      "indices": [
+        "Défenseur",
+        "POR",
+        "Inter Milan"
+      ],
+      "affichee": "João Cancelo",
+      "alias": [
+        "Cancelo"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-kalidou-koulibaly",
+      "indices": [
+        "Défenseur",
+        "SEN",
+        "Naples"
+      ],
+      "affichee": "Kalidou Koulibaly",
+      "alias": [
+        "Koulibaly"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-giorgio-chiellini",
+      "indices": [
+        "Défenseur",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-alex-sandro",
+      "indices": [
+        "Défenseur",
+        "BRA",
+        "Juventus"
+      ],
+      "affichee": "Alex Sandro",
+      "alias": [
+        "Sandro"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-sergej-milinkovic-savic",
+      "indices": [
+        "Milieu",
+        "SRB",
+        "Lazio"
+      ],
+      "affichee": "Sergej Milinković-Savić",
+      "alias": [
+        "Milinković-Savić"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-miralem-pjanic",
+      "indices": [
+        "Milieu",
+        "BIH",
+        "Juventus"
+      ],
+      "affichee": "Miralem Pjanić",
+      "alias": [
+        "Pjanić"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-radja-nainggolan",
+      "indices": [
+        "Milieu",
+        "BEL",
+        "AS Rome"
+      ],
+      "affichee": "Radja Nainggolan",
+      "alias": [
+        "Nainggolan"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-paulo-dybala",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Juventus"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-ciro-immobile",
+      "indices": [
+        "Attaquant",
+        "ITA",
+        "Lazio"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "seriea-eq-2017-18-mauro-icardi",
+      "indices": [
+        "Attaquant",
+        "ARG",
+        "Inter Milan"
+      ],
+      "affichee": "Mauro Icardi",
+      "alias": [
+        "Icardi"
+      ],
+      "section": "2017-2018"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}
