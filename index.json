@@ -328,6 +328,28 @@
                   "nom": "Eintracht Francfort"
                 }
               ]
+            },
+            {
+              "id": "clubs-espagne",
+              "nom": "Espagne",
+              "sous_categories": [
+                {
+                  "id": "real-madrid",
+                  "nom": "Real Madrid"
+                },
+                {
+                  "id": "atletico-madrid",
+                  "nom": "Atlético de Madrid"
+                },
+                {
+                  "id": "fc-barcelone",
+                  "nom": "FC Barcelone"
+                },
+                {
+                  "id": "athletic-bilbao",
+                  "nom": "Athletic Bilbao"
+                }
+              ]
             }
           ]
         },
@@ -851,6 +873,60 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-club-athletic-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "athletic-bilbao",
+      "titre": "Athletic Bilbao - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-athletic-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "athletic-bilbao",
+      "titre": "Athletic Bilbao - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-atletico-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "atletico-madrid",
+      "titre": "Atlético de Madrid - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-atletico-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "atletico-madrid",
+      "titre": "Atlético de Madrid - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-barcelone-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "fc-barcelone",
+      "titre": "FC Barcelone - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-barcelone-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "fc-barcelone",
+      "titre": "FC Barcelone - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
       "id": "foot-club-bayern-buteurs-20",
       "version": "2026-12-19",
       "sport": "football",
@@ -1137,6 +1213,24 @@
       "sous_categorie": "paris-saint-germain",
       "titre": "Paris Saint-Germain - Top 10 des transferts (arrivées et départs)",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-real-madrid-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "real-madrid",
+      "titre": "Real Madrid - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-real-madrid-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "real-madrid",
+      "titre": "Real Madrid - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
     },
     {
       "id": "foot-club-roma-buteurs-20",
