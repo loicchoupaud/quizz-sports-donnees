@@ -1,0 +1,19 @@
+[
+  { "id": "classique", "portee": "accueil", "nom": "Classique", "rarete": "commun", "prix": 0 },
+  { "id": "pelouse", "portee": "accueil", "nom": "Pelouse", "rarete": "commun", "prix": 0,
+    "couleurs": { "sombre": { "fond": "#0F1A13", "surface": "#18271D", "accent": "#7BD389", "survol": "#14211A", "modeActif": "#243628" },
+                  "clair": { "fond": "#EEF3EA", "surface": "#FFFFFF", "accent": "#1F6B34", "survol": "#E3EBDD", "modeActif": "#D5E2CF" } } },
+  { "id": "tribune", "portee": "accueil", "nom": "Tribune", "rarete": "commun", "prix": 200,
+    "couleurs": { "sombre": { "fond": "#10131C", "surface": "#1A1F2D", "accent": "#6FA8FF", "survol": "#151A26", "modeActif": "#283046" },
+                  "clair": { "fond": "#EDF0F7", "surface": "#FFFFFF", "accent": "#1D4FA8", "survol": "#E1E6F2", "modeActif": "#D2DAEC" } } },
+  { "id": "nuit-de-finale", "portee": "accueil", "nom": "Nuit de finale", "rarete": "rare", "prix": 500,
+    "couleurs": { "sombre": { "fond": "#0E0B1A", "surface": "#191430", "accent": "#C79BFF", "survol": "#130F24", "modeActif": "#2A2250" },
+                  "clair": { "fond": "#F2EEF9", "surface": "#FFFFFF", "accent": "#5B2BA8", "survol": "#E7E0F3", "modeActif": "#DAD0EC" } } },
+  { "id": "classique", "portee": "football", "nom": "Classique", "rarete": "commun", "prix": 0 },
+  { "id": "vestiaire", "portee": "football", "nom": "Vestiaire", "rarete": "commun", "prix": 200,
+    "couleurs": { "sombre": { "fond": "#16110D", "surface": "#221A14", "accent": "#E8875A", "survol": "#1C1510", "modeActif": "#3A2C21" },
+                  "clair": { "fond": "#F5EFE9", "surface": "#FFFFFF", "accent": "#A2441B", "survol": "#EBE2D9", "modeActif": "#E0D3C6" } } },
+  { "id": "or-du-ballon", "portee": "football", "nom": "Or du Ballon", "rarete": "legendaire", "prix": 1000,
+    "couleurs": { "sombre": { "fond": "#14110A", "surface": "#211C0E", "accent": "#FFD24A", "survol": "#1A160B", "modeActif": "#3A3114" },
+                  "clair": { "fond": "#F7F2E4", "surface": "#FFFFFF", "accent": "#7A5A00", "survol": "#EDE6D1", "modeActif": "#E3D9B8" } } }
+]
