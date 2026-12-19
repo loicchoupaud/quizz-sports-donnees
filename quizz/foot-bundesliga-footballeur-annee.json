@@ -1,0 +1,757 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-footballeur-annee",
+  "type": "fixe",
+  "titre": "Bundesliga - Footballeur de l’année en Allemagne",
+  "type_indice": "Année, club",
+  "jusqu_a_edition": "2026",
+  "question": "Cite le footballeur de l’année en Allemagne depuis 1960 (prix des journalistes sportifs allemands, Fußballer des Jahres)",
+  "source": {
+    "nom": "Wikipédia EN (Footballer of the Year (Germany))",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 67 années consécutives de 1960 à 2026)",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "bundesliga-fa-1960-uwe-seeler",
+      "indices": [
+        "1960",
+        "Hambourg"
+      ],
+      "affichee": "Uwe Seeler",
+      "alias": [
+        "Seeler"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1961-max-morlock",
+      "indices": [
+        "1961",
+        "FC Nuremberg"
+      ],
+      "affichee": "Max Morlock",
+      "alias": [
+        "Morlock"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1962-karl-heinz-schnellinger",
+      "indices": [
+        "1962",
+        "FC Cologne"
+      ],
+      "affichee": "Karl-Heinz Schnellinger",
+      "alias": [
+        "Schnellinger"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1963-hans-schafer",
+      "indices": [
+        "1963",
+        "FC Cologne"
+      ],
+      "affichee": "Hans Schäfer",
+      "alias": [
+        "Schäfer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1964-uwe-seeler",
+      "indices": [
+        "1964",
+        "Hambourg"
+      ],
+      "affichee": "Uwe Seeler",
+      "alias": [
+        "Seeler"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1965-hans-tilkowski",
+      "indices": [
+        "1965",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Hans Tilkowski",
+      "alias": [
+        "Tilkowski"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1966-franz-beckenbauer",
+      "indices": [
+        "1966",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1967-gerd-muller",
+      "indices": [
+        "1967",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1968-franz-beckenbauer",
+      "indices": [
+        "1968",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1969-gerd-muller",
+      "indices": [
+        "1969",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1970-uwe-seeler",
+      "indices": [
+        "1970",
+        "Hambourg"
+      ],
+      "affichee": "Uwe Seeler",
+      "alias": [
+        "Seeler"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1971-berti-vogts",
+      "indices": [
+        "1971",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Berti Vogts",
+      "alias": [
+        "Vogts"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1972-gunter-netzer",
+      "indices": [
+        "1972",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Günter Netzer",
+      "alias": [
+        "Netzer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1973-gunter-netzer",
+      "indices": [
+        "1973",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Günter Netzer",
+      "alias": [
+        "Netzer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1974-franz-beckenbauer",
+      "indices": [
+        "1974",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1975-sepp-maier",
+      "indices": [
+        "1975",
+        "Bayern Munich"
+      ],
+      "affichee": "Sepp Maier",
+      "alias": [
+        "Maier"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1976-franz-beckenbauer",
+      "indices": [
+        "1976",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1977-sepp-maier",
+      "indices": [
+        "1977",
+        "Bayern Munich"
+      ],
+      "affichee": "Sepp Maier",
+      "alias": [
+        "Maier"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1978-sepp-maier",
+      "indices": [
+        "1978",
+        "Bayern Munich"
+      ],
+      "affichee": "Sepp Maier",
+      "alias": [
+        "Maier"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1979-berti-vogts",
+      "indices": [
+        "1979",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Berti Vogts",
+      "alias": [
+        "Vogts"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1980-karl-heinz-rummenigge",
+      "indices": [
+        "1980",
+        "Bayern Munich"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1981-paul-breitner",
+      "indices": [
+        "1981",
+        "Bayern Munich"
+      ],
+      "affichee": "Paul Breitner",
+      "alias": [
+        "Breitner"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1982-karlheinz-forster",
+      "indices": [
+        "1982",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Karlheinz Förster",
+      "alias": [
+        "Förster"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1983-rudi-voller",
+      "indices": [
+        "1983",
+        "Werder Brême"
+      ],
+      "affichee": "Rudi Völler",
+      "alias": [
+        "Völler"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1984-harald-schumacher",
+      "indices": [
+        "1984",
+        "FC Cologne"
+      ],
+      "affichee": "Harald Schumacher",
+      "alias": [
+        "Schumacher"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1985-hans-peter-briegel",
+      "indices": [
+        "1985",
+        "Hellas Verona"
+      ],
+      "affichee": "Hans-Peter Briegel",
+      "alias": [
+        "Briegel"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1986-harald-schumacher",
+      "indices": [
+        "1986",
+        "FC Cologne"
+      ],
+      "affichee": "Harald Schumacher",
+      "alias": [
+        "Schumacher"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1987-uwe-rahn",
+      "indices": [
+        "1987",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Uwe Rahn",
+      "alias": [
+        "Rahn"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1988-jurgen-klinsmann",
+      "indices": [
+        "1988",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1989-thomas-hassler",
+      "indices": [
+        "1989",
+        "FC Cologne"
+      ],
+      "affichee": "Thomas Häßler",
+      "alias": [
+        "Häßler"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1990-lothar-matthaus",
+      "indices": [
+        "1990",
+        "Internazionale"
+      ],
+      "affichee": "Lothar Matthäus",
+      "alias": [
+        "Matthäus"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1991-stefan-kuntz",
+      "indices": [
+        "1991",
+        "Kaiserslautern"
+      ],
+      "affichee": "Stefan Kuntz",
+      "alias": [
+        "Kuntz"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1992-thomas-hassler",
+      "indices": [
+        "1992",
+        "Roma"
+      ],
+      "affichee": "Thomas Häßler",
+      "alias": [
+        "Häßler"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1993-andreas-kopke",
+      "indices": [
+        "1993",
+        "FC Nuremberg"
+      ],
+      "affichee": "Andreas Köpke",
+      "alias": [
+        "Köpke"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1994-jurgen-klinsmann",
+      "indices": [
+        "1994",
+        "Monaco"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1995-matthias-sammer",
+      "indices": [
+        "1995",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Matthias Sammer",
+      "alias": [
+        "Sammer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1996-matthias-sammer",
+      "indices": [
+        "1996",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Matthias Sammer",
+      "alias": [
+        "Sammer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1997-jurgen-kohler",
+      "indices": [
+        "1997",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Jürgen Kohler",
+      "alias": [
+        "Kohler"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1998-oliver-bierhoff",
+      "indices": [
+        "1998",
+        "Udinese"
+      ],
+      "affichee": "Oliver Bierhoff",
+      "alias": [
+        "Bierhoff"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-1999-lothar-matthaus",
+      "indices": [
+        "1999",
+        "Bayern Munich"
+      ],
+      "affichee": "Lothar Matthäus",
+      "alias": [
+        "Matthäus"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2000-oliver-kahn",
+      "indices": [
+        "2000",
+        "Bayern Munich"
+      ],
+      "affichee": "Oliver Kahn",
+      "alias": [
+        "Kahn"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2001-oliver-kahn",
+      "indices": [
+        "2001",
+        "Bayern Munich"
+      ],
+      "affichee": "Oliver Kahn",
+      "alias": [
+        "Kahn"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2002-michael-ballack",
+      "indices": [
+        "2002",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Michael Ballack",
+      "alias": [
+        "Ballack"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2003-michael-ballack",
+      "indices": [
+        "2003",
+        "Bayern Munich"
+      ],
+      "affichee": "Michael Ballack",
+      "alias": [
+        "Ballack"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2004-ailton",
+      "indices": [
+        "2004",
+        "Werder Brême"
+      ],
+      "affichee": "Aílton",
+      "alias": []
+    },
+    {
+      "id": "bundesliga-fa-2005-michael-ballack",
+      "indices": [
+        "2005",
+        "Bayern Munich"
+      ],
+      "affichee": "Michael Ballack",
+      "alias": [
+        "Ballack"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2006-miroslav-klose",
+      "indices": [
+        "2006",
+        "Werder Brême"
+      ],
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2007-mario-gomez",
+      "indices": [
+        "2007",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Mario Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2008-franck-ribery",
+      "indices": [
+        "2008",
+        "Bayern Munich"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2009-grafite",
+      "indices": [
+        "2009",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Grafite",
+      "alias": []
+    },
+    {
+      "id": "bundesliga-fa-2010-arjen-robben",
+      "indices": [
+        "2010",
+        "Bayern Munich"
+      ],
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2011-manuel-neuer",
+      "indices": [
+        "2011",
+        "Schalke 04"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2012-marco-reus",
+      "indices": [
+        "2012",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2013-bastian-schweinsteiger",
+      "indices": [
+        "2013",
+        "Bayern Munich"
+      ],
+      "affichee": "Bastian Schweinsteiger",
+      "alias": [
+        "Schweinsteiger"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2014-manuel-neuer",
+      "indices": [
+        "2014",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2015-kevin-de-bruyne",
+      "indices": [
+        "2015",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2016-jerome-boateng",
+      "indices": [
+        "2016",
+        "Bayern Munich"
+      ],
+      "affichee": "Jérôme Boateng",
+      "alias": [
+        "Boateng"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2017-philipp-lahm",
+      "indices": [
+        "2017",
+        "Bayern Munich"
+      ],
+      "affichee": "Philipp Lahm",
+      "alias": [
+        "Lahm"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2018-toni-kroos",
+      "indices": [
+        "2018",
+        "Real Madrid"
+      ],
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2019-marco-reus",
+      "indices": [
+        "2019",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2020-robert-lewandowski",
+      "indices": [
+        "2020",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2021-robert-lewandowski",
+      "indices": [
+        "2021",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2022-christopher-nkunku",
+      "indices": [
+        "2022",
+        "RB Leipzig"
+      ],
+      "affichee": "Christopher Nkunku",
+      "alias": [
+        "Nkunku"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2023-ilkay-gundogan",
+      "indices": [
+        "2023",
+        "Manchester City"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2024-toni-kroos",
+      "indices": [
+        "2024",
+        "Real Madrid"
+      ],
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2025-florian-wirtz",
+      "indices": [
+        "2025",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ]
+    },
+    {
+      "id": "bundesliga-fa-2026-harry-kane",
+      "indices": [
+        "2026",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

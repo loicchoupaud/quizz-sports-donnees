@@ -1,0 +1,395 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-entraineurs-champions",
+  "type": "vivant",
+  "titre": "Bundesliga - Entraîneurs champions (31)",
+  "type_indice": "Titres, pays, clubs",
+  "question": "Cite les 31 entraîneurs qui ont gagné au moins un titre de champion d’Allemagne depuis 1963-64",
+  "source": {
+    "nom": "Wikipédia EN (List of Bundesliga managers)",
+    "repli": null,
+    "recoupement": "somme des titres = 63 saisons ; nombre de titres par club identique au palmarès par saison",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "bundesliga-ec-udo-lattek",
+      "indices": [
+        "8",
+        "GER",
+        "Bayern Munich, Borussia Mönchengladbach"
+      ],
+      "affichee": "Udo Lattek",
+      "alias": [
+        "Lattek"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-ottmar-hitzfeld",
+      "indices": [
+        "7",
+        "GER",
+        "Bayern Munich, Borussia Dortmund"
+      ],
+      "affichee": "Ottmar Hitzfeld",
+      "alias": [
+        "Hitzfeld"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-jupp-heynckes",
+      "indices": [
+        "4",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-hennes-weisweiler",
+      "indices": [
+        "4",
+        "GER",
+        "Borussia Mönchengladbach, FC Cologne"
+      ],
+      "affichee": "Hennes Weisweiler",
+      "alias": [
+        "Weisweiler"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-pep-guardiola",
+      "indices": [
+        "3",
+        "ESP",
+        "Bayern Munich"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-felix-magath",
+      "indices": [
+        "3",
+        "GER",
+        "Bayern Munich, VfL Wolfsburg"
+      ],
+      "affichee": "Felix Magath",
+      "alias": [
+        "Magath"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-otto-rehhagel",
+      "indices": [
+        "3",
+        "GER",
+        "Werder Brême, Kaiserslautern"
+      ],
+      "affichee": "Otto Rehhagel",
+      "alias": [
+        "Rehhagel"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-pal-csernai",
+      "indices": [
+        "2",
+        "HUN",
+        "Bayern Munich"
+      ],
+      "affichee": "Pál Csernai",
+      "alias": [
+        "Csernai"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-hansi-flick",
+      "indices": [
+        "2",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Hansi Flick",
+      "alias": [
+        "Flick"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-ernst-happel",
+      "indices": [
+        "2",
+        "AUT",
+        "Hambourg"
+      ],
+      "affichee": "Ernst Happel",
+      "alias": [
+        "Happel"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-jurgen-klopp",
+      "indices": [
+        "2",
+        "GER",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Jürgen Klopp",
+      "alias": [
+        "Klopp"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-vincent-kompany",
+      "indices": [
+        "2",
+        "BEL",
+        "Bayern Munich"
+      ],
+      "affichee": "Vincent Kompany",
+      "alias": [
+        "Kompany"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-max-merkel",
+      "indices": [
+        "2",
+        "AUT",
+        "1860 Munich, FC Nuremberg"
+      ],
+      "affichee": "Max Merkel",
+      "alias": [
+        "Merkel"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-branko-zebec",
+      "indices": [
+        "2",
+        "YUG",
+        "Bayern Munich, Hambourg"
+      ],
+      "affichee": "Branko Zebec",
+      "alias": [
+        "Zebec"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-xabi-alonso",
+      "indices": [
+        "1",
+        "ESP",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-carlo-ancelotti",
+      "indices": [
+        "1",
+        "ITA",
+        "Bayern Munich"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-franz-beckenbauer",
+      "indices": [
+        "1",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-helmut-benthaus",
+      "indices": [
+        "1",
+        "GER",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Helmut Benthaus",
+      "alias": [
+        "Benthaus"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-christoph-daum",
+      "indices": [
+        "1",
+        "GER",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Christoph Daum",
+      "alias": [
+        "Daum"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-karl-heinz-feldkamp",
+      "indices": [
+        "1",
+        "GER",
+        "Kaiserslautern"
+      ],
+      "affichee": "Karl-Heinz Feldkamp",
+      "alias": [
+        "Feldkamp"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-helmuth-johannsen",
+      "indices": [
+        "1",
+        "GER",
+        "Eintracht Brunswick"
+      ],
+      "affichee": "Helmuth Johannsen",
+      "alias": [
+        "Johannsen"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-georg-knopfle",
+      "indices": [
+        "1",
+        "GER",
+        "FC Cologne"
+      ],
+      "affichee": "Georg Knöpfle",
+      "alias": [
+        "Knöpfle"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-niko-kovac",
+      "indices": [
+        "1",
+        "CRO",
+        "Bayern Munich"
+      ],
+      "affichee": "Niko Kovač",
+      "alias": [
+        "Kovač"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-willy-multhaup",
+      "indices": [
+        "1",
+        "GER",
+        "Werder Brême"
+      ],
+      "affichee": "Willy Multhaup",
+      "alias": [
+        "Multhaup"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-julian-nagelsmann",
+      "indices": [
+        "1",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Julian Nagelsmann",
+      "alias": [
+        "Nagelsmann"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-matthias-sammer",
+      "indices": [
+        "1",
+        "GER",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Matthias Sammer",
+      "alias": [
+        "Sammer"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-thomas-schaaf",
+      "indices": [
+        "1",
+        "GER",
+        "Werder Brême"
+      ],
+      "affichee": "Thomas Schaaf",
+      "alias": [
+        "Schaaf"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-giovanni-trapattoni",
+      "indices": [
+        "1",
+        "ITA",
+        "Bayern Munich"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-thomas-tuchel",
+      "indices": [
+        "1",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Thomas Tuchel",
+      "alias": [
+        "Tuchel"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-louis-van-gaal",
+      "indices": [
+        "1",
+        "NED",
+        "Bayern Munich"
+      ],
+      "affichee": "Louis van Gaal",
+      "alias": [
+        "Gaal",
+        "van Gaal"
+      ]
+    },
+    {
+      "id": "bundesliga-ec-armin-veh",
+      "indices": [
+        "1",
+        "GER",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Armin Veh",
+      "alias": [
+        "Veh"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

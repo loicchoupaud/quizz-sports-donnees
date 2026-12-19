@@ -1,0 +1,723 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-clubs-historique",
+  "type": "vivant",
+  "titre": "Bundesliga - Tous les clubs de l’histoire",
+  "type_indice": "Saisons, première saison",
+  "question": "Cite les 58 clubs qui ont joué en Bundesliga de 1963-64 à 2025-26 (Elversberg, promu pour 2026-27, n’a pas encore joué)",
+  "source": {
+    "nom": "Wikipédia EN (All-time Bundesliga table)",
+    "repli": null,
+    "recoupement": "contrôle interne (18 clubs en 2025-26, Bayern 62 saisons) ; tous les champions présents dans la liste",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "bundesliga-club-bayern-munich",
+      "indices": [
+        "62",
+        "1965-66"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "FC Bayern Munich",
+        "Bayern München",
+        "FC Bayern",
+        "Bayern Munchen"
+      ]
+    },
+    {
+      "id": "bundesliga-club-werder-breme",
+      "indices": [
+        "62",
+        "1963-64"
+      ],
+      "affichee": "Werder Brême",
+      "alias": [
+        "Werder Bremen",
+        "Brême",
+        "Bremen",
+        "SV Werder Bremen",
+        "Werder"
+      ]
+    },
+    {
+      "id": "bundesliga-club-borussia-dortmund",
+      "indices": [
+        "60",
+        "1963-64"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "bundesliga-club-vfb-stuttgart",
+      "indices": [
+        "60",
+        "1963-64"
+      ],
+      "affichee": "VfB Stuttgart",
+      "alias": [
+        "Stuttgart"
+      ]
+    },
+    {
+      "id": "bundesliga-club-borussia-monchengladbach",
+      "indices": [
+        "59",
+        "1965-66"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Gladbach",
+        "Mönchengladbach",
+        "Monchengladbach",
+        "Borussia M'gladbach",
+        "M'gladbach"
+      ]
+    },
+    {
+      "id": "bundesliga-club-eintracht-francfort",
+      "indices": [
+        "58",
+        "1963-64"
+      ],
+      "affichee": "Eintracht Francfort",
+      "alias": [
+        "Francfort",
+        "Eintracht Frankfurt",
+        "Frankfurt"
+      ]
+    },
+    {
+      "id": "bundesliga-club-hambourg",
+      "indices": [
+        "56",
+        "1963-64"
+      ],
+      "affichee": "Hambourg",
+      "alias": [
+        "Hamburger SV",
+        "HSV",
+        "Hambourg SV",
+        "Hamburg"
+      ]
+    },
+    {
+      "id": "bundesliga-club-schalke-04",
+      "indices": [
+        "54",
+        "1963-64"
+      ],
+      "affichee": "Schalke 04",
+      "alias": [
+        "Schalke",
+        "FC Schalke 04"
+      ]
+    },
+    {
+      "id": "bundesliga-club-fc-cologne",
+      "indices": [
+        "53",
+        "1963-64"
+      ],
+      "affichee": "FC Cologne",
+      "alias": [
+        "1. FC Köln",
+        "FC Köln",
+        "Cologne",
+        "Köln",
+        "1. FC Cologne"
+      ]
+    },
+    {
+      "id": "bundesliga-club-bayer-leverkusen",
+      "indices": [
+        "48",
+        "1979-80"
+      ],
+      "affichee": "Bayer Leverkusen",
+      "alias": [
+        "Leverkusen",
+        "Bayer 04 Leverkusen"
+      ]
+    },
+    {
+      "id": "bundesliga-club-kaiserslautern",
+      "indices": [
+        "44",
+        "1963-64"
+      ],
+      "affichee": "Kaiserslautern",
+      "alias": [
+        "1. FC Kaiserslautern",
+        "FCK",
+        "K'lautern"
+      ]
+    },
+    {
+      "id": "bundesliga-club-hertha-berlin",
+      "indices": [
+        "40",
+        "1963-64"
+      ],
+      "affichee": "Hertha Berlin",
+      "alias": [
+        "Hertha BSC",
+        "Hertha"
+      ]
+    },
+    {
+      "id": "bundesliga-club-vfl-bochum",
+      "indices": [
+        "39",
+        "1971-72"
+      ],
+      "affichee": "VfL Bochum",
+      "alias": [
+        "Bochum"
+      ]
+    },
+    {
+      "id": "bundesliga-club-fc-nuremberg",
+      "indices": [
+        "33",
+        "1963-64"
+      ],
+      "affichee": "FC Nuremberg",
+      "alias": [
+        "1. FC Nürnberg",
+        "Nuremberg",
+        "Nürnberg",
+        "FC Nürnberg"
+      ]
+    },
+    {
+      "id": "bundesliga-club-hanovre-96",
+      "indices": [
+        "30",
+        "1964-65"
+      ],
+      "affichee": "Hanovre 96",
+      "alias": [
+        "Hannover 96",
+        "Hanovre"
+      ]
+    },
+    {
+      "id": "bundesliga-club-vfl-wolfsburg",
+      "indices": [
+        "30",
+        "1997-98"
+      ],
+      "affichee": "VfL Wolfsburg",
+      "alias": [
+        "Wolfsburg"
+      ]
+    },
+    {
+      "id": "bundesliga-club-msv-duisbourg",
+      "indices": [
+        "28",
+        "1963-64"
+      ],
+      "affichee": "MSV Duisbourg",
+      "alias": [
+        "MSV Duisburg",
+        "Duisburg",
+        "Duisbourg"
+      ]
+    },
+    {
+      "id": "bundesliga-club-sc-fribourg",
+      "indices": [
+        "27",
+        "1993-94"
+      ],
+      "affichee": "SC Fribourg",
+      "alias": [
+        "SC Freiburg",
+        "Freiburg",
+        "Fribourg-en-Brisgau"
+      ]
+    },
+    {
+      "id": "bundesliga-club-fortuna-dusseldorf",
+      "indices": [
+        "25",
+        "1966-67"
+      ],
+      "affichee": "Fortuna Düsseldorf",
+      "alias": [
+        "Düsseldorf",
+        "Dusseldorf",
+        "Fortuna Dusseldorf"
+      ]
+    },
+    {
+      "id": "bundesliga-club-karlsruher-sc",
+      "indices": [
+        "24",
+        "1963-64"
+      ],
+      "affichee": "Karlsruher SC",
+      "alias": [
+        "Karlsruhe"
+      ]
+    },
+    {
+      "id": "bundesliga-club-eintracht-brunswick",
+      "indices": [
+        "21",
+        "1963-64"
+      ],
+      "affichee": "Eintracht Brunswick",
+      "alias": [
+        "Eintracht Braunschweig",
+        "Braunschweig",
+        "Brunswick"
+      ]
+    },
+    {
+      "id": "bundesliga-club-mayence-05",
+      "indices": [
+        "21",
+        "2004-05"
+      ],
+      "affichee": "Mayence 05",
+      "alias": [
+        "Mainz 05",
+        "Mayence",
+        "FSV Mainz 05",
+        "Mainz"
+      ]
+    },
+    {
+      "id": "bundesliga-club-1860-munich",
+      "indices": [
+        "20",
+        "1963-64"
+      ],
+      "affichee": "1860 Munich",
+      "alias": [
+        "TSV 1860 Munich",
+        "Munich 1860",
+        "TSV 1860 München",
+        "1860 München"
+      ]
+    },
+    {
+      "id": "bundesliga-club-arminia-bielefeld",
+      "indices": [
+        "19",
+        "1970-71"
+      ],
+      "affichee": "Arminia Bielefeld",
+      "alias": [
+        "Bielefeld"
+      ]
+    },
+    {
+      "id": "bundesliga-club-tsg-hoffenheim",
+      "indices": [
+        "19",
+        "2008-09"
+      ],
+      "affichee": "TSG Hoffenheim",
+      "alias": [
+        "Hoffenheim",
+        "1899 Hoffenheim"
+      ]
+    },
+    {
+      "id": "bundesliga-club-fc-augsbourg",
+      "indices": [
+        "16",
+        "2011-12"
+      ],
+      "affichee": "FC Augsbourg",
+      "alias": [
+        "FC Augsburg",
+        "Augsburg",
+        "Augsbourg"
+      ]
+    },
+    {
+      "id": "bundesliga-club-kfc-uerdingen",
+      "indices": [
+        "14",
+        "1975-76"
+      ],
+      "affichee": "KFC Uerdingen",
+      "alias": [
+        "Bayer Uerdingen",
+        "Uerdingen",
+        "Bayer 05 Uerdingen"
+      ]
+    },
+    {
+      "id": "bundesliga-club-hansa-rostock",
+      "indices": [
+        "12",
+        "1991-92"
+      ],
+      "affichee": "Hansa Rostock",
+      "alias": [
+        "Rostock"
+      ]
+    },
+    {
+      "id": "bundesliga-club-fc-st-pauli",
+      "indices": [
+        "11",
+        "1977-78"
+      ],
+      "affichee": "FC St. Pauli",
+      "alias": [
+        "Saint-Pauli",
+        "St. Pauli",
+        "FC Saint-Pauli"
+      ]
+    },
+    {
+      "id": "bundesliga-club-rb-leipzig",
+      "indices": [
+        "11",
+        "2016-17"
+      ],
+      "affichee": "RB Leipzig",
+      "alias": [
+        "Leipzig"
+      ]
+    },
+    {
+      "id": "bundesliga-club-union-berlin",
+      "indices": [
+        "8",
+        "2019-20"
+      ],
+      "affichee": "Union Berlin",
+      "alias": [
+        "1. FC Union Berlin"
+      ]
+    },
+    {
+      "id": "bundesliga-club-kickers-offenbach",
+      "indices": [
+        "7",
+        "1968-69"
+      ],
+      "affichee": "Kickers Offenbach",
+      "alias": [
+        "Offenbach"
+      ]
+    },
+    {
+      "id": "bundesliga-club-rot-weiss-essen",
+      "indices": [
+        "7",
+        "1966-67"
+      ],
+      "affichee": "Rot-Weiss Essen",
+      "alias": [
+        "Essen",
+        "Rot-Weiß Essen"
+      ]
+    },
+    {
+      "id": "bundesliga-club-waldhof-mannheim",
+      "indices": [
+        "7",
+        "1983-84"
+      ],
+      "affichee": "Waldhof Mannheim",
+      "alias": []
+    },
+    {
+      "id": "bundesliga-club-energie-cottbus",
+      "indices": [
+        "6",
+        "2000-01"
+      ],
+      "affichee": "Energie Cottbus",
+      "alias": [
+        "Cottbus"
+      ]
+    },
+    {
+      "id": "bundesliga-club-1-fc-sarrebruck",
+      "indices": [
+        "5",
+        "1963-64"
+      ],
+      "affichee": "1. FC Sarrebruck",
+      "alias": [
+        "1. FC Saarbrücken",
+        "FC Sarrebruck",
+        "Sarrebruck",
+        "Saarbrücken"
+      ]
+    },
+    {
+      "id": "bundesliga-club-darmstadt-98",
+      "indices": [
+        "5",
+        "1978-79"
+      ],
+      "affichee": "Darmstadt 98",
+      "alias": [
+        "Darmstadt"
+      ]
+    },
+    {
+      "id": "bundesliga-club-alemannia-aix-la-chapelle",
+      "indices": [
+        "4",
+        "1967-68"
+      ],
+      "affichee": "Alemannia Aix-la-Chapelle",
+      "alias": [
+        "Alemannia Aachen",
+        "Aix-la-Chapelle",
+        "Aachen"
+      ]
+    },
+    {
+      "id": "bundesliga-club-dynamo-dresde",
+      "indices": [
+        "4",
+        "1991-92"
+      ],
+      "affichee": "Dynamo Dresde",
+      "alias": [
+        "Dynamo Dresden",
+        "Dresde",
+        "Dresden"
+      ]
+    },
+    {
+      "id": "bundesliga-club-rot-weiss-oberhausen",
+      "indices": [
+        "4",
+        "1969-70"
+      ],
+      "affichee": "Rot-Weiß Oberhausen",
+      "alias": [
+        "Oberhausen",
+        "Rot-Weiss Oberhausen"
+      ]
+    },
+    {
+      "id": "bundesliga-club-wattenscheid-09",
+      "indices": [
+        "4",
+        "1989-90"
+      ],
+      "affichee": "Wattenscheid 09",
+      "alias": [
+        "SG Wattenscheid 09"
+      ]
+    },
+    {
+      "id": "bundesliga-club-1-fc-heidenheim",
+      "indices": [
+        "3",
+        "2023-24"
+      ],
+      "affichee": "1. FC Heidenheim",
+      "alias": [
+        "Heidenheim",
+        "FC Heidenheim"
+      ]
+    },
+    {
+      "id": "bundesliga-club-borussia-neunkirchen",
+      "indices": [
+        "3",
+        "1964-65"
+      ],
+      "affichee": "Borussia Neunkirchen",
+      "alias": [
+        "Neunkirchen"
+      ]
+    },
+    {
+      "id": "bundesliga-club-fc-08-homburg",
+      "indices": [
+        "3",
+        "1986-87"
+      ],
+      "affichee": "FC 08 Homburg",
+      "alias": [
+        "Homburg"
+      ]
+    },
+    {
+      "id": "bundesliga-club-wuppertaler-sv",
+      "indices": [
+        "3",
+        "1972-73"
+      ],
+      "affichee": "Wuppertaler SV",
+      "alias": [
+        "Wuppertal"
+      ]
+    },
+    {
+      "id": "bundesliga-club-fc-ingolstadt",
+      "indices": [
+        "2",
+        "2015-16"
+      ],
+      "affichee": "FC Ingolstadt",
+      "alias": [
+        "Ingolstadt",
+        "FC Ingolstadt 04"
+      ]
+    },
+    {
+      "id": "bundesliga-club-greuther-furth",
+      "indices": [
+        "2",
+        "2012-13"
+      ],
+      "affichee": "Greuther Fürth",
+      "alias": [
+        "SpVgg Greuther Fürth",
+        "Fürth",
+        "Furth",
+        "Greuther Furth"
+      ]
+    },
+    {
+      "id": "bundesliga-club-sc-paderborn",
+      "indices": [
+        "2",
+        "2014-15"
+      ],
+      "affichee": "SC Paderborn",
+      "alias": [
+        "Paderborn",
+        "SC Paderborn 07"
+      ]
+    },
+    {
+      "id": "bundesliga-club-spvgg-unterhaching",
+      "indices": [
+        "2",
+        "1999-00"
+      ],
+      "affichee": "SpVgg Unterhaching",
+      "alias": [
+        "Unterhaching"
+      ]
+    },
+    {
+      "id": "bundesliga-club-stuttgarter-kickers",
+      "indices": [
+        "2",
+        "1988-89"
+      ],
+      "affichee": "Stuttgarter Kickers",
+      "alias": []
+    },
+    {
+      "id": "bundesliga-club-tennis-borussia-berlin",
+      "indices": [
+        "2",
+        "1974-75"
+      ],
+      "affichee": "Tennis Borussia Berlin",
+      "alias": []
+    },
+    {
+      "id": "bundesliga-club-blau-weiss-1890-berlin",
+      "indices": [
+        "1",
+        "1986-87"
+      ],
+      "affichee": "Blau-Weiß 1890 Berlin",
+      "alias": [
+        "Blau-Weiss 1890 Berlin"
+      ]
+    },
+    {
+      "id": "bundesliga-club-fortuna-cologne",
+      "indices": [
+        "1",
+        "1973-74"
+      ],
+      "affichee": "Fortuna Cologne",
+      "alias": [
+        "SC Fortuna Köln",
+        "Fortuna Köln"
+      ]
+    },
+    {
+      "id": "bundesliga-club-holstein-kiel",
+      "indices": [
+        "1",
+        "2024-25"
+      ],
+      "affichee": "Holstein Kiel",
+      "alias": [
+        "Kiel"
+      ]
+    },
+    {
+      "id": "bundesliga-club-preussen-munster",
+      "indices": [
+        "1",
+        "1963-64"
+      ],
+      "affichee": "Preußen Münster",
+      "alias": [
+        "Preussen Münster",
+        "Münster",
+        "Preussen Munster"
+      ]
+    },
+    {
+      "id": "bundesliga-club-ssv-ulm",
+      "indices": [
+        "1",
+        "1999-00"
+      ],
+      "affichee": "SSV Ulm",
+      "alias": [
+        "Ulm",
+        "SSV Ulm 1846"
+      ]
+    },
+    {
+      "id": "bundesliga-club-tasmania-1900-berlin",
+      "indices": [
+        "1",
+        "1965-66"
+      ],
+      "affichee": "Tasmania 1900 Berlin",
+      "alias": [
+        "Tasmania Berlin",
+        "Tasmania 1900"
+      ]
+    },
+    {
+      "id": "bundesliga-club-vfb-leipzig",
+      "indices": [
+        "1",
+        "1993-94"
+      ],
+      "affichee": "VfB Leipzig",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "palmares"
+}

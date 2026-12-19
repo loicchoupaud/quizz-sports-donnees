@@ -1,0 +1,936 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-equipes-types-2012-2018",
+  "type": "fixe",
+  "titre": "Bundesliga - Équipes types 2012-13 à 2018-19",
+  "type_indice": "Poste, club",
+  "question": "Cite les joueurs de l’équipe type de la Bundesliga de chaque saison, de 2012-13 à 2018-19 (Team of the Season, vote officiel ; un joueur sélectionné plusieurs fois apparaît à chaque saison)",
+  "source": {
+    "nom": "Wikipédia EN (Bundesliga Awards, Team of the Season)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : au moins 11 joueurs dont 1 gardien par saison, saisons consécutives)",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 900,
+  "reponses": [
+    {
+      "id": "bundesliga-eq-2012-13-manuel-neuer",
+      "indices": [
+        "Gardien",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-david-alaba",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "David Alaba",
+      "alias": [
+        "Alaba"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-dante",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Dante",
+      "alias": [],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-mats-hummels",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-atsuto-uchida",
+      "indices": [
+        "Défenseur",
+        "Schalke 04"
+      ],
+      "affichee": "Atsuto Uchida",
+      "alias": [
+        "Uchida"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-bastian-schweinsteiger",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Bastian Schweinsteiger",
+      "alias": [
+        "Schweinsteiger"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-mario-gotze",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mario Götze",
+      "alias": [
+        "Götze"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-ilkay-gundogan",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-juan-arango",
+      "indices": [
+        "Attaquant",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Juan Arango",
+      "alias": [
+        "Arango"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2012-13-jakub-blaszczykowski",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Jakub Błaszczykowski",
+      "alias": [
+        "Błaszczykowski"
+      ],
+      "section": "2012-2013"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-manuel-neuer",
+      "indices": [
+        "Gardien",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-david-alaba",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "David Alaba",
+      "alias": [
+        "Alaba"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-sokratis-papastathopoulos",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Sokratis Papastathopoulos",
+      "alias": [
+        "Papastathopoulos"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-mats-hummels",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-atsuto-uchida",
+      "indices": [
+        "Défenseur",
+        "Schalke 04"
+      ],
+      "affichee": "Atsuto Uchida",
+      "alias": [
+        "Uchida"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-nuri-sahin",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Nuri Şahin",
+      "alias": [
+        "Şahin"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-arjen-robben",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-philipp-lahm",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Philipp Lahm",
+      "alias": [
+        "Lahm"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-marco-reus",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2013-14-franck-ribery",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ],
+      "section": "2013-2014"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-manuel-neuer",
+      "indices": [
+        "Gardien",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-ricardo-rodriguez",
+      "indices": [
+        "Défenseur",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Ricardo Rodriguez",
+      "alias": [
+        "Rodriguez"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-naldo",
+      "indices": [
+        "Défenseur",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Naldo",
+      "alias": [],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-jerome-boateng",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Jérôme Boateng",
+      "alias": [
+        "Boateng"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-vieirinha",
+      "indices": [
+        "Défenseur",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Vieirinha",
+      "alias": [],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-david-alaba",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "David Alaba",
+      "alias": [
+        "Alaba"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-kevin-de-bruyne",
+      "indices": [
+        "Milieu",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-xabi-alonso",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-arjen-robben",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2014-15-marco-reus",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ],
+      "section": "2014-2015"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-manuel-neuer",
+      "indices": [
+        "Gardien",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-david-alaba",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "David Alaba",
+      "alias": [
+        "Alaba"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-mats-hummels",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-jerome-boateng",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Jérôme Boateng",
+      "alias": [
+        "Boateng"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-lukasz-piszczek",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Łukasz Piszczek",
+      "alias": [
+        "Piszczek"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-marco-reus",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-arturo-vidal",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Arturo Vidal",
+      "alias": [
+        "Vidal"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-shinji-kagawa",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Shinji Kagawa",
+      "alias": [
+        "Kagawa"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-henrikh-mkhitaryan",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Henrikh Mkhitaryan",
+      "alias": [
+        "Mkhitaryan"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-javier-hernandez",
+      "indices": [
+        "Attaquant",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Javier Hernández",
+      "alias": [
+        "Hernández"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2015-16-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2015-2016"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-manuel-neuer",
+      "indices": [
+        "Gardien",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-sead-kolasinac",
+      "indices": [
+        "Défenseur",
+        "Schalke 04"
+      ],
+      "affichee": "Sead Kolašinac",
+      "alias": [
+        "Kolašinac"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-mats-hummels",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-niklas-sule",
+      "indices": [
+        "Défenseur",
+        "TSG Hoffenheim"
+      ],
+      "affichee": "Niklas Süle",
+      "alias": [
+        "Süle"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-lukasz-piszczek",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Łukasz Piszczek",
+      "alias": [
+        "Piszczek"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-emil-forsberg",
+      "indices": [
+        "Milieu",
+        "RB Leipzig"
+      ],
+      "affichee": "Emil Forsberg",
+      "alias": [
+        "Forsberg"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-thiago",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Thiago",
+      "alias": [],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-naby-keita",
+      "indices": [
+        "Milieu",
+        "RB Leipzig"
+      ],
+      "affichee": "Naby Keïta",
+      "alias": [
+        "Keïta"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-ousmane-dembele",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-pierre-emerick-aubameyang",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2016-17-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2016-2017"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-lukas-hradecky",
+      "indices": [
+        "Gardien",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Lukas Hradecky",
+      "alias": [
+        "Hradecky"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-wendell",
+      "indices": [
+        "Défenseur",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Wendell",
+      "alias": [],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-mats-hummels",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-naldo",
+      "indices": [
+        "Défenseur",
+        "Schalke 04"
+      ],
+      "affichee": "Naldo",
+      "alias": [],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-joshua-kimmich",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Joshua Kimmich",
+      "alias": [
+        "Kimmich"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-leon-bailey",
+      "indices": [
+        "Milieu",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Leon Bailey",
+      "alias": [
+        "Bailey"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-leon-goretzka",
+      "indices": [
+        "Milieu",
+        "Schalke 04"
+      ],
+      "affichee": "Leon Goretzka",
+      "alias": [
+        "Goretzka"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-james-rodriguez",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "James Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-thomas-muller",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-michy-batshuayi",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Michy Batshuayi",
+      "alias": [
+        "Batshuayi"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2017-18-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2017-2018"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-kevin-trapp",
+      "indices": [
+        "Gardien",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Kevin Trapp",
+      "alias": [
+        "Trapp"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-danny-da-costa",
+      "indices": [
+        "Défenseur",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Danny da Costa",
+      "alias": [
+        "Costa",
+        "da Costa"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-marcel-halstenberg",
+      "indices": [
+        "Défenseur",
+        "RB Leipzig"
+      ],
+      "affichee": "Marcel Halstenberg",
+      "alias": [
+        "Halstenberg"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-joshua-kimmich",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Joshua Kimmich",
+      "alias": [
+        "Kimmich"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-filip-kostic",
+      "indices": [
+        "Milieu",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Filip Kostić",
+      "alias": [
+        "Kostić"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-marco-reus",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-kai-havertz",
+      "indices": [
+        "Milieu",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Kai Havertz",
+      "alias": [
+        "Havertz"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-jadon-sancho",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Jadon Sancho",
+      "alias": [
+        "Sancho"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-luka-jovic",
+      "indices": [
+        "Attaquant",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Luka Jović",
+      "alias": [
+        "Jović"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2018-2019"
+    },
+    {
+      "id": "bundesliga-eq-2018-19-julian-brandt",
+      "indices": [
+        "Attaquant",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Julian Brandt",
+      "alias": [
+        "Brandt"
+      ],
+      "section": "2018-2019"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

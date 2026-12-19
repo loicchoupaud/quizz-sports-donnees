@@ -1,0 +1,195 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-palmares-clubs",
+  "type": "vivant",
+  "titre": "Bundesliga - Palmarès par club",
+  "type_indice": "Titres, années",
+  "question": "Cite les 13 clubs champions d’Allemagne depuis la création de la Bundesliga en 1963-64 (les titres d’avant 1963 ne comptent pas)",
+  "source": {
+    "nom": "Wikipédia EN (List of German football champions)",
+    "repli": null,
+    "recoupement": "titres et années de chaque club identiques à la page Bundesliga (Performance by club) ; 63 saisons avec champion de 1963-64 à 2025-26",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "bundesliga-palmares-bayern-munich",
+      "indices": [
+        "34",
+        "1968-69, 1971-72, 1972-73, 1973-74, 1979-80, 1980-81, 1984-85, 1985-86, 1986-87, 1988-89, 1989-90, 1993-94, 1996-97, 1998-99, 1999-00, 2000-01, 2002-03, 2004-05, 2005-06, 2007-08, 2009-10, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2024-25, 2025-26"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "FC Bayern Munich",
+        "Bayern München",
+        "FC Bayern",
+        "Bayern Munchen"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-borussia-dortmund",
+      "indices": [
+        "5",
+        "1994-95, 1995-96, 2001-02, 2010-11, 2011-12"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-borussia-monchengladbach",
+      "indices": [
+        "5",
+        "1969-70, 1970-71, 1974-75, 1975-76, 1976-77"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Gladbach",
+        "Mönchengladbach",
+        "Monchengladbach",
+        "Borussia M'gladbach",
+        "M'gladbach"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-werder-breme",
+      "indices": [
+        "4",
+        "1964-65, 1987-88, 1992-93, 2003-04"
+      ],
+      "affichee": "Werder Brême",
+      "alias": [
+        "Werder Bremen",
+        "Brême",
+        "Bremen",
+        "SV Werder Bremen",
+        "Werder"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-hambourg",
+      "indices": [
+        "3",
+        "1978-79, 1981-82, 1982-83"
+      ],
+      "affichee": "Hambourg",
+      "alias": [
+        "Hamburger SV",
+        "HSV",
+        "Hambourg SV",
+        "Hamburg"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-vfb-stuttgart",
+      "indices": [
+        "3",
+        "1983-84, 1991-92, 2006-07"
+      ],
+      "affichee": "VfB Stuttgart",
+      "alias": [
+        "Stuttgart"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-fc-cologne",
+      "indices": [
+        "2",
+        "1963-64, 1977-78"
+      ],
+      "affichee": "FC Cologne",
+      "alias": [
+        "1. FC Köln",
+        "FC Köln",
+        "Cologne",
+        "Köln",
+        "1. FC Cologne"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-kaiserslautern",
+      "indices": [
+        "2",
+        "1990-91, 1997-98"
+      ],
+      "affichee": "Kaiserslautern",
+      "alias": [
+        "1. FC Kaiserslautern",
+        "FCK",
+        "K'lautern"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-1860-munich",
+      "indices": [
+        "1",
+        "1965-66"
+      ],
+      "affichee": "1860 Munich",
+      "alias": [
+        "TSV 1860 Munich",
+        "Munich 1860",
+        "TSV 1860 München",
+        "1860 München"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-bayer-leverkusen",
+      "indices": [
+        "1",
+        "2023-24"
+      ],
+      "affichee": "Bayer Leverkusen",
+      "alias": [
+        "Leverkusen",
+        "Bayer 04 Leverkusen"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-eintracht-brunswick",
+      "indices": [
+        "1",
+        "1966-67"
+      ],
+      "affichee": "Eintracht Brunswick",
+      "alias": [
+        "Eintracht Braunschweig",
+        "Braunschweig",
+        "Brunswick"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-fc-nuremberg",
+      "indices": [
+        "1",
+        "1967-68"
+      ],
+      "affichee": "FC Nuremberg",
+      "alias": [
+        "1. FC Nürnberg",
+        "Nuremberg",
+        "Nürnberg",
+        "FC Nürnberg"
+      ]
+    },
+    {
+      "id": "bundesliga-palmares-vfl-wolfsburg",
+      "indices": [
+        "1",
+        "2008-09"
+      ],
+      "affichee": "VfL Wolfsburg",
+      "alias": [
+        "Wolfsburg"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

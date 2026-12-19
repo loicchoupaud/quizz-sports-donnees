@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-joueur-revelation",
+  "type": "fixe",
+  "titre": "Bundesliga - Joueur et révélation de la saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le joueur de la saison (depuis 2019-20) puis la révélation de la saison (depuis 2016-17) de la Bundesliga (prix officiels de la Bundesliga)",
+  "source": {
+    "nom": "Wikipédia EN (Bundesliga Awards)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : 7 joueurs de la saison de 2019-20 à 2025-26 et 10 révélations de 2016-17 à 2025-26, consécutifs, clubs et pays connus)",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "bundesliga-joueur-2019-20-robert-lewandowski",
+      "indices": [
+        "2019-20",
+        "POL",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "Joueur de la saison"
+    },
+    {
+      "id": "bundesliga-joueur-2020-21-erling-haaland",
+      "indices": [
+        "2020-21",
+        "NOR",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "Joueur de la saison"
+    },
+    {
+      "id": "bundesliga-joueur-2021-22-christopher-nkunku",
+      "indices": [
+        "2021-22",
+        "FRA",
+        "RB Leipzig"
+      ],
+      "affichee": "Christopher Nkunku",
+      "alias": [
+        "Nkunku"
+      ],
+      "section": "Joueur de la saison"
+    },
+    {
+      "id": "bundesliga-joueur-2022-23-jude-bellingham",
+      "indices": [
+        "2022-23",
+        "ENG",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ],
+      "section": "Joueur de la saison"
+    },
+    {
+      "id": "bundesliga-joueur-2023-24-florian-wirtz",
+      "indices": [
+        "2023-24",
+        "GER",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ],
+      "section": "Joueur de la saison"
+    },
+    {
+      "id": "bundesliga-joueur-2024-25-harry-kane",
+      "indices": [
+        "2024-25",
+        "ENG",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "Joueur de la saison"
+    },
+    {
+      "id": "bundesliga-joueur-2025-26-michael-olise",
+      "indices": [
+        "2025-26",
+        "FRA",
+        "Bayern Munich"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ],
+      "section": "Joueur de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2016-17-ousmane-dembele",
+      "indices": [
+        "2016-17",
+        "FRA",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2017-18-amine-harit",
+      "indices": [
+        "2017-18",
+        "MAR",
+        "Schalke 04"
+      ],
+      "affichee": "Amine Harit",
+      "alias": [
+        "Harit"
+      ],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2018-19-ozan-kabak",
+      "indices": [
+        "2018-19",
+        "TUR",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Ozan Kabak",
+      "alias": [
+        "Kabak"
+      ],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2019-20-alphonso-davies",
+      "indices": [
+        "2019-20",
+        "CAN",
+        "Bayern Munich"
+      ],
+      "affichee": "Alphonso Davies",
+      "alias": [
+        "Davies"
+      ],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2020-21-silas",
+      "indices": [
+        "2020-21",
+        "COD",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Silas",
+      "alias": [],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2021-22-jesper-lindstrom",
+      "indices": [
+        "2021-22",
+        "DEN",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Jesper Lindstrøm",
+      "alias": [
+        "Lindstrøm"
+      ],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2022-23-karim-adeyemi",
+      "indices": [
+        "2022-23",
+        "GER",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Karim Adeyemi",
+      "alias": [
+        "Adeyemi"
+      ],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2023-24-victor-boniface",
+      "indices": [
+        "2023-24",
+        "NGA",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Victor Boniface",
+      "alias": [
+        "Boniface"
+      ],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2024-25-michael-olise",
+      "indices": [
+        "2024-25",
+        "FRA",
+        "Bayern Munich"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ],
+      "section": "Révélation de la saison"
+    },
+    {
+      "id": "bundesliga-revelation-2025-26-yan-diomande",
+      "indices": [
+        "2025-26",
+        "CIV",
+        "RB Leipzig"
+      ],
+      "affichee": "Yan Diomande",
+      "alias": [
+        "Diomande"
+      ],
+      "section": "Révélation de la saison"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

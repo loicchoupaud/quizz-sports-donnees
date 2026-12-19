@@ -194,6 +194,25 @@
           ]
         },
         {
+          "id": "bundesliga",
+          "nom": "Bundesliga",
+          "sous_titre": "Champions, clubs, buteurs, entraîneurs, trophées, équipes types",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et clubs"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et entraîneurs"
+            },
+            {
+              "id": "trophees",
+              "nom": "Trophées"
+            }
+          ]
+        },
+        {
           "id": "clubs",
           "nom": "Clubs",
           "sous_titre": "Joueurs les plus capés, buteurs et transferts de chaque club, par pays",
@@ -287,6 +306,28 @@
                   "nom": "Lazio"
                 }
               ]
+            },
+            {
+              "id": "clubs-allemagne",
+              "nom": "Allemagne",
+              "sous_categories": [
+                {
+                  "id": "bayern-munich",
+                  "nom": "Bayern Munich"
+                },
+                {
+                  "id": "borussia-dortmund",
+                  "nom": "Borussia Dortmund"
+                },
+                {
+                  "id": "schalke-04",
+                  "nom": "Schalke 04"
+                },
+                {
+                  "id": "eintracht-francfort",
+                  "nom": "Eintracht Francfort"
+                }
+              ]
             }
           ]
         },
@@ -340,6 +381,105 @@
       "sous_categorie": "ballon-dor",
       "titre": "Ballon d’or - Tous les vainqueurs",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-bundesliga-apparitions-50",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Bundesliga - Joueurs les plus utilisés (50)",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-bundesliga-buteurs",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Bundesliga - Meilleurs buteurs de l’histoire (30)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-bundesliga-clubs-historique",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "palmares",
+      "titre": "Bundesliga - Tous les clubs de l’histoire",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-bundesliga-entraineurs-300-matchs",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Bundesliga - Entraîneurs aux 300 matchs ou plus (26)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-bundesliga-entraineurs-champions",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Bundesliga - Entraîneurs champions (31)",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-bundesliga-equipes-types-2012-2018",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "trophees",
+      "titre": "Bundesliga - Équipes types 2012-13 à 2018-19",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-bundesliga-equipes-types-2020-2025",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "trophees",
+      "titre": "Bundesliga - Équipes types 2020-21 à 2025-26",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-bundesliga-footballeur-annee",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "trophees",
+      "titre": "Bundesliga - Footballeur de l’année en Allemagne",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-bundesliga-joueur-revelation",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "trophees",
+      "titre": "Bundesliga - Joueur et révélation de la saison",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-bundesliga-meilleur-buteur-saison",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Bundesliga - Meilleur buteur de chaque saison",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-bundesliga-palmares-clubs",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "palmares",
+      "titre": "Bundesliga - Palmarès par club",
+      "duree_secondes": 300
     },
     {
       "id": "foot-can-vainqueurs",
@@ -711,6 +851,24 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-club-bayern-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "bayern-munich",
+      "titre": "Bayern Munich - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-bayern-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "bayern-munich",
+      "titre": "Bayern Munich - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
       "id": "foot-club-chelsea-buteurs-20",
       "version": "2026-12-16",
       "sport": "football",
@@ -726,6 +884,42 @@
       "categorie": "clubs",
       "sous_categorie": "chelsea",
       "titre": "Chelsea - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-dortmund-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "borussia-dortmund",
+      "titre": "Borussia Dortmund - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-dortmund-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "borussia-dortmund",
+      "titre": "Borussia Dortmund - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-francfort-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "eintracht-francfort",
+      "titre": "Eintracht Francfort - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-francfort-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "eintracht-francfort",
+      "titre": "Eintracht Francfort - Top 30 des joueurs les plus capés",
       "duree_secondes": 600
     },
     {
@@ -960,6 +1154,24 @@
       "categorie": "clubs",
       "sous_categorie": "roma",
       "titre": "AS Rome - Top 30 des joueurs les plus capés",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-club-schalke-buteurs-20",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "schalke-04",
+      "titre": "Schalke 04 - Top 20 des meilleurs buteurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-club-schalke-capes-30",
+      "version": "2026-12-19",
+      "sport": "football",
+      "categorie": "clubs",
+      "sous_categorie": "schalke-04",
+      "titre": "Schalke 04 - Top 30 des joueurs les plus capés",
       "duree_secondes": 600
     },
     {

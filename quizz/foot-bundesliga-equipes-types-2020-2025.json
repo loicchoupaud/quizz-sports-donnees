@@ -1,0 +1,814 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-equipes-types-2020-2025",
+  "type": "fixe",
+  "titre": "Bundesliga - Équipes types 2020-21 à 2025-26",
+  "type_indice": "Poste, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite les joueurs de l’équipe type de la Bundesliga de chaque saison, de 2020-21 à 2025-26 (2019-20 non décernée) (Team of the Season, vote officiel ; un joueur sélectionné plusieurs fois apparaît à chaque saison)",
+  "source": {
+    "nom": "Wikipédia EN (Bundesliga Awards, Team of the Season)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; contrôles : au moins 11 joueurs dont 1 gardien par saison, saisons consécutives)",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "bundesliga-eq-2020-21-manuel-neuer",
+      "indices": [
+        "Gardien",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-alphonso-davies",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Alphonso Davies",
+      "alias": [
+        "Davies"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-angelino",
+      "indices": [
+        "Défenseur",
+        "RB Leipzig"
+      ],
+      "affichee": "Angeliño",
+      "alias": [],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-mats-hummels",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-ridle-baku",
+      "indices": [
+        "Défenseur",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Ridle Baku",
+      "alias": [
+        "Baku"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-leon-goretzka",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Leon Goretzka",
+      "alias": [
+        "Goretzka"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-thomas-muller",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-joshua-kimmich",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Joshua Kimmich",
+      "alias": [
+        "Kimmich"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-andre-silva",
+      "indices": [
+        "Attaquant",
+        "Eintracht Francfort"
+      ],
+      "affichee": "André Silva",
+      "alias": [
+        "Silva"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2020-21-erling-haaland",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2020-2021"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-manuel-neuer",
+      "indices": [
+        "Gardien",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-alphonso-davies",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Alphonso Davies",
+      "alias": [
+        "Davies"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-evan-ndicka",
+      "indices": [
+        "Défenseur",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Evan Ndicka",
+      "alias": [
+        "Ndicka"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-nico-schlotterbeck",
+      "indices": [
+        "Défenseur",
+        "SC Fribourg"
+      ],
+      "affichee": "Nico Schlotterbeck",
+      "alias": [
+        "Schlotterbeck"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-david-raum",
+      "indices": [
+        "Défenseur",
+        "TSG Hoffenheim"
+      ],
+      "affichee": "David Raum",
+      "alias": [
+        "Raum"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-jude-bellingham",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-florian-wirtz",
+      "indices": [
+        "Milieu",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-joshua-kimmich",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Joshua Kimmich",
+      "alias": [
+        "Kimmich"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-erling-haaland",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-robert-lewandowski",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2021-22-christopher-nkunku",
+      "indices": [
+        "Attaquant",
+        "RB Leipzig"
+      ],
+      "affichee": "Christopher Nkunku",
+      "alias": [
+        "Nkunku"
+      ],
+      "section": "2021-2022"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-gregor-kobel",
+      "indices": [
+        "Gardien",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Gregor Kobel",
+      "alias": [
+        "Kobel"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-alphonso-davies",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Alphonso Davies",
+      "alias": [
+        "Davies"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-matthijs-de-ligt",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-nico-schlotterbeck",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Nico Schlotterbeck",
+      "alias": [
+        "Schlotterbeck"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-jeremie-frimpong",
+      "indices": [
+        "Défenseur",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Jeremie Frimpong",
+      "alias": [
+        "Frimpong"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-jude-bellingham",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-jamal-musiala",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-julian-brandt",
+      "indices": [
+        "Milieu",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Julian Brandt",
+      "alias": [
+        "Brandt"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-randal-kolo-muani",
+      "indices": [
+        "Attaquant",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Muani"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-niclas-fullkrug",
+      "indices": [
+        "Attaquant",
+        "Werder Brême"
+      ],
+      "affichee": "Niclas Füllkrug",
+      "alias": [
+        "Füllkrug"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2022-23-moussa-diaby",
+      "indices": [
+        "Attaquant",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Moussa Diaby",
+      "alias": [
+        "Diaby"
+      ],
+      "section": "2022-2023"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-gregor-kobel",
+      "indices": [
+        "Gardien",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Gregor Kobel",
+      "alias": [
+        "Kobel"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-alex-grimaldo",
+      "indices": [
+        "Défenseur",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Álex Grimaldo",
+      "alias": [
+        "Grimaldo"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-waldemar-anton",
+      "indices": [
+        "Défenseur",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Waldemar Anton",
+      "alias": [
+        "Anton"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-jonathan-tah",
+      "indices": [
+        "Défenseur",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Jonathan Tah",
+      "alias": [
+        "Tah"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-jeremie-frimpong",
+      "indices": [
+        "Défenseur",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Jeremie Frimpong",
+      "alias": [
+        "Frimpong"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-florian-wirtz",
+      "indices": [
+        "Milieu",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-granit-xhaka",
+      "indices": [
+        "Milieu",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Granit Xhaka",
+      "alias": [
+        "Xhaka"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-jamal-musiala",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-victor-boniface",
+      "indices": [
+        "Attaquant",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Victor Boniface",
+      "alias": [
+        "Boniface"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-harry-kane",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2023-24-serhou-guirassy",
+      "indices": [
+        "Attaquant",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Serhou Guirassy",
+      "alias": [
+        "Guirassy"
+      ],
+      "section": "2023-2024"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-robin-zentner",
+      "indices": [
+        "Gardien",
+        "Mayence 05"
+      ],
+      "affichee": "Robin Zentner",
+      "alias": [
+        "Zentner"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-jonathan-tah",
+      "indices": [
+        "Défenseur",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Jonathan Tah",
+      "alias": [
+        "Tah"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-dayot-upamecano",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Dayot Upamecano",
+      "alias": [
+        "Upamecano"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-nico-schlotterbeck",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Nico Schlotterbeck",
+      "alias": [
+        "Schlotterbeck"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-alphonso-davies",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Alphonso Davies",
+      "alias": [
+        "Davies"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-florian-wirtz",
+      "indices": [
+        "Milieu",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-jamal-musiala",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-michael-olise",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-hugo-ekitike",
+      "indices": [
+        "Attaquant",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Hugo Ekitike",
+      "alias": [
+        "Ekitike"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-harry-kane",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2024-25-serhou-guirassy",
+      "indices": [
+        "Attaquant",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Serhou Guirassy",
+      "alias": [
+        "Guirassy"
+      ],
+      "section": "2024-2025"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-gregor-kobel",
+      "indices": [
+        "Gardien",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Gregor Kobel",
+      "alias": [
+        "Kobel"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-nico-schlotterbeck",
+      "indices": [
+        "Défenseur",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Nico Schlotterbeck",
+      "alias": [
+        "Schlotterbeck"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-jonathan-tah",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Jonathan Tah",
+      "alias": [
+        "Tah"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-dayot-upamecano",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Dayot Upamecano",
+      "alias": [
+        "Upamecano"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-luka-vuskovic",
+      "indices": [
+        "Défenseur",
+        "Hambourg"
+      ],
+      "affichee": "Luka Vušković",
+      "alias": [
+        "Vušković"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-joshua-kimmich",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Joshua Kimmich",
+      "alias": [
+        "Kimmich"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-aleksandar-pavlovic",
+      "indices": [
+        "Milieu",
+        "Bayern Munich"
+      ],
+      "affichee": "Aleksandar Pavlović",
+      "alias": [
+        "Pavlović"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-angelo-stiller",
+      "indices": [
+        "Milieu",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Angelo Stiller",
+      "alias": [
+        "Stiller"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-luis-diaz",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-harry-kane",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ],
+      "section": "2025-2026"
+    },
+    {
+      "id": "bundesliga-eq-2025-26-michael-olise",
+      "indices": [
+        "Attaquant",
+        "Bayern Munich"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ],
+      "section": "2025-2026"
+    }
+  ],
+  "sous_categorie": "trophees",
+  "personnes": true
+}

@@ -1,0 +1,907 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-meilleur-buteur-saison",
+  "type": "fixe",
+  "titre": "Bundesliga - Meilleur buteur de chaque saison",
+  "type_indice": "Saison, club, buts",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur buteur de la Bundesliga de chaque saison depuis 1963-64 (ex æquo : tous les joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (pages de chaque saison de Bundesliga, section Top goalscorers)",
+    "repli": null,
+    "recoupement": "nom et total de buts de chaque saison identiques à la page des champions d’Allemagne (colonnes « Top scorer(s) » et « Goals »), 62 saisons sur 63 ; arbitrage 1965-66 : la page des champions dit Konietzka (26), la page de la saison dit Emmerich (31, Dortmund), retenu",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "bundesliga-meilleur-buteur-1963-64-uwe-seeler",
+      "indices": [
+        "1963-64",
+        "Hambourg",
+        "30"
+      ],
+      "affichee": "Uwe Seeler",
+      "alias": [
+        "Seeler"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1964-65-rudolf-brunnenmeier",
+      "indices": [
+        "1964-65",
+        "1860 Munich",
+        "24"
+      ],
+      "affichee": "Rudolf Brunnenmeier",
+      "alias": [
+        "Brunnenmeier"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1965-66-lothar-emmerich",
+      "indices": [
+        "1965-66",
+        "Borussia Dortmund",
+        "31"
+      ],
+      "affichee": "Lothar Emmerich",
+      "alias": [
+        "Emmerich"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1966-67-lothar-emmerich",
+      "indices": [
+        "1966-67",
+        "Borussia Dortmund",
+        "28"
+      ],
+      "affichee": "Lothar Emmerich",
+      "alias": [
+        "Emmerich"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1966-67-gerd-muller",
+      "indices": [
+        "1966-67",
+        "Bayern Munich",
+        "28"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1967-68-hannes-lohr",
+      "indices": [
+        "1967-68",
+        "FC Cologne",
+        "27"
+      ],
+      "affichee": "Hannes Löhr",
+      "alias": [
+        "Löhr"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1968-69-gerd-muller",
+      "indices": [
+        "1968-69",
+        "Bayern Munich",
+        "30"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1969-70-gerd-muller",
+      "indices": [
+        "1969-70",
+        "Bayern Munich",
+        "38"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1970-71-lothar-kobluhn",
+      "indices": [
+        "1970-71",
+        "Rot-Weiß Oberhausen",
+        "24"
+      ],
+      "affichee": "Lothar Kobluhn",
+      "alias": [
+        "Kobluhn"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1971-72-gerd-muller",
+      "indices": [
+        "1971-72",
+        "Bayern Munich",
+        "40"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1972-73-gerd-muller",
+      "indices": [
+        "1972-73",
+        "Bayern Munich",
+        "36"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1973-74-jupp-heynckes",
+      "indices": [
+        "1973-74",
+        "Borussia Mönchengladbach",
+        "30"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1973-74-gerd-muller",
+      "indices": [
+        "1973-74",
+        "Bayern Munich",
+        "30"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1974-75-jupp-heynckes",
+      "indices": [
+        "1974-75",
+        "Borussia Mönchengladbach",
+        "27"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1975-76-klaus-fischer",
+      "indices": [
+        "1975-76",
+        "Schalke 04",
+        "29"
+      ],
+      "affichee": "Klaus Fischer",
+      "alias": [
+        "Fischer"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1976-77-dieter-muller",
+      "indices": [
+        "1976-77",
+        "FC Cologne",
+        "34"
+      ],
+      "affichee": "Dieter Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1977-78-dieter-muller",
+      "indices": [
+        "1977-78",
+        "FC Cologne",
+        "24"
+      ],
+      "affichee": "Dieter Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1977-78-gerd-muller",
+      "indices": [
+        "1977-78",
+        "Bayern Munich",
+        "24"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1978-79-klaus-allofs",
+      "indices": [
+        "1978-79",
+        "Fortuna Düsseldorf",
+        "22"
+      ],
+      "affichee": "Klaus Allofs",
+      "alias": [
+        "Allofs"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1979-80-karl-heinz-rummenigge",
+      "indices": [
+        "1979-80",
+        "Bayern Munich",
+        "26"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1980-81-karl-heinz-rummenigge",
+      "indices": [
+        "1980-81",
+        "Bayern Munich",
+        "29"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1981-82-horst-hrubesch",
+      "indices": [
+        "1981-82",
+        "Hambourg",
+        "27"
+      ],
+      "affichee": "Horst Hrubesch",
+      "alias": [
+        "Hrubesch"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1982-83-rudi-voller",
+      "indices": [
+        "1982-83",
+        "Werder Brême",
+        "23"
+      ],
+      "affichee": "Rudi Völler",
+      "alias": [
+        "Völler"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1983-84-karl-heinz-rummenigge",
+      "indices": [
+        "1983-84",
+        "Bayern Munich",
+        "26"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1984-85-klaus-allofs",
+      "indices": [
+        "1984-85",
+        "FC Cologne",
+        "26"
+      ],
+      "affichee": "Klaus Allofs",
+      "alias": [
+        "Allofs"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1985-86-stefan-kuntz",
+      "indices": [
+        "1985-86",
+        "VfL Bochum",
+        "22"
+      ],
+      "affichee": "Stefan Kuntz",
+      "alias": [
+        "Kuntz"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1986-87-uwe-rahn",
+      "indices": [
+        "1986-87",
+        "Borussia Mönchengladbach",
+        "24"
+      ],
+      "affichee": "Uwe Rahn",
+      "alias": [
+        "Rahn"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1987-88-jurgen-klinsmann",
+      "indices": [
+        "1987-88",
+        "VfB Stuttgart",
+        "19"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1988-89-thomas-allofs",
+      "indices": [
+        "1988-89",
+        "FC Cologne",
+        "17"
+      ],
+      "affichee": "Thomas Allofs",
+      "alias": [
+        "Allofs"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1988-89-roland-wohlfarth",
+      "indices": [
+        "1988-89",
+        "Bayern Munich",
+        "17"
+      ],
+      "affichee": "Roland Wohlfarth",
+      "alias": [
+        "Wohlfarth"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1989-90-jorn-andersen",
+      "indices": [
+        "1989-90",
+        "Eintracht Francfort",
+        "18"
+      ],
+      "affichee": "Jørn Andersen",
+      "alias": [
+        "Andersen"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1990-91-roland-wohlfarth",
+      "indices": [
+        "1990-91",
+        "Bayern Munich",
+        "21"
+      ],
+      "affichee": "Roland Wohlfarth",
+      "alias": [
+        "Wohlfarth"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1991-92-fritz-walter",
+      "indices": [
+        "1991-92",
+        "VfB Stuttgart",
+        "22"
+      ],
+      "affichee": "Fritz Walter",
+      "alias": [
+        "Walter"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1992-93-ulf-kirsten",
+      "indices": [
+        "1992-93",
+        "Bayer Leverkusen",
+        "20"
+      ],
+      "affichee": "Ulf Kirsten",
+      "alias": [
+        "Kirsten"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1992-93-tony-yeboah",
+      "indices": [
+        "1992-93",
+        "Eintracht Francfort",
+        "20"
+      ],
+      "affichee": "Tony Yeboah",
+      "alias": [
+        "Yeboah"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1993-94-stefan-kuntz",
+      "indices": [
+        "1993-94",
+        "Kaiserslautern",
+        "18"
+      ],
+      "affichee": "Stefan Kuntz",
+      "alias": [
+        "Kuntz"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1993-94-tony-yeboah",
+      "indices": [
+        "1993-94",
+        "Eintracht Francfort",
+        "18"
+      ],
+      "affichee": "Tony Yeboah",
+      "alias": [
+        "Yeboah"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1994-95-mario-basler",
+      "indices": [
+        "1994-95",
+        "Werder Brême",
+        "20"
+      ],
+      "affichee": "Mario Basler",
+      "alias": [
+        "Basler"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1994-95-heiko-herrlich",
+      "indices": [
+        "1994-95",
+        "Borussia Mönchengladbach",
+        "20"
+      ],
+      "affichee": "Heiko Herrlich",
+      "alias": [
+        "Herrlich"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1995-96-fredi-bobic",
+      "indices": [
+        "1995-96",
+        "VfB Stuttgart",
+        "17"
+      ],
+      "affichee": "Fredi Bobic",
+      "alias": [
+        "Bobic"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1996-97-ulf-kirsten",
+      "indices": [
+        "1996-97",
+        "Bayer Leverkusen",
+        "22"
+      ],
+      "affichee": "Ulf Kirsten",
+      "alias": [
+        "Kirsten"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1997-98-ulf-kirsten",
+      "indices": [
+        "1997-98",
+        "Bayer Leverkusen",
+        "22"
+      ],
+      "affichee": "Ulf Kirsten",
+      "alias": [
+        "Kirsten"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1998-99-michael-preetz",
+      "indices": [
+        "1998-99",
+        "Hertha Berlin",
+        "23"
+      ],
+      "affichee": "Michael Preetz",
+      "alias": [
+        "Preetz"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-1999-00-martin-max",
+      "indices": [
+        "1999-00",
+        "1860 Munich",
+        "19"
+      ],
+      "affichee": "Martin Max",
+      "alias": [
+        "Max"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2000-01-sergej-barbarez",
+      "indices": [
+        "2000-01",
+        "Hambourg",
+        "22"
+      ],
+      "affichee": "Sergej Barbarez",
+      "alias": [
+        "Barbarez"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2000-01-ebbe-sand",
+      "indices": [
+        "2000-01",
+        "Schalke 04",
+        "22"
+      ],
+      "affichee": "Ebbe Sand",
+      "alias": [
+        "Sand"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2001-02-marcio-amoroso",
+      "indices": [
+        "2001-02",
+        "Borussia Dortmund",
+        "18"
+      ],
+      "affichee": "Márcio Amoroso",
+      "alias": [
+        "Amoroso"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2001-02-martin-max",
+      "indices": [
+        "2001-02",
+        "1860 Munich",
+        "18"
+      ],
+      "affichee": "Martin Max",
+      "alias": [
+        "Max"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2002-03-thomas-christiansen",
+      "indices": [
+        "2002-03",
+        "VfL Bochum",
+        "21"
+      ],
+      "affichee": "Thomas Christiansen",
+      "alias": [
+        "Christiansen"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2002-03-giovane-elber",
+      "indices": [
+        "2002-03",
+        "Bayern Munich",
+        "21"
+      ],
+      "affichee": "Giovane Élber",
+      "alias": [
+        "Élber"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2003-04-ailton",
+      "indices": [
+        "2003-04",
+        "Werder Brême",
+        "28"
+      ],
+      "affichee": "Aílton",
+      "alias": []
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2004-05-marek-mintal",
+      "indices": [
+        "2004-05",
+        "FC Nuremberg",
+        "24"
+      ],
+      "affichee": "Marek Mintál",
+      "alias": [
+        "Mintál"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2005-06-miroslav-klose",
+      "indices": [
+        "2005-06",
+        "Werder Brême",
+        "25"
+      ],
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2006-07-theofanis-gekas",
+      "indices": [
+        "2006-07",
+        "VfL Bochum",
+        "20"
+      ],
+      "affichee": "Theofanis Gekas",
+      "alias": [
+        "Gekas"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2007-08-luca-toni",
+      "indices": [
+        "2007-08",
+        "Bayern Munich",
+        "24"
+      ],
+      "affichee": "Luca Toni",
+      "alias": [
+        "Toni"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2008-09-grafite",
+      "indices": [
+        "2008-09",
+        "VfL Wolfsburg",
+        "28"
+      ],
+      "affichee": "Grafite",
+      "alias": []
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2009-10-edin-dzeko",
+      "indices": [
+        "2009-10",
+        "VfL Wolfsburg",
+        "22"
+      ],
+      "affichee": "Edin Džeko",
+      "alias": [
+        "Džeko"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2010-11-mario-gomez",
+      "indices": [
+        "2010-11",
+        "Bayern Munich",
+        "28"
+      ],
+      "affichee": "Mario Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2011-12-klaas-jan-huntelaar",
+      "indices": [
+        "2011-12",
+        "Schalke 04",
+        "29"
+      ],
+      "affichee": "Klaas-Jan Huntelaar",
+      "alias": [
+        "Huntelaar"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2012-13-stefan-kiessling",
+      "indices": [
+        "2012-13",
+        "Bayer Leverkusen",
+        "25"
+      ],
+      "affichee": "Stefan Kießling",
+      "alias": [
+        "Kießling"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2013-14-lewandowski-robert-robert-lewandowski",
+      "indices": [
+        "2013-14",
+        "Borussia Dortmund",
+        "20"
+      ],
+      "affichee": "Lewandowski, Robert Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2014-15-alexander-meier",
+      "indices": [
+        "2014-15",
+        "Eintracht Francfort",
+        "19"
+      ],
+      "affichee": "Alexander Meier",
+      "alias": [
+        "Meier"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2015-16-robert-lewandowski",
+      "indices": [
+        "2015-16",
+        "Bayern Munich",
+        "30"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2016-17-pierre-emerick-aubameyang",
+      "indices": [
+        "2016-17",
+        "Borussia Dortmund",
+        "31"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2017-18-robert-lewandowski",
+      "indices": [
+        "2017-18",
+        "Bayern Munich",
+        "29"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2018-19-robert-lewandowski",
+      "indices": [
+        "2018-19",
+        "Bayern Munich",
+        "22"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2019-20-robert-lewandowski",
+      "indices": [
+        "2019-20",
+        "Bayern Munich",
+        "34"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2020-21-robert-lewandowski",
+      "indices": [
+        "2020-21",
+        "Bayern Munich",
+        "41"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2021-22-robert-lewandowski",
+      "indices": [
+        "2021-22",
+        "Bayern Munich",
+        "35"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2022-23-niclas-fullkrug",
+      "indices": [
+        "2022-23",
+        "Werder Brême",
+        "16"
+      ],
+      "affichee": "Niclas Füllkrug",
+      "alias": [
+        "Füllkrug"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2022-23-christopher-nkunku",
+      "indices": [
+        "2022-23",
+        "RB Leipzig",
+        "16"
+      ],
+      "affichee": "Christopher Nkunku",
+      "alias": [
+        "Nkunku"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2023-24-harry-kane",
+      "indices": [
+        "2023-24",
+        "Bayern Munich",
+        "36"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2024-25-harry-kane",
+      "indices": [
+        "2024-25",
+        "Bayern Munich",
+        "26"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "bundesliga-meilleur-buteur-2025-26-harry-kane",
+      "indices": [
+        "2025-26",
+        "Bayern Munich",
+        "36"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

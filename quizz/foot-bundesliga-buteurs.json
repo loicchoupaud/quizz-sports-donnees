@@ -1,0 +1,412 @@
+{
+  "version": "2026-12-19",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "tolerance_fautes": 0,
+  "id": "foot-bundesliga-buteurs",
+  "type": "vivant",
+  "titre": "Bundesliga - Meilleurs buteurs de l’histoire (30)",
+  "type_indice": "Buts, pays, années en Bundesliga, clubs",
+  "question": "Cite les 30 meilleurs buteurs de l’histoire de la Bundesliga (classement au 19 décembre 2026 ; ex æquo : tous les joueurs)",
+  "source": {
+    "nom": "Wikipédia EN (List of Bundesliga top scorers)",
+    "repli": null,
+    "recoupement": "contrôle interne (somme des buts par club = total) ; 10 premiers recoupés avec le classement de la page Bundesliga (mêmes buts et mêmes matchs)",
+    "date_import": "2026-12-19"
+  },
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "bundesliga-buteur-gerd-muller",
+      "indices": [
+        "365",
+        "GER",
+        "1965-1979",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-robert-lewandowski",
+      "indices": [
+        "312",
+        "POL",
+        "2010-2022",
+        "Borussia Dortmund, Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-klaus-fischer",
+      "indices": [
+        "268",
+        "GER",
+        "1968-1988",
+        "1860 Munich, Schalke 04, FC Cologne, VfL Bochum"
+      ],
+      "affichee": "Klaus Fischer",
+      "alias": [
+        "Fischer"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-jupp-heynckes",
+      "indices": [
+        "220",
+        "GER",
+        "1965-1978",
+        "Borussia Mönchengladbach, Hanovre 96"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-manfred-burgsmuller",
+      "indices": [
+        "213",
+        "GER",
+        "1969-1990",
+        "Rot-Weiss Essen, Borussia Dortmund, FC Nuremberg, Werder Brême"
+      ],
+      "affichee": "Manfred Burgsmüller",
+      "alias": [
+        "Burgsmüller"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-claudio-pizarro",
+      "indices": [
+        "197",
+        "PER",
+        "1999-2020",
+        "Werder Brême, Bayern Munich, FC Cologne"
+      ],
+      "affichee": "Claudio Pizarro",
+      "alias": [
+        "Pizarro"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-ulf-kirsten",
+      "indices": [
+        "181",
+        "GER",
+        "1990-2003",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Ulf Kirsten",
+      "alias": [
+        "Kirsten"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-stefan-kuntz",
+      "indices": [
+        "179",
+        "GER",
+        "1983-1999",
+        "VfL Bochum, KFC Uerdingen, Kaiserslautern, Arminia Bielefeld"
+      ],
+      "affichee": "Stefan Kuntz",
+      "alias": [
+        "Kuntz"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-dieter-muller",
+      "indices": [
+        "177",
+        "GER",
+        "1973-1986",
+        "Kickers Offenbach, FC Cologne, VfB Stuttgart, 1. FC Sarrebruck"
+      ],
+      "affichee": "Dieter Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-klaus-allofs",
+      "indices": [
+        "177",
+        "GER",
+        "1975-1993",
+        "Fortuna Düsseldorf, FC Cologne, Werder Brême"
+      ],
+      "affichee": "Klaus Allofs",
+      "alias": [
+        "Allofs"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-mario-gomez",
+      "indices": [
+        "170",
+        "GER",
+        "2004-2019",
+        "VfB Stuttgart, Bayern Munich, VfL Wolfsburg"
+      ],
+      "affichee": "Mario Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-hannes-lohr",
+      "indices": [
+        "166",
+        "GER",
+        "1964-1977",
+        "FC Cologne"
+      ],
+      "affichee": "Hannes Löhr",
+      "alias": [
+        "Löhr"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-karl-heinz-rummenigge",
+      "indices": [
+        "162",
+        "GER",
+        "1974-1984",
+        "Bayern Munich"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-bernd-holzenbein",
+      "indices": [
+        "160",
+        "GER",
+        "1967-1981",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Bernd Hölzenbein",
+      "alias": [
+        "Hölzenbein"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-fritz-walter",
+      "indices": [
+        "157",
+        "GER",
+        "1983-1996",
+        "Waldhof Mannheim, VfB Stuttgart, Arminia Bielefeld"
+      ],
+      "affichee": "Fritz Walter",
+      "alias": [
+        "Walter"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-marco-reus",
+      "indices": [
+        "156",
+        "GER",
+        "2009-2024",
+        "Borussia Mönchengladbach, Borussia Dortmund"
+      ],
+      "affichee": "Marco Reus",
+      "alias": [
+        "Reus"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-thomas-muller",
+      "indices": [
+        "150",
+        "GER",
+        "2008-2025",
+        "Bayern Munich"
+      ],
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-thomas-allofs",
+      "indices": [
+        "148",
+        "GER",
+        "1978-1992",
+        "Fortuna Düsseldorf, Kaiserslautern, FC Cologne"
+      ],
+      "affichee": "Thomas Allofs",
+      "alias": [
+        "Allofs"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-stefan-kiessling",
+      "indices": [
+        "144",
+        "GER",
+        "2003-2018",
+        "FC Nuremberg, Bayer Leverkusen"
+      ],
+      "affichee": "Stefan Kießling",
+      "alias": [
+        "Kießling"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-andrej-kramaric",
+      "indices": [
+        "141",
+        "CRO",
+        "2016-2026",
+        "TSG Hoffenheim"
+      ],
+      "affichee": "Andrej Kramarić",
+      "alias": [
+        "Kramarić"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-bernd-nickel",
+      "indices": [
+        "141",
+        "GER",
+        "1968-1983",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Bernd Nickel",
+      "alias": [
+        "Nickel"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-uwe-seeler",
+      "indices": [
+        "137",
+        "GER",
+        "1963-1972",
+        "Hambourg"
+      ],
+      "affichee": "Uwe Seeler",
+      "alias": [
+        "Seeler"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-horst-hrubesch",
+      "indices": [
+        "136",
+        "GER",
+        "1975-1985",
+        "Rot-Weiss Essen, Hambourg, Borussia Dortmund"
+      ],
+      "affichee": "Horst Hrubesch",
+      "alias": [
+        "Hrubesch"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-giovane-elber",
+      "indices": [
+        "133",
+        "BRA",
+        "1994-2005",
+        "VfB Stuttgart, Bayern Munich, Borussia Mönchengladbach"
+      ],
+      "affichee": "Giovane Élber",
+      "alias": [
+        "Élber"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-rudi-voller",
+      "indices": [
+        "132",
+        "GER",
+        "1980-1996",
+        "1860 Munich, Werder Brême, Bayer Leverkusen"
+      ],
+      "affichee": "Rudi Völler",
+      "alias": [
+        "Völler"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-michael-zorc",
+      "indices": [
+        "131",
+        "GER",
+        "1981-1998",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Michael Zorc",
+      "alias": [
+        "Zorc"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-karl-allgower",
+      "indices": [
+        "129",
+        "GER",
+        "1980-1991",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Karl Allgöwer",
+      "alias": [
+        "Allgöwer"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-dieter-hoeness",
+      "indices": [
+        "127",
+        "GER",
+        "1977-1987",
+        "Bayern Munich, VfB Stuttgart"
+      ],
+      "affichee": "Dieter Hoeneß",
+      "alias": [
+        "Hoeneß"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-vedad-ibisevic",
+      "indices": [
+        "127",
+        "BIH",
+        "2006-2020",
+        "Alemannia Aix-la-Chapelle, TSG Hoffenheim, VfB Stuttgart, Hertha Berlin, Schalke 04"
+      ],
+      "affichee": "Vedad Ibišević",
+      "alias": [
+        "Ibišević"
+      ]
+    },
+    {
+      "id": "bundesliga-buteur-martin-max",
+      "indices": [
+        "126",
+        "GER",
+        "1989-2004",
+        "Borussia Mönchengladbach, Schalke 04, 1860 Munich, Hansa Rostock"
+      ],
+      "affichee": "Martin Max",
+      "alias": [
+        "Max"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}
