@@ -1,0 +1,141 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-the-best-joueuse",
+  "titre": "FIFA The Best - Joueuses vainqueures",
+  "type_indice": "Année, pays, club",
+  "question": "Cite toutes les vainqueures du prix FIFA The Best de la joueuse, édition par édition depuis 2016",
+  "jusqu_a_edition": "2025",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (The Best FIFA Football Awards)",
+    "repli": null,
+    "recoupement": "pas de 2e source indépendante",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "best-joueuse-2016",
+      "indices": [
+        "2016",
+        "USA",
+        "Houston Dash"
+      ],
+      "affichee": "Carli Lloyd",
+      "alias": [
+        "Lloyd"
+      ]
+    },
+    {
+      "id": "best-joueuse-2017",
+      "indices": [
+        "2017",
+        "NED",
+        "FC Rosengård / FC Barcelone"
+      ],
+      "affichee": "Lieke Martens",
+      "alias": [
+        "Martens"
+      ]
+    },
+    {
+      "id": "best-joueuse-2018",
+      "indices": [
+        "2018",
+        "BRA",
+        "Pride d'Orlando"
+      ],
+      "affichee": "Marta",
+      "alias": []
+    },
+    {
+      "id": "best-joueuse-2019",
+      "indices": [
+        "2019",
+        "USA",
+        "Reign FC de Seattle"
+      ],
+      "affichee": "Megan Rapinoe",
+      "alias": [
+        "Rapinoe"
+      ]
+    },
+    {
+      "id": "best-joueuse-2020",
+      "indices": [
+        "2020",
+        "ENG",
+        "Olympique lyonnais / Man. City"
+      ],
+      "affichee": "Lucy Bronze",
+      "alias": [
+        "Bronze"
+      ]
+    },
+    {
+      "id": "best-joueuse-2021",
+      "indices": [
+        "2021",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "best-joueuse-2022",
+      "indices": [
+        "2022",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "best-joueuse-2023",
+      "indices": [
+        "2023",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "best-joueuse-2024",
+      "indices": [
+        "2024",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "best-joueuse-2025",
+      "indices": [
+        "2025",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    }
+  ],
+  "sous_categorie": "fifa-the-best",
+  "personnes": true
+}

@@ -1,0 +1,90 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-kopa-clubs",
+  "titre": "Trophée Kopa - Clubs des vainqueurs",
+  "type_indice": "Nombre de victoires",
+  "question": "Cite tous les clubs dont un joueur a remporté le Trophée Kopa depuis 2018 (un lauréat passé par deux clubs dans l’année compte pour chacun)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Kopa, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "club-fc-barcelone",
+      "indices": [
+        "5 victoires"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "club-paris-saint-germain",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "club-ajax",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "club-juventus",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "club-borussia-dortmund",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "club-real-madrid",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-kopa"
+}

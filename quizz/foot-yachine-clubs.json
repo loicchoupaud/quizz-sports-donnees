@@ -1,0 +1,97 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-yachine-clubs",
+  "titre": "Trophée Yachine - Clubs des vainqueurs",
+  "type_indice": "Nombre de victoires",
+  "question": "Cite tous les clubs dont un joueur a remporté le Trophée Yachine depuis 2019 (un lauréat passé par deux clubs dans l’année compte pour chacun)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Yachine, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "club-paris-saint-germain",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "club-aston-villa",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Aston Villa",
+      "alias": [
+        "Aston Villa FC",
+        "Villa"
+      ]
+    },
+    {
+      "id": "club-liverpool",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "club-ac-milan",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "club-real-madrid",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "club-manchester-city",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City"
+      ]
+    },
+    {
+      "id": "club-athletic-bilbao",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Athletic Bilbao",
+      "alias": [
+        "Athletic Club",
+        "Athletic",
+        "Bilbao"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-yachine"
+}

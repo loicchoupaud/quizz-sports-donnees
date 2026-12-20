@@ -1,0 +1,62 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-gerd-muller-pays",
+  "titre": "Trophée Gerd Müller - Pays des vainqueurs",
+  "type_indice": "Nombre de victoires",
+  "question": "Cite tous les pays qui ont donné au moins un vainqueur du Trophée Gerd Müller depuis 2021",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Gerd Müller)",
+    "repli": null,
+    "recoupement": "pas de 2e source indépendante",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "pays-POL",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Pologne",
+      "alias": []
+    },
+    {
+      "id": "pays-ENG",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "pays-NOR",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Norvège",
+      "alias": []
+    },
+    {
+      "id": "pays-FRA",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "pays-SWE",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "trophee-gerd-muller"
+}

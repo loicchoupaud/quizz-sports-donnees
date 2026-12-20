@@ -1,0 +1,107 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-yachine-vainqueurs",
+  "titre": "Trophée Yachine - Tous les vainqueurs",
+  "type_indice": "Année, pays, club",
+  "question": "Cite tous les vainqueurs du Trophée Yachine depuis 2019 (2020 : non attribué), édition par édition",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Yachine, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "yachine-2019",
+      "indices": [
+        "2019",
+        "BRA",
+        "Liverpool FC"
+      ],
+      "affichee": "Alisson Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "yachine-2021",
+      "indices": [
+        "2021",
+        "ITA",
+        "AC Milan / Paris Saint-Germain"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "yachine-2022",
+      "indices": [
+        "2022",
+        "BEL",
+        "Real Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "yachine-2023",
+      "indices": [
+        "2023",
+        "ARG",
+        "Aston Villa"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "yachine-2024",
+      "indices": [
+        "2024",
+        "ARG",
+        "Aston Villa"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "yachine-2025",
+      "indices": [
+        "2025",
+        "ITA",
+        "Manchester City / Paris Saint-Germain"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "yachine-2026",
+      "indices": [
+        "2026",
+        "ESP",
+        "Athletic Club"
+      ],
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-yachine",
+  "personnes": true
+}

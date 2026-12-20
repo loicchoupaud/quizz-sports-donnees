@@ -1,0 +1,56 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-kopa-pays",
+  "titre": "Trophée Kopa - Pays des vainqueurs",
+  "type_indice": "Nombre de victoires",
+  "question": "Cite tous les pays qui ont donné au moins un vainqueur du Trophée Kopa depuis 2018",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Kopa, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "pays-ESP",
+      "indices": [
+        "5 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "pays-FRA",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "pays-NED",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "pays-ENG",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Angleterre",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "trophee-kopa"
+}

@@ -1,0 +1,270 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-ballon-dor-clubs",
+  "titre": "Ballon d’or - Clubs des vainqueurs",
+  "type_indice": "Nombre de victoires",
+  "question": "Cite tous les clubs dont un joueur a remporté le Ballon d’or depuis 1956 (un lauréat passé par deux clubs dans l’année compte pour chacun)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Ballon d’or)",
+    "repli": null,
+    "recoupement": "RSSSF (vainqueurs)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "club-fc-barcelone",
+      "indices": [
+        "15 victoires"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "club-real-madrid",
+      "indices": [
+        "12 victoires"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "club-juventus",
+      "indices": [
+        "9 victoires"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "club-ac-milan",
+      "indices": [
+        "8 victoires"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "club-bayern-munich",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "club-manchester-united",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "club-paris-saint-germain",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "club-inter-milan",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "club-ajax",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "club-dynamo-kiev",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Dynamo Kiev",
+      "alias": [
+        "Dinamo Kiev",
+        "Dynamo Kyiv"
+      ]
+    },
+    {
+      "id": "club-hambourg-sv",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Hambourg SV",
+      "alias": [
+        "Hambourg",
+        "Hamburg",
+        "Hamburger SV",
+        "HSV"
+      ]
+    },
+    {
+      "id": "club-blackpool-fc",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Blackpool FC",
+      "alias": []
+    },
+    {
+      "id": "club-dukla-prague",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Dukla Prague",
+      "alias": []
+    },
+    {
+      "id": "club-dynamo-moscou",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Dynamo Moscou",
+      "alias": []
+    },
+    {
+      "id": "club-benfica",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Benfica",
+      "alias": [
+        "SL Benfica",
+        "Benfica Lisbonne"
+      ]
+    },
+    {
+      "id": "club-ferencvaros-tc",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Ferencváros TC",
+      "alias": [
+        "Ferencváros",
+        "Ferencvaros"
+      ]
+    },
+    {
+      "id": "club-borussia-monchengladbach",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Mönchengladbach",
+        "Gladbach",
+        "Borussia M'gladbach"
+      ]
+    },
+    {
+      "id": "club-psv-eindhoven",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "PSV Eindhoven",
+      "alias": [
+        "PSV"
+      ]
+    },
+    {
+      "id": "club-olympique-de-marseille",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "club-borussia-dortmund",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "club-liverpool",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "club-inter-miami-cf",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Inter Miami CF",
+      "alias": [
+        "Inter Miami"
+      ]
+    },
+    {
+      "id": "club-manchester-city",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City"
+      ]
+    }
+  ],
+  "sous_categorie": "ballon-dor"
+}

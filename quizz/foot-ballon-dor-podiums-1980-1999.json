@@ -1,0 +1,755 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-ballon-dor-podiums-1980-1999",
+  "titre": "Ballon d’or - Podiums 1980-1999",
+  "type_indice": "Pays, rang",
+  "question": "Cite les trois premiers du Ballon d’or de chaque édition de 1980 à 1999",
+  "jusqu_a_edition": "1999",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "RSSSF (podiums) ; vainqueurs et podiums déjà publiés",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "bo-podium-1980-1-karl-heinz-rummenigge",
+      "section": "1980",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bo-podium-1980-2-bernd-schuster",
+      "section": "1980",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Bernd Schuster",
+      "alias": [
+        "Schuster"
+      ]
+    },
+    {
+      "id": "bo-podium-1980-3-michel-platini",
+      "section": "1980",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "bo-podium-1981-1-karl-heinz-rummenigge",
+      "section": "1981",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bo-podium-1981-2-paul-breitner",
+      "section": "1981",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Paul Breitner",
+      "alias": [
+        "Breitner"
+      ]
+    },
+    {
+      "id": "bo-podium-1981-3-bernd-schuster",
+      "section": "1981",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Bernd Schuster",
+      "alias": [
+        "Schuster"
+      ]
+    },
+    {
+      "id": "bo-podium-1982-1-paolo-rossi",
+      "section": "1982",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "bo-podium-1982-2-alain-giresse",
+      "section": "1982",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Alain Giresse",
+      "alias": [
+        "Giresse"
+      ]
+    },
+    {
+      "id": "bo-podium-1982-3-zbigniew-boniek",
+      "section": "1982",
+      "indices": [
+        "POL",
+        "3e"
+      ],
+      "affichee": "Zbigniew Boniek",
+      "alias": [
+        "Boniek"
+      ]
+    },
+    {
+      "id": "bo-podium-1983-1-michel-platini",
+      "section": "1983",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "bo-podium-1983-2-kenny-dalglish",
+      "section": "1983",
+      "indices": [
+        "SCO",
+        "2e"
+      ],
+      "affichee": "Kenny Dalglish",
+      "alias": [
+        "Dalglish"
+      ]
+    },
+    {
+      "id": "bo-podium-1983-3-allan-simonsen",
+      "section": "1983",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Allan Simonsen",
+      "alias": [
+        "Simonsen"
+      ]
+    },
+    {
+      "id": "bo-podium-1984-1-michel-platini",
+      "section": "1984",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "bo-podium-1984-2-jean-tigana",
+      "section": "1984",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Jean Tigana",
+      "alias": [
+        "Tigana"
+      ]
+    },
+    {
+      "id": "bo-podium-1984-3-preben-elkjaer-larsen",
+      "section": "1984",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Preben Elkjær Larsen",
+      "alias": [
+        "Larsen"
+      ]
+    },
+    {
+      "id": "bo-podium-1985-1-michel-platini",
+      "section": "1985",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "bo-podium-1985-2-preben-elkjaer-larsen",
+      "section": "1985",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Preben Elkjær Larsen",
+      "alias": [
+        "Larsen"
+      ]
+    },
+    {
+      "id": "bo-podium-1985-3-bernd-schuster",
+      "section": "1985",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Bernd Schuster",
+      "alias": [
+        "Schuster"
+      ]
+    },
+    {
+      "id": "bo-podium-1986-1-igor-belanov",
+      "section": "1986",
+      "indices": [
+        "URS",
+        "1er"
+      ],
+      "affichee": "Igor Belanov",
+      "alias": [
+        "Belanov"
+      ]
+    },
+    {
+      "id": "bo-podium-1986-2-gary-lineker",
+      "section": "1986",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Gary Lineker",
+      "alias": [
+        "Lineker"
+      ]
+    },
+    {
+      "id": "bo-podium-1986-3-emilio-butragueno",
+      "section": "1986",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Emilio Butragueño",
+      "alias": [
+        "Butragueño"
+      ]
+    },
+    {
+      "id": "bo-podium-1987-1-ruud-gullit",
+      "section": "1987",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Ruud Gullit",
+      "alias": [
+        "Gullit"
+      ]
+    },
+    {
+      "id": "bo-podium-1987-2-paulo-futre",
+      "section": "1987",
+      "indices": [
+        "POR",
+        "2e"
+      ],
+      "affichee": "Paulo Futre",
+      "alias": [
+        "Futre"
+      ]
+    },
+    {
+      "id": "bo-podium-1987-3-emilio-butragueno",
+      "section": "1987",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Emilio Butragueño",
+      "alias": [
+        "Butragueño"
+      ]
+    },
+    {
+      "id": "bo-podium-1988-1-marco-van-basten",
+      "section": "1988",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Van Basten",
+        "Basten"
+      ]
+    },
+    {
+      "id": "bo-podium-1988-2-ruud-gullit",
+      "section": "1988",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Ruud Gullit",
+      "alias": [
+        "Gullit"
+      ]
+    },
+    {
+      "id": "bo-podium-1988-3-frank-rijkaard",
+      "section": "1988",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard",
+        "Frank Rĳkaard"
+      ]
+    },
+    {
+      "id": "bo-podium-1989-1-marco-van-basten",
+      "section": "1989",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Van Basten",
+        "Basten"
+      ]
+    },
+    {
+      "id": "bo-podium-1989-2-franco-baresi",
+      "section": "1989",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Franco Baresi",
+      "alias": [
+        "Baresi"
+      ]
+    },
+    {
+      "id": "bo-podium-1989-3-frank-rijkaard",
+      "section": "1989",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard",
+        "Frank Rĳkaard"
+      ]
+    },
+    {
+      "id": "bo-podium-1990-1-lothar-matthaus",
+      "section": "1990",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Lothar Matthäus",
+      "alias": [
+        "Matthäus"
+      ]
+    },
+    {
+      "id": "bo-podium-1990-2-salvatore-schillaci",
+      "section": "1990",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Salvatore Schillaci",
+      "alias": [
+        "Schillaci"
+      ]
+    },
+    {
+      "id": "bo-podium-1990-3-andreas-brehme",
+      "section": "1990",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Andreas Brehme",
+      "alias": [
+        "Brehme"
+      ]
+    },
+    {
+      "id": "bo-podium-1991-1-jean-pierre-papin",
+      "section": "1991",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "bo-podium-1991-2-dejan-savicevic",
+      "section": "1991",
+      "indices": [
+        "YUG",
+        "2e"
+      ],
+      "affichee": "Dejan Savićević",
+      "alias": [
+        "Savićević"
+      ]
+    },
+    {
+      "id": "bo-podium-1991-2-darko-pancev",
+      "section": "1991",
+      "indices": [
+        "YUG",
+        "2e"
+      ],
+      "affichee": "Darko Pančev",
+      "alias": [
+        "Pančev"
+      ]
+    },
+    {
+      "id": "bo-podium-1991-2-lothar-matthaus",
+      "section": "1991",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Lothar Matthäus",
+      "alias": [
+        "Matthäus"
+      ]
+    },
+    {
+      "id": "bo-podium-1992-1-marco-van-basten",
+      "section": "1992",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Van Basten",
+        "Basten"
+      ]
+    },
+    {
+      "id": "bo-podium-1992-2-hristo-stoitchkov",
+      "section": "1992",
+      "indices": [
+        "BUL",
+        "2e"
+      ],
+      "affichee": "Hristo Stoitchkov",
+      "alias": [
+        "Stoitchkov"
+      ]
+    },
+    {
+      "id": "bo-podium-1992-3-dennis-bergkamp",
+      "section": "1992",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Dennis Bergkamp",
+      "alias": [
+        "Bergkamp"
+      ]
+    },
+    {
+      "id": "bo-podium-1993-1-roberto-baggio",
+      "section": "1993",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Roberto Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "bo-podium-1993-2-dennis-bergkamp",
+      "section": "1993",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Dennis Bergkamp",
+      "alias": [
+        "Bergkamp"
+      ]
+    },
+    {
+      "id": "bo-podium-1993-3-eric-cantona",
+      "section": "1993",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Éric Cantona",
+      "alias": [
+        "Cantona"
+      ]
+    },
+    {
+      "id": "bo-podium-1994-1-hristo-stoitchkov",
+      "section": "1994",
+      "indices": [
+        "BUL",
+        "1er"
+      ],
+      "affichee": "Hristo Stoitchkov",
+      "alias": [
+        "Stoitchkov"
+      ]
+    },
+    {
+      "id": "bo-podium-1994-2-roberto-baggio",
+      "section": "1994",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Roberto Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "bo-podium-1994-3-paolo-maldini",
+      "section": "1994",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Paolo Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    },
+    {
+      "id": "bo-podium-1995-1-george-weah",
+      "section": "1995",
+      "indices": [
+        "LBR",
+        "1er"
+      ],
+      "affichee": "George Weah",
+      "alias": [
+        "Weah"
+      ]
+    },
+    {
+      "id": "bo-podium-1995-2-jurgen-klinsmann",
+      "section": "1995",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ]
+    },
+    {
+      "id": "bo-podium-1995-3-jari-litmanen",
+      "section": "1995",
+      "indices": [
+        "FIN",
+        "3e"
+      ],
+      "affichee": "Jari Litmanen",
+      "alias": [
+        "Litmanen"
+      ]
+    },
+    {
+      "id": "bo-podium-1996-1-matthias-sammer",
+      "section": "1996",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Matthias Sammer",
+      "alias": [
+        "Sammer"
+      ]
+    },
+    {
+      "id": "bo-podium-1996-2-ronaldo",
+      "section": "1996",
+      "indices": [
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-1996-3-alan-shearer",
+      "section": "1996",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ]
+    },
+    {
+      "id": "bo-podium-1997-1-ronaldo",
+      "section": "1997",
+      "indices": [
+        "BRA",
+        "1er"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-1997-2-predrag-mijatovic",
+      "section": "1997",
+      "indices": [
+        "YUG",
+        "2e"
+      ],
+      "affichee": "Predrag Mijatović",
+      "alias": [
+        "Mijatović"
+      ]
+    },
+    {
+      "id": "bo-podium-1997-3-zinedine-zidane",
+      "section": "1997",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "bo-podium-1998-1-zinedine-zidane",
+      "section": "1998",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "bo-podium-1998-2-davor-suker",
+      "section": "1998",
+      "indices": [
+        "CRO",
+        "2e"
+      ],
+      "affichee": "Davor Šuker",
+      "alias": [
+        "Šuker"
+      ]
+    },
+    {
+      "id": "bo-podium-1998-3-ronaldo",
+      "section": "1998",
+      "indices": [
+        "BRA",
+        "3e"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-1999-1-rivaldo",
+      "section": "1999",
+      "indices": [
+        "BRA",
+        "1er"
+      ],
+      "affichee": "Rivaldo",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-1999-2-david-beckham",
+      "section": "1999",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "David Beckham",
+      "alias": [
+        "Beckham"
+      ]
+    },
+    {
+      "id": "bo-podium-1999-3-andriy-chevtchenko",
+      "section": "1999",
+      "indices": [
+        "UKR",
+        "3e"
+      ],
+      "affichee": "Andriy Chevtchenko",
+      "alias": [
+        "Chevtchenko",
+        "Shevchenko",
+        "Andriy Shevchenko",
+        "Andrei Shevchenko"
+      ]
+    }
+  ],
+  "sous_categorie": "ballon-dor",
+  "personnes": true
+}

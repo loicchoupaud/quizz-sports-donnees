@@ -1,0 +1,853 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-yachine-classes-2019-2029",
+  "titre": "Trophée Yachine - Gardiens classés 2019-2029",
+  "type_indice": "Pays, rang",
+  "question": "Cite tous les gardiens classés au Trophée Yachine (dix premiers de chaque édition depuis 2019 ; 2020 : non attribué)",
+  "jusqu_a_edition": "2029",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Yachine, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-1-alisson-becker",
+      "section": "2019",
+      "indices": [
+        "BRA",
+        "1er"
+      ],
+      "affichee": "Alisson Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-2-marc-andre-ter-stegen",
+      "section": "2019",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Marc-André ter Stegen",
+      "alias": [
+        "Stegen",
+        "ter Stegen"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-3-ederson",
+      "section": "2019",
+      "indices": [
+        "BRA",
+        "3e"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-4-jan-oblak",
+      "section": "2019",
+      "indices": [
+        "SVN",
+        "4e"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-5-hugo-lloris",
+      "section": "2019",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-6-manuel-neuer",
+      "section": "2019",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-7-andre-onana",
+      "section": "2019",
+      "indices": [
+        "CMR",
+        "7e"
+      ],
+      "affichee": "André Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-8-kepa-arrizabalaga",
+      "section": "2019",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Kepa Arrizabalaga",
+      "alias": [
+        "Arrizabalaga"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-9-wojciech-szczesny",
+      "section": "2019",
+      "indices": [
+        "POL",
+        "9e"
+      ],
+      "affichee": "Wojciech Szczęsny",
+      "alias": [
+        "Szczęsny"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2019-10-samir-handanovic",
+      "section": "2019",
+      "indices": [
+        "SVN",
+        "10e"
+      ],
+      "affichee": "Samir Handanovič",
+      "alias": [
+        "Handanovič"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-1-gianluigi-donnarumma",
+      "section": "2021",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-2-edouard-mendy",
+      "section": "2021",
+      "indices": [
+        "SEN",
+        "2e"
+      ],
+      "affichee": "Édouard Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-3-jan-oblak",
+      "section": "2021",
+      "indices": [
+        "SVN",
+        "3e"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-4-ederson",
+      "section": "2021",
+      "indices": [
+        "BRA",
+        "4e"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-5-manuel-neuer",
+      "section": "2021",
+      "indices": [
+        "GER",
+        "5e"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-6-emiliano-martinez",
+      "section": "2021",
+      "indices": [
+        "ARG",
+        "6e"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-7-kasper-schmeichel",
+      "section": "2021",
+      "indices": [
+        "DEN",
+        "7e"
+      ],
+      "affichee": "Kasper Schmeichel",
+      "alias": [
+        "Schmeichel"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-8-thibaut-courtois",
+      "section": "2021",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-8-keylor-navas",
+      "section": "2021",
+      "indices": [
+        "CRC",
+        "8e"
+      ],
+      "affichee": "Keylor Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2021-10-samir-handanovic",
+      "section": "2021",
+      "indices": [
+        "SVN",
+        "10e"
+      ],
+      "affichee": "Samir Handanovič",
+      "alias": [
+        "Handanovič"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-1-thibaut-courtois",
+      "section": "2022",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-2-alisson",
+      "section": "2022",
+      "indices": [
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-3-ederson",
+      "section": "2022",
+      "indices": [
+        "BRA",
+        "3e"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-4-edouard-mendy",
+      "section": "2022",
+      "indices": [
+        "SEN",
+        "4e"
+      ],
+      "affichee": "Édouard Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-5-mike-maignan",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-6-kevin-trapp",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Kevin Trapp",
+      "alias": [
+        "Trapp"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-7-manuel-neuer",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-8-jan-oblak",
+      "section": "2022",
+      "indices": [
+        "SVN",
+        "8e"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-8-yassine-bounou",
+      "section": "2022",
+      "indices": [
+        "MAR",
+        "8e"
+      ],
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2022-10-hugo-lloris",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-1-emiliano-martinez",
+      "section": "2023",
+      "indices": [
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-2-ederson",
+      "section": "2023",
+      "indices": [
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-3-yassine-bounou",
+      "section": "2023",
+      "indices": [
+        "MAR",
+        "3e"
+      ],
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-4-thibaut-courtois",
+      "section": "2023",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-5-marc-andre-ter-stegen",
+      "section": "2023",
+      "indices": [
+        "GER",
+        "5e"
+      ],
+      "affichee": "Marc-André ter Stegen",
+      "alias": [
+        "Stegen",
+        "ter Stegen"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-6-andre-onana",
+      "section": "2023",
+      "indices": [
+        "CMR",
+        "6e"
+      ],
+      "affichee": "André Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-7-dominik-livakovic",
+      "section": "2023",
+      "indices": [
+        "CRO",
+        "7e"
+      ],
+      "affichee": "Dominik Livaković",
+      "alias": [
+        "Livaković"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-8-aaron-ramsdale",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "8e"
+      ],
+      "affichee": "Aaron Ramsdale",
+      "alias": [
+        "Ramsdale"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-9-mike-maignan",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2023-10-brice-samba",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Brice Samba",
+      "alias": [
+        "Samba"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-1-emiliano-martinez",
+      "section": "2024",
+      "indices": [
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-2-unai-simon",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-3-andriy-lunin",
+      "section": "2024",
+      "indices": [
+        "UKR",
+        "3e"
+      ],
+      "affichee": "Andriy Lunin",
+      "alias": [
+        "Lunin"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-4-gianluigi-donnarumma",
+      "section": "2024",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-5-mike-maignan",
+      "section": "2024",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-6-yann-sommer",
+      "section": "2024",
+      "indices": [
+        "SUI",
+        "6e"
+      ],
+      "affichee": "Yann Sommer",
+      "alias": [
+        "Sommer"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-7-giorgi-mamardashvili",
+      "section": "2024",
+      "indices": [
+        "GEO",
+        "7e"
+      ],
+      "affichee": "Giorgi Mamardashvili",
+      "alias": [
+        "Mamardashvili"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-8-diogo-costa",
+      "section": "2024",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "Diogo Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-9-ronwen-williams",
+      "section": "2024",
+      "indices": [
+        "RSA",
+        "9e"
+      ],
+      "affichee": "Ronwen Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2024-10-gregor-kobel",
+      "section": "2024",
+      "indices": [
+        "SUI",
+        "10e"
+      ],
+      "affichee": "Gregor Kobel",
+      "alias": [
+        "Kobel"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-1-gianluigi-donnarumma",
+      "section": "2025",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-2-alisson",
+      "section": "2025",
+      "indices": [
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-3-yann-sommer",
+      "section": "2025",
+      "indices": [
+        "SUI",
+        "3e"
+      ],
+      "affichee": "Yann Sommer",
+      "alias": [
+        "Sommer"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-4-thibaut-courtois",
+      "section": "2025",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-5-yassine-bounou",
+      "section": "2025",
+      "indices": [
+        "MAR",
+        "5e"
+      ],
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-6-david-raya",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-7-jan-oblak",
+      "section": "2025",
+      "indices": [
+        "SVN",
+        "7e"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-8-emiliano-martinez",
+      "section": "2025",
+      "indices": [
+        "ARG",
+        "8e"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-9-lucas-chevalier",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Lucas Chevalier",
+      "alias": [
+        "Chevalier"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2025-10-matz-sels",
+      "section": "2025",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Matz Sels",
+      "alias": [
+        "Sels"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-1-unai-simon",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-2-david-raya",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-3-thibaut-courtois",
+      "section": "2026",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-4-matvei-safonov",
+      "section": "2026",
+      "indices": [
+        "RUS",
+        "4e"
+      ],
+      "affichee": "Matveï Safonov",
+      "alias": [
+        "Safonov"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-5-emiliano-martinez",
+      "section": "2026",
+      "indices": [
+        "ARG",
+        "5e"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-6-josimar-dias",
+      "section": "2026",
+      "indices": [
+        "CPV",
+        "6e"
+      ],
+      "affichee": "Josimar Dias",
+      "alias": [
+        "Dias"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-7-joan-garcia",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Joan García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-8-yassine-bounou",
+      "section": "2026",
+      "indices": [
+        "MAR",
+        "8e"
+      ],
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-9-edouard-mendy",
+      "section": "2026",
+      "indices": [
+        "SEN",
+        "9e"
+      ],
+      "affichee": "Édouard Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029-2026-10-gregor-kobel",
+      "section": "2026",
+      "indices": [
+        "SUI",
+        "10e"
+      ],
+      "affichee": "Gregor Kobel",
+      "alias": [
+        "Kobel"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-yachine",
+  "personnes": true
+}

@@ -1,0 +1,82 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-gerd-muller-clubs",
+  "titre": "Trophée Gerd Müller - Clubs des vainqueurs",
+  "type_indice": "Nombre de victoires",
+  "question": "Cite tous les clubs dont un joueur a remporté le Trophée Gerd Müller depuis 2021 (Lewandowski 2022 : Bayern ou Barça, le club de l’édition sur la page)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Gerd Müller)",
+    "repli": null,
+    "recoupement": "pas de 2e source indépendante",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "club-bayern-munich",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "club-fc-barcelone",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "club-manchester-city",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City"
+      ]
+    },
+    {
+      "id": "club-paris-saint-germain",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "club-sporting-cp",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Sporting CP",
+      "alias": [
+        "Sporting",
+        "Sporting Portugal",
+        "Sporting Lisbonne"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-gerd-muller"
+}

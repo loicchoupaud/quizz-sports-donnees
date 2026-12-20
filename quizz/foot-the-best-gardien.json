@@ -1,0 +1,127 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-the-best-gardien",
+  "titre": "FIFA The Best - Gardiens vainqueurs",
+  "type_indice": "Année, pays, club",
+  "question": "Cite tous les vainqueurs du prix FIFA The Best du gardien, édition par édition depuis 2017",
+  "jusqu_a_edition": "2025",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (The Best FIFA Football Awards)",
+    "repli": null,
+    "recoupement": "pas de 2e source indépendante",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "best-gardien-2017",
+      "indices": [
+        "2017",
+        "ITA",
+        "Juventus FC"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "best-gardien-2018",
+      "indices": [
+        "2018",
+        "BEL",
+        "Chelsea FC / Real Madrid"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "best-gardien-2019",
+      "indices": [
+        "2019",
+        "BRA",
+        "Liverpool FC"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "best-gardien-2020",
+      "indices": [
+        "2020",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "best-gardien-2021",
+      "indices": [
+        "2021",
+        "SEN",
+        "Chelsea FC"
+      ],
+      "affichee": "Édouard Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "best-gardien-2022",
+      "indices": [
+        "2022",
+        "ARG",
+        "Aston Villa"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "best-gardien-2023",
+      "indices": [
+        "2023",
+        "BRA",
+        "Manchester City"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "best-gardien-2024",
+      "indices": [
+        "2024",
+        "ARG",
+        "Aston Villa"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "best-gardien-2025",
+      "indices": [
+        "2025",
+        "ITA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    }
+  ],
+  "sous_categorie": "fifa-the-best",
+  "personnes": true
+}

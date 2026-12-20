@@ -1,0 +1,266 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-yachine-podiums",
+  "titre": "Trophée Yachine - Tous les podiums",
+  "type_indice": "Pays, rang",
+  "question": "Cite les trois premiers du Trophée Yachine de chaque édition depuis 2019 (2020 : non attribué)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Yachine, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "yachine-podium-2019-1-alisson-becker",
+      "section": "2019",
+      "indices": [
+        "BRA",
+        "1er"
+      ],
+      "affichee": "Alisson Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "yachine-podium-2019-2-marc-andre-ter-stegen",
+      "section": "2019",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Marc-André ter Stegen",
+      "alias": [
+        "Stegen",
+        "ter Stegen"
+      ]
+    },
+    {
+      "id": "yachine-podium-2019-3-ederson",
+      "section": "2019",
+      "indices": [
+        "BRA",
+        "3e"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "yachine-podium-2021-1-gianluigi-donnarumma",
+      "section": "2021",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "yachine-podium-2021-2-edouard-mendy",
+      "section": "2021",
+      "indices": [
+        "SEN",
+        "2e"
+      ],
+      "affichee": "Édouard Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "yachine-podium-2021-3-jan-oblak",
+      "section": "2021",
+      "indices": [
+        "SVN",
+        "3e"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "yachine-podium-2022-1-thibaut-courtois",
+      "section": "2022",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "yachine-podium-2022-2-alisson",
+      "section": "2022",
+      "indices": [
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "yachine-podium-2022-3-ederson",
+      "section": "2022",
+      "indices": [
+        "BRA",
+        "3e"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "yachine-podium-2023-1-emiliano-martinez",
+      "section": "2023",
+      "indices": [
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "yachine-podium-2023-2-ederson",
+      "section": "2023",
+      "indices": [
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Ederson",
+      "alias": []
+    },
+    {
+      "id": "yachine-podium-2023-3-yassine-bounou",
+      "section": "2023",
+      "indices": [
+        "MAR",
+        "3e"
+      ],
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "yachine-podium-2024-1-emiliano-martinez",
+      "section": "2024",
+      "indices": [
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "yachine-podium-2024-2-unai-simon",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    },
+    {
+      "id": "yachine-podium-2024-3-andriy-lunin",
+      "section": "2024",
+      "indices": [
+        "UKR",
+        "3e"
+      ],
+      "affichee": "Andriy Lunin",
+      "alias": [
+        "Lunin"
+      ]
+    },
+    {
+      "id": "yachine-podium-2025-1-gianluigi-donnarumma",
+      "section": "2025",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "yachine-podium-2025-2-alisson",
+      "section": "2025",
+      "indices": [
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "yachine-podium-2025-3-yann-sommer",
+      "section": "2025",
+      "indices": [
+        "SUI",
+        "3e"
+      ],
+      "affichee": "Yann Sommer",
+      "alias": [
+        "Sommer"
+      ]
+    },
+    {
+      "id": "yachine-podium-2026-1-unai-simon",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    },
+    {
+      "id": "yachine-podium-2026-2-david-raya",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ]
+    },
+    {
+      "id": "yachine-podium-2026-3-thibaut-courtois",
+      "section": "2026",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-yachine",
+  "personnes": true
+}

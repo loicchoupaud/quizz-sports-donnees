@@ -1,0 +1,311 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-ballon-dor-f-podiums",
+  "titre": "Ballon d’or féminin - Tous les podiums",
+  "type_indice": "Pays, rang",
+  "question": "Cite les trois premières du Ballon d’or féminin de chaque édition depuis 2018 (2020 : non attribué)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Ballon d’or féminin)",
+    "repli": null,
+    "recoupement": "podiums recoupés avec les pages d’édition",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "bof-podium-2018-1-ada-hegerberg",
+      "section": "2018",
+      "indices": [
+        "NOR",
+        "1er"
+      ],
+      "affichee": "Ada Hegerberg",
+      "alias": [
+        "Hegerberg"
+      ]
+    },
+    {
+      "id": "bof-podium-2018-2-pernille-harder",
+      "section": "2018",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Pernille Harder",
+      "alias": [
+        "Harder"
+      ]
+    },
+    {
+      "id": "bof-podium-2018-3-dzsenifer-marozsan",
+      "section": "2018",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Dzsenifer Marozsán",
+      "alias": [
+        "Marozsán"
+      ]
+    },
+    {
+      "id": "bof-podium-2019-1-megan-rapinoe",
+      "section": "2019",
+      "indices": [
+        "USA",
+        "1er"
+      ],
+      "affichee": "Megan Rapinoe",
+      "alias": [
+        "Rapinoe"
+      ]
+    },
+    {
+      "id": "bof-podium-2019-2-lucy-bronze",
+      "section": "2019",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Lucy Bronze",
+      "alias": [
+        "Bronze"
+      ]
+    },
+    {
+      "id": "bof-podium-2019-3-alex-morgan",
+      "section": "2019",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Alex Morgan",
+      "alias": [
+        "Morgan"
+      ]
+    },
+    {
+      "id": "bof-podium-2021-1-alexia-putellas",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "bof-podium-2021-2-jennifer-hermoso",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Jennifer Hermoso",
+      "alias": [
+        "Hermoso"
+      ]
+    },
+    {
+      "id": "bof-podium-2021-3-samantha-kerr",
+      "section": "2021",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Samantha Kerr",
+      "alias": [
+        "Kerr"
+      ]
+    },
+    {
+      "id": "bof-podium-2022-1-alexia-putellas",
+      "section": "2022",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "bof-podium-2022-2-beth-mead",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Beth Mead",
+      "alias": [
+        "Mead"
+      ]
+    },
+    {
+      "id": "bof-podium-2022-3-samantha-kerr",
+      "section": "2022",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Samantha Kerr",
+      "alias": [
+        "Kerr"
+      ]
+    },
+    {
+      "id": "bof-podium-2023-1-aitana-bonmati",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "bof-podium-2023-2-samantha-kerr",
+      "section": "2023",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Samantha Kerr",
+      "alias": [
+        "Kerr"
+      ]
+    },
+    {
+      "id": "bof-podium-2023-3-salma-paralluelo",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Salma Paralluelo",
+      "alias": [
+        "Paralluelo"
+      ]
+    },
+    {
+      "id": "bof-podium-2024-1-aitana-bonmati",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "bof-podium-2024-2-caroline-graham-hansen",
+      "section": "2024",
+      "indices": [
+        "NOR",
+        "2e"
+      ],
+      "affichee": "Caroline Graham Hansen",
+      "alias": [
+        "Hansen"
+      ]
+    },
+    {
+      "id": "bof-podium-2024-3-salma-paralluelo",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Salma Paralluelo",
+      "alias": [
+        "Paralluelo"
+      ]
+    },
+    {
+      "id": "bof-podium-2025-1-aitana-bonmati",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "bof-podium-2025-2-mariona-caldentey",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Mariona Caldentey",
+      "alias": [
+        "Caldentey"
+      ]
+    },
+    {
+      "id": "bof-podium-2025-3-alessia-russo",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Alessia Russo",
+      "alias": [
+        "Russo"
+      ]
+    },
+    {
+      "id": "bof-podium-2026-1-alexia-putellas",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "bof-podium-2026-2-ewa-pajor",
+      "section": "2026",
+      "indices": [
+        "POL",
+        "2e"
+      ],
+      "affichee": "Ewa Pajor",
+      "alias": [
+        "Pajor"
+      ]
+    },
+    {
+      "id": "bof-podium-2026-3-khadija-shaw",
+      "section": "2026",
+      "indices": [
+        "JAM",
+        "3e"
+      ],
+      "affichee": "Khadija Shaw",
+      "alias": [
+        "Shaw"
+      ]
+    }
+  ],
+  "sous_categorie": "ballon-dor-feminin",
+  "personnes": true
+}

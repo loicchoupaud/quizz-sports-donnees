@@ -1,0 +1,2168 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-ballon-dor-classes-2020-2026",
+  "titre": "Ballon d’or - Joueurs classés 2020-2026",
+  "type_indice": "Pays, rang",
+  "question": "Cite les joueurs classés au Ballon d’or, édition par édition, de 2020 à 2026 (2020 : non attribué)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "le 1er de chaque édition = vainqueur du quizz publié ; podiums = RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-1-lionel-messi",
+      "section": "2021",
+      "indices": [
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-2-robert-lewandowski",
+      "section": "2021",
+      "indices": [
+        "POL",
+        "2e"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-3-jorginho",
+      "section": "2021",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-4-karim-benzema",
+      "section": "2021",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-5-n-golo-kante",
+      "section": "2021",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "N'Golo Kanté",
+      "alias": [
+        "Kanté"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-6-cristiano-ronaldo",
+      "section": "2021",
+      "indices": [
+        "POR",
+        "6e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-7-mohamed-salah",
+      "section": "2021",
+      "indices": [
+        "EGY",
+        "7e"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-8-kevin-de-bruyne",
+      "section": "2021",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "De Bruyne",
+        "Bruyne"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-9-kylian-mbappe",
+      "section": "2021",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-10-gianluigi-donnarumma",
+      "section": "2021",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-11-erling-haaland",
+      "section": "2021",
+      "indices": [
+        "NOR",
+        "11e"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-12-romelu-lukaku",
+      "section": "2021",
+      "indices": [
+        "BEL",
+        "12e"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-13-giorgio-chiellini",
+      "section": "2021",
+      "indices": [
+        "ITA",
+        "13e"
+      ],
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-14-leonardo-bonucci",
+      "section": "2021",
+      "indices": [
+        "ITA",
+        "14e"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-15-raheem-sterling",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "15e"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-16-neymar",
+      "section": "2021",
+      "indices": [
+        "BRA",
+        "16e"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-17-luis-suarez",
+      "section": "2021",
+      "indices": [
+        "URU",
+        "17e"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-18-simon-kjaer",
+      "section": "2021",
+      "indices": [
+        "DEN",
+        "18e"
+      ],
+      "affichee": "Simon Kjær",
+      "alias": [
+        "Kjær"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-19-mason-mount",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "19e"
+      ],
+      "affichee": "Mason Mount",
+      "alias": [
+        "Mount"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-20-riyad-mahrez",
+      "section": "2021",
+      "indices": [
+        "ALG",
+        "20e"
+      ],
+      "affichee": "Riyad Mahrez",
+      "alias": [
+        "Mahrez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-21-bruno-fernandes",
+      "section": "2021",
+      "indices": [
+        "POR",
+        "21e"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-21-lautaro-martinez",
+      "section": "2021",
+      "indices": [
+        "ARG",
+        "21e"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-23-harry-kane",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "23e"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-24-pedri",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "24e"
+      ],
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-25-phil-foden",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "25e"
+      ],
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-26-nicolo-barella",
+      "section": "2021",
+      "indices": [
+        "ITA",
+        "26e"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-26-ruben-dias",
+      "section": "2021",
+      "indices": [
+        "POR",
+        "26e"
+      ],
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-26-gerard-moreno",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "26e"
+      ],
+      "affichee": "Gerard Moreno",
+      "alias": [
+        "Moreno"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-29-cesar-azpilicueta",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "29e"
+      ],
+      "affichee": "César Azpilicueta",
+      "alias": [
+        "Azpilicueta"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2021-29-luka-modric",
+      "section": "2021",
+      "indices": [
+        "CRO",
+        "29e"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-1-karim-benzema",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-2-sadio-mane",
+      "section": "2022",
+      "indices": [
+        "SEN",
+        "2e"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-3-kevin-de-bruyne",
+      "section": "2022",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "De Bruyne",
+        "Bruyne"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-4-robert-lewandowski",
+      "section": "2022",
+      "indices": [
+        "POL",
+        "4e"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-5-mohamed-salah",
+      "section": "2022",
+      "indices": [
+        "EGY",
+        "5e"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-6-kylian-mbappe",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-7-thibaut-courtois",
+      "section": "2022",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-8-vinicius-junior",
+      "section": "2022",
+      "indices": [
+        "BRA",
+        "8e"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-9-luka-modric",
+      "section": "2022",
+      "indices": [
+        "CRO",
+        "9e"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-10-erling-haaland",
+      "section": "2022",
+      "indices": [
+        "NOR",
+        "10e"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-11-son-heung-min",
+      "section": "2022",
+      "indices": [
+        "KOR",
+        "11e"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Heung-min"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-12-riyad-mahrez",
+      "section": "2022",
+      "indices": [
+        "ALG",
+        "12e"
+      ],
+      "affichee": "Riyad Mahrez",
+      "alias": [
+        "Mahrez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-13-sebastien-haller",
+      "section": "2022",
+      "indices": [
+        "CIV",
+        "13e"
+      ],
+      "affichee": "Sébastien Haller",
+      "alias": [
+        "Haller"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-14-fabinho",
+      "section": "2022",
+      "indices": [
+        "BRA",
+        "14e"
+      ],
+      "affichee": "Fabinho",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-14-rafael-leao",
+      "section": "2022",
+      "indices": [
+        "POR",
+        "14e"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-16-virgil-van-dijk",
+      "section": "2022",
+      "indices": [
+        "NED",
+        "16e"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Van Dijk",
+        "Dijk"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-17-casemiro",
+      "section": "2022",
+      "indices": [
+        "BRA",
+        "17e"
+      ],
+      "affichee": "Casemiro",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-17-dusan-vlahovic",
+      "section": "2022",
+      "indices": [
+        "SRB",
+        "17e"
+      ],
+      "affichee": "Dušan Vlahović",
+      "alias": [
+        "Vlahović"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-17-luis-diaz",
+      "section": "2022",
+      "indices": [
+        "COL",
+        "17e"
+      ],
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-20-cristiano-ronaldo",
+      "section": "2022",
+      "indices": [
+        "POR",
+        "20e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-21-harry-kane",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "21e"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-22-trent-alexander-arnold",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "22e"
+      ],
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-22-phil-foden",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "22e"
+      ],
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-22-bernardo-silva",
+      "section": "2022",
+      "indices": [
+        "POR",
+        "22e"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-25-joshua-kimmich",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "25e"
+      ],
+      "affichee": "Joshua Kimmich",
+      "alias": [
+        "Kimmich"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-25-mike-maignan",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "25e"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-25-christopher-nkunku",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "25e"
+      ],
+      "affichee": "Christopher Nkunku",
+      "alias": [
+        "Nkunku"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-25-darwin-nunez",
+      "section": "2022",
+      "indices": [
+        "URU",
+        "25e"
+      ],
+      "affichee": "Darwin Núñez",
+      "alias": [
+        "Núñez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-25-joao-cancelo",
+      "section": "2022",
+      "indices": [
+        "POR",
+        "25e"
+      ],
+      "affichee": "João Cancelo",
+      "alias": [
+        "Cancelo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2022-25-antonio-rudiger",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "25e"
+      ],
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-1-lionel-messi",
+      "section": "2023",
+      "indices": [
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-2-erling-haaland",
+      "section": "2023",
+      "indices": [
+        "NOR",
+        "2e"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-3-kylian-mbappe",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-4-kevin-de-bruyne",
+      "section": "2023",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "De Bruyne",
+        "Bruyne"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-5-rodri",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-6-vinicius-junior",
+      "section": "2023",
+      "indices": [
+        "BRA",
+        "6e"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-7-julian-alvarez",
+      "section": "2023",
+      "indices": [
+        "ARG",
+        "7e"
+      ],
+      "affichee": "Julián Álvarez",
+      "alias": [
+        "Álvarez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-8-victor-osimhen",
+      "section": "2023",
+      "indices": [
+        "NGA",
+        "8e"
+      ],
+      "affichee": "Victor Osimhen",
+      "alias": [
+        "Osimhen"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-9-bernardo-silva",
+      "section": "2023",
+      "indices": [
+        "POR",
+        "9e"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-10-luka-modric",
+      "section": "2023",
+      "indices": [
+        "CRO",
+        "10e"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-11-mohamed-salah",
+      "section": "2023",
+      "indices": [
+        "EGY",
+        "11e"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-12-robert-lewandowski",
+      "section": "2023",
+      "indices": [
+        "POL",
+        "12e"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-13-yassine-bounou",
+      "section": "2023",
+      "indices": [
+        "MAR",
+        "13e"
+      ],
+      "affichee": "Yassine Bounou",
+      "alias": [
+        "Bounou"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-14-ilkay-gundogan",
+      "section": "2023",
+      "indices": [
+        "GER",
+        "14e"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-15-emiliano-martinez",
+      "section": "2023",
+      "indices": [
+        "ARG",
+        "15e"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-16-karim-benzema",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "16e"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-17-khvicha-kvaratskhelia",
+      "section": "2023",
+      "indices": [
+        "GEO",
+        "17e"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-18-jude-bellingham",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "18e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-19-harry-kane",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "19e"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-20-lautaro-martinez",
+      "section": "2023",
+      "indices": [
+        "ARG",
+        "20e"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-21-antoine-griezmann",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "21e"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-22-kim-min-jae",
+      "section": "2023",
+      "indices": [
+        "KOR",
+        "22e"
+      ],
+      "affichee": "Kim Min-jae",
+      "alias": [
+        "Min-jae"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-23-andre-onana",
+      "section": "2023",
+      "indices": [
+        "CMR",
+        "23e"
+      ],
+      "affichee": "André Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-24-bukayo-saka",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "24e"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-25-josko-gvardiol",
+      "section": "2023",
+      "indices": [
+        "CRO",
+        "25e"
+      ],
+      "affichee": "Joško Gvardiol",
+      "alias": [
+        "Gvardiol"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-26-jamal-musiala",
+      "section": "2023",
+      "indices": [
+        "GER",
+        "26e"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-27-nicolo-barella",
+      "section": "2023",
+      "indices": [
+        "ITA",
+        "27e"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-28-randal-kolo-muani",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "28e"
+      ],
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Muani"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-28-martin-odegaard",
+      "section": "2023",
+      "indices": [
+        "NOR",
+        "28e"
+      ],
+      "affichee": "Martin Ødegaard",
+      "alias": [
+        "Ødegaard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2023-30-ruben-dias",
+      "section": "2023",
+      "indices": [
+        "POR",
+        "30e"
+      ],
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-1-rodri",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-2-vinicius-junior",
+      "section": "2024",
+      "indices": [
+        "BRA",
+        "2e"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-3-jude-bellingham",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-4-dani-carvajal",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-5-erling-haaland",
+      "section": "2024",
+      "indices": [
+        "NOR",
+        "5e"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-6-kylian-mbappe",
+      "section": "2024",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-7-lautaro-martinez",
+      "section": "2024",
+      "indices": [
+        "ARG",
+        "7e"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-8-lamine-yamal",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-9-toni-kroos",
+      "section": "2024",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-10-harry-kane",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "10e"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-11-phil-foden",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "11e"
+      ],
+      "affichee": "Phil Foden",
+      "alias": [
+        "Foden"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-12-florian-wirtz",
+      "section": "2024",
+      "indices": [
+        "GER",
+        "12e"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-13-dani-olmo",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "13e"
+      ],
+      "affichee": "Dani Olmo",
+      "alias": [
+        "Olmo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-14-ademola-lookman",
+      "section": "2024",
+      "indices": [
+        "NGA",
+        "14e"
+      ],
+      "affichee": "Ademola Lookman",
+      "alias": [
+        "Lookman"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-15-nico-williams",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "15e"
+      ],
+      "affichee": "Nico Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-16-granit-xhaka",
+      "section": "2024",
+      "indices": [
+        "SUI",
+        "16e"
+      ],
+      "affichee": "Granit Xhaka",
+      "alias": [
+        "Xhaka"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-17-federico-valverde",
+      "section": "2024",
+      "indices": [
+        "URU",
+        "17e"
+      ],
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-18-emiliano-martinez",
+      "section": "2024",
+      "indices": [
+        "ARG",
+        "18e"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-19-martin-odegaard",
+      "section": "2024",
+      "indices": [
+        "NOR",
+        "19e"
+      ],
+      "affichee": "Martin Ødegaard",
+      "alias": [
+        "Ødegaard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-20-hakan-calhanoglu",
+      "section": "2024",
+      "indices": [
+        "TUR",
+        "20e"
+      ],
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-21-bukayo-saka",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "21e"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-22-antonio-rudiger",
+      "section": "2024",
+      "indices": [
+        "GER",
+        "22e"
+      ],
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-23-ruben-dias",
+      "section": "2024",
+      "indices": [
+        "POR",
+        "23e"
+      ],
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-24-william-saliba",
+      "section": "2024",
+      "indices": [
+        "FRA",
+        "24e"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-25-cole-palmer",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "25e"
+      ],
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-26-declan-rice",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "26e"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-27-vitinha",
+      "section": "2024",
+      "indices": [
+        "POR",
+        "27e"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-28-alex-grimaldo",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "28e"
+      ],
+      "affichee": "Álex Grimaldo",
+      "alias": [
+        "Grimaldo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-29-mats-hummels",
+      "section": "2024",
+      "indices": [
+        "GER",
+        "29e"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2024-29-artem-dovbyk",
+      "section": "2024",
+      "indices": [
+        "UKR",
+        "29e"
+      ],
+      "affichee": "Artem Dovbyk",
+      "alias": [
+        "Dovbyk"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-1-ousmane-dembele",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-2-lamine-yamal",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-3-vitinha",
+      "section": "2025",
+      "indices": [
+        "POR",
+        "3e"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-4-mohamed-salah",
+      "section": "2025",
+      "indices": [
+        "EGY",
+        "4e"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-5-raphinha",
+      "section": "2025",
+      "indices": [
+        "BRA",
+        "5e"
+      ],
+      "affichee": "Raphinha",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-6-achraf-hakimi",
+      "section": "2025",
+      "indices": [
+        "MAR",
+        "6e"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-7-kylian-mbappe",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-8-cole-palmer",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "8e"
+      ],
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-9-gianluigi-donnarumma",
+      "section": "2025",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-10-nuno-mendes",
+      "section": "2025",
+      "indices": [
+        "POR",
+        "10e"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-11-pedri",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "11e"
+      ],
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-12-khvicha-kvaratskhelia",
+      "section": "2025",
+      "indices": [
+        "GEO",
+        "12e"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-13-harry-kane",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "13e"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-14-desire-doue",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "14e"
+      ],
+      "affichee": "Désiré Doué",
+      "alias": [
+        "Doué"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-15-viktor-gyokeres",
+      "section": "2025",
+      "indices": [
+        "SWE",
+        "15e"
+      ],
+      "affichee": "Viktor Gyökeres",
+      "alias": [
+        "Gyökeres"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-16-vinicius",
+      "section": "2025",
+      "indices": [
+        "BRA",
+        "16e"
+      ],
+      "affichee": "Vinícius",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-17-robert-lewandowski",
+      "section": "2025",
+      "indices": [
+        "POL",
+        "17e"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-18-scott-mctominay",
+      "section": "2025",
+      "indices": [
+        "SCO",
+        "18e"
+      ],
+      "affichee": "Scott McTominay",
+      "alias": [
+        "McTominay"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-19-joao-neves",
+      "section": "2025",
+      "indices": [
+        "POR",
+        "19e"
+      ],
+      "affichee": "João Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-20-lautaro-martinez",
+      "section": "2025",
+      "indices": [
+        "ARG",
+        "20e"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-21-serhou-guirassy",
+      "section": "2025",
+      "indices": [
+        "GUI",
+        "21e"
+      ],
+      "affichee": "Serhou Guirassy",
+      "alias": [
+        "Guirassy"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-22-alexis-mac-allister",
+      "section": "2025",
+      "indices": [
+        "ARG",
+        "22e"
+      ],
+      "affichee": "Alexis Mac Allister",
+      "alias": [
+        "Allister",
+        "Mac Allister"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-23-jude-bellingham",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "23e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-24-fabian-ruiz",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "24e"
+      ],
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-25-denzel-dumfries",
+      "section": "2025",
+      "indices": [
+        "NED",
+        "25e"
+      ],
+      "affichee": "Denzel Dumfries",
+      "alias": [
+        "Dumfries"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-26-erling-haaland",
+      "section": "2025",
+      "indices": [
+        "NOR",
+        "26e"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-27-declan-rice",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "27e"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-28-virgil-van-dijk",
+      "section": "2025",
+      "indices": [
+        "NED",
+        "28e"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Van Dijk",
+        "Dijk"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-29-florian-wirtz",
+      "section": "2025",
+      "indices": [
+        "GER",
+        "29e"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2025-30-michael-olise",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "30e"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-1-harry-kane",
+      "section": "2026",
+      "indices": [
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-2-kylian-mbappe",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-3-lamine-yamal",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-4-rodri",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-5-lionel-messi",
+      "section": "2026",
+      "indices": [
+        "ARG",
+        "5e"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-6-khvicha-kvaratskhelia",
+      "section": "2026",
+      "indices": [
+        "GEO",
+        "6e"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-7-ousmane-dembele",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-8-erling-haaland",
+      "section": "2026",
+      "indices": [
+        "NOR",
+        "8e"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-9-michael-olise",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-10-fabian-ruiz",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-11-jude-bellingham",
+      "section": "2026",
+      "indices": [
+        "ENG",
+        "11e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-12-pau-cubarsi",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "12e"
+      ],
+      "affichee": "Pau Cubarsí",
+      "alias": [
+        "Cubarsí"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-13-achraf-hakimi",
+      "section": "2026",
+      "indices": [
+        "MAR",
+        "13e"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-14-vitinha",
+      "section": "2026",
+      "indices": [
+        "POR",
+        "14e"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-15-declan-rice",
+      "section": "2026",
+      "indices": [
+        "ENG",
+        "15e"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-16-ferran-torres",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "16e"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-17-vinicius-junior",
+      "section": "2026",
+      "indices": [
+        "BRA",
+        "17e"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-18-marc-cucurella",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "18e"
+      ],
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-19-joao-neves",
+      "section": "2026",
+      "indices": [
+        "POR",
+        "19e"
+      ],
+      "affichee": "João Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-20-willian-pacho",
+      "section": "2026",
+      "indices": [
+        "ECU",
+        "20e"
+      ],
+      "affichee": "Willian Pacho",
+      "alias": [
+        "Pacho"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-21-gabriel",
+      "section": "2026",
+      "indices": [
+        "BRA",
+        "21e"
+      ],
+      "affichee": "Gabriel",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-22-lautaro-martinez",
+      "section": "2026",
+      "indices": [
+        "ARG",
+        "22e"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-23-nuno-mendes",
+      "section": "2026",
+      "indices": [
+        "POR",
+        "23e"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-24-luis-diaz",
+      "section": "2026",
+      "indices": [
+        "COL",
+        "24e"
+      ],
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-25-marquinhos",
+      "section": "2026",
+      "indices": [
+        "BRA",
+        "25e"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-26-dayot-upamecano",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "26e"
+      ],
+      "affichee": "Dayot Upamecano",
+      "alias": [
+        "Upamecano"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-27-bruno-fernandes",
+      "section": "2026",
+      "indices": [
+        "POR",
+        "27e"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-28-julian-quinones",
+      "section": "2026",
+      "indices": [
+        "MEX",
+        "28e"
+      ],
+      "affichee": "Julián Quiñones",
+      "alias": [
+        "Quiñones"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-29-sadio-mane",
+      "section": "2026",
+      "indices": [
+        "SEN",
+        "29e"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026-2026-29-william-saliba",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "29e"
+      ],
+      "affichee": "William Saliba",
+      "alias": [
+        "Saliba"
+      ]
+    }
+  ],
+  "sous_categorie": "ballon-dor",
+  "personnes": true
+}

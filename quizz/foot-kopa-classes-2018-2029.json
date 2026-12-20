@@ -1,0 +1,972 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-kopa-classes-2018-2029",
+  "titre": "Trophée Kopa - Joueurs classés 2018-2029",
+  "type_indice": "Pays, rang",
+  "question": "Cite tous les joueurs classés au Trophée Kopa (dix premiers de chaque édition depuis 2018 ; 2020 : non attribué)",
+  "jusqu_a_edition": "2029",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Kopa, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-1-kylian-mbappe",
+      "section": "2018",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-2-christian-pulisic",
+      "section": "2018",
+      "indices": [
+        "USA",
+        "2e"
+      ],
+      "affichee": "Christian Pulisic",
+      "alias": [
+        "Pulisic"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-3-justin-kluivert",
+      "section": "2018",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Justin Kluivert",
+      "alias": [
+        "Kluivert"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-4-rodrygo",
+      "section": "2018",
+      "indices": [
+        "BRA",
+        "4e"
+      ],
+      "affichee": "Rodrygo",
+      "alias": []
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-4-gianluigi-donnarumma",
+      "section": "2018",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-6-trent-alexander-arnold",
+      "section": "2018",
+      "indices": [
+        "ENG",
+        "6e"
+      ],
+      "affichee": "Trent Alexander-Arnold",
+      "alias": [
+        "Alexander-Arnold"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-7-patrick-cutrone",
+      "section": "2018",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Patrick Cutrone",
+      "alias": [
+        "Cutrone"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-8-houssem-aouar",
+      "section": "2018",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Houssem Aouar",
+      "alias": [
+        "Aouar"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-9-ritsu-doan",
+      "section": "2018",
+      "indices": [
+        "JPN",
+        "9e"
+      ],
+      "affichee": "Ritsu Doan",
+      "alias": [
+        "Doan"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2018-9-amadou-haidara",
+      "section": "2018",
+      "indices": [
+        "MLI",
+        "9e"
+      ],
+      "affichee": "Amadou Haidara",
+      "alias": [
+        "Haidara"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-1-matthijs-de-ligt",
+      "section": "2019",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-2-jadon-sancho",
+      "section": "2019",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Jadon Sancho",
+      "alias": [
+        "Sancho"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-3-joao-felix",
+      "section": "2019",
+      "indices": [
+        "POR",
+        "3e"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-4-vinicius-junior",
+      "section": "2019",
+      "indices": [
+        "BRA",
+        "4e"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-5-andriy-lunin",
+      "section": "2019",
+      "indices": [
+        "UKR",
+        "5e"
+      ],
+      "affichee": "Andriy Lunin",
+      "alias": [
+        "Lunin"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-6-matteo-guendouzi",
+      "section": "2019",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Mattéo Guendouzi",
+      "alias": [
+        "Guendouzi"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-6-kai-havertz",
+      "section": "2019",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Kai Havertz",
+      "alias": [
+        "Havertz"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-8-moise-kean",
+      "section": "2019",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Moise Kean",
+      "alias": [
+        "Kean"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-9-samuel-chukwueze",
+      "section": "2019",
+      "indices": [
+        "NGA",
+        "9e"
+      ],
+      "affichee": "Samuel Chukwueze",
+      "alias": [
+        "Chukwueze"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2019-9-lee-kang-in",
+      "section": "2019",
+      "indices": [
+        "KOR",
+        "9e"
+      ],
+      "affichee": "Lee Kang-in",
+      "alias": [
+        "Kang-in"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-1-pedri",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-2-jude-bellingham",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-3-jamal-musiala",
+      "section": "2021",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-4-nuno-mendes",
+      "section": "2021",
+      "indices": [
+        "POR",
+        "4e"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-5-mason-greenwood",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "5e"
+      ],
+      "affichee": "Mason Greenwood",
+      "alias": [
+        "Greenwood"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-6-bukayo-saka",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "6e"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-7-florian-wirtz",
+      "section": "2021",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-8-ryan-gravenberch",
+      "section": "2021",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Ryan Gravenberch",
+      "alias": [
+        "Gravenberch"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-9-giovanni-reyna",
+      "section": "2021",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Giovanni Reyna",
+      "alias": [
+        "Reyna"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2021-9-jeremy-doku",
+      "section": "2021",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Jérémy Doku",
+      "alias": [
+        "Doku"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-1-gavi",
+      "section": "2022",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Gavi",
+      "alias": []
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-2-eduardo-camavinga",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Eduardo Camavinga",
+      "alias": [
+        "Camavinga"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-3-jamal-musiala",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-4-jude-bellingham",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "4e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-5-nuno-mendes",
+      "section": "2022",
+      "indices": [
+        "POR",
+        "5e"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-6-ryan-gravenberch",
+      "section": "2022",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Ryan Gravenberch",
+      "alias": [
+        "Gravenberch"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-6-josko-gvardiol",
+      "section": "2022",
+      "indices": [
+        "CRO",
+        "6e"
+      ],
+      "affichee": "Joško Gvardiol",
+      "alias": [
+        "Gvardiol"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-8-bukayo-saka",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "8e"
+      ],
+      "affichee": "Bukayo Saka",
+      "alias": [
+        "Saka"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-9-karim-adeyemi",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Karim Adeyemi",
+      "alias": [
+        "Adeyemi"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2022-10-florian-wirtz",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-1-jude-bellingham",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-2-jamal-musiala",
+      "section": "2023",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-3-pedri",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-4-eduardo-camavinga",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Eduardo Camavinga",
+      "alias": [
+        "Camavinga"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-5-gavi",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Gavi",
+      "alias": []
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-6-xavi-simons",
+      "section": "2023",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Xavi Simons",
+      "alias": [
+        "Simons"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-7-alejandro-balde",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Alejandro Balde",
+      "alias": [
+        "Balde"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-8-antonio-silva",
+      "section": "2023",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "Antonio Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-9-rasmus-hojlund",
+      "section": "2023",
+      "indices": [
+        "DEN",
+        "9e"
+      ],
+      "affichee": "Rasmus Hojlund",
+      "alias": [
+        "Hojlund"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2023-9-elye-wahi",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Elye Wahi",
+      "alias": [
+        "Wahi"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-1-lamine-yamal",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-2-arda-guler",
+      "section": "2024",
+      "indices": [
+        "TUR",
+        "2e"
+      ],
+      "affichee": "Arda Güler",
+      "alias": [
+        "Güler"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-3-kobbie-mainoo",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Kobbie Mainoo",
+      "alias": [
+        "Mainoo"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-4-savinho",
+      "section": "2024",
+      "indices": [
+        "BRA",
+        "4e"
+      ],
+      "affichee": "Savinho",
+      "alias": []
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-5-pau-cubarsi",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Pau Cubarsí",
+      "alias": [
+        "Cubarsí"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-6-alejandro-garnacho",
+      "section": "2024",
+      "indices": [
+        "ARG",
+        "6e"
+      ],
+      "affichee": "Alejandro Garnacho",
+      "alias": [
+        "Garnacho"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-6-joao-neves",
+      "section": "2024",
+      "indices": [
+        "POR",
+        "6e"
+      ],
+      "affichee": "Joao Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-8-warren-zaire-emery",
+      "section": "2024",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Warren Zaïre-Emery",
+      "alias": [
+        "Zaïre-Emery"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-8-karim-konate",
+      "section": "2024",
+      "indices": [
+        "CIV",
+        "8e"
+      ],
+      "affichee": "Karim Konaté",
+      "alias": [
+        "Konaté"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2024-8-mathys-tel",
+      "section": "2024",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Mathys Tel",
+      "alias": [
+        "Tel"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-1-lamine-yamal",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-2-desire-doue",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Désiré Doué",
+      "alias": [
+        "Doué"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-3-joao-neves",
+      "section": "2025",
+      "indices": [
+        "POR",
+        "3e"
+      ],
+      "affichee": "Joao Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-4-estevao",
+      "section": "2025",
+      "indices": [
+        "BRA",
+        "4e"
+      ],
+      "affichee": "Estevao",
+      "alias": []
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-5-kenan-yildiz",
+      "section": "2025",
+      "indices": [
+        "TUR",
+        "5e"
+      ],
+      "affichee": "Kenan Yildiz",
+      "alias": [
+        "Yildiz"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-6-dean-huijsen",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Dean Huijsen",
+      "alias": [
+        "Huijsen"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-7-pau-cubarsi",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Pau Cubarsí",
+      "alias": [
+        "Cubarsí"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-8-rodrigo-mora",
+      "section": "2025",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "Rodrigo Mora",
+      "alias": [
+        "Mora"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-9-ayyoub-bouaddi",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Ayyoub Bouaddi",
+      "alias": [
+        "Bouaddi"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2025-10-myles-lewis-skelly",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "10e"
+      ],
+      "affichee": "Myles Lewis-Skelly",
+      "alias": [
+        "Lewis-Skelly"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-1-lamine-yamal",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-2-pau-cubarsi",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Pau Cubarsí",
+      "alias": [
+        "Cubarsí"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-3-warren-zaire-emery",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Warren Zaïre-Emery",
+      "alias": [
+        "Zaïre-Emery"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-4-lennart-karl",
+      "section": "2026",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Lennart Karl",
+      "alias": [
+        "Karl"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-5-yan-diomande",
+      "section": "2026",
+      "indices": [
+        "CIV",
+        "5e"
+      ],
+      "affichee": "Yan Diomandé",
+      "alias": [
+        "Diomandé"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-6-ayyoub-bouaddi",
+      "section": "2026",
+      "indices": [
+        "MAR",
+        "6e"
+      ],
+      "affichee": "Ayyoub Bouaddi",
+      "alias": [
+        "Bouaddi"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-7-kerim-alajbegovic",
+      "section": "2026",
+      "indices": [
+        "BIH",
+        "7e"
+      ],
+      "affichee": "Kerim Alajbegović",
+      "alias": [
+        "Alajbegović"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-8-eli-junior-kroupi",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Éli Junior Kroupi",
+      "alias": [
+        "Kroupi"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-9-ibrahim-maza",
+      "section": "2026",
+      "indices": [
+        "ALG",
+        "9e"
+      ],
+      "affichee": "Ibrahim Maza",
+      "alias": [
+        "Maza"
+      ]
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029-2026-10-johan-manzambi",
+      "section": "2026",
+      "indices": [
+        "SUI",
+        "10e"
+      ],
+      "affichee": "Johan Manzambi",
+      "alias": [
+        "Manzambi"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-kopa",
+  "personnes": true
+}

@@ -1,0 +1,116 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-kopa-vainqueurs",
+  "titre": "Trophée Kopa - Tous les vainqueurs",
+  "type_indice": "Année, pays, club",
+  "question": "Cite tous les vainqueurs du Trophée Kopa depuis 2018 (2020 : non attribué), édition par édition",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Kopa, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "kopa-2018",
+      "indices": [
+        "2018",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "kopa-2019",
+      "indices": [
+        "2019",
+        "NED",
+        "Ajax Amsterdam / Juventus FC"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "id": "kopa-2021",
+      "indices": [
+        "2021",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "kopa-2022",
+      "indices": [
+        "2022",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Gavi",
+      "alias": []
+    },
+    {
+      "id": "kopa-2023",
+      "indices": [
+        "2023",
+        "ENG",
+        "Borussia Dortmund / Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "kopa-2024",
+      "indices": [
+        "2024",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "kopa-2025",
+      "indices": [
+        "2025",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "kopa-2026",
+      "indices": [
+        "2026",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-kopa",
+  "personnes": true
+}

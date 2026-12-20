@@ -1,0 +1,62 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-yachine-pays",
+  "titre": "Trophée Yachine - Pays des vainqueurs",
+  "type_indice": "Nombre de victoires",
+  "question": "Cite tous les pays qui ont donné au moins un vainqueur du Trophée Yachine depuis 2019",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Yachine, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "pays-ITA",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "pays-ARG",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "pays-BRA",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "pays-BEL",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "pays-ESP",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "trophee-yachine"
+}

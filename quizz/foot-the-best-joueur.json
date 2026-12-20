@@ -1,0 +1,145 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-the-best-joueur",
+  "titre": "FIFA The Best - Joueurs vainqueurs",
+  "type_indice": "Année, pays, club",
+  "question": "Cite tous les vainqueurs du prix FIFA The Best du joueur, édition par édition depuis 2016",
+  "jusqu_a_edition": "2025",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (The Best FIFA Football Awards)",
+    "repli": null,
+    "recoupement": "pas de 2e source indépendante",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "best-joueur-2016",
+      "indices": [
+        "2016",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "best-joueur-2017",
+      "indices": [
+        "2017",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "best-joueur-2018",
+      "indices": [
+        "2018",
+        "CRO",
+        "Real Madrid"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "best-joueur-2019",
+      "indices": [
+        "2019",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "best-joueur-2020",
+      "indices": [
+        "2020",
+        "POL",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "best-joueur-2021",
+      "indices": [
+        "2021",
+        "POL",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "best-joueur-2022",
+      "indices": [
+        "2022",
+        "ARG",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "best-joueur-2023",
+      "indices": [
+        "2023",
+        "ARG",
+        "Paris Saint-Germain / Inter Miami CF"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "best-joueur-2024",
+      "indices": [
+        "2024",
+        "BRA",
+        "Real Madrid"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "best-joueur-2025",
+      "indices": [
+        "2025",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    }
+  ],
+  "sous_categorie": "fifa-the-best",
+  "personnes": true
+}

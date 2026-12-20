@@ -26,7 +26,7 @@
         {
           "id": "ballon-dor",
           "nom": "Ballon d’or et trophées",
-          "sous_titre": "Lauréats, classements, Soulier d’or",
+          "sous_titre": "Lauréats, classements, Soulier d’or, trophées",
           "sous_categories": [
             {
               "id": "ballon-dor",
@@ -35,6 +35,26 @@
             {
               "id": "soulier-or",
               "nom": "Soulier d’or"
+            },
+            {
+              "id": "ballon-dor-feminin",
+              "nom": "Ballon d’or féminin"
+            },
+            {
+              "id": "trophee-kopa",
+              "nom": "Trophée Kopa"
+            },
+            {
+              "id": "trophee-yachine",
+              "nom": "Trophée Yachine"
+            },
+            {
+              "id": "trophee-gerd-muller",
+              "nom": "Trophée Gerd Müller"
+            },
+            {
+              "id": "fifa-the-best",
+              "nom": "FIFA The Best"
             }
           ]
         },
@@ -378,12 +398,138 @@
   ],
   "quizz": [
     {
+      "id": "foot-ballon-dor-classes-1956-1969",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Joueurs classés 1956-1969",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-ballon-dor-classes-1970-1979",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Joueurs classés 1970-1979",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-ballon-dor-classes-1980-1989",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Joueurs classés 1980-1989",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-ballon-dor-classes-1990-1999",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Joueurs classés 1990-1999",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-ballon-dor-classes-2000-2009",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Joueurs classés 2000-2009",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-ballon-dor-classes-2010-2019",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Joueurs classés 2010-2019",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-ballon-dor-classes-2020-2026",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Joueurs classés 2020-2026",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-ballon-dor-clubs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Clubs des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor-feminin",
+      "titre": "Ballon d’or féminin - Joueuses classées 2018-2029",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "foot-ballon-dor-f-podiums",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor-feminin",
+      "titre": "Ballon d’or féminin - Tous les podiums",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ballon-dor-f-vainqueures",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor-feminin",
+      "titre": "Ballon d’or féminin - Toutes les lauréates",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-ballon-dor-pays",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Pays des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
       "id": "foot-ballon-dor-podiums",
       "version": "2026-12-08",
       "sport": "football",
       "categorie": "ballon-dor",
       "sous_categorie": "ballon-dor",
       "titre": "Ballon d’or - Tous les podiums depuis 2000",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ballon-dor-podiums-1956-1979",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Podiums 1956-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-ballon-dor-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "ballon-dor",
+      "titre": "Ballon d’or - Podiums 1980-1999",
       "duree_secondes": 600
     },
     {
@@ -1773,6 +1919,78 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-gerd-muller-clubs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-gerd-muller",
+      "titre": "Trophée Gerd Müller - Clubs des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-gerd-muller-pays",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-gerd-muller",
+      "titre": "Trophée Gerd Müller - Pays des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-gerd-muller-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-gerd-muller",
+      "titre": "Trophée Gerd Müller - Tous les vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-kopa-classes-2018-2029",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-kopa",
+      "titre": "Trophée Kopa - Joueurs classés 2018-2029",
+      "duree_secondes": 900
+    },
+    {
+      "id": "foot-kopa-clubs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-kopa",
+      "titre": "Trophée Kopa - Clubs des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-kopa-pays",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-kopa",
+      "titre": "Trophée Kopa - Pays des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-kopa-podiums",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-kopa",
+      "titre": "Trophée Kopa - Tous les podiums",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-kopa-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-kopa",
+      "titre": "Trophée Kopa - Tous les vainqueurs",
+      "duree_secondes": 300
+    },
+    {
       "id": "foot-l1-apparitions-50",
       "version": "2026-12-13",
       "sport": "football",
@@ -3013,6 +3231,78 @@
       "sous_categorie": "soulier-or",
       "titre": "Soulier d’or - Tous les vainqueurs",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-the-best-gardien",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "fifa-the-best",
+      "titre": "FIFA The Best - Gardiens vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-the-best-joueur",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "fifa-the-best",
+      "titre": "FIFA The Best - Joueurs vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-the-best-joueuse",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "fifa-the-best",
+      "titre": "FIFA The Best - Joueuses vainqueures",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-yachine-classes-2019-2029",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-yachine",
+      "titre": "Trophée Yachine - Gardiens classés 2019-2029",
+      "duree_secondes": 600
+    },
+    {
+      "id": "foot-yachine-clubs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-yachine",
+      "titre": "Trophée Yachine - Clubs des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-yachine-pays",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-yachine",
+      "titre": "Trophée Yachine - Pays des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-yachine-podiums",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-yachine",
+      "titre": "Trophée Yachine - Tous les podiums",
+      "duree_secondes": 300
+    },
+    {
+      "id": "foot-yachine-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "football",
+      "categorie": "ballon-dor",
+      "sous_categorie": "trophee-yachine",
+      "titre": "Trophée Yachine - Tous les vainqueurs",
+      "duree_secondes": 300
     }
   ]
 }

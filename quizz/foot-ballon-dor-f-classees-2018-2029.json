@@ -1,0 +1,2353 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-ballon-dor-f-classees-2018-2029",
+  "titre": "Ballon d’or féminin - Joueuses classées 2018-2029",
+  "type_indice": "Pays, rang",
+  "question": "Cite toutes les joueuses classées au Ballon d’or féminin depuis 2018 (15 classées en 2018, 20 de 2019 à 2022, 30 ensuite ; 2020 : non attribué)",
+  "jusqu_a_edition": "2029",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "les 3 premières de chaque édition = page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-1-ada-hegerberg",
+      "section": "2018",
+      "indices": [
+        "NOR",
+        "1er"
+      ],
+      "affichee": "Ada Hegerberg",
+      "alias": [
+        "Hegerberg"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-2-pernille-harder",
+      "section": "2018",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Pernille Harder",
+      "alias": [
+        "Harder"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-3-dzsenifer-marozsan",
+      "section": "2018",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Dzsenifer Marozsán",
+      "alias": [
+        "Marozsán"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-4-marta",
+      "section": "2018",
+      "indices": [
+        "BRA",
+        "4e"
+      ],
+      "affichee": "Marta",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-5-sam-kerr",
+      "section": "2018",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Sam Kerr",
+      "alias": [
+        "Kerr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-6-lucy-bronze",
+      "section": "2018",
+      "indices": [
+        "ENG",
+        "6e"
+      ],
+      "affichee": "Lucy Bronze",
+      "alias": [
+        "Bronze"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-7-amandine-henry",
+      "section": "2018",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Amandine Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-7-wendie-renard",
+      "section": "2018",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Wendie Renard",
+      "alias": [
+        "Renard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-9-megan-rapinoe",
+      "section": "2018",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Megan Rapinoe",
+      "alias": [
+        "Rapinoe"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-10-lindsey-horan",
+      "section": "2018",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "Lindsey Horan",
+      "alias": [
+        "Horan"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-11-lieke-martens",
+      "section": "2018",
+      "indices": [
+        "NED",
+        "11e"
+      ],
+      "affichee": "Lieke Martens",
+      "alias": [
+        "Martens"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-12-saki-kumagai",
+      "section": "2018",
+      "indices": [
+        "JPN",
+        "12e"
+      ],
+      "affichee": "Saki Kumagai",
+      "alias": [
+        "Kumagai"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-13-amel-majri",
+      "section": "2018",
+      "indices": [
+        "FRA",
+        "13e"
+      ],
+      "affichee": "Amel Majri",
+      "alias": [
+        "Majri"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-14-fran-kirby",
+      "section": "2018",
+      "indices": [
+        "ENG",
+        "14e"
+      ],
+      "affichee": "Fran Kirby",
+      "alias": [
+        "Kirby"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2018-15-christine-sinclair",
+      "section": "2018",
+      "indices": [
+        "CAN",
+        "15e"
+      ],
+      "affichee": "Christine Sinclair",
+      "alias": [
+        "Sinclair"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-1-megan-rapinoe",
+      "section": "2019",
+      "indices": [
+        "USA",
+        "1er"
+      ],
+      "affichee": "Megan Rapinoe",
+      "alias": [
+        "Rapinoe"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-2-lucy-bronze",
+      "section": "2019",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Lucy Bronze",
+      "alias": [
+        "Bronze"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-3-alex-morgan",
+      "section": "2019",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Alex Morgan",
+      "alias": [
+        "Morgan"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-4-ada-hegerberg",
+      "section": "2019",
+      "indices": [
+        "NOR",
+        "4e"
+      ],
+      "affichee": "Ada Hegerberg",
+      "alias": [
+        "Hegerberg"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-5-vivianne-miedema",
+      "section": "2019",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Vivianne Miedema",
+      "alias": [
+        "Miedema"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-6-wendie-renard",
+      "section": "2019",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Wendie Renard",
+      "alias": [
+        "Renard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-7-sam-kerr",
+      "section": "2019",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Sam Kerr",
+      "alias": [
+        "Kerr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-8-rose-lavelle",
+      "section": "2019",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Rose Lavelle",
+      "alias": [
+        "Lavelle"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-9-ellen-white",
+      "section": "2019",
+      "indices": [
+        "ENG",
+        "9e"
+      ],
+      "affichee": "Ellen White",
+      "alias": [
+        "White"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-10-dzsenifer-marozsan",
+      "section": "2019",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Dzsenifer Marozsán",
+      "alias": [
+        "Marozsán"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-11-amandine-henry",
+      "section": "2019",
+      "indices": [
+        "FRA",
+        "11e"
+      ],
+      "affichee": "Amandine Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-11-sari-van-veenendaal",
+      "section": "2019",
+      "indices": [
+        "NED",
+        "11e"
+      ],
+      "affichee": "Sari van Veenendaal",
+      "alias": [
+        "Veenendaal",
+        "van Veenendaal"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-13-tobin-heath",
+      "section": "2019",
+      "indices": [
+        "USA",
+        "13e"
+      ],
+      "affichee": "Tobin Heath",
+      "alias": [
+        "Heath"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-14-pernille-harder",
+      "section": "2019",
+      "indices": [
+        "DEN",
+        "14e"
+      ],
+      "affichee": "Pernille Harder",
+      "alias": [
+        "Harder"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-14-lieke-martens",
+      "section": "2019",
+      "indices": [
+        "NED",
+        "14e"
+      ],
+      "affichee": "Lieke Martens",
+      "alias": [
+        "Martens"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-16-kosovare-asllani",
+      "section": "2019",
+      "indices": [
+        "SWE",
+        "16e"
+      ],
+      "affichee": "Kosovare Asllani",
+      "alias": [
+        "Asllani"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-16-nilla-fischer",
+      "section": "2019",
+      "indices": [
+        "SWE",
+        "16e"
+      ],
+      "affichee": "Nilla Fischer",
+      "alias": [
+        "Fischer"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-16-marta",
+      "section": "2019",
+      "indices": [
+        "BRA",
+        "16e"
+      ],
+      "affichee": "Marta",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-19-sofia-jakobsson",
+      "section": "2019",
+      "indices": [
+        "SWE",
+        "19e"
+      ],
+      "affichee": "Sofia Jakobsson",
+      "alias": [
+        "Jakobsson"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2019-20-sarah-bouhaddi",
+      "section": "2019",
+      "indices": [
+        "FRA",
+        "20e"
+      ],
+      "affichee": "Sarah Bouhaddi",
+      "alias": [
+        "Bouhaddi"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-1-alexia-putellas",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-2-jennifer-hermoso",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Jennifer Hermoso",
+      "alias": [
+        "Hermoso"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-3-sam-kerr",
+      "section": "2021",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Sam Kerr",
+      "alias": [
+        "Kerr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-4-vivianne-miedema",
+      "section": "2021",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Vivianne Miedema",
+      "alias": [
+        "Miedema"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-5-lieke-martens",
+      "section": "2021",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Lieke Martens",
+      "alias": [
+        "Martens"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-6-christine-sinclair",
+      "section": "2021",
+      "indices": [
+        "CAN",
+        "6e"
+      ],
+      "affichee": "Christine Sinclair",
+      "alias": [
+        "Sinclair"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-7-pernille-harder",
+      "section": "2021",
+      "indices": [
+        "DEN",
+        "7e"
+      ],
+      "affichee": "Pernille Harder",
+      "alias": [
+        "Harder"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-8-ashley-lawrence",
+      "section": "2021",
+      "indices": [
+        "CAN",
+        "8e"
+      ],
+      "affichee": "Ashley Lawrence",
+      "alias": [
+        "Lawrence"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-9-jessie-fleming",
+      "section": "2021",
+      "indices": [
+        "CAN",
+        "9e"
+      ],
+      "affichee": "Jessie Fleming",
+      "alias": [
+        "Fleming"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-10-fran-kirby",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "10e"
+      ],
+      "affichee": "Fran Kirby",
+      "alias": [
+        "Kirby"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-11-magdalena-eriksson",
+      "section": "2021",
+      "indices": [
+        "SWE",
+        "11e"
+      ],
+      "affichee": "Magdalena Eriksson",
+      "alias": [
+        "Eriksson"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-12-christiane-endler",
+      "section": "2021",
+      "indices": [
+        "CHI",
+        "12e"
+      ],
+      "affichee": "Christiane Endler",
+      "alias": [
+        "Endler"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-13-stina-blackstenius",
+      "section": "2021",
+      "indices": [
+        "SWE",
+        "13e"
+      ],
+      "affichee": "Stina Blackstenius",
+      "alias": [
+        "Blackstenius"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-14-sam-mewis",
+      "section": "2021",
+      "indices": [
+        "USA",
+        "14e"
+      ],
+      "affichee": "Sam Mewis",
+      "alias": [
+        "Mewis"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-15-irene-paredes",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "15e"
+      ],
+      "affichee": "Irene Paredes",
+      "alias": [
+        "Paredes"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-16-ellen-white",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "16e"
+      ],
+      "affichee": "Ellen White",
+      "alias": [
+        "White"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-17-kadidiatou-diani",
+      "section": "2021",
+      "indices": [
+        "FRA",
+        "17e"
+      ],
+      "affichee": "Kadidiatou Diani",
+      "alias": [
+        "Diani"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-18-marie-antoinette-katoto",
+      "section": "2021",
+      "indices": [
+        "FRA",
+        "18e"
+      ],
+      "affichee": "Marie-Antoinette Katoto",
+      "alias": [
+        "Katoto"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-19-sandra-panos",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "19e"
+      ],
+      "affichee": "Sandra Paños",
+      "alias": [
+        "Paños"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2021-20-wendie-renard",
+      "section": "2021",
+      "indices": [
+        "FRA",
+        "20e"
+      ],
+      "affichee": "Wendie Renard",
+      "alias": [
+        "Renard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-1-alexia-putellas",
+      "section": "2022",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-2-beth-mead",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Beth Mead",
+      "alias": [
+        "Mead"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-3-sam-kerr",
+      "section": "2022",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Sam Kerr",
+      "alias": [
+        "Kerr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-4-lena-oberdorf",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Lena Oberdorf",
+      "alias": [
+        "Oberdorf"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-5-aitana-bonmati",
+      "section": "2022",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-6-alexandra-popp",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Alexandra Popp",
+      "alias": [
+        "Popp"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-7-ada-hegerberg",
+      "section": "2022",
+      "indices": [
+        "NOR",
+        "7e"
+      ],
+      "affichee": "Ada Hegerberg",
+      "alias": [
+        "Hegerberg"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-8-wendie-renard",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Wendie Renard",
+      "alias": [
+        "Renard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-9-catarina-macario",
+      "section": "2022",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Catarina Macario",
+      "alias": [
+        "Macario"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-10-lucy-bronze",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "10e"
+      ],
+      "affichee": "Lucy Bronze",
+      "alias": [
+        "Bronze"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-11-vivianne-miedema",
+      "section": "2022",
+      "indices": [
+        "NED",
+        "11e"
+      ],
+      "affichee": "Vivianne Miedema",
+      "alias": [
+        "Miedema"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-12-christiane-endler",
+      "section": "2022",
+      "indices": [
+        "CHI",
+        "12e"
+      ],
+      "affichee": "Christiane Endler",
+      "alias": [
+        "Endler"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-13-alex-morgan",
+      "section": "2022",
+      "indices": [
+        "USA",
+        "13e"
+      ],
+      "affichee": "Alex Morgan",
+      "alias": [
+        "Morgan"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-14-selma-bacha",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "14e"
+      ],
+      "affichee": "Selma Bacha",
+      "alias": [
+        "Bacha"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-15-millie-bright",
+      "section": "2022",
+      "indices": [
+        "ENG",
+        "15e"
+      ],
+      "affichee": "Millie Bright",
+      "alias": [
+        "Bright"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-16-asisat-oshoala",
+      "section": "2022",
+      "indices": [
+        "NGA",
+        "16e"
+      ],
+      "affichee": "Asisat Oshoala",
+      "alias": [
+        "Oshoala"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-17-marie-antoinette-katoto",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "17e"
+      ],
+      "affichee": "Marie-Antoinette Katoto",
+      "alias": [
+        "Katoto"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-18-trinity-rodman",
+      "section": "2022",
+      "indices": [
+        "USA",
+        "18e"
+      ],
+      "affichee": "Trinity Rodman",
+      "alias": [
+        "Rodman"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-19-fridolina-rolfo",
+      "section": "2022",
+      "indices": [
+        "SWE",
+        "19e"
+      ],
+      "affichee": "Fridolina Rolfö",
+      "alias": [
+        "Rolfö"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2022-20-kadidiatou-diani",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "20e"
+      ],
+      "affichee": "Kadidiatou Diani",
+      "alias": [
+        "Diani"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-1-aitana-bonmati",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-2-sam-kerr",
+      "section": "2023",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Sam Kerr",
+      "alias": [
+        "Kerr"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-3-salma-paralluelo",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Salma Paralluelo",
+      "alias": [
+        "Paralluelo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-3-fridolina-rolfo",
+      "section": "2023",
+      "indices": [
+        "SWE",
+        "3e"
+      ],
+      "affichee": "Fridolina Rolfö",
+      "alias": [
+        "Rolfö"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-5-mary-earps",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "5e"
+      ],
+      "affichee": "Mary Earps",
+      "alias": [
+        "Earps"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-6-olga-carmona",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Olga Carmona",
+      "alias": [
+        "Carmona"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-7-alexandra-popp",
+      "section": "2023",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Alexandra Popp",
+      "alias": [
+        "Popp"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-8-patricia-guijarro",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Patricia Guijarro",
+      "alias": [
+        "Guijarro"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-9-linda-caicedo",
+      "section": "2023",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Linda Caicedo",
+      "alias": [
+        "Caicedo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-10-rachel-daly",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "10e"
+      ],
+      "affichee": "Rachel Daly",
+      "alias": [
+        "Daly"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-10-millie-bright",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "10e"
+      ],
+      "affichee": "Millie Bright",
+      "alias": [
+        "Bright"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-12-hinata-miyazawa",
+      "section": "2023",
+      "indices": [
+        "JPN",
+        "12e"
+      ],
+      "affichee": "Hinata Miyazawa",
+      "alias": [
+        "Miyazawa"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-13-lena-oberdorf",
+      "section": "2023",
+      "indices": [
+        "GER",
+        "13e"
+      ],
+      "affichee": "Lena Oberdorf",
+      "alias": [
+        "Oberdorf"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-14-kadidiatou-diani",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "14e"
+      ],
+      "affichee": "Kadidiatou Diani",
+      "alias": [
+        "Diani"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-14-amanda-ilestedt",
+      "section": "2023",
+      "indices": [
+        "SWE",
+        "14e"
+      ],
+      "affichee": "Amanda Ilestedt",
+      "alias": [
+        "Ilestedt"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-16-mapi-leon",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "16e"
+      ],
+      "affichee": "Mapi León",
+      "alias": [
+        "León"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-17-hayley-raso",
+      "section": "2023",
+      "indices": [
+        "AUS",
+        "17e"
+      ],
+      "affichee": "Hayley Raso",
+      "alias": [
+        "Raso"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-17-ewa-pajor",
+      "section": "2023",
+      "indices": [
+        "POL",
+        "17e"
+      ],
+      "affichee": "Ewa Pajor",
+      "alias": [
+        "Pajor"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-17-guro-reiten",
+      "section": "2023",
+      "indices": [
+        "NOR",
+        "17e"
+      ],
+      "affichee": "Guro Reiten",
+      "alias": [
+        "Reiten"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-20-asisat-oshoala",
+      "section": "2023",
+      "indices": [
+        "NGA",
+        "20e"
+      ],
+      "affichee": "Asisat Oshoala",
+      "alias": [
+        "Oshoala"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-20-alba-redondo",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "20e"
+      ],
+      "affichee": "Alba Redondo",
+      "alias": [
+        "Redondo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-22-katie-mccabe",
+      "section": "2023",
+      "indices": [
+        "IRL",
+        "22e"
+      ],
+      "affichee": "Katie McCabe",
+      "alias": [
+        "McCabe"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-22-georgia-stanway",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "22e"
+      ],
+      "affichee": "Georgia Stanway",
+      "alias": [
+        "Stanway"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-24-khadija-shaw",
+      "section": "2023",
+      "indices": [
+        "JAM",
+        "24e"
+      ],
+      "affichee": "Khadija Shaw",
+      "alias": [
+        "Shaw"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-25-sophia-smith",
+      "section": "2023",
+      "indices": [
+        "USA",
+        "25e"
+      ],
+      "affichee": "Sophia Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-26-wendie-renard",
+      "section": "2023",
+      "indices": [
+        "FRA",
+        "26e"
+      ],
+      "affichee": "Wendie Renard",
+      "alias": [
+        "Renard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-26-yui-hasegawa",
+      "section": "2023",
+      "indices": [
+        "JPN",
+        "26e"
+      ],
+      "affichee": "Yui Hasegawa",
+      "alias": [
+        "Hasegawa"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-28-debinha",
+      "section": "2023",
+      "indices": [
+        "BRA",
+        "28e"
+      ],
+      "affichee": "Debinha",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-28-jill-roord",
+      "section": "2023",
+      "indices": [
+        "NED",
+        "28e"
+      ],
+      "affichee": "Jill Roord",
+      "alias": [
+        "Roord"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2023-28-daphne-van-domselaar",
+      "section": "2023",
+      "indices": [
+        "NED",
+        "28e"
+      ],
+      "affichee": "Daphne van Domselaar",
+      "alias": [
+        "Domselaar",
+        "van Domselaar"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-1-aitana-bonmati",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-2-caroline-graham-hansen",
+      "section": "2024",
+      "indices": [
+        "NOR",
+        "2e"
+      ],
+      "affichee": "Caroline Graham Hansen",
+      "alias": [
+        "Hansen"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-3-salma-paralluelo",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Salma Paralluelo",
+      "alias": [
+        "Paralluelo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-4-sophia-smith",
+      "section": "2024",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Sophia Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-5-lindsey-horan",
+      "section": "2024",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Lindsey Horan",
+      "alias": [
+        "Horan"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-6-mallory-swanson",
+      "section": "2024",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "Mallory Swanson",
+      "alias": [
+        "Swanson"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-7-marie-antoinette-katoto",
+      "section": "2024",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Marie-Antoinette Katoto",
+      "alias": [
+        "Katoto"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-8-mariona-caldentey",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Mariona Caldentey",
+      "alias": [
+        "Caldentey"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-9-trinity-rodman",
+      "section": "2024",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Trinity Rodman",
+      "alias": [
+        "Rodman"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-10-alexia-putellas",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-11-patricia-guijarro",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "11e"
+      ],
+      "affichee": "Patricia Guijarro",
+      "alias": [
+        "Guijarro"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-12-barbra-banda",
+      "section": "2024",
+      "indices": [
+        "ZAM",
+        "12e"
+      ],
+      "affichee": "Barbra Banda",
+      "alias": [
+        "Banda"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-13-lauren-james",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "13e"
+      ],
+      "affichee": "Lauren James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-14-ada-hegerberg",
+      "section": "2024",
+      "indices": [
+        "NOR",
+        "14e"
+      ],
+      "affichee": "Ada Hegerberg",
+      "alias": [
+        "Hegerberg"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-15-khadija-shaw",
+      "section": "2024",
+      "indices": [
+        "JAM",
+        "15e"
+      ],
+      "affichee": "Khadija Shaw",
+      "alias": [
+        "Shaw"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-16-tabitha-chawinga",
+      "section": "2024",
+      "indices": [
+        "MWI",
+        "16e"
+      ],
+      "affichee": "Tabitha Chawinga",
+      "alias": [
+        "Chawinga"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-17-alyssa-naeher",
+      "section": "2024",
+      "indices": [
+        "USA",
+        "17e"
+      ],
+      "affichee": "Alyssa Naeher",
+      "alias": [
+        "Naeher"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-18-gabi-portilho",
+      "section": "2024",
+      "indices": [
+        "BRA",
+        "18e"
+      ],
+      "affichee": "Gabi Portilho",
+      "alias": [
+        "Portilho"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-19-giulia-gwinn",
+      "section": "2024",
+      "indices": [
+        "GER",
+        "19e"
+      ],
+      "affichee": "Giulia Gwinn",
+      "alias": [
+        "Gwinn"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-20-lucy-bronze",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "20e"
+      ],
+      "affichee": "Lucy Bronze",
+      "alias": [
+        "Bronze"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-21-mayra-ramirez",
+      "section": "2024",
+      "indices": [
+        "COL",
+        "21e"
+      ],
+      "affichee": "Mayra Ramírez",
+      "alias": [
+        "Ramírez"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-22-glodis-perla-viggosdottir",
+      "section": "2024",
+      "indices": [
+        "ISL",
+        "22e"
+      ],
+      "affichee": "Glódís Perla Viggósdóttir",
+      "alias": [
+        "Viggósdóttir"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-23-tarciane",
+      "section": "2024",
+      "indices": [
+        "BRA",
+        "23e"
+      ],
+      "affichee": "Tarciane",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-24-lea-schuller",
+      "section": "2024",
+      "indices": [
+        "GER",
+        "24e"
+      ],
+      "affichee": "Lea Schüller",
+      "alias": [
+        "Schüller"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-25-sjoeke-nusken",
+      "section": "2024",
+      "indices": [
+        "GER",
+        "25e"
+      ],
+      "affichee": "Sjoeke Nüsken",
+      "alias": [
+        "Nüsken"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-26-yui-hasegawa",
+      "section": "2024",
+      "indices": [
+        "JPN",
+        "26e"
+      ],
+      "affichee": "Yui Hasegawa",
+      "alias": [
+        "Hasegawa"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-27-manuela-giugliano",
+      "section": "2024",
+      "indices": [
+        "ITA",
+        "27e"
+      ],
+      "affichee": "Manuela Giugliano",
+      "alias": [
+        "Giugliano"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-28-lauren-hemp",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "28e"
+      ],
+      "affichee": "Lauren Hemp",
+      "alias": [
+        "Hemp"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-29-ewa-pajor",
+      "section": "2024",
+      "indices": [
+        "POL",
+        "29e"
+      ],
+      "affichee": "Ewa Pajor",
+      "alias": [
+        "Pajor"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2024-30-grace-geyoro",
+      "section": "2024",
+      "indices": [
+        "FRA",
+        "30e"
+      ],
+      "affichee": "Grace Geyoro",
+      "alias": [
+        "Geyoro"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-1-aitana-bonmati",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-2-mariona-caldentey",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Mariona Caldentey",
+      "alias": [
+        "Caldentey"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-3-alessia-russo",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Alessia Russo",
+      "alias": [
+        "Russo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-4-alexia-putellas",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-5-chloe-kelly",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "5e"
+      ],
+      "affichee": "Chloe Kelly",
+      "alias": [
+        "Kelly"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-6-patricia-guijarro",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Patricia Guijarro",
+      "alias": [
+        "Guijarro"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-7-leah-williamson",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "7e"
+      ],
+      "affichee": "Leah Williamson",
+      "alias": [
+        "Williamson"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-8-ewa-pajor",
+      "section": "2025",
+      "indices": [
+        "POL",
+        "8e"
+      ],
+      "affichee": "Ewa Pajor",
+      "alias": [
+        "Pajor"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-9-lucy-bronze",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "9e"
+      ],
+      "affichee": "Lucy Bronze",
+      "alias": [
+        "Bronze"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-10-hannah-hampton",
+      "section": "2025",
+      "indices": [
+        "ENG",
+        "10e"
+      ],
+      "affichee": "Hannah Hampton",
+      "alias": [
+        "Hampton"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-11-claudia-pina",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "11e"
+      ],
+      "affichee": "Claudia Pina",
+      "alias": [
+        "Pina"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-12-marta",
+      "section": "2025",
+      "indices": [
+        "BRA",
+        "12e"
+      ],
+      "affichee": "Marta",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-13-caroline-graham-hansen",
+      "section": "2025",
+      "indices": [
+        "NOR",
+        "13e"
+      ],
+      "affichee": "Caroline Graham Hansen",
+      "alias": [
+        "Hansen"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-14-barbra-banda",
+      "section": "2025",
+      "indices": [
+        "ZAM",
+        "14e"
+      ],
+      "affichee": "Barbra Banda",
+      "alias": [
+        "Banda"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-15-sandy-baltimore",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "15e"
+      ],
+      "affichee": "Sandy Baltimore",
+      "alias": [
+        "Baltimore"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-16-cristiana-girelli",
+      "section": "2025",
+      "indices": [
+        "ITA",
+        "16e"
+      ],
+      "affichee": "Cristiana Girelli",
+      "alias": [
+        "Girelli"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-17-temwa-chawinga",
+      "section": "2025",
+      "indices": [
+        "MWI",
+        "17e"
+      ],
+      "affichee": "Temwa Chawinga",
+      "alias": [
+        "Chawinga"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-18-melchie-dumornay",
+      "section": "2025",
+      "indices": [
+        "HAI",
+        "18e"
+      ],
+      "affichee": "Melchie Dumornay",
+      "alias": [
+        "Dumornay"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-19-klara-buhl",
+      "section": "2025",
+      "indices": [
+        "GER",
+        "19e"
+      ],
+      "affichee": "Klara Bühl",
+      "alias": [
+        "Bühl"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-20-pernille-harder",
+      "section": "2025",
+      "indices": [
+        "DEN",
+        "20e"
+      ],
+      "affichee": "Pernille Harder",
+      "alias": [
+        "Harder"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-21-amanda-gutierres",
+      "section": "2025",
+      "indices": [
+        "BRA",
+        "21e"
+      ],
+      "affichee": "Amanda Gutierres",
+      "alias": [
+        "Gutierres"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-22-esther-gonzalez",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "22e"
+      ],
+      "affichee": "Esther González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-23-johanna-rytting-kaneryd",
+      "section": "2025",
+      "indices": [
+        "SWE",
+        "23e"
+      ],
+      "affichee": "Johanna Rytting Kaneryd",
+      "alias": [
+        "Kaneryd"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-24-sofia-cantore",
+      "section": "2025",
+      "indices": [
+        "ITA",
+        "24e"
+      ],
+      "affichee": "Sofia Cantore",
+      "alias": [
+        "Cantore"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-25-emily-fox",
+      "section": "2025",
+      "indices": [
+        "USA",
+        "25e"
+      ],
+      "affichee": "Emily Fox",
+      "alias": [
+        "Fox"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-26-lindsey-heaps",
+      "section": "2025",
+      "indices": [
+        "USA",
+        "26e"
+      ],
+      "affichee": "Lindsey Heaps",
+      "alias": [
+        "Heaps"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-27-frida-maanum",
+      "section": "2025",
+      "indices": [
+        "NOR",
+        "27e"
+      ],
+      "affichee": "Frida Maanum",
+      "alias": [
+        "Maanum"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-27-clara-mateo",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "27e"
+      ],
+      "affichee": "Clara Mateo",
+      "alias": [
+        "Mateo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-29-steph-catley",
+      "section": "2025",
+      "indices": [
+        "AUS",
+        "29e"
+      ],
+      "affichee": "Steph Catley",
+      "alias": [
+        "Catley"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2025-30-caroline-weir",
+      "section": "2025",
+      "indices": [
+        "SCO",
+        "30e"
+      ],
+      "affichee": "Caroline Weir",
+      "alias": [
+        "Weir"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-1-alexia-putellas",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-2-ewa-pajor",
+      "section": "2026",
+      "indices": [
+        "POL",
+        "2e"
+      ],
+      "affichee": "Ewa Pajor",
+      "alias": [
+        "Pajor"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-3-khadija-shaw",
+      "section": "2026",
+      "indices": [
+        "JAM",
+        "3e"
+      ],
+      "affichee": "Khadija Shaw",
+      "alias": [
+        "Shaw"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-4-melchie-dumornay",
+      "section": "2026",
+      "indices": [
+        "HAI",
+        "4e"
+      ],
+      "affichee": "Melchie Dumornay",
+      "alias": [
+        "Dumornay"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-5-patricia-guijarro",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Patricia Guijarro",
+      "alias": [
+        "Guijarro"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-6-caroline-graham-hansen",
+      "section": "2026",
+      "indices": [
+        "NOR",
+        "6e"
+      ],
+      "affichee": "Caroline Graham Hansen",
+      "alias": [
+        "Hansen"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-7-pernille-harder",
+      "section": "2026",
+      "indices": [
+        "DEN",
+        "7e"
+      ],
+      "affichee": "Pernille Harder",
+      "alias": [
+        "Harder"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-8-claudia-pina",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Claudia Pina",
+      "alias": [
+        "Pina"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-9-alessia-russo",
+      "section": "2026",
+      "indices": [
+        "ENG",
+        "9e"
+      ],
+      "affichee": "Alessia Russo",
+      "alias": [
+        "Russo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-10-temwa-chawinga",
+      "section": "2026",
+      "indices": [
+        "MWI",
+        "10e"
+      ],
+      "affichee": "Temwa Chawinga",
+      "alias": [
+        "Chawinga"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-11-yui-hasegawa",
+      "section": "2026",
+      "indices": [
+        "JPN",
+        "11e"
+      ],
+      "affichee": "Yui Hasegawa",
+      "alias": [
+        "Hasegawa"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-12-klara-buhl",
+      "section": "2026",
+      "indices": [
+        "GER",
+        "12e"
+      ],
+      "affichee": "Klara Bühl",
+      "alias": [
+        "Bühl"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-13-mariona-caldentey",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "13e"
+      ],
+      "affichee": "Mariona Caldentey",
+      "alias": [
+        "Caldentey"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-14-wendie-renard",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "14e"
+      ],
+      "affichee": "Wendie Renard",
+      "alias": [
+        "Renard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-15-cata-coll",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "15e"
+      ],
+      "affichee": "Cata Coll",
+      "alias": [
+        "Coll"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-16-mapi-leon",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "16e"
+      ],
+      "affichee": "Mapi León",
+      "alias": [
+        "León"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-17-esmee-brugts",
+      "section": "2026",
+      "indices": [
+        "NED",
+        "17e"
+      ],
+      "affichee": "Esmee Brugts",
+      "alias": [
+        "Brugts"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-18-barbra-banda",
+      "section": "2026",
+      "indices": [
+        "ZAM",
+        "18e"
+      ],
+      "affichee": "Barbra Banda",
+      "alias": [
+        "Banda"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-19-tessa-wullaert",
+      "section": "2026",
+      "indices": [
+        "BEL",
+        "19e"
+      ],
+      "affichee": "Tessa Wullaert",
+      "alias": [
+        "Wullaert"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-20-selma-bacha",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "20e"
+      ],
+      "affichee": "Selma Bacha",
+      "alias": [
+        "Bacha"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-21-scarlett-camberos",
+      "section": "2026",
+      "indices": [
+        "MEX",
+        "21e"
+      ],
+      "affichee": "Scarlett Camberos",
+      "alias": [
+        "Camberos"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-22-manaka-matsukubo",
+      "section": "2026",
+      "indices": [
+        "JPN",
+        "22e"
+      ],
+      "affichee": "Manaka Matsukubo",
+      "alias": [
+        "Matsukubo"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-23-momoko-tanikawa",
+      "section": "2026",
+      "indices": [
+        "JPN",
+        "23e"
+      ],
+      "affichee": "Momoko Tanikawa",
+      "alias": [
+        "Tanikawa"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-24-kerstin-casparij",
+      "section": "2026",
+      "indices": [
+        "NED",
+        "24e"
+      ],
+      "affichee": "Kerstin Casparij",
+      "alias": [
+        "Casparij"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-25-caroline-weir",
+      "section": "2026",
+      "indices": [
+        "SCO",
+        "25e"
+      ],
+      "affichee": "Caroline Weir",
+      "alias": [
+        "Weir"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-26-alex-greenwood",
+      "section": "2026",
+      "indices": [
+        "ENG",
+        "26e"
+      ],
+      "affichee": "Alex Greenwood",
+      "alias": [
+        "Greenwood"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-27-rose-lavelle",
+      "section": "2026",
+      "indices": [
+        "USA",
+        "27e"
+      ],
+      "affichee": "Rose Lavelle",
+      "alias": [
+        "Lavelle"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-28-lorena",
+      "section": "2026",
+      "indices": [
+        "BRA",
+        "28e"
+      ],
+      "affichee": "Lorena",
+      "alias": []
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-28-melvine-malard",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "28e"
+      ],
+      "affichee": "Melvine Malard",
+      "alias": [
+        "Malard"
+      ]
+    },
+    {
+      "id": "foot-ballon-dor-f-classees-2018-2029-2026-28-vivianne-miedema",
+      "section": "2026",
+      "indices": [
+        "NED",
+        "28e"
+      ],
+      "affichee": "Vivianne Miedema",
+      "alias": [
+        "Miedema"
+      ]
+    }
+  ],
+  "sous_categorie": "ballon-dor-feminin",
+  "personnes": true
+}

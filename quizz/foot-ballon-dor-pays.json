@@ -1,0 +1,196 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-ballon-dor-pays",
+  "titre": "Ballon d’or - Pays des vainqueurs",
+  "type_indice": "Nombre de victoires",
+  "question": "Cite tous les pays qui ont donné au moins un vainqueur du Ballon d’or depuis 1956 (RFA comptée avec l’Allemagne)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Ballon d’or)",
+    "repli": null,
+    "recoupement": "RSSSF (vainqueurs)",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "pays-ARG",
+      "indices": [
+        "9 victoires"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "pays-FRA",
+      "indices": [
+        "8 victoires"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "pays-POR",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Portugal",
+      "alias": []
+    },
+    {
+      "id": "pays-GER",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "pays-NED",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "pays-ENG",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "pays-BRA",
+      "indices": [
+        "5 victoires"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "pays-ESP",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "pays-ITA",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "pays-URS",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Union soviétique",
+      "alias": [
+        "Union des républiques socialistes soviétiques",
+        "URSS",
+        "Union des Républiques socialistes soviétiques"
+      ]
+    },
+    {
+      "id": "pays-TCH",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "pays-SCO",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Écosse",
+      "alias": []
+    },
+    {
+      "id": "pays-HUN",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Hongrie",
+      "alias": []
+    },
+    {
+      "id": "pays-NIR",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Irlande du Nord",
+      "alias": []
+    },
+    {
+      "id": "pays-DEN",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "pays-BUL",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Bulgarie",
+      "alias": []
+    },
+    {
+      "id": "pays-LBR",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Liberia",
+      "alias": []
+    },
+    {
+      "id": "pays-CZE",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "pays-UKR",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Ukraine",
+      "alias": []
+    },
+    {
+      "id": "pays-CRO",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Croatie",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "ballon-dor"
+}

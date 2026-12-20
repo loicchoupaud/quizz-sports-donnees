@@ -1,0 +1,107 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-gerd-muller-vainqueurs",
+  "titre": "Trophée Gerd Müller - Tous les vainqueurs",
+  "type_indice": "Année, pays, club",
+  "question": "Cite tous les vainqueurs du Trophée Gerd Müller (meilleur buteur de l’année) depuis 2021, édition par édition (2024 : deux vainqueurs)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Gerd Müller)",
+    "repli": null,
+    "recoupement": "pas de 2e source indépendante",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "muller-2021-robert-lewandowski",
+      "indices": [
+        "2021",
+        "POL",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "muller-2022-robert-lewandowski",
+      "indices": [
+        "2022",
+        "POL",
+        "Bayern Munich et FC Barcelone"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "muller-2023-erling-haaland",
+      "indices": [
+        "2023",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "muller-2024-harry-kane",
+      "indices": [
+        "2024",
+        "ENG",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "muller-2024-kylian-mbappe",
+      "indices": [
+        "2024",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "muller-2025-viktor-gyokeres",
+      "indices": [
+        "2025",
+        "SWE",
+        "Sporting CP"
+      ],
+      "affichee": "Viktor Gyökeres",
+      "alias": [
+        "Gyökeres"
+      ]
+    },
+    {
+      "id": "muller-2026-harry-kane",
+      "indices": [
+        "2026",
+        "ENG",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-gerd-muller",
+  "personnes": true
+}

@@ -6,7 +6,7 @@
   "categorie": "ballon-dor",
   "type": "fixe",
   "titre": "Ballon d’or - Tous les podiums depuis 2000",
-  "type_indice": "Année, pays, rang",
+  "type_indice": "Pays, rang",
   "question": "Cite les trois premiers du Ballon d’or de chaque édition depuis 2000 (2020 : non attribué)",
   "jusqu_a_edition": "2026",
   "duree_secondes": 600,
@@ -19,8 +19,8 @@
   "reponses": [
     {
       "id": "bo-podium-2000-1-luis-figo",
+      "section": "2000",
       "indices": [
-        "2000",
         "POR",
         "1er"
       ],
@@ -31,8 +31,8 @@
     },
     {
       "id": "bo-podium-2000-2-zinedine-zidane",
+      "section": "2000",
       "indices": [
-        "2000",
         "FRA",
         "2e"
       ],
@@ -43,8 +43,8 @@
     },
     {
       "id": "bo-podium-2000-3-andriy-chevtchenko",
+      "section": "2000",
       "indices": [
-        "2000",
         "UKR",
         "3e"
       ],
@@ -58,8 +58,8 @@
     },
     {
       "id": "bo-podium-2001-1-michael-owen",
+      "section": "2001",
       "indices": [
-        "2001",
         "ENG",
         "1er"
       ],
@@ -70,8 +70,8 @@
     },
     {
       "id": "bo-podium-2001-2-raul",
+      "section": "2001",
       "indices": [
-        "2001",
         "ESP",
         "2e"
       ],
@@ -80,8 +80,8 @@
     },
     {
       "id": "bo-podium-2001-3-oliver-kahn",
+      "section": "2001",
       "indices": [
-        "2001",
         "GER",
         "3e"
       ],
@@ -92,8 +92,8 @@
     },
     {
       "id": "bo-podium-2002-1-ronaldo",
+      "section": "2002",
       "indices": [
-        "2002",
         "BRA",
         "1er"
       ],
@@ -102,8 +102,8 @@
     },
     {
       "id": "bo-podium-2002-2-roberto-carlos",
+      "section": "2002",
       "indices": [
-        "2002",
         "BRA",
         "2e"
       ],
@@ -114,8 +114,8 @@
     },
     {
       "id": "bo-podium-2002-3-oliver-kahn",
+      "section": "2002",
       "indices": [
-        "2002",
         "GER",
         "3e"
       ],
@@ -126,8 +126,8 @@
     },
     {
       "id": "bo-podium-2003-1-pavel-nedved",
+      "section": "2003",
       "indices": [
-        "2003",
         "CZE",
         "1er"
       ],
@@ -138,8 +138,8 @@
     },
     {
       "id": "bo-podium-2003-2-thierry-henry",
+      "section": "2003",
       "indices": [
-        "2003",
         "FRA",
         "2e"
       ],
@@ -150,8 +150,8 @@
     },
     {
       "id": "bo-podium-2003-3-paolo-maldini",
+      "section": "2003",
       "indices": [
-        "2003",
         "ITA",
         "3e"
       ],
@@ -162,8 +162,8 @@
     },
     {
       "id": "bo-podium-2004-1-andriy-chevtchenko",
+      "section": "2004",
       "indices": [
-        "2004",
         "UKR",
         "1er"
       ],
@@ -177,8 +177,8 @@
     },
     {
       "id": "bo-podium-2004-2-deco",
+      "section": "2004",
       "indices": [
-        "2004",
         "POR",
         "2e"
       ],
@@ -187,8 +187,8 @@
     },
     {
       "id": "bo-podium-2004-3-ronaldinho",
+      "section": "2004",
       "indices": [
-        "2004",
         "BRA",
         "3e"
       ],
@@ -197,8 +197,8 @@
     },
     {
       "id": "bo-podium-2005-1-ronaldinho",
+      "section": "2005",
       "indices": [
-        "2005",
         "BRA",
         "1er"
       ],
@@ -207,8 +207,8 @@
     },
     {
       "id": "bo-podium-2005-2-frank-lampard",
+      "section": "2005",
       "indices": [
-        "2005",
         "ENG",
         "2e"
       ],
@@ -219,8 +219,8 @@
     },
     {
       "id": "bo-podium-2005-3-steven-gerrard",
+      "section": "2005",
       "indices": [
-        "2005",
         "ENG",
         "3e"
       ],
@@ -231,8 +231,8 @@
     },
     {
       "id": "bo-podium-2006-1-fabio-cannavaro",
+      "section": "2006",
       "indices": [
-        "2006",
         "ITA",
         "1er"
       ],
@@ -243,8 +243,8 @@
     },
     {
       "id": "bo-podium-2006-2-gianluigi-buffon",
+      "section": "2006",
       "indices": [
-        "2006",
         "ITA",
         "2e"
       ],
@@ -255,8 +255,8 @@
     },
     {
       "id": "bo-podium-2006-3-thierry-henry",
+      "section": "2006",
       "indices": [
-        "2006",
         "FRA",
         "3e"
       ],
@@ -267,8 +267,8 @@
     },
     {
       "id": "bo-podium-2007-1-kaka",
+      "section": "2007",
       "indices": [
-        "2007",
         "BRA",
         "1er"
       ],
@@ -277,8 +277,8 @@
     },
     {
       "id": "bo-podium-2007-2-cristiano-ronaldo",
+      "section": "2007",
       "indices": [
-        "2007",
         "POR",
         "2e"
       ],
@@ -289,8 +289,8 @@
     },
     {
       "id": "bo-podium-2007-3-lionel-messi",
+      "section": "2007",
       "indices": [
-        "2007",
         "ARG",
         "3e"
       ],
@@ -301,8 +301,8 @@
     },
     {
       "id": "bo-podium-2008-1-cristiano-ronaldo",
+      "section": "2008",
       "indices": [
-        "2008",
         "POR",
         "1er"
       ],
@@ -313,8 +313,8 @@
     },
     {
       "id": "bo-podium-2008-2-lionel-messi",
+      "section": "2008",
       "indices": [
-        "2008",
         "ARG",
         "2e"
       ],
@@ -325,8 +325,8 @@
     },
     {
       "id": "bo-podium-2008-3-fernando-torres",
+      "section": "2008",
       "indices": [
-        "2008",
         "ESP",
         "3e"
       ],
@@ -337,8 +337,8 @@
     },
     {
       "id": "bo-podium-2009-1-lionel-messi",
+      "section": "2009",
       "indices": [
-        "2009",
         "ARG",
         "1er"
       ],
@@ -349,8 +349,8 @@
     },
     {
       "id": "bo-podium-2009-2-cristiano-ronaldo",
+      "section": "2009",
       "indices": [
-        "2009",
         "POR",
         "2e"
       ],
@@ -361,8 +361,8 @@
     },
     {
       "id": "bo-podium-2009-3-xavi",
+      "section": "2009",
       "indices": [
-        "2009",
         "ESP",
         "3e"
       ],
@@ -371,8 +371,8 @@
     },
     {
       "id": "bo-podium-2010-1-lionel-messi",
+      "section": "2010",
       "indices": [
-        "2010",
         "ARG",
         "1er"
       ],
@@ -383,8 +383,8 @@
     },
     {
       "id": "bo-podium-2010-2-andres-iniesta",
+      "section": "2010",
       "indices": [
-        "2010",
         "ESP",
         "2e"
       ],
@@ -395,8 +395,8 @@
     },
     {
       "id": "bo-podium-2010-3-xavi",
+      "section": "2010",
       "indices": [
-        "2010",
         "ESP",
         "3e"
       ],
@@ -405,8 +405,8 @@
     },
     {
       "id": "bo-podium-2011-1-lionel-messi",
+      "section": "2011",
       "indices": [
-        "2011",
         "ARG",
         "1er"
       ],
@@ -417,8 +417,8 @@
     },
     {
       "id": "bo-podium-2011-2-cristiano-ronaldo",
+      "section": "2011",
       "indices": [
-        "2011",
         "POR",
         "2e"
       ],
@@ -429,8 +429,8 @@
     },
     {
       "id": "bo-podium-2011-3-xavi",
+      "section": "2011",
       "indices": [
-        "2011",
         "ESP",
         "3e"
       ],
@@ -439,8 +439,8 @@
     },
     {
       "id": "bo-podium-2012-1-lionel-messi",
+      "section": "2012",
       "indices": [
-        "2012",
         "ARG",
         "1er"
       ],
@@ -451,8 +451,8 @@
     },
     {
       "id": "bo-podium-2012-2-cristiano-ronaldo",
+      "section": "2012",
       "indices": [
-        "2012",
         "POR",
         "2e"
       ],
@@ -463,8 +463,8 @@
     },
     {
       "id": "bo-podium-2012-3-andres-iniesta",
+      "section": "2012",
       "indices": [
-        "2012",
         "ESP",
         "3e"
       ],
@@ -475,8 +475,8 @@
     },
     {
       "id": "bo-podium-2013-1-cristiano-ronaldo",
+      "section": "2013",
       "indices": [
-        "2013",
         "POR",
         "1er"
       ],
@@ -487,8 +487,8 @@
     },
     {
       "id": "bo-podium-2013-2-lionel-messi",
+      "section": "2013",
       "indices": [
-        "2013",
         "ARG",
         "2e"
       ],
@@ -499,8 +499,8 @@
     },
     {
       "id": "bo-podium-2013-3-franck-ribery",
+      "section": "2013",
       "indices": [
-        "2013",
         "FRA",
         "3e"
       ],
@@ -511,8 +511,8 @@
     },
     {
       "id": "bo-podium-2014-1-cristiano-ronaldo",
+      "section": "2014",
       "indices": [
-        "2014",
         "POR",
         "1er"
       ],
@@ -523,8 +523,8 @@
     },
     {
       "id": "bo-podium-2014-2-lionel-messi",
+      "section": "2014",
       "indices": [
-        "2014",
         "ARG",
         "2e"
       ],
@@ -535,8 +535,8 @@
     },
     {
       "id": "bo-podium-2014-3-manuel-neuer",
+      "section": "2014",
       "indices": [
-        "2014",
         "GER",
         "3e"
       ],
@@ -547,8 +547,8 @@
     },
     {
       "id": "bo-podium-2015-1-lionel-messi",
+      "section": "2015",
       "indices": [
-        "2015",
         "ARG",
         "1er"
       ],
@@ -559,8 +559,8 @@
     },
     {
       "id": "bo-podium-2015-2-cristiano-ronaldo",
+      "section": "2015",
       "indices": [
-        "2015",
         "POR",
         "2e"
       ],
@@ -571,8 +571,8 @@
     },
     {
       "id": "bo-podium-2015-3-neymar",
+      "section": "2015",
       "indices": [
-        "2015",
         "BRA",
         "3e"
       ],
@@ -584,8 +584,8 @@
     },
     {
       "id": "bo-podium-2016-1-cristiano-ronaldo",
+      "section": "2016",
       "indices": [
-        "2016",
         "POR",
         "1er"
       ],
@@ -596,8 +596,8 @@
     },
     {
       "id": "bo-podium-2016-2-lionel-messi",
+      "section": "2016",
       "indices": [
-        "2016",
         "ARG",
         "2e"
       ],
@@ -608,8 +608,8 @@
     },
     {
       "id": "bo-podium-2016-3-antoine-griezmann",
+      "section": "2016",
       "indices": [
-        "2016",
         "FRA",
         "3e"
       ],
@@ -620,8 +620,8 @@
     },
     {
       "id": "bo-podium-2017-1-cristiano-ronaldo",
+      "section": "2017",
       "indices": [
-        "2017",
         "POR",
         "1er"
       ],
@@ -632,8 +632,8 @@
     },
     {
       "id": "bo-podium-2017-2-lionel-messi",
+      "section": "2017",
       "indices": [
-        "2017",
         "ARG",
         "2e"
       ],
@@ -644,8 +644,8 @@
     },
     {
       "id": "bo-podium-2017-3-neymar",
+      "section": "2017",
       "indices": [
-        "2017",
         "BRA",
         "3e"
       ],
@@ -657,8 +657,8 @@
     },
     {
       "id": "bo-podium-2018-1-luka-modric",
+      "section": "2018",
       "indices": [
-        "2018",
         "CRO",
         "1er"
       ],
@@ -669,8 +669,8 @@
     },
     {
       "id": "bo-podium-2018-2-cristiano-ronaldo",
+      "section": "2018",
       "indices": [
-        "2018",
         "POR",
         "2e"
       ],
@@ -681,8 +681,8 @@
     },
     {
       "id": "bo-podium-2018-3-antoine-griezmann",
+      "section": "2018",
       "indices": [
-        "2018",
         "FRA",
         "3e"
       ],
@@ -693,8 +693,8 @@
     },
     {
       "id": "bo-podium-2019-1-lionel-messi",
+      "section": "2019",
       "indices": [
-        "2019",
         "ARG",
         "1er"
       ],
@@ -705,8 +705,8 @@
     },
     {
       "id": "bo-podium-2019-2-virgil-van-dijk",
+      "section": "2019",
       "indices": [
-        "2019",
         "NED",
         "2e"
       ],
@@ -718,8 +718,8 @@
     },
     {
       "id": "bo-podium-2019-3-cristiano-ronaldo",
+      "section": "2019",
       "indices": [
-        "2019",
         "POR",
         "3e"
       ],
@@ -730,8 +730,8 @@
     },
     {
       "id": "bo-podium-2021-1-lionel-messi",
+      "section": "2021",
       "indices": [
-        "2021",
         "ARG",
         "1er"
       ],
@@ -742,8 +742,8 @@
     },
     {
       "id": "bo-podium-2021-2-robert-lewandowski",
+      "section": "2021",
       "indices": [
-        "2021",
         "POL",
         "2e"
       ],
@@ -754,8 +754,8 @@
     },
     {
       "id": "bo-podium-2021-3-jorginho",
+      "section": "2021",
       "indices": [
-        "2021",
         "ITA",
         "3e"
       ],
@@ -764,8 +764,8 @@
     },
     {
       "id": "bo-podium-2022-1-karim-benzema",
+      "section": "2022",
       "indices": [
-        "2022",
         "FRA",
         "1er"
       ],
@@ -776,8 +776,8 @@
     },
     {
       "id": "bo-podium-2022-2-sadio-mane",
+      "section": "2022",
       "indices": [
-        "2022",
         "SEN",
         "2e"
       ],
@@ -788,8 +788,8 @@
     },
     {
       "id": "bo-podium-2022-3-kevin-de-bruyne",
+      "section": "2022",
       "indices": [
-        "2022",
         "BEL",
         "3e"
       ],
@@ -801,8 +801,8 @@
     },
     {
       "id": "bo-podium-2023-1-lionel-messi",
+      "section": "2023",
       "indices": [
-        "2023",
         "ARG",
         "1er"
       ],
@@ -813,8 +813,8 @@
     },
     {
       "id": "bo-podium-2023-2-erling-haaland",
+      "section": "2023",
       "indices": [
-        "2023",
         "NOR",
         "2e"
       ],
@@ -825,8 +825,8 @@
     },
     {
       "id": "bo-podium-2023-3-kylian-mbappe",
+      "section": "2023",
       "indices": [
-        "2023",
         "FRA",
         "3e"
       ],
@@ -837,8 +837,8 @@
     },
     {
       "id": "bo-podium-2024-1-rodri",
+      "section": "2024",
       "indices": [
-        "2024",
         "ESP",
         "1er"
       ],
@@ -847,8 +847,8 @@
     },
     {
       "id": "bo-podium-2024-2-vinicius-junior",
+      "section": "2024",
       "indices": [
-        "2024",
         "BRA",
         "2e"
       ],
@@ -861,8 +861,8 @@
     },
     {
       "id": "bo-podium-2024-3-jude-bellingham",
+      "section": "2024",
       "indices": [
-        "2024",
         "ENG",
         "3e"
       ],
@@ -873,8 +873,8 @@
     },
     {
       "id": "bo-podium-2025-1-ousmane-dembele",
+      "section": "2025",
       "indices": [
-        "2025",
         "FRA",
         "1er"
       ],
@@ -885,8 +885,8 @@
     },
     {
       "id": "bo-podium-2025-2-lamine-yamal",
+      "section": "2025",
       "indices": [
-        "2025",
         "ESP",
         "2e"
       ],
@@ -897,8 +897,8 @@
     },
     {
       "id": "bo-podium-2025-3-vitinha",
+      "section": "2025",
       "indices": [
-        "2025",
         "POR",
         "3e"
       ],
@@ -907,8 +907,8 @@
     },
     {
       "id": "bo-podium-2026-1-harry-kane",
+      "section": "2026",
       "indices": [
-        "2026",
         "ENG",
         "1er"
       ],
@@ -919,8 +919,8 @@
     },
     {
       "id": "bo-podium-2026-2-kylian-mbappe",
+      "section": "2026",
       "indices": [
-        "2026",
         "FRA",
         "2e"
       ],
@@ -931,8 +931,8 @@
     },
     {
       "id": "bo-podium-2026-3-lamine-yamal",
+      "section": "2026",
       "indices": [
-        "2026",
         "ESP",
         "3e"
       ],
@@ -942,6 +942,6 @@
       ]
     }
   ],
-  "personnes": true,
-  "sous_categorie": "ballon-dor"
+  "sous_categorie": "ballon-dor",
+  "personnes": true
 }

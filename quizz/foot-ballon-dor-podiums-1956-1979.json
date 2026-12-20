@@ -1,0 +1,905 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-ballon-dor-podiums-1956-1979",
+  "titre": "Ballon d’or - Podiums 1956-1979",
+  "type_indice": "Pays, rang",
+  "question": "Cite les trois premiers du Ballon d’or de chaque édition de 1956 à 1979",
+  "jusqu_a_edition": "1979",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "RSSSF (podiums) ; vainqueurs et podiums déjà publiés",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "bo-podium-1956-1-stanley-matthews",
+      "section": "1956",
+      "indices": [
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Stanley Matthews",
+      "alias": [
+        "Matthews"
+      ]
+    },
+    {
+      "id": "bo-podium-1956-2-alfredo-di-stefano",
+      "section": "1956",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Di Stéfano",
+        "Stéfano"
+      ]
+    },
+    {
+      "id": "bo-podium-1956-3-raymond-kopa",
+      "section": "1956",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Raymond Kopa",
+      "alias": [
+        "Kopa"
+      ]
+    },
+    {
+      "id": "bo-podium-1957-1-alfredo-di-stefano",
+      "section": "1957",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Di Stéfano",
+        "Stéfano"
+      ]
+    },
+    {
+      "id": "bo-podium-1957-2-billy-wright",
+      "section": "1957",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Billy Wright",
+      "alias": [
+        "Wright"
+      ]
+    },
+    {
+      "id": "bo-podium-1957-3-duncan-edwards",
+      "section": "1957",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Duncan Edwards",
+      "alias": [
+        "Edwards"
+      ]
+    },
+    {
+      "id": "bo-podium-1957-3-raymond-kopa",
+      "section": "1957",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Raymond Kopa",
+      "alias": [
+        "Kopa"
+      ]
+    },
+    {
+      "id": "bo-podium-1958-1-raymond-kopa",
+      "section": "1958",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Raymond Kopa",
+      "alias": [
+        "Kopa"
+      ]
+    },
+    {
+      "id": "bo-podium-1958-2-helmut-rahn",
+      "section": "1958",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Helmut Rahn",
+      "alias": [
+        "Rahn"
+      ]
+    },
+    {
+      "id": "bo-podium-1958-3-just-fontaine",
+      "section": "1958",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Just Fontaine",
+      "alias": [
+        "Fontaine"
+      ]
+    },
+    {
+      "id": "bo-podium-1959-1-alfredo-di-stefano",
+      "section": "1959",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Di Stéfano",
+        "Stéfano"
+      ]
+    },
+    {
+      "id": "bo-podium-1959-2-raymond-kopa",
+      "section": "1959",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Raymond Kopa",
+      "alias": [
+        "Kopa"
+      ]
+    },
+    {
+      "id": "bo-podium-1959-3-john-charles",
+      "section": "1959",
+      "indices": [
+        "WAL",
+        "3e"
+      ],
+      "affichee": "John Charles",
+      "alias": [
+        "Charles"
+      ]
+    },
+    {
+      "id": "bo-podium-1960-1-luis-suarez",
+      "section": "1960",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "bo-podium-1960-2-ferenc-puskas",
+      "section": "1960",
+      "indices": [
+        "HUN",
+        "2e"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "bo-podium-1960-3-uwe-seeler",
+      "section": "1960",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Uwe Seeler",
+      "alias": [
+        "Seeler"
+      ]
+    },
+    {
+      "id": "bo-podium-1961-1-omar-sivori",
+      "section": "1961",
+      "indices": [
+        "ARG",
+        "1er"
+      ],
+      "affichee": "Omar Sívori",
+      "alias": [
+        "Sívori"
+      ]
+    },
+    {
+      "id": "bo-podium-1961-2-luis-suarez",
+      "section": "1961",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "bo-podium-1961-3-johnny-haynes",
+      "section": "1961",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Johnny Haynes",
+      "alias": [
+        "Haynes"
+      ]
+    },
+    {
+      "id": "bo-podium-1962-1-josef-masopust",
+      "section": "1962",
+      "indices": [
+        "CZE",
+        "1er"
+      ],
+      "affichee": "Josef Masopust",
+      "alias": [
+        "Masopust"
+      ]
+    },
+    {
+      "id": "bo-podium-1962-2-eusebio",
+      "section": "1962",
+      "indices": [
+        "POR",
+        "2e"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-1962-3-karl-heinz-schnellinger",
+      "section": "1962",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Karl-Heinz Schnellinger",
+      "alias": [
+        "Schnellinger"
+      ]
+    },
+    {
+      "id": "bo-podium-1963-1-lev-yachine",
+      "section": "1963",
+      "indices": [
+        "URS",
+        "1er"
+      ],
+      "affichee": "Lev Yachine",
+      "alias": [
+        "Yachine",
+        "Yashin",
+        "Yachin"
+      ]
+    },
+    {
+      "id": "bo-podium-1963-2-gianni-rivera",
+      "section": "1963",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Gianni Rivera",
+      "alias": [
+        "Rivera"
+      ]
+    },
+    {
+      "id": "bo-podium-1963-3-jimmy-greaves",
+      "section": "1963",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Jimmy Greaves",
+      "alias": [
+        "Greaves"
+      ]
+    },
+    {
+      "id": "bo-podium-1964-1-denis-law",
+      "section": "1964",
+      "indices": [
+        "SCO",
+        "1er"
+      ],
+      "affichee": "Denis Law",
+      "alias": [
+        "Law"
+      ]
+    },
+    {
+      "id": "bo-podium-1964-2-luis-suarez",
+      "section": "1964",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "bo-podium-1964-3-amancio",
+      "section": "1964",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Amancio",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-1965-1-eusebio",
+      "section": "1965",
+      "indices": [
+        "POR",
+        "1er"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-1965-2-giacinto-facchetti",
+      "section": "1965",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Giacinto Facchetti",
+      "alias": [
+        "Facchetti"
+      ]
+    },
+    {
+      "id": "bo-podium-1965-3-luis-suarez",
+      "section": "1965",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "bo-podium-1966-1-bobby-charlton",
+      "section": "1966",
+      "indices": [
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Bobby Charlton",
+      "alias": [
+        "Charlton"
+      ]
+    },
+    {
+      "id": "bo-podium-1966-2-eusebio",
+      "section": "1966",
+      "indices": [
+        "POR",
+        "2e"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "bo-podium-1966-3-franz-beckenbauer",
+      "section": "1966",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bo-podium-1967-1-florian-albert",
+      "section": "1967",
+      "indices": [
+        "HUN",
+        "1er"
+      ],
+      "affichee": "Flórián Albert",
+      "alias": [
+        "Albert"
+      ]
+    },
+    {
+      "id": "bo-podium-1967-2-bobby-charlton",
+      "section": "1967",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Bobby Charlton",
+      "alias": [
+        "Charlton"
+      ]
+    },
+    {
+      "id": "bo-podium-1967-3-jimmy-johnstone",
+      "section": "1967",
+      "indices": [
+        "SCO",
+        "3e"
+      ],
+      "affichee": "Jimmy Johnstone",
+      "alias": [
+        "Johnstone"
+      ]
+    },
+    {
+      "id": "bo-podium-1968-1-george-best",
+      "section": "1968",
+      "indices": [
+        "NIR",
+        "1er"
+      ],
+      "affichee": "George Best",
+      "alias": [
+        "Best"
+      ]
+    },
+    {
+      "id": "bo-podium-1968-2-bobby-charlton",
+      "section": "1968",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Bobby Charlton",
+      "alias": [
+        "Charlton"
+      ]
+    },
+    {
+      "id": "bo-podium-1968-3-dragan-dzajic",
+      "section": "1968",
+      "indices": [
+        "YUG",
+        "3e"
+      ],
+      "affichee": "Dragan Džajić",
+      "alias": [
+        "Džajić"
+      ]
+    },
+    {
+      "id": "bo-podium-1969-1-gianni-rivera",
+      "section": "1969",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Gianni Rivera",
+      "alias": [
+        "Rivera"
+      ]
+    },
+    {
+      "id": "bo-podium-1969-2-luigi-riva",
+      "section": "1969",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Luigi Riva",
+      "alias": [
+        "Riva"
+      ]
+    },
+    {
+      "id": "bo-podium-1969-3-gerd-muller",
+      "section": "1969",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bo-podium-1970-1-gerd-muller",
+      "section": "1970",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bo-podium-1970-2-bobby-moore",
+      "section": "1970",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Bobby Moore",
+      "alias": [
+        "Moore"
+      ]
+    },
+    {
+      "id": "bo-podium-1970-3-luigi-riva",
+      "section": "1970",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Luigi Riva",
+      "alias": [
+        "Riva"
+      ]
+    },
+    {
+      "id": "bo-podium-1971-1-johan-cruyff",
+      "section": "1971",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff",
+        "Cruĳff"
+      ]
+    },
+    {
+      "id": "bo-podium-1971-2-sandro-mazzola",
+      "section": "1971",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Sandro Mazzola",
+      "alias": [
+        "Mazzola"
+      ]
+    },
+    {
+      "id": "bo-podium-1971-3-george-best",
+      "section": "1971",
+      "indices": [
+        "NIR",
+        "3e"
+      ],
+      "affichee": "George Best",
+      "alias": [
+        "Best"
+      ]
+    },
+    {
+      "id": "bo-podium-1972-1-franz-beckenbauer",
+      "section": "1972",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bo-podium-1972-2-gerd-muller",
+      "section": "1972",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bo-podium-1972-2-gunter-netzer",
+      "section": "1972",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Günter Netzer",
+      "alias": [
+        "Netzer"
+      ]
+    },
+    {
+      "id": "bo-podium-1973-1-johan-cruyff",
+      "section": "1973",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff",
+        "Cruĳff"
+      ]
+    },
+    {
+      "id": "bo-podium-1973-2-dino-zoff",
+      "section": "1973",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Dino Zoff",
+      "alias": [
+        "Zoff"
+      ]
+    },
+    {
+      "id": "bo-podium-1973-3-gerd-muller",
+      "section": "1973",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bo-podium-1974-1-johan-cruyff",
+      "section": "1974",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff",
+        "Cruĳff"
+      ]
+    },
+    {
+      "id": "bo-podium-1974-2-franz-beckenbauer",
+      "section": "1974",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bo-podium-1974-3-kazimierz-deyna",
+      "section": "1974",
+      "indices": [
+        "POL",
+        "3e"
+      ],
+      "affichee": "Kazimierz Deyna",
+      "alias": [
+        "Deyna"
+      ]
+    },
+    {
+      "id": "bo-podium-1975-1-oleg-blokhine",
+      "section": "1975",
+      "indices": [
+        "URS",
+        "1er"
+      ],
+      "affichee": "Oleg Blokhine",
+      "alias": [
+        "Blokhine",
+        "Blokhin"
+      ]
+    },
+    {
+      "id": "bo-podium-1975-2-franz-beckenbauer",
+      "section": "1975",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bo-podium-1975-3-johan-cruyff",
+      "section": "1975",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff",
+        "Cruĳff"
+      ]
+    },
+    {
+      "id": "bo-podium-1976-1-franz-beckenbauer",
+      "section": "1976",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bo-podium-1976-2-rob-rensenbrink",
+      "section": "1976",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Rob Rensenbrink",
+      "alias": [
+        "Rensenbrink"
+      ]
+    },
+    {
+      "id": "bo-podium-1976-3-ivo-viktor",
+      "section": "1976",
+      "indices": [
+        "CZE",
+        "3e"
+      ],
+      "affichee": "Ivo Viktor",
+      "alias": [
+        "Viktor"
+      ]
+    },
+    {
+      "id": "bo-podium-1977-1-allan-simonsen",
+      "section": "1977",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Allan Simonsen",
+      "alias": [
+        "Simonsen"
+      ]
+    },
+    {
+      "id": "bo-podium-1977-2-kevin-keegan",
+      "section": "1977",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Kevin Keegan",
+      "alias": [
+        "Keegan"
+      ]
+    },
+    {
+      "id": "bo-podium-1977-3-michel-platini",
+      "section": "1977",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "bo-podium-1978-1-kevin-keegan",
+      "section": "1978",
+      "indices": [
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Kevin Keegan",
+      "alias": [
+        "Keegan"
+      ]
+    },
+    {
+      "id": "bo-podium-1978-2-hans-krankl",
+      "section": "1978",
+      "indices": [
+        "AUT",
+        "2e"
+      ],
+      "affichee": "Hans Krankl",
+      "alias": [
+        "Krankl"
+      ]
+    },
+    {
+      "id": "bo-podium-1978-3-rob-rensenbrink",
+      "section": "1978",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Rob Rensenbrink",
+      "alias": [
+        "Rensenbrink"
+      ]
+    },
+    {
+      "id": "bo-podium-1979-1-kevin-keegan",
+      "section": "1979",
+      "indices": [
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Kevin Keegan",
+      "alias": [
+        "Keegan"
+      ]
+    },
+    {
+      "id": "bo-podium-1979-2-karl-heinz-rummenigge",
+      "section": "1979",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bo-podium-1979-3-ruud-krol",
+      "section": "1979",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Ruud Krol",
+      "alias": [
+        "Krol"
+      ]
+    }
+  ],
+  "sous_categorie": "ballon-dor",
+  "personnes": true
+}

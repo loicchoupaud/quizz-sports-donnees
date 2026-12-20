@@ -1,0 +1,119 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-ballon-dor-f-vainqueures",
+  "titre": "Ballon d’or féminin - Toutes les lauréates",
+  "type_indice": "Année, pays, club",
+  "question": "Cite toutes les lauréates du Ballon d’or féminin depuis 2018 (2020 : non attribué), édition par édition",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Ballon d’or féminin)",
+    "repli": null,
+    "recoupement": "rang 1 de chaque page d’édition",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "bof-2018",
+      "indices": [
+        "2018",
+        "NOR",
+        "Olympique lyonnais"
+      ],
+      "affichee": "Ada Hegerberg",
+      "alias": [
+        "Hegerberg"
+      ]
+    },
+    {
+      "id": "bof-2019",
+      "indices": [
+        "2019",
+        "USA",
+        "Reign FC"
+      ],
+      "affichee": "Megan Rapinoe",
+      "alias": [
+        "Rapinoe"
+      ]
+    },
+    {
+      "id": "bof-2021",
+      "indices": [
+        "2021",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "bof-2022",
+      "indices": [
+        "2022",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    },
+    {
+      "id": "bof-2023",
+      "indices": [
+        "2023",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "bof-2024",
+      "indices": [
+        "2024",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "bof-2025",
+      "indices": [
+        "2025",
+        "ESP",
+        "FC Barcelone"
+      ],
+      "affichee": "Aitana Bonmatí",
+      "alias": [
+        "Bonmatí"
+      ]
+    },
+    {
+      "id": "bof-2026",
+      "indices": [
+        "2026",
+        "ESP",
+        "FC Barcelone / London City Lionesses"
+      ],
+      "affichee": "Alexia Putellas",
+      "alias": [
+        "Putellas"
+      ]
+    }
+  ],
+  "sous_categorie": "ballon-dor-feminin",
+  "personnes": true
+}

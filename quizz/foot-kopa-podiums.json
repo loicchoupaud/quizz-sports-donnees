@@ -1,0 +1,306 @@
+{
+  "version": "2026-12-08",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "ballon-dor",
+  "type": "fixe",
+  "id": "foot-kopa-podiums",
+  "titre": "Trophée Kopa - Tous les podiums",
+  "type_indice": "Pays, rang",
+  "question": "Cite les trois premiers du Trophée Kopa de chaque édition depuis 2018 (2020 : non attribué)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Trophée Kopa, pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "rang 1 des classements = lauréat de la page du trophée",
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "kopa-podium-2018-1-kylian-mbappe",
+      "section": "2018",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "kopa-podium-2018-2-christian-pulisic",
+      "section": "2018",
+      "indices": [
+        "USA",
+        "2e"
+      ],
+      "affichee": "Christian Pulisic",
+      "alias": [
+        "Pulisic"
+      ]
+    },
+    {
+      "id": "kopa-podium-2018-3-justin-kluivert",
+      "section": "2018",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Justin Kluivert",
+      "alias": [
+        "Kluivert"
+      ]
+    },
+    {
+      "id": "kopa-podium-2019-1-matthijs-de-ligt",
+      "section": "2019",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "id": "kopa-podium-2019-2-jadon-sancho",
+      "section": "2019",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Jadon Sancho",
+      "alias": [
+        "Sancho"
+      ]
+    },
+    {
+      "id": "kopa-podium-2019-3-joao-felix",
+      "section": "2019",
+      "indices": [
+        "POR",
+        "3e"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ]
+    },
+    {
+      "id": "kopa-podium-2021-1-pedri",
+      "section": "2021",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "kopa-podium-2021-2-jude-bellingham",
+      "section": "2021",
+      "indices": [
+        "ENG",
+        "2e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "kopa-podium-2021-3-jamal-musiala",
+      "section": "2021",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "kopa-podium-2022-1-gavi",
+      "section": "2022",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Gavi",
+      "alias": []
+    },
+    {
+      "id": "kopa-podium-2022-2-eduardo-camavinga",
+      "section": "2022",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Eduardo Camavinga",
+      "alias": [
+        "Camavinga"
+      ]
+    },
+    {
+      "id": "kopa-podium-2022-3-jamal-musiala",
+      "section": "2022",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "kopa-podium-2023-1-jude-bellingham",
+      "section": "2023",
+      "indices": [
+        "ENG",
+        "1er"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "kopa-podium-2023-2-jamal-musiala",
+      "section": "2023",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "kopa-podium-2023-3-pedri",
+      "section": "2023",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "kopa-podium-2024-1-lamine-yamal",
+      "section": "2024",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "kopa-podium-2024-2-arda-guler",
+      "section": "2024",
+      "indices": [
+        "TUR",
+        "2e"
+      ],
+      "affichee": "Arda Güler",
+      "alias": [
+        "Güler"
+      ]
+    },
+    {
+      "id": "kopa-podium-2024-3-kobbie-mainoo",
+      "section": "2024",
+      "indices": [
+        "ENG",
+        "3e"
+      ],
+      "affichee": "Kobbie Mainoo",
+      "alias": [
+        "Mainoo"
+      ]
+    },
+    {
+      "id": "kopa-podium-2025-1-lamine-yamal",
+      "section": "2025",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "kopa-podium-2025-2-desire-doue",
+      "section": "2025",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Désiré Doué",
+      "alias": [
+        "Doué"
+      ]
+    },
+    {
+      "id": "kopa-podium-2025-3-joao-neves",
+      "section": "2025",
+      "indices": [
+        "POR",
+        "3e"
+      ],
+      "affichee": "Joao Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "kopa-podium-2026-1-lamine-yamal",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    },
+    {
+      "id": "kopa-podium-2026-2-pau-cubarsi",
+      "section": "2026",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Pau Cubarsí",
+      "alias": [
+        "Cubarsí"
+      ]
+    },
+    {
+      "id": "kopa-podium-2026-3-warren-zaire-emery",
+      "section": "2026",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Warren Zaïre-Emery",
+      "alias": [
+        "Zaïre-Emery"
+      ]
+    }
+  ],
+  "sous_categorie": "trophee-kopa",
+  "personnes": true
+}
