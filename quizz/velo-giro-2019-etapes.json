@@ -1,0 +1,2548 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-giro-2019-etapes",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie 2019 - Top 10 de chaque étape",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour d’Italie 2019 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
+  "jusqu_a_edition": "2019",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages d'étapes du Tour d’Italie 2019)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-2019-etapes-etape-1-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-2",
+      "indices": [
+        "GBR",
+        "2e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Tom Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-6",
+      "indices": [
+        "POL",
+        "6e"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Tao Geoghegan Hart",
+      "alias": [
+        "Hart"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Laurens De Plus",
+      "alias": [
+        "Plus",
+        "De Plus"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-9",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-1-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 1 · Bologne – sanctuaire Madonna di San Luca · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-1",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-7",
+      "indices": [
+        "RUS",
+        "7e"
+      ],
+      "affichee": "Viatcheslav Kouznetsov",
+      "alias": [
+        "Kouznetsov"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Jasper De Buyst",
+      "alias": [
+        "Buyst",
+        "De Buyst"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Kristian Sbaragli",
+      "alias": [
+        "Sbaragli"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-2-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Rüdiger Selig",
+      "alias": [
+        "Selig"
+      ],
+      "section": "Étape 2 · Bologne – Fucecchio"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Matteo Moschetti",
+      "alias": [
+        "Moschetti"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Jakub Mareczko",
+      "alias": [
+        "Mareczko"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Manuel Belletti",
+      "alias": [
+        "Belletti"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Christian Knees",
+      "alias": [
+        "Knees"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-3-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Sacha Modolo",
+      "alias": [
+        "Modolo"
+      ],
+      "section": "Étape 3 · Vinci – Orbetello"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-1",
+      "indices": [
+        "ECU",
+        "1er"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Diego Ulissi",
+      "alias": [
+        "Ulissi"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Florian Sénéchal",
+      "alias": [
+        "Sénéchal"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-6",
+      "indices": [
+        "SVN",
+        "6e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Valerio Conti",
+      "alias": [
+        "Conti"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-8",
+      "indices": [
+        "COL",
+        "8e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-4-10",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 4 · Orbetello – Frascati"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-1",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Matteo Moschetti",
+      "alias": [
+        "Moschetti"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-6",
+      "indices": [
+        "RSA",
+        "6e"
+      ],
+      "affichee": "Ryan Gibbons",
+      "alias": [
+        "Gibbons"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Paolo Simion",
+      "alias": [
+        "Simion"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Jenthe Biermans",
+      "alias": [
+        "Biermans"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Giovanni Lonardi",
+      "alias": [
+        "Lonardi"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-5-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Manuel Belletti",
+      "alias": [
+        "Belletti"
+      ],
+      "section": "Étape 5 · Frascati – Terracine"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Fausto Masnada",
+      "alias": [
+        "Masnada"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Valerio Conti",
+      "alias": [
+        "Conti"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "José Joaquín Rojas",
+      "alias": [
+        "Rojas"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Rubén Plaza",
+      "alias": [
+        "Plaza"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Giovanni Carboni",
+      "alias": [
+        "Carboni"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Pieter Serry",
+      "alias": [
+        "Serry"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Valentin Madouas",
+      "alias": [
+        "Madouas"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Nans Peters",
+      "alias": [
+        "Peters"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-9",
+      "indices": [
+        "CRC",
+        "9e"
+      ],
+      "affichee": "Andrey Amador",
+      "alias": [
+        "Amador"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-6-10",
+      "indices": [
+        "POR",
+        "10e"
+      ],
+      "affichee": "Amaro Antunes",
+      "alias": [
+        "Antunes"
+      ],
+      "section": "Étape 6 · Cassino – San Giovanni Rotondo"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Tony Gallopin",
+      "alias": [
+        "Gallopin"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Davide Formolo",
+      "alias": [
+        "Formolo"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Lucas Hamilton",
+      "alias": [
+        "Hamilton"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Mattia Cattaneo",
+      "alias": [
+        "Cattaneo"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "José Joaquín Rojas",
+      "alias": [
+        "Rojas"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Sebastián Henao",
+      "alias": [
+        "Henao"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Antonio Pedrero",
+      "alias": [
+        "Pedrero"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Valentin Madouas",
+      "alias": [
+        "Madouas"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-7-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 7 · Vasto – L'Aquila"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Fabio Sabatini",
+      "alias": [
+        "Sabatini"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Manuel Belletti",
+      "alias": [
+        "Belletti"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Marco Canola",
+      "alias": [
+        "Canola"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-8-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Rüdiger Selig",
+      "alias": [
+        "Selig"
+      ],
+      "section": "Étape 8 · Tortoreto – Pesaro"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Victor Campenaerts",
+      "alias": [
+        "Campenaerts"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-5",
+      "indices": [
+        "EST",
+        "5e"
+      ],
+      "affichee": "Tanel Kangert",
+      "alias": [
+        "Kangert"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-6",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "Chad Haga",
+      "alias": [
+        "Haga"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-7",
+      "indices": [
+        "LUX",
+        "7e"
+      ],
+      "affichee": "Bob Jungels",
+      "alias": [
+        "Jungels"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-9-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Mattia Cattaneo",
+      "alias": [
+        "Cattaneo"
+      ],
+      "section": "Étape 9 · Riccione – Saint-Marin · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Rüdiger Selig",
+      "alias": [
+        "Selig"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Manuel Belletti",
+      "alias": [
+        "Belletti"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Giovanni Lonardi",
+      "alias": [
+        "Lonardi"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Jasper De Buyst",
+      "alias": [
+        "Buyst",
+        "De Buyst"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-10-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Jacopo Guarnieri",
+      "alias": [
+        "Guarnieri"
+      ],
+      "section": "Étape 10 · Ravenne – Modène"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-7",
+      "indices": [
+        "RSA",
+        "7e"
+      ],
+      "affichee": "Ryan Gibbons",
+      "alias": [
+        "Gibbons"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Jakub Mareczko",
+      "alias": [
+        "Mareczko"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-11-10",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "Sean Bennett",
+      "alias": [
+        "Bennett"
+      ],
+      "section": "Étape 11 · Carpi – Novi Ligure"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Cesare Benedetti",
+      "alias": [
+        "Benedetti"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-3",
+      "indices": [
+        "IRL",
+        "3e"
+      ],
+      "affichee": "Eddie Dunbar",
+      "alias": [
+        "Dunbar"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Gianluca Brambilla",
+      "alias": [
+        "Brambilla"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Eros Capecchi",
+      "alias": [
+        "Capecchi"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-6",
+      "indices": [
+        "SVN",
+        "6e"
+      ],
+      "affichee": "Jan Polanc",
+      "alias": [
+        "Polanc"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Matteo Montaguti",
+      "alias": [
+        "Montaguti"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Thomas De Gendt",
+      "alias": [
+        "Gendt",
+        "De Gendt"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Francesco Gavazzi",
+      "alias": [
+        "Gavazzi"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-12-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Manuel Senni",
+      "alias": [
+        "Senni"
+      ],
+      "section": "Étape 12 · Coni – Pignerol"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-1",
+      "indices": [
+        "RUS",
+        "1er"
+      ],
+      "affichee": "Ilnur Zakarin",
+      "alias": [
+        "Zakarin"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Mikel Nieve",
+      "alias": [
+        "Nieve"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-4",
+      "indices": [
+        "ECU",
+        "4e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-6",
+      "indices": [
+        "POL",
+        "6e"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-7",
+      "indices": [
+        "SVN",
+        "7e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Pavel Sivakov",
+      "alias": [
+        "Sivakov"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-13-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Davide Formolo",
+      "alias": [
+        "Formolo"
+      ],
+      "section": "Étape 13 · Pignerol – Ceresole Reale"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-1",
+      "indices": [
+        "ECU",
+        "1er"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-2",
+      "indices": [
+        "GBR",
+        "2e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-4",
+      "indices": [
+        "POL",
+        "4e"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-6",
+      "indices": [
+        "COL",
+        "6e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Pavel Sivakov",
+      "alias": [
+        "Sivakov"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-8",
+      "indices": [
+        "SVN",
+        "8e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-9",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Joe Dombrowski",
+      "alias": [
+        "Dombrowski"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-14-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 14 · Saint-Vincent – Courmayeur"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Dario Cataldo",
+      "alias": [
+        "Cataldo"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Mattia Cattaneo",
+      "alias": [
+        "Cattaneo"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-5",
+      "indices": [
+        "ECU",
+        "5e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-8",
+      "indices": [
+        "POL",
+        "8e"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Domenico Pozzovivo",
+      "alias": [
+        "Pozzovivo"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-15-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 15 · Ivrée – Côme"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-2",
+      "indices": [
+        "CZE",
+        "2e"
+      ],
+      "affichee": "Jan Hirt",
+      "alias": [
+        "Hirt"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Fausto Masnada",
+      "alias": [
+        "Masnada"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-6",
+      "indices": [
+        "ECU",
+        "6e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Joe Dombrowski",
+      "alias": [
+        "Dombrowski"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-16-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Mattia Cattaneo",
+      "alias": [
+        "Cattaneo"
+      ],
+      "section": "Étape 16 · Lovere – Ponte di Legno"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Nans Peters",
+      "alias": [
+        "Peters"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Esteban Chaves",
+      "alias": [
+        "Chaves"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Davide Formolo",
+      "alias": [
+        "Formolo"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Fausto Masnada",
+      "alias": [
+        "Masnada"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-5",
+      "indices": [
+        "LVA",
+        "5e"
+      ],
+      "affichee": "Krists Neilands",
+      "alias": [
+        "Neilands"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-6",
+      "indices": [
+        "EST",
+        "6e"
+      ],
+      "affichee": "Tanel Kangert",
+      "alias": [
+        "Kangert"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Valerio Conti",
+      "alias": [
+        "Conti"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Gianluca Brambilla",
+      "alias": [
+        "Brambilla"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Chris Hamilton",
+      "alias": [
+        "Hamilton"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-17-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 17 · Commezzadura – Rasun-Anterselva"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Damiano Cima",
+      "alias": [
+        "Cima"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-2",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Florian Sénéchal",
+      "alias": [
+        "Sénéchal"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-5",
+      "indices": [
+        "RSA",
+        "5e"
+      ],
+      "affichee": "Ryan Gibbons",
+      "alias": [
+        "Gibbons"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Manuel Belletti",
+      "alias": [
+        "Belletti"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-9",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Sean Bennett",
+      "alias": [
+        "Bennett"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-18-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Mirco Maestri",
+      "alias": [
+        "Maestri"
+      ],
+      "section": "Étape 18 · Valdaora – Santa Maria di Sala"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Esteban Chaves",
+      "alias": [
+        "Chaves"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-3",
+      "indices": [
+        "POR",
+        "3e"
+      ],
+      "affichee": "Amaro Antunes",
+      "alias": [
+        "Antunes"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Giovanni Carboni",
+      "alias": [
+        "Carboni"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Pieter Serry",
+      "alias": [
+        "Serry"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "François Bidard",
+      "alias": [
+        "Bidard"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Marco Canola",
+      "alias": [
+        "Canola"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Manuele Boaro",
+      "alias": [
+        "Boaro"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Manuel Senni",
+      "alias": [
+        "Senni"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-19-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Olivier Le Gac",
+      "alias": [
+        "Gac",
+        "Le Gac"
+      ],
+      "section": "Étape 19 · Trévise – San Martino di Castrozza"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-4",
+      "indices": [
+        "ECU",
+        "4e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-6",
+      "indices": [
+        "EST",
+        "6e"
+      ],
+      "affichee": "Tanel Kangert",
+      "alias": [
+        "Kangert"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Mikel Nieve",
+      "alias": [
+        "Nieve"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Valentin Madouas",
+      "alias": [
+        "Madouas"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-9",
+      "indices": [
+        "POL",
+        "9e"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-20-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Domenico Pozzovivo",
+      "alias": [
+        "Pozzovivo"
+      ],
+      "section": "Étape 20 · Feltre – Croce d'Aune"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-1",
+      "indices": [
+        "USA",
+        "1er"
+      ],
+      "affichee": "Chad Haga",
+      "alias": [
+        "Haga"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Victor Campenaerts",
+      "alias": [
+        "Campenaerts"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Thomas De Gendt",
+      "alias": [
+        "Gendt",
+        "De Gendt"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-5",
+      "indices": [
+        "SWE",
+        "5e"
+      ],
+      "affichee": "Tobias Ludvigsson",
+      "alias": [
+        "Ludvigsson"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-6",
+      "indices": [
+        "CZE",
+        "6e"
+      ],
+      "affichee": "Josef Černý",
+      "alias": [
+        "Černý"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Mattia Cattaneo",
+      "alias": [
+        "Cattaneo"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2019-etapes-etape-21-10",
+      "indices": [
+        "SVN",
+        "10e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    }
+  ],
+  "sous_categorie": "etapes-giro"
+}

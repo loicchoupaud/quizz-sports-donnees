@@ -1,0 +1,2519 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tdf-2009-etapes",
+  "categorie": "grands-tours",
+  "titre": "Tour de France 2009 - Top 10 de chaque étape",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour de France 2009 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
+  "jusqu_a_edition": "2009",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages d'étapes du Tour de France 2009)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-1",
+      "indices": [
+        "SUI",
+        "1er"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Andreas Klöden",
+      "alias": [
+        "Klöden"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-5",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-6",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "Levi Leipheimer",
+      "alias": [
+        "Leipheimer"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-7",
+      "indices": [
+        "CZE",
+        "7e"
+      ],
+      "affichee": "Roman Kreuziger",
+      "alias": [
+        "Kreuziger"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Tony Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-1-10",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "Lance Armstrong",
+      "alias": [
+        "Armstrong"
+      ],
+      "section": "Étape 1 · Monaco – Monaco · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-2",
+      "indices": [
+        "USA",
+        "2e"
+      ],
+      "affichee": "Tyler Farrar",
+      "alias": [
+        "Farrar"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Romain Feillu",
+      "alias": [
+        "Feillu"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-4",
+      "indices": [
+        "NOR",
+        "4e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-5",
+      "indices": [
+        "JPN",
+        "5e"
+      ],
+      "affichee": "Yukiya Arashiro",
+      "alias": [
+        "Arashiro"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Gerald Ciolek",
+      "alias": [
+        "Ciolek"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "William Bonnet",
+      "alias": [
+        "Bonnet"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-8",
+      "indices": [
+        "IRL",
+        "8e"
+      ],
+      "affichee": "Nicolas Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-9",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Koen de Kort",
+      "alias": [
+        "Kort",
+        "de Kort"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-2-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Lloyd Mondory",
+      "alias": [
+        "Mondory"
+      ],
+      "section": "Étape 2 · Monaco – Brignoles"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-2",
+      "indices": [
+        "NOR",
+        "2e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Cyril Lemoine",
+      "alias": [
+        "Lemoine"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Samuel Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Jérôme Pineau",
+      "alias": [
+        "Pineau"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-6",
+      "indices": [
+        "SUI",
+        "6e"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Fabian Wegmann",
+      "alias": [
+        "Wegmann"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-8",
+      "indices": [
+        "JPN",
+        "8e"
+      ],
+      "affichee": "Fumiyuki Beppu",
+      "alias": [
+        "Beppu"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Maxime Bouet",
+      "alias": [
+        "Bouet"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-3-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Linus Gerdemann",
+      "alias": [
+        "Gerdemann"
+      ],
+      "section": "Étape 3 · Marseille – La Grande-Motte"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-1",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Caisse d'épargne",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-2",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Astana",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-3",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Garmin-Slipstream",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-4",
+      "indices": [
+        "4e"
+      ],
+      "affichee": "Team Katusha",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-5",
+      "indices": [
+        "5e"
+      ],
+      "affichee": "Liquigas",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-6",
+      "indices": [
+        "6e"
+      ],
+      "affichee": "Team Saxo Bank",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-7",
+      "indices": [
+        "7e"
+      ],
+      "affichee": "Team Columbia-HTC",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-8",
+      "indices": [
+        "8e"
+      ],
+      "affichee": "AG2R La Mondiale",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-9",
+      "indices": [
+        "9e"
+      ],
+      "affichee": "Cervélo TestTeam",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-4-10",
+      "indices": [
+        "10e"
+      ],
+      "affichee": "Euskaltel-Euskadi",
+      "alias": [],
+      "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Thomas Voeckler",
+      "alias": [
+        "Voeckler"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-2",
+      "indices": [
+        "RUS",
+        "2e"
+      ],
+      "affichee": "Mikhail Ignatiev",
+      "alias": [
+        "Ignatiev"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-4",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Tyler Farrar",
+      "alias": [
+        "Farrar"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-5",
+      "indices": [
+        "GER",
+        "5e"
+      ],
+      "affichee": "Gerald Ciolek",
+      "alias": [
+        "Ciolek"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Danilo Napolitano",
+      "alias": [
+        "Napolitano"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "José Joaquín Rojas",
+      "alias": [
+        "Rojas"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Lloyd Mondory",
+      "alias": [
+        "Mondory"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-5-10",
+      "indices": [
+        "NOR",
+        "10e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 5 · Le Cap d'Agde – Perpignan"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-1",
+      "indices": [
+        "NOR",
+        "1er"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "José Joaquín Rojas",
+      "alias": [
+        "Rojas"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Gerald Ciolek",
+      "alias": [
+        "Ciolek"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Franco Pellizotti",
+      "alias": [
+        "Pellizotti"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Filippo Pozzato",
+      "alias": [
+        "Pozzato"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Alessandro Ballan",
+      "alias": [
+        "Ballan"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Rinaldo Nocentini",
+      "alias": [
+        "Nocentini"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-6-10",
+      "indices": [
+        "SUI",
+        "10e"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "Étape 6 · Gérone – Barcelone"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Brice Feillu",
+      "alias": [
+        "Feillu"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Christophe Kern",
+      "alias": [
+        "Kern"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Johannes Fröhlinger",
+      "alias": [
+        "Fröhlinger"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Rinaldo Nocentini",
+      "alias": [
+        "Nocentini"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Egoi Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Christophe Riblon",
+      "alias": [
+        "Riblon"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Jérôme Pineau",
+      "alias": [
+        "Pineau"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Iván Gutiérrez",
+      "alias": [
+        "Gutiérrez"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-7-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "Étape 7 · Barcelone – Andorre - Arcalís"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Luis León Sánchez",
+      "alias": [
+        "Sánchez"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Sandy Casar",
+      "alias": [
+        "Casar"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Mikel Astarloza",
+      "alias": [
+        "Astarloza"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-4",
+      "indices": [
+        "RUS",
+        "4e"
+      ],
+      "affichee": "Vladimir Efimkin",
+      "alias": [
+        "Efimkin"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "José Joaquín Rojas",
+      "alias": [
+        "Rojas"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Christophe Riblon",
+      "alias": [
+        "Riblon"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-7",
+      "indices": [
+        "SVK",
+        "7e"
+      ],
+      "affichee": "Peter Velits",
+      "alias": [
+        "Velits"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Sébastien Minard",
+      "alias": [
+        "Minard"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Jérémy Roy",
+      "alias": [
+        "Roy"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-8-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Thomas Voeckler",
+      "alias": [
+        "Voeckler"
+      ],
+      "section": "Étape 8 · Andorre-la-Vieille – Saint-Girons"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Pierrick Fédrigo",
+      "alias": [
+        "Fédrigo"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Franco Pellizotti",
+      "alias": [
+        "Pellizotti"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-4",
+      "indices": [
+        "RUS",
+        "4e"
+      ],
+      "affichee": "Sergueï Ivanov",
+      "alias": [
+        "Ivanov"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-5",
+      "indices": [
+        "SVK",
+        "5e"
+      ],
+      "affichee": "Peter Velits",
+      "alias": [
+        "Velits"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "José Joaquín Rojas",
+      "alias": [
+        "Rojas"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Geoffroy Lequatre",
+      "alias": [
+        "Lequatre"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Alessandro Ballan",
+      "alias": [
+        "Ballan"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-9-10",
+      "indices": [
+        "IRL",
+        "10e"
+      ],
+      "affichee": "Nicolas Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "Étape 9 · Saint-Gaudens – Tarbes"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-2",
+      "indices": [
+        "NOR",
+        "2e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-3",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Tyler Farrar",
+      "alias": [
+        "Farrar"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Leonardo Duque",
+      "alias": [
+        "Duque"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "José Joaquín Rojas",
+      "alias": [
+        "Rojas"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Lloyd Mondory",
+      "alias": [
+        "Mondory"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Kenny van Hummel",
+      "alias": [
+        "Hummel",
+        "van Hummel"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "William Bonnet",
+      "alias": [
+        "Bonnet"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Daniele Bennati",
+      "alias": [
+        "Bennati"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-10-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Saïd Haddou",
+      "alias": [
+        "Haddou"
+      ],
+      "section": "Étape 10 · Limoges – Issoudun"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-2",
+      "indices": [
+        "USA",
+        "2e"
+      ],
+      "affichee": "Tyler Farrar",
+      "alias": [
+        "Farrar"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-3",
+      "indices": [
+        "BLR",
+        "3e"
+      ],
+      "affichee": "Yauheni Hutarovich",
+      "alias": [
+        "Hutarovich"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-5",
+      "indices": [
+        "NOR",
+        "5e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-6",
+      "indices": [
+        "COL",
+        "6e"
+      ],
+      "affichee": "Leonardo Duque",
+      "alias": [
+        "Duque"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Gerald Ciolek",
+      "alias": [
+        "Ciolek"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Lloyd Mondory",
+      "alias": [
+        "Mondory"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "William Bonnet",
+      "alias": [
+        "Bonnet"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-11-10",
+      "indices": [
+        "RUS",
+        "10e"
+      ],
+      "affichee": "Nikolay Trusov",
+      "alias": [
+        "Trusov"
+      ],
+      "section": "Étape 11 · Vatan – Saint-Fargeau"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-1",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Nicki Sørensen",
+      "alias": [
+        "Sørensen"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Laurent Lefèvre",
+      "alias": [
+        "Lefèvre"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Franco Pellizotti",
+      "alias": [
+        "Pellizotti"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Markus Fothen",
+      "alias": [
+        "Fothen"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Egoi Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Sylvain Calzati",
+      "alias": [
+        "Calzati"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Rémi Pauriol",
+      "alias": [
+        "Pauriol"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-9",
+      "indices": [
+        "NOR",
+        "9e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-12-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Marco Bandiera",
+      "alias": [
+        "Bandiera"
+      ],
+      "section": "Étape 12 · Tonnerre – Vittel"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Heinrich Haussler",
+      "alias": [
+        "Haussler"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Amets Txurruka",
+      "alias": [
+        "Txurruka"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Brice Feillu",
+      "alias": [
+        "Feillu"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Sylvain Chavanel",
+      "alias": [
+        "Chavanel"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-5",
+      "indices": [
+        "SVK",
+        "5e"
+      ],
+      "affichee": "Peter Velits",
+      "alias": [
+        "Velits"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-6",
+      "indices": [
+        "NOR",
+        "6e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-7",
+      "indices": [
+        "RUS",
+        "7e"
+      ],
+      "affichee": "Vladimir Efimkin",
+      "alias": [
+        "Efimkin"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-9",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "George Hincapie",
+      "alias": [
+        "Hincapie"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-13-10",
+      "indices": [
+        "LUX",
+        "10e"
+      ],
+      "affichee": "Andy Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "Étape 13 · Vittel – Colmar"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-1",
+      "indices": [
+        "RUS",
+        "1er"
+      ],
+      "affichee": "Sergueï Ivanov",
+      "alias": [
+        "Ivanov"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-2",
+      "indices": [
+        "IRL",
+        "2e"
+      ],
+      "affichee": "Nicolas Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-3",
+      "indices": [
+        "NZL",
+        "3e"
+      ],
+      "affichee": "Hayden Roulston",
+      "alias": [
+        "Roulston"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Martijn Maaskant",
+      "alias": [
+        "Maaskant"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Sébastien Minard",
+      "alias": [
+        "Minard"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Daniele Righi",
+      "alias": [
+        "Righi"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Christophe Le Mével",
+      "alias": [
+        "Mével",
+        "Le Mével"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "George Hincapie",
+      "alias": [
+        "Hincapie"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Daniele Bennati",
+      "alias": [
+        "Bennati"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-14-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Gerald Ciolek",
+      "alias": [
+        "Ciolek"
+      ],
+      "section": "Étape 14 · Colmar – Besançon"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-2",
+      "indices": [
+        "LUX",
+        "2e"
+      ],
+      "affichee": "Andy Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-4",
+      "indices": [
+        "LUX",
+        "4e"
+      ],
+      "affichee": "Fränk Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Andreas Klöden",
+      "alias": [
+        "Klöden"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-9",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Lance Armstrong",
+      "alias": [
+        "Armstrong"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-15-10",
+      "indices": [
+        "LUX",
+        "10e"
+      ],
+      "affichee": "Kim Kirchen",
+      "alias": [
+        "Kirchen"
+      ],
+      "section": "Étape 15 · Pontarlier – Verbier"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Mikel Astarloza",
+      "alias": [
+        "Astarloza"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Sandy Casar",
+      "alias": [
+        "Casar"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Pierrick Fédrigo",
+      "alias": [
+        "Fédrigo"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-4",
+      "indices": [
+        "IRL",
+        "4e"
+      ],
+      "affichee": "Nicolas Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Jurgen Van den Broeck",
+      "alias": [
+        "Broeck",
+        "Van den Broeck"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Amaël Moinard",
+      "alias": [
+        "Moinard"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Franco Pellizotti",
+      "alias": [
+        "Pellizotti"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Stéphane Goubert",
+      "alias": [
+        "Goubert"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Christophe Moreau",
+      "alias": [
+        "Moreau"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-16-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "Étape 16 · Martigny – Bourg-Saint-Maurice"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-1",
+      "indices": [
+        "LUX",
+        "1er"
+      ],
+      "affichee": "Fränk Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-3",
+      "indices": [
+        "LUX",
+        "3e"
+      ],
+      "affichee": "Andy Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-5",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Lance Armstrong",
+      "alias": [
+        "Armstrong"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Andreas Klöden",
+      "alias": [
+        "Klöden"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Christophe Moreau",
+      "alias": [
+        "Moreau"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-9",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Christian Vande Velde",
+      "alias": [
+        "Velde"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-17-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Rémi Pauriol",
+      "alias": [
+        "Pauriol"
+      ],
+      "section": "Étape 17 · Bourg-Saint-Maurice – Le Grand-Bornand"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-2",
+      "indices": [
+        "SUI",
+        "2e"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-3",
+      "indices": [
+        "RUS",
+        "3e"
+      ],
+      "affichee": "Mikhail Ignatiev",
+      "alias": [
+        "Ignatiev"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-4",
+      "indices": [
+        "SWE",
+        "4e"
+      ],
+      "affichee": "Gustav Larsson",
+      "alias": [
+        "Larsson"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "David Millar",
+      "alias": [
+        "Millar"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Luis León Sánchez",
+      "alias": [
+        "Sánchez"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Christophe Moreau",
+      "alias": [
+        "Moreau"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Andreas Klöden",
+      "alias": [
+        "Klöden"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-18-10",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "David Zabriskie",
+      "alias": [
+        "Zabriskie"
+      ],
+      "section": "Étape 18 · Annecy – Annecy · CLM"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-2",
+      "indices": [
+        "NOR",
+        "2e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Gerald Ciolek",
+      "alias": [
+        "Ciolek"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Jérôme Pineau",
+      "alias": [
+        "Pineau"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-7",
+      "indices": [
+        "JPN",
+        "7e"
+      ],
+      "affichee": "Fumiyuki Beppu",
+      "alias": [
+        "Beppu"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-8",
+      "indices": [
+        "IRL",
+        "8e"
+      ],
+      "affichee": "Nicolas Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Christophe Le Mével",
+      "alias": [
+        "Mével",
+        "Le Mével"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-19-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Martijn Maaskant",
+      "alias": [
+        "Maaskant"
+      ],
+      "section": "Étape 19 · Bourgoin-Jallieu – Aubenas"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Juan Manuel Gárate",
+      "alias": [
+        "Gárate"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-2",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Tony Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-3",
+      "indices": [
+        "LUX",
+        "3e"
+      ],
+      "affichee": "Andy Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-5",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Lance Armstrong",
+      "alias": [
+        "Armstrong"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-6",
+      "indices": [
+        "LUX",
+        "6e"
+      ],
+      "affichee": "Fränk Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-7",
+      "indices": [
+        "CZE",
+        "7e"
+      ],
+      "affichee": "Roman Kreuziger",
+      "alias": [
+        "Kreuziger"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Franco Pellizotti",
+      "alias": [
+        "Pellizotti"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-20-10",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
+      ],
+      "section": "Étape 20 · Montélimar – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Mark Renshaw",
+      "alias": [
+        "Renshaw"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-3",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Tyler Farrar",
+      "alias": [
+        "Farrar"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Gerald Ciolek",
+      "alias": [
+        "Ciolek"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-5",
+      "indices": [
+        "BLR",
+        "5e"
+      ],
+      "affichee": "Yauheni Hutarovich",
+      "alias": [
+        "Hutarovich"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-6",
+      "indices": [
+        "NOR",
+        "6e"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "José Joaquín Rojas",
+      "alias": [
+        "Rojas"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Marco Bandiera",
+      "alias": [
+        "Bandiera"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Daniele Bennati",
+      "alias": [
+        "Bennati"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2009-etapes-etape-21-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "William Bonnet",
+      "alias": [
+        "Bonnet"
+      ],
+      "section": "Étape 21 · Montereau-Fault-Yonne – Paris - Champs-Élysées"
+    }
+  ],
+  "sous_categorie": "etapes-tdf"
+}

@@ -1,0 +1,2522 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-vuelta-2022-etapes",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Espagne 2022 - Top 10 de chaque étape",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour d’Espagne 2022 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
+  "jusqu_a_edition": "2022",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages d'étapes du Tour d’Espagne 2022)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-1",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jumbo-Visma",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-2",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Ineos Grenadiers",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-3",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Quick-Step Alpha Vinyl",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-4",
+      "indices": [
+        "4e"
+      ],
+      "affichee": "BikeExchange-Jayco",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-5",
+      "indices": [
+        "5e"
+      ],
+      "affichee": "UAE Team Emirates",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-6",
+      "indices": [
+        "6e"
+      ],
+      "affichee": "Groupama-FDJ",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-7",
+      "indices": [
+        "7e"
+      ],
+      "affichee": "Bora-Hansgrohe",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-8",
+      "indices": [
+        "8e"
+      ],
+      "affichee": "Trek-Segafredo",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-9",
+      "indices": [
+        "9e"
+      ],
+      "affichee": "Bahrain Victorious",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-1-10",
+      "indices": [
+        "10e"
+      ],
+      "affichee": "Movistar Team",
+      "alias": [],
+      "section": "Étape 1 · Utrecht – Utrecht · CLM par équipes"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-1",
+      "indices": [
+        "IRL",
+        "1er"
+      ],
+      "affichee": "Sam Bennett",
+      "alias": [
+        "Bennett"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Tim Merlier",
+      "alias": [
+        "Merlier"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Mike Teunissen",
+      "alias": [
+        "Teunissen"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-5",
+      "indices": [
+        "GER",
+        "5e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Daniel McLay",
+      "alias": [
+        "McLay"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-7",
+      "indices": [
+        "ISR",
+        "7e"
+      ],
+      "affichee": "Itamar Einhorn",
+      "alias": [
+        "Einhorn"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Jake Stewart",
+      "alias": [
+        "Stewart"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "John Degenkolb",
+      "alias": [
+        "Degenkolb"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-2-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 2 · Bois-le-Duc – Utrecht"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-1",
+      "indices": [
+        "IRL",
+        "1er"
+      ],
+      "affichee": "Sam Bennett",
+      "alias": [
+        "Bennett"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Daniel McLay",
+      "alias": [
+        "McLay"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Bryan Coquard",
+      "alias": [
+        "Coquard"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-5",
+      "indices": [
+        "SUI",
+        "5e"
+      ],
+      "affichee": "Fabian Lienhard",
+      "alias": [
+        "Lienhard"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Tim Merlier",
+      "alias": [
+        "Merlier"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Cédric Beullens",
+      "alias": [
+        "Beullens"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-3-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Danny van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ],
+      "section": "Étape 3 · Bréda – Bréda"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Quentin Pacher",
+      "alias": [
+        "Pacher"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Pavel Sivakov",
+      "alias": [
+        "Sivakov"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Ethan Hayter",
+      "alias": [
+        "Hayter"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-9",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-4-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 4 · Vitoria-Gasteiz – Laguardia - Guardia"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Marc Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-2",
+      "indices": [
+        "RSA",
+        "2e"
+      ],
+      "affichee": "Daryl Impey",
+      "alias": [
+        "Impey"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Fred Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Rudy Molard",
+      "alias": [
+        "Molard"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-5",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Lawson Craddock",
+      "alias": [
+        "Craddock"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Nikias Arndt",
+      "alias": [
+        "Arndt"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-7",
+      "indices": [
+        "MON",
+        "7e"
+      ],
+      "affichee": "Victor Langellotti",
+      "alias": [
+        "Langellotti"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-8",
+      "indices": [
+        "KAZ",
+        "8e"
+      ],
+      "affichee": "Vadim Pronskiy",
+      "alias": [
+        "Pronskiy"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-9",
+      "indices": [
+        "AUT",
+        "9e"
+      ],
+      "affichee": "Gregor Mühlberger",
+      "alias": [
+        "Mühlberger"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-5-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Roger Adrià",
+      "alias": [
+        "Adrià"
+      ],
+      "section": "Étape 5 · Irun – Bilbao"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Jay Vine",
+      "alias": [
+        "Vine"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-5",
+      "indices": [
+        "SVN",
+        "5e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Pavel Sivakov",
+      "alias": [
+        "Sivakov"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Tao Geoghegan Hart",
+      "alias": [
+        "Hart"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-8",
+      "indices": [
+        "AUS",
+        "8e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-6-10",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 6 · Bilbao – Pico Jano"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Jesús Herrada",
+      "alias": [
+        "Herrada"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Samuele Battistella",
+      "alias": [
+        "Battistella"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Fred Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Jimmy Janssens",
+      "alias": [
+        "Janssens"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-5",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Harry Sweeny",
+      "alias": [
+        "Sweeny"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-6",
+      "indices": [
+        "IRL",
+        "6e"
+      ],
+      "affichee": "Sam Bennett",
+      "alias": [
+        "Bennett"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Jake Stewart",
+      "alias": [
+        "Stewart"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-8",
+      "indices": [
+        "AUS",
+        "8e"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-9",
+      "indices": [
+        "DEN",
+        "9e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-7-10",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Daniel McLay",
+      "alias": [
+        "McLay"
+      ],
+      "section": "Étape 7 · Camargo – Cistierna"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Jay Vine",
+      "alias": [
+        "Vine"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Marc Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-3",
+      "indices": [
+        "EST",
+        "3e"
+      ],
+      "affichee": "Rein Taaramäe",
+      "alias": [
+        "Taaramäe"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-7",
+      "indices": [
+        "SVN",
+        "7e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-8-10",
+      "indices": [
+        "SUI",
+        "10e"
+      ],
+      "affichee": "Sébastien Reichenbach",
+      "alias": [
+        "Reichenbach"
+      ],
+      "section": "Étape 8 · La Pola Llaviana – Yernes y Tameza"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-1",
+      "indices": [
+        "RSA",
+        "1er"
+      ],
+      "affichee": "Louis Meintjes",
+      "alias": [
+        "Meintjes"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Samuele Battistella",
+      "alias": [
+        "Battistella"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Edoardo Zambanini",
+      "alias": [
+        "Zambanini"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Filippo Conca",
+      "alias": [
+        "Conca"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Simon Guglielmi",
+      "alias": [
+        "Guglielmi"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-9-10",
+      "indices": [
+        "SVN",
+        "10e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 9 · Villaviciosa – Las Praderas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Rémi Cavagna",
+      "alias": [
+        "Cavagna"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Pavel Sivakov",
+      "alias": [
+        "Sivakov"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-6",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "Lawson Craddock",
+      "alias": [
+        "Craddock"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Tao Geoghegan Hart",
+      "alias": [
+        "Hart"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-10-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 10 · Elche – Alicante · CLM"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Danny van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Tim Merlier",
+      "alias": [
+        "Merlier"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Sebastián Molano",
+      "alias": [
+        "Molano"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-5",
+      "indices": [
+        "DEN",
+        "5e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Daniel McLay",
+      "alias": [
+        "McLay"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "John Degenkolb",
+      "alias": [
+        "Degenkolb"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Fred Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Cédric Beullens",
+      "alias": [
+        "Beullens"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-11-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Boy van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ],
+      "section": "Étape 11 · ElPozo – San Miguel de Cabo de Gata"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-1",
+      "indices": [
+        "ECU",
+        "1er"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Marc Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-4",
+      "indices": [
+        "SVN",
+        "4e"
+      ],
+      "affichee": "Jan Polanc",
+      "alias": [
+        "Polanc"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-5",
+      "indices": [
+        "GER",
+        "5e"
+      ],
+      "affichee": "Marco Brenner",
+      "alias": [
+        "Brenner"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Élie Gesbert",
+      "alias": [
+        "Gesbert"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Jay Vine",
+      "alias": [
+        "Vine"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-8",
+      "indices": [
+        "NOR",
+        "8e"
+      ],
+      "affichee": "Carl Fredrik Hagen",
+      "alias": [
+        "Hagen"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-9",
+      "indices": [
+        "GBR",
+        "9e"
+      ],
+      "affichee": "James Shaw",
+      "alias": [
+        "Shaw"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-12-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Matteo Fabbro",
+      "alias": [
+        "Fabbro"
+      ],
+      "section": "Étape 12 · Salobreña – Peñas Blancas"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-1",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Bryan Coquard",
+      "alias": [
+        "Coquard"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Fred Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Danny van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Quentin Pacher",
+      "alias": [
+        "Pacher"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Jesús Ezquerra",
+      "alias": [
+        "Ezquerra"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Maxim Van Gils",
+      "alias": [
+        "Gils",
+        "Van Gils"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-9",
+      "indices": [
+        "SVN",
+        "9e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-13-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Urko Berrade",
+      "alias": [
+        "Berrade"
+      ],
+      "section": "Étape 13 · Ronda – Montilla"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-1",
+      "indices": [
+        "ECU",
+        "1er"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-3",
+      "indices": [
+        "SVN",
+        "3e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-4",
+      "indices": [
+        "POR",
+        "4e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-14-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "Étape 14 · Montoro – Sierra de la Pandera"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-3",
+      "indices": [
+        "COL",
+        "3e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Jay Vine",
+      "alias": [
+        "Vine"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-5",
+      "indices": [
+        "SVN",
+        "5e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-8",
+      "indices": [
+        "AUS",
+        "8e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-9",
+      "indices": [
+        "RSA",
+        "9e"
+      ],
+      "affichee": "Louis Meintjes",
+      "alias": [
+        "Meintjes"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-15-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 15 · Martos – Sierra Nevada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-1",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-2",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Danny van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Fred Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Quentin Pacher",
+      "alias": [
+        "Pacher"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Samuele Battistella",
+      "alias": [
+        "Battistella"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Cédric Beullens",
+      "alias": [
+        "Beullens"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Clément Russo",
+      "alias": [
+        "Russo"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Jesús Ezquerra",
+      "alias": [
+        "Ezquerra"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-16-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Julius van den Berg",
+      "alias": [
+        "Berg",
+        "van den Berg"
+      ],
+      "section": "Étape 16 · Sanlúcar de Barrameda – Tomares"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Quentin Pacher",
+      "alias": [
+        "Pacher"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Jesús Herrada",
+      "alias": [
+        "Herrada"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Marc Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Kenny Elissonde",
+      "alias": [
+        "Elissonde"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Clément Champoussin",
+      "alias": [
+        "Champoussin"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Alessandro De Marchi",
+      "alias": [
+        "Marchi",
+        "De Marchi"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-8",
+      "indices": [
+        "LUX",
+        "8e"
+      ],
+      "affichee": "Bob Jungels",
+      "alias": [
+        "Jungels"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Élie Gesbert",
+      "alias": [
+        "Gesbert"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-17-10",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "Lawson Craddock",
+      "alias": [
+        "Craddock"
+      ],
+      "section": "Étape 17 · Aracena – Monastère de Tentudía"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Robert Gesink",
+      "alias": [
+        "Gesink"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-18-10",
+      "indices": [
+        "POR",
+        "10e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 18 · Trujillo – Piornal"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-1",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-2",
+      "indices": [
+        "GBR",
+        "2e"
+      ],
+      "affichee": "Fred Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Gianni Vermeersch",
+      "alias": [
+        "Vermeersch"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Ben Turner",
+      "alias": [
+        "Turner"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Mike Teunissen",
+      "alias": [
+        "Teunissen"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Jonas Koch",
+      "alias": [
+        "Koch"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-7",
+      "indices": [
+        "ISR",
+        "7e"
+      ],
+      "affichee": "Omer Goldstein",
+      "alias": [
+        "Goldstein"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Raúl García Pierna",
+      "alias": [
+        "Pierna"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-19-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Dylan van Baarle",
+      "alias": [
+        "Baarle",
+        "van Baarle"
+      ],
+      "section": "Étape 19 · Talavera de la Reina – Talavera de la Reina"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-1",
+      "indices": [
+        "ECU",
+        "1er"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-7",
+      "indices": [
+        "RSA",
+        "7e"
+      ],
+      "affichee": "Louis Meintjes",
+      "alias": [
+        "Meintjes"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-8",
+      "indices": [
+        "COL",
+        "8e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-9",
+      "indices": [
+        "POR",
+        "9e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-20-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Sergio Higuita",
+      "alias": [
+        "Higuita"
+      ],
+      "section": "Étape 20 · Moralzarzal – Puerto de Navacerrada"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Sebastián Molano",
+      "alias": [
+        "Molano"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Mike Teunissen",
+      "alias": [
+        "Teunissen"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Danny van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Fred Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Lionel Taminiaux",
+      "alias": [
+        "Taminiaux"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-9",
+      "indices": [
+        "GBR",
+        "9e"
+      ],
+      "affichee": "Ben Turner",
+      "alias": [
+        "Turner"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    },
+    {
+      "id": "velo-vuelta-2022-etapes-etape-21-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Cédric Beullens",
+      "alias": [
+        "Beullens"
+      ],
+      "section": "Étape 21 · Las Rozas de Madrid – Madrid"
+    }
+  ],
+  "sous_categorie": "etapes-vuelta"
+}

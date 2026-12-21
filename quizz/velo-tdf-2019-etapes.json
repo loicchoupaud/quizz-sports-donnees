@@ -1,0 +1,2523 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tdf-2019-etapes",
+  "categorie": "grands-tours",
+  "titre": "Tour de France 2019 - Top 10 de chaque étape",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour de France 2019 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
+  "jusqu_a_edition": "2019",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages d'étapes du Tour de France 2019)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Mike Teunissen",
+      "alias": [
+        "Teunissen"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-2",
+      "indices": [
+        "SVK",
+        "2e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Sonny Colbrelli",
+      "alias": [
+        "Colbrelli"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Oliver Naesen",
+      "alias": [
+        "Naesen"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-1-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 1 · Bruxelles – Bruxelles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-1",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jumbo-Visma",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-2",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Ineos",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-3",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Deceuninck-Quick Step",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-4",
+      "indices": [
+        "4e"
+      ],
+      "affichee": "Sunweb",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-5",
+      "indices": [
+        "5e"
+      ],
+      "affichee": "Katusha-Alpecin",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-6",
+      "indices": [
+        "6e"
+      ],
+      "affichee": "EF Education First",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-7",
+      "indices": [
+        "7e"
+      ],
+      "affichee": "CCC",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-8",
+      "indices": [
+        "8e"
+      ],
+      "affichee": "Groupama-FDJ",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-9",
+      "indices": [
+        "9e"
+      ],
+      "affichee": "Bahrain-Merida",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-2-10",
+      "indices": [
+        "10e"
+      ],
+      "affichee": "Astana",
+      "alias": [],
+      "section": "Étape 2 · Bruxelles - Palais royal – Bruxelles - Atomium · CLM par équipes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-5",
+      "indices": [
+        "SVK",
+        "5e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Sonny Colbrelli",
+      "alias": [
+        "Colbrelli"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Xandro Meurisse",
+      "alias": [
+        "Meurisse"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-3-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "Étape 3 · Binche – Épernay"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-2",
+      "indices": [
+        "NOR",
+        "2e"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-4",
+      "indices": [
+        "SVK",
+        "4e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Mike Teunissen",
+      "alias": [
+        "Teunissen"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-4-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Christophe Laporte",
+      "alias": [
+        "Laporte"
+      ],
+      "section": "Étape 4 · Reims – Nancy"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-1",
+      "indices": [
+        "SVK",
+        "1er"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Sonny Colbrelli",
+      "alias": [
+        "Colbrelli"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Julien Simon",
+      "alias": [
+        "Simon"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Nils Politt",
+      "alias": [
+        "Politt"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-5-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 5 · Saint-Dié-des-Vosges – Colmar"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Dylan Teuns",
+      "alias": [
+        "Teuns"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Xandro Meurisse",
+      "alias": [
+        "Meurisse"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Emanuel Buchmann",
+      "alias": [
+        "Buchmann"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-9",
+      "indices": [
+        "DEN",
+        "9e"
+      ],
+      "affichee": "Jakob Fuglsang",
+      "alias": [
+        "Fuglsang"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-6-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 6 · Mulhouse – La Planche des Belles Filles"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-3",
+      "indices": [
+        "SVK",
+        "3e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Sonny Colbrelli",
+      "alias": [
+        "Colbrelli"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Jasper Philipsen",
+      "alias": [
+        "Philipsen"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-7-10",
+      "indices": [
+        "NOR",
+        "10e"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "Étape 7 · Belfort – Chalon-sur-Saône"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Thomas De Gendt",
+      "alias": [
+        "Gendt",
+        "De Gendt"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-5",
+      "indices": [
+        "SVK",
+        "5e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Xandro Meurisse",
+      "alias": [
+        "Meurisse"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-8-10",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "Étape 8 · Mâcon – Saint-Étienne"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-1",
+      "indices": [
+        "RSA",
+        "1er"
+      ],
+      "affichee": "Daryl Impey",
+      "alias": [
+        "Impey"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Tiesj Benoot",
+      "alias": [
+        "Benoot"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-3",
+      "indices": [
+        "SVN",
+        "3e"
+      ],
+      "affichee": "Jan Tratnik",
+      "alias": [
+        "Tratnik"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Oliver Naesen",
+      "alias": [
+        "Naesen"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-6",
+      "indices": [
+        "IRL",
+        "6e"
+      ],
+      "affichee": "Nicolas Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Marc Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Iván García Cortina",
+      "alias": [
+        "Cortina"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Simon Clarke",
+      "alias": [
+        "Clarke"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-9-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Anthony Delaplace",
+      "alias": [
+        "Delaplace"
+      ],
+      "section": "Étape 9 · Saint-Étienne – Brioude"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-5",
+      "indices": [
+        "SVK",
+        "5e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Jasper Philipsen",
+      "alias": [
+        "Philipsen"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Sonny Colbrelli",
+      "alias": [
+        "Colbrelli"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Oliver Naesen",
+      "alias": [
+        "Naesen"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-10-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "Étape 10 · Saint-Flour – Albi"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-4",
+      "indices": [
+        "SVK",
+        "4e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Jens Debusschere",
+      "alias": [
+        "Debusschere"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Sonny Colbrelli",
+      "alias": [
+        "Colbrelli"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Jasper Philipsen",
+      "alias": [
+        "Philipsen"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Cees Bol",
+      "alias": [
+        "Bol"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-9",
+      "indices": [
+        "NOR",
+        "9e"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-11-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Warren Barguil",
+      "alias": [
+        "Barguil"
+      ],
+      "section": "Étape 11 · Albi – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Peio Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-3",
+      "indices": [
+        "AUT",
+        "3e"
+      ],
+      "affichee": "Gregor Mühlberger",
+      "alias": [
+        "Mühlberger"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Tiesj Benoot",
+      "alias": [
+        "Benoot"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Fabio Felline",
+      "alias": [
+        "Felline"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Oliver Naesen",
+      "alias": [
+        "Naesen"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-8",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "Rui Costa",
+      "alias": [
+        "Costa"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Simon Clarke",
+      "alias": [
+        "Clarke"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-12-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 12 · Toulouse – Bagnères-de-Bigorre"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-2",
+      "indices": [
+        "GBR",
+        "2e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Thomas De Gendt",
+      "alias": [
+        "Gendt",
+        "De Gendt"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-5",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Richie Porte",
+      "alias": [
+        "Porte"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Steven Kruijswijk",
+      "alias": [
+        "Kruijswijk"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-8",
+      "indices": [
+        "DEN",
+        "8e"
+      ],
+      "affichee": "Kasper Asgreen",
+      "alias": [
+        "Asgreen"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-13-10",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "Joey Rosskopf",
+      "alias": [
+        "Rosskopf"
+      ],
+      "section": "Étape 13 · Pau – Pau · CLM"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Steven Kruijswijk",
+      "alias": [
+        "Kruijswijk"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Emanuel Buchmann",
+      "alias": [
+        "Buchmann"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Warren Barguil",
+      "alias": [
+        "Barguil"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-14-10",
+      "indices": [
+        "DEN",
+        "10e"
+      ],
+      "affichee": "Jakob Fuglsang",
+      "alias": [
+        "Fuglsang"
+      ],
+      "section": "Étape 14 · Tarbes – Tourmalet - Barèges"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Emanuel Buchmann",
+      "alias": [
+        "Buchmann"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Steven Kruijswijk",
+      "alias": [
+        "Kruijswijk"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-15-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Richie Porte",
+      "alias": [
+        "Porte"
+      ],
+      "section": "Étape 15 · Limoux – Foix - Prat d'Albis"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-4",
+      "indices": [
+        "SVK",
+        "4e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Niccolò Bonifazio",
+      "alias": [
+        "Bonifazio"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-9",
+      "indices": [
+        "NOR",
+        "9e"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-16-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Andrea Pasqualon",
+      "alias": [
+        "Pasqualon"
+      ],
+      "section": "Étape 16 · Nîmes – Nîmes"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Kasper Asgreen",
+      "alias": [
+        "Asgreen"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Dylan Teuns",
+      "alias": [
+        "Teuns"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Gorka Izagirre",
+      "alias": [
+        "Izagirre"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Daniel Oss",
+      "alias": [
+        "Oss"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Pierre-Luc Périchon",
+      "alias": [
+        "Périchon"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-9",
+      "indices": [
+        "LVA",
+        "9e"
+      ],
+      "affichee": "Toms Skujiņš",
+      "alias": [
+        "Skujiņš"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-17-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Jesús Herrada",
+      "alias": [
+        "Herrada"
+      ],
+      "section": "Étape 17 · Pont du Gard – Gap"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-3",
+      "indices": [
+        "KAZ",
+        "3e"
+      ],
+      "affichee": "Alexey Lutsenko",
+      "alias": [
+        "Lutsenko"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Tiesj Benoot",
+      "alias": [
+        "Benoot"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-7",
+      "indices": [
+        "CAN",
+        "7e"
+      ],
+      "affichee": "Michael Woods",
+      "alias": [
+        "Woods"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-8",
+      "indices": [
+        "COL",
+        "8e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Serge Pauwels",
+      "alias": [
+        "Pauwels"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-18-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Steven Kruijswijk",
+      "alias": [
+        "Kruijswijk"
+      ],
+      "section": "Étape 18 · Embrun – Valloire"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-2",
+      "indices": [
+        "GBR",
+        "2e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Warren Barguil",
+      "alias": [
+        "Barguil"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Laurens De Plus",
+      "alias": [
+        "Plus",
+        "De Plus"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Steven Kruijswijk",
+      "alias": [
+        "Kruijswijk"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Emanuel Buchmann",
+      "alias": [
+        "Buchmann"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-19-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 19 · Saint-Jean-de-Maurienne – Col de l'Iseran [ Note 1 ]"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-6",
+      "indices": [
+        "COL",
+        "6e"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Emanuel Buchmann",
+      "alias": [
+        "Buchmann"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Steven Kruijswijk",
+      "alias": [
+        "Kruijswijk"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-9",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Wout Poels",
+      "alias": [
+        "Poels"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-20-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "Étape 20 · Albertville – Val Thorens"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Niccolò Bonifazio",
+      "alias": [
+        "Bonifazio"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-4",
+      "indices": [
+        "ARG",
+        "4e"
+      ],
+      "affichee": "Maximiliano Richeze",
+      "alias": [
+        "Richeze"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-5",
+      "indices": [
+        "NOR",
+        "5e"
+      ],
+      "affichee": "Edvald Boasson Hagen",
+      "alias": [
+        "Hagen"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "André Greipel",
+      "alias": [
+        "Greipel"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Nikias Arndt",
+      "alias": [
+        "Arndt"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2019-etapes-etape-21-10",
+      "indices": [
+        "SVK",
+        "10e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 21 · Rambouillet – Paris - Champs-Élysées"
+    }
+  ],
+  "sous_categorie": "etapes-tdf"
+}

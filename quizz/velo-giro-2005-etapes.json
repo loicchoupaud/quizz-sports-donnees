@@ -1,0 +1,2554 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-giro-2005-etapes",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie 2005 - Top 10 de chaque étape",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour d’Italie 2005 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
+  "jusqu_a_edition": "2005",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia PCS+FR+EN (pages d'étapes du Tour d’Italie 2005)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-2005-etapes-prologue-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Brett Lancaster",
+      "alias": [
+        "Lancaster"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Matteo Tosatto",
+      "alias": [
+        "Tosatto"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-5",
+      "indices": [
+        "GER",
+        "5e"
+      ],
+      "affichee": "Olaf Pollack",
+      "alias": [
+        "Pollack"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-7",
+      "indices": [
+        "EST",
+        "7e"
+      ],
+      "affichee": "Jaan Kirsipuu",
+      "alias": [
+        "Kirsipuu"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-8",
+      "indices": [
+        "AUS",
+        "8e"
+      ],
+      "affichee": "Mark Renshaw",
+      "alias": [
+        "Renshaw"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Sergi Escobar",
+      "alias": [
+        "Escobar"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-prologue-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Sven Krauss",
+      "alias": [
+        "Krauss"
+      ],
+      "section": "Prologue · Reggio Calabria · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Baden Cooke",
+      "alias": [
+        "Cooke"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Manuele Mori",
+      "alias": [
+        "Mori"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Mirko Celestino",
+      "alias": [
+        "Celestino"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Damiano Cunego",
+      "alias": [
+        "Cunego"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-1-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Mauricio Ardila",
+      "alias": [
+        "Ardila"
+      ],
+      "section": "Étape 1 · Reggio Calabria - Tropea"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Isaac Gálvez",
+      "alias": [
+        "Gálvez"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Robert Förster",
+      "alias": [
+        "Förster"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-5",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Baden Cooke",
+      "alias": [
+        "Cooke"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Francisco José Ventoso",
+      "alias": [
+        "Ventoso"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Steven De Jongh",
+      "alias": [
+        "Jongh",
+        "De Jongh"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Paride Grillo",
+      "alias": [
+        "Grillo"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-2-10",
+      "indices": [
+        "SVN",
+        "10e"
+      ],
+      "affichee": "Uroš Murn",
+      "alias": [
+        "Murn"
+      ],
+      "section": "Étape 2 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Damiano Cunego",
+      "alias": [
+        "Cunego"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Stefano Garzelli",
+      "alias": [
+        "Garzelli"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Mirko Celestino",
+      "alias": [
+        "Celestino"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Francisco José Ventoso",
+      "alias": [
+        "Ventoso"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Luca Mazzanti",
+      "alias": [
+        "Mazzanti"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Cristian Moreni",
+      "alias": [
+        "Moreni"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Christophe Le Mével",
+      "alias": [
+        "Mével",
+        "Le Mével"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-3-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 3 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Luca Mazzanti",
+      "alias": [
+        "Mazzanti"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Dario David Cioni",
+      "alias": [
+        "Cioni"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Michele Scarponi",
+      "alias": [
+        "Scarponi"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Mirko Celestino",
+      "alias": [
+        "Celestino"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Filippo Pozzato",
+      "alias": [
+        "Pozzato"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-4-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Cristian Moreni",
+      "alias": [
+        "Moreni"
+      ],
+      "section": "Étape 4 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Marzio Bruseghin",
+      "alias": [
+        "Bruseghin"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-3",
+      "indices": [
+        "COL",
+        "3e"
+      ],
+      "affichee": "Mauricio Alberto Ardila",
+      "alias": [
+        "Ardila"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Björn Leukemans",
+      "alias": [
+        "Leukemans"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Damiano Cunego",
+      "alias": [
+        "Cunego"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Stefano Garzelli",
+      "alias": [
+        "Garzelli"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Patrice Halgand",
+      "alias": [
+        "Halgand"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-5-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Luca Mazzanti",
+      "alias": [
+        "Mazzanti"
+      ],
+      "section": "Étape 5 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-2",
+      "indices": [
+        "EST",
+        "2e"
+      ],
+      "affichee": "Jaan Kirsipuu",
+      "alias": [
+        "Kirsipuu"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-3",
+      "indices": [
+        "UKR",
+        "3e"
+      ],
+      "affichee": "Volodymyr Bileka",
+      "alias": [
+        "Bileka"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Isaac Gálvez",
+      "alias": [
+        "Gálvez"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-5",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Henk Vogels",
+      "alias": [
+        "Vogels"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Thomas Ziegler",
+      "alias": [
+        "Ziegler"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Paride Grillo",
+      "alias": [
+        "Grillo"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Markus Fothen",
+      "alias": [
+        "Fothen"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-6-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Olaf Pollack",
+      "alias": [
+        "Pollack"
+      ],
+      "section": "Étape 6 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Koldo Gil",
+      "alias": [
+        "Gil"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Damiano Cunego",
+      "alias": [
+        "Cunego"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Mirko Celestino",
+      "alias": [
+        "Celestino"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Patrice Halgand",
+      "alias": [
+        "Halgand"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Sandy Casar",
+      "alias": [
+        "Casar"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Matthias Kessler",
+      "alias": [
+        "Kessler"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Christophe Brandt",
+      "alias": [
+        "Brandt"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-7-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Theo Eltink",
+      "alias": [
+        "Eltink"
+      ],
+      "section": "Étape 7 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Marzio Bruseghin",
+      "alias": [
+        "Bruseghin"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-4",
+      "indices": [
+        "UKR",
+        "4e"
+      ],
+      "affichee": "Serhiy Honchar",
+      "alias": [
+        "Honchar"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-5",
+      "indices": [
+        "RUS",
+        "5e"
+      ],
+      "affichee": "Vladimir Karpets",
+      "alias": [
+        "Karpets"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Markus Fothen",
+      "alias": [
+        "Fothen"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Thomas Dekker",
+      "alias": [
+        "Dekker"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-8",
+      "indices": [
+        "CZE",
+        "8e"
+      ],
+      "affichee": "Jan Hruška",
+      "alias": [
+        "Hruška"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-8-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Stefano Garzelli",
+      "alias": [
+        "Garzelli"
+      ],
+      "section": "Étape 8 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-3",
+      "indices": [
+        "SUI",
+        "3e"
+      ],
+      "affichee": "Aurélien Clerc",
+      "alias": [
+        "Clerc"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-5",
+      "indices": [
+        "GER",
+        "5e"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Paride Grillo",
+      "alias": [
+        "Grillo"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Isaac Gálvez",
+      "alias": [
+        "Gálvez"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Robert Förster",
+      "alias": [
+        "Förster"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Andrea Moletta",
+      "alias": [
+        "Moletta"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-9-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Simone Cadamuro",
+      "alias": [
+        "Cadamuro"
+      ],
+      "section": "Étape 9 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Isaac Gálvez",
+      "alias": [
+        "Gálvez"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Robert Förster",
+      "alias": [
+        "Förster"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Filippo Pozzato",
+      "alias": [
+        "Pozzato"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-9",
+      "indices": [
+        "SUI",
+        "9e"
+      ],
+      "affichee": "Aurélien Clerc",
+      "alias": [
+        "Clerc"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-10-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Mirco Lorenzetto",
+      "alias": [
+        "Lorenzetto"
+      ],
+      "section": "Étape 10 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Daniel Atienza",
+      "alias": [
+        "Atienza"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Wim Vanhuffel",
+      "alias": [
+        "Vanhuffel"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Pietro Caucchioli",
+      "alias": [
+        "Caucchioli"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-8",
+      "indices": [
+        "UKR",
+        "8e"
+      ],
+      "affichee": "Serhiy Honchar",
+      "alias": [
+        "Honchar"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Michele Scarponi",
+      "alias": [
+        "Scarponi"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-11-10",
+      "indices": [
+        "VEN",
+        "10e"
+      ],
+      "affichee": "José Humberto Rujano",
+      "alias": [
+        "Rujano"
+      ],
+      "section": "Étape 11 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Paride Grillo",
+      "alias": [
+        "Grillo"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Isaac Gálvez",
+      "alias": [
+        "Gálvez"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Robert Förster",
+      "alias": [
+        "Förster"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-5",
+      "indices": [
+        "EST",
+        "5e"
+      ],
+      "affichee": "Jaan Kirsipuu",
+      "alias": [
+        "Kirsipuu"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-8",
+      "indices": [
+        "SUI",
+        "8e"
+      ],
+      "affichee": "Aurélien Clerc",
+      "alias": [
+        "Clerc"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Simone Cadamuro",
+      "alias": [
+        "Cadamuro"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-12-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Baden Cooke",
+      "alias": [
+        "Cooke"
+      ],
+      "section": "Étape 12 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Iván Ramiro Parra",
+      "alias": [
+        "Parra"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Juan Manuel Garate",
+      "alias": [
+        "Garate"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-3",
+      "indices": [
+        "VEN",
+        "3e"
+      ],
+      "affichee": "José Humberto Rujano",
+      "alias": [
+        "Rujano"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Pietro Caucchioli",
+      "alias": [
+        "Caucchioli"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-5",
+      "indices": [
+        "SVN",
+        "5e"
+      ],
+      "affichee": "Tadej Valjavec",
+      "alias": [
+        "Valjavec"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Matthias Kessler",
+      "alias": [
+        "Kessler"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Giampaolo Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Wladimir Belli",
+      "alias": [
+        "Belli"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-13-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "Étape 13 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Iván Ramiro Parra",
+      "alias": [
+        "Parra"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Tadej Valjavec",
+      "alias": [
+        "Valjavec"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-3",
+      "indices": [
+        "VEN",
+        "3e"
+      ],
+      "affichee": "José Humberto Rujano",
+      "alias": [
+        "Rujano"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Unai Osa",
+      "alias": [
+        "Osa"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Juan Manuel Garate",
+      "alias": [
+        "Garate"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Emanuele Sella",
+      "alias": [
+        "Sella"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Markus Fothen",
+      "alias": [
+        "Fothen"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-14-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 14 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-2",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Simone Cadamuro",
+      "alias": [
+        "Cadamuro"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Marco Velo",
+      "alias": [
+        "Velo"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Paride Grillo",
+      "alias": [
+        "Grillo"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Henk Vogels",
+      "alias": [
+        "Vogels"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Robert Förster",
+      "alias": [
+        "Förster"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Isaac Gálvez",
+      "alias": [
+        "Gálvez"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-15-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "KRAUß Sven",
+      "alias": [
+        "Sven"
+      ],
+      "section": "Étape 15 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Christophe Le Mével",
+      "alias": [
+        "Mével",
+        "Le Mével"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Christophe Brandt",
+      "alias": [
+        "Brandt"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Alessandro Vanotti",
+      "alias": [
+        "Vanotti"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-4",
+      "indices": [
+        "KAZ",
+        "4e"
+      ],
+      "affichee": "Dmitriy Fofonov",
+      "alias": [
+        "Fofonov"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-5",
+      "indices": [
+        "LUX",
+        "5e"
+      ],
+      "affichee": "Fränk Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Addy Engels",
+      "alias": [
+        "Engels"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Alberto Ongarato",
+      "alias": [
+        "Ongarato"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-8",
+      "indices": [
+        "SVN",
+        "8e"
+      ],
+      "affichee": "Uroš Murn",
+      "alias": [
+        "Murn"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Lilian Jégou",
+      "alias": [
+        "Jégou"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-16-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "André Korff",
+      "alias": [
+        "Korff"
+      ],
+      "section": "Étape 16 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-2",
+      "indices": [
+        "VEN",
+        "2e"
+      ],
+      "affichee": "José Humberto Rujano",
+      "alias": [
+        "Rujano"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Wim Vanhuffel",
+      "alias": [
+        "Vanhuffel"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Iván Ramiro Parra",
+      "alias": [
+        "Parra"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Juan Manuel Garate",
+      "alias": [
+        "Garate"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-8",
+      "indices": [
+        "UKR",
+        "8e"
+      ],
+      "affichee": "Serhiy Honchar",
+      "alias": [
+        "Honchar"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-9",
+      "indices": [
+        "SVN",
+        "9e"
+      ],
+      "affichee": "Tadej Valjavec",
+      "alias": [
+        "Valjavec"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-17-10",
+      "indices": [
+        "RUS",
+        "10e"
+      ],
+      "affichee": "Vladimir Karpets",
+      "alias": [
+        "Karpets"
+      ],
+      "section": "Étape 17 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-2",
+      "indices": [
+        "RUS",
+        "2e"
+      ],
+      "affichee": "Vladimir Karpets",
+      "alias": [
+        "Karpets"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Dario David Cioni",
+      "alias": [
+        "Cioni"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-5",
+      "indices": [
+        "UKR",
+        "5e"
+      ],
+      "affichee": "Serhiy Honchar",
+      "alias": [
+        "Honchar"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Marzio Bruseghin",
+      "alias": [
+        "Bruseghin"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Juan Manuel Garate",
+      "alias": [
+        "Garate"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-18-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Markus Fothen",
+      "alias": [
+        "Fothen"
+      ],
+      "section": "Étape 18 ·  · CLM"
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-1",
+      "indices": [
+        "VEN",
+        "1er"
+      ],
+      "affichee": "José Humberto Rujano",
+      "alias": [
+        "Rujano"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Juan Manuel Garate",
+      "alias": [
+        "Garate"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Wim Vanhuffel",
+      "alias": [
+        "Vanhuffel"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-6",
+      "indices": [
+        "UKR",
+        "6e"
+      ],
+      "affichee": "Serhiy Honchar",
+      "alias": [
+        "Honchar"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-8",
+      "indices": [
+        "SVN",
+        "8e"
+      ],
+      "affichee": "Tadej Valjavec",
+      "alias": [
+        "Valjavec"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Mauricio Alberto Ardila",
+      "alias": [
+        "Ardila"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-19-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Emanuele Sella",
+      "alias": [
+        "Sella"
+      ],
+      "section": "Étape 19 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-2",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Robert Förster",
+      "alias": [
+        "Förster"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Mirco Lorenzetto",
+      "alias": [
+        "Lorenzetto"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Marco Velo",
+      "alias": [
+        "Velo"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Paride Grillo",
+      "alias": [
+        "Grillo"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Isaac Gálvez",
+      "alias": [
+        "Gálvez"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-8",
+      "indices": [
+        "AUS",
+        "8e"
+      ],
+      "affichee": "Mark Renshaw",
+      "alias": [
+        "Renshaw"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Manuele Mori",
+      "alias": [
+        "Mori"
+      ],
+      "section": "Étape 20 · "
+    },
+    {
+      "id": "velo-giro-2005-etapes-etape-20-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Henk Vogels",
+      "alias": [
+        "Vogels"
+      ],
+      "section": "Étape 20 · "
+    }
+  ],
+  "sous_categorie": "etapes-giro"
+}

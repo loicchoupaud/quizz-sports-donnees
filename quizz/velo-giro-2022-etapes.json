@@ -1,0 +1,2550 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-giro-2022-etapes",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie 2022 - Top 10 de chaque étape",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour d’Italie 2022 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
+  "jusqu_a_edition": "2022",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages d'étapes du Tour d’Italie 2022)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-2022-etapes-etape-1-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-2",
+      "indices": [
+        "ERI",
+        "2e"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-4",
+      "indices": [
+        "DEN",
+        "4e"
+      ],
+      "affichee": "Magnus Cort Nielsen",
+      "alias": [
+        "Nielsen"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-6",
+      "indices": [
+        "ECU",
+        "6e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Diego Ulissi",
+      "alias": [
+        "Ulissi"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-1-10",
+      "indices": [
+        "DEN",
+        "10e"
+      ],
+      "affichee": "Mattias Skjelmose",
+      "alias": [
+        "Skjelmose"
+      ],
+      "section": "Étape 1 · Budapest – Visegrád"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Tom Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Matteo Sobrero",
+      "alias": [
+        "Sobrero"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Ben Tulett",
+      "alias": [
+        "Tulett"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-6",
+      "indices": [
+        "NOR",
+        "6e"
+      ],
+      "affichee": "Tobias Foss",
+      "alias": [
+        "Foss"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-9",
+      "indices": [
+        "SUI",
+        "9e"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-2-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 2 · Budapest – Budapest · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-3",
+      "indices": [
+        "COL",
+        "3e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-4",
+      "indices": [
+        "ERI",
+        "4e"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Jakub Mareczko",
+      "alias": [
+        "Mareczko"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Edward Theuns",
+      "alias": [
+        "Theuns"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-8",
+      "indices": [
+        "AUS",
+        "8e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-3-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Phil Bauhaus",
+      "alias": [
+        "Bauhaus"
+      ],
+      "section": "Étape 3 · Kaposvár – Balatonfüred"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-1",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Juan Pedro López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-3",
+      "indices": [
+        "EST",
+        "3e"
+      ],
+      "affichee": "Rein Taaramäe",
+      "alias": [
+        "Taaramäe"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Sylvain Moniquet",
+      "alias": [
+        "Moniquet"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Mauri Vansevenant",
+      "alias": [
+        "Vansevenant"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Gijs Leemreize",
+      "alias": [
+        "Leemreize"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-7",
+      "indices": [
+        "ECU",
+        "7e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-4-10",
+      "indices": [
+        "POR",
+        "10e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 4 · Avola – Etna"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Davide Ballerini",
+      "alias": [
+        "Ballerini"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-5",
+      "indices": [
+        "ERI",
+        "5e"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Phil Bauhaus",
+      "alias": [
+        "Bauhaus"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-8",
+      "indices": [
+        "ERI",
+        "8e"
+      ],
+      "affichee": "Natnael Tesfatsion",
+      "alias": [
+        "Tesfatsion"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Edward Theuns",
+      "alias": [
+        "Theuns"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-5-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 5 · Catane – Messine"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-4",
+      "indices": [
+        "ERI",
+        "4e"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Phil Bauhaus",
+      "alias": [
+        "Bauhaus"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Vincenzo Albanese",
+      "alias": [
+        "Albanese"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-6-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Edward Theuns",
+      "alias": [
+        "Theuns"
+      ],
+      "section": "Étape 6 · Palmi – Scalea"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Koen Bouwman",
+      "alias": [
+        "Bouwman"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Davide Formolo",
+      "alias": [
+        "Formolo"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Tom Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Davide Villella",
+      "alias": [
+        "Villella"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Vincenzo Albanese",
+      "alias": [
+        "Albanese"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-8",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-7-10",
+      "indices": [
+        "ECU",
+        "10e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 7 · Diamante – Potenza"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Thomas De Gendt",
+      "alias": [
+        "Gendt",
+        "De Gendt"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Davide Gabburo",
+      "alias": [
+        "Gabburo"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Jorge Arcas",
+      "alias": [
+        "Arcas"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Harm Vanhoucke",
+      "alias": [
+        "Vanhoucke"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-5",
+      "indices": [
+        "ERI",
+        "5e"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-6",
+      "indices": [
+        "SUI",
+        "6e"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Wout Poels",
+      "alias": [
+        "Poels"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Guillaume Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-8-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Fabio Felline",
+      "alias": [
+        "Felline"
+      ],
+      "section": "Étape 8 · Naples – Naples"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-3",
+      "indices": [
+        "ECU",
+        "3e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-5",
+      "indices": [
+        "POR",
+        "5e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Domenico Pozzovivo",
+      "alias": [
+        "Pozzovivo"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Emanuel Buchmann",
+      "alias": [
+        "Buchmann"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-9-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 9 · Isernia – Blockhaus"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-1",
+      "indices": [
+        "ERI",
+        "1er"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Vincenzo Albanese",
+      "alias": [
+        "Albanese"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-5",
+      "indices": [
+        "ECU",
+        "5e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Koen Bouwman",
+      "alias": [
+        "Bouwman"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-9",
+      "indices": [
+        "POR",
+        "9e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-10-10",
+      "indices": [
+        "SUI",
+        "10e"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
+      ],
+      "section": "Étape 10 · Pescara – Jesi"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-5",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Edward Theuns",
+      "alias": [
+        "Theuns"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Sacha Modolo",
+      "alias": [
+        "Modolo"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Phil Bauhaus",
+      "alias": [
+        "Bauhaus"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-11-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Lawrence Naesen",
+      "alias": [
+        "Naesen"
+      ],
+      "section": "Étape 11 · Santarcangelo di Romagna – Reggio d'Émilie"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Stefano Oldani",
+      "alias": [
+        "Oldani"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Lorenzo Rota",
+      "alias": [
+        "Rota"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Gijs Leemreize",
+      "alias": [
+        "Leemreize"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Santiago Buitrago",
+      "alias": [
+        "Buitrago"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Lucas Hamilton",
+      "alias": [
+        "Hamilton"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-9",
+      "indices": [
+        "EST",
+        "9e"
+      ],
+      "affichee": "Rein Taaramäe",
+      "alias": [
+        "Taaramäe"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-12-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Pascal Eenkhoorn",
+      "alias": [
+        "Eenkhoorn"
+      ],
+      "section": "Étape 12 · Parme – Gênes"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-2",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Phil Bauhaus",
+      "alias": [
+        "Bauhaus"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Dries De Bondt",
+      "alias": [
+        "Bondt",
+        "De Bondt"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-13-10",
+      "indices": [
+        "AUT",
+        "10e"
+      ],
+      "affichee": "Tobias Bayer",
+      "alias": [
+        "Bayer"
+      ],
+      "section": "Étape 13 · Sanremo – Coni"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-3",
+      "indices": [
+        "ECU",
+        "3e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Domenico Pozzovivo",
+      "alias": [
+        "Pozzovivo"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-6",
+      "indices": [
+        "POR",
+        "6e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Emanuel Buchmann",
+      "alias": [
+        "Buchmann"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-14-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Juan Pedro López",
+      "alias": [
+        "López"
+      ],
+      "section": "Étape 14 · Santena – Turin"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Santiago Buitrago",
+      "alias": [
+        "Buitrago"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Antonio Pedrero",
+      "alias": [
+        "Pedrero"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Martijn Tusveld",
+      "alias": [
+        "Tusveld"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Luca Covili",
+      "alias": [
+        "Covili"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-7",
+      "indices": [
+        "ERI",
+        "7e"
+      ],
+      "affichee": "Natnael Tesfatsion",
+      "alias": [
+        "Tesfatsion"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-9",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Gijs Leemreize",
+      "alias": [
+        "Leemreize"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-15-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Guillaume Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 15 · Rivarolo Canavese – Cogne"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-1",
+      "indices": [
+        "CZE",
+        "1er"
+      ],
+      "affichee": "Jan Hirt",
+      "alias": [
+        "Hirt"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-4",
+      "indices": [
+        "ECU",
+        "4e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-8",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-16-10",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 16 · Salò – Aprica"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Santiago Buitrago",
+      "alias": [
+        "Buitrago"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Gijs Leemreize",
+      "alias": [
+        "Leemreize"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-3",
+      "indices": [
+        "CZE",
+        "3e"
+      ],
+      "affichee": "Jan Hirt",
+      "alias": [
+        "Hirt"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-5",
+      "indices": [
+        "ECU",
+        "5e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Mauri Vansevenant",
+      "alias": [
+        "Vansevenant"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Koen Bouwman",
+      "alias": [
+        "Bouwman"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Guillaume Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-17-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 17 · Ponte di Legno – Lavarone"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Dries De Bondt",
+      "alias": [
+        "Bondt",
+        "De Bondt"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Edoardo Affini",
+      "alias": [
+        "Affini"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-3",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Magnus Cort Nielsen",
+      "alias": [
+        "Nielsen"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Davide Gabburo",
+      "alias": [
+        "Gabburo"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-18-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 18 · Borgo Valsugana – Trévise"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Koen Bouwman",
+      "alias": [
+        "Bouwman"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-2",
+      "indices": [
+        "SUI",
+        "2e"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Alessandro Tonelli",
+      "alias": [
+        "Tonelli"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-4",
+      "indices": [
+        "HUN",
+        "4e"
+      ],
+      "affichee": "Attila Valter",
+      "alias": [
+        "Valter"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-6",
+      "indices": [
+        "AUT",
+        "6e"
+      ],
+      "affichee": "Tobias Bayer",
+      "alias": [
+        "Bayer"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Guillaume Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-8",
+      "indices": [
+        "ECU",
+        "8e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-19-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 19 · Marano Lagunare – Santuario della Beata Vergine di Castelmonte"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Alessandro Covi",
+      "alias": [
+        "Covi"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Domen Novak",
+      "alias": [
+        "Novak"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Antonio Pedrero",
+      "alias": [
+        "Pedrero"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-6",
+      "indices": [
+        "AUS",
+        "6e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Gijs Leemreize",
+      "alias": [
+        "Leemreize"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-20-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ],
+      "section": "Étape 20 · Belluno – Marmolada"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Matteo Sobrero",
+      "alias": [
+        "Sobrero"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Ben Tulett",
+      "alias": [
+        "Tulett"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-6",
+      "indices": [
+        "SUI",
+        "6e"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-7",
+      "indices": [
+        "DEN",
+        "7e"
+      ],
+      "affichee": "Magnus Cort Nielsen",
+      "alias": [
+        "Nielsen"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-8",
+      "indices": [
+        "NOR",
+        "8e"
+      ],
+      "affichee": "Tobias Foss",
+      "alias": [
+        "Foss"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Michael Hepburn",
+      "alias": [
+        "Hepburn"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    },
+    {
+      "id": "velo-giro-2022-etapes-etape-21-10",
+      "indices": [
+        "ECU",
+        "10e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Étape 21 · Vérone – Vérone · CLM"
+    }
+  ],
+  "sous_categorie": "etapes-giro"
+}

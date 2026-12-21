@@ -1,0 +1,2558 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tdf-2025-etapes",
+  "categorie": "grands-tours",
+  "titre": "Tour de France 2025 - Top 10 de chaque étape",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour de France 2025 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
+  "jusqu_a_edition": "2025",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages d'étapes du Tour de France 2025)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Jasper Philipsen",
+      "alias": [
+        "Philipsen"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-2",
+      "indices": [
+        "ERI",
+        "2e"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-3",
+      "indices": [
+        "NOR",
+        "3e"
+      ],
+      "affichee": "Søren Wærenskjold",
+      "alias": [
+        "Wærenskjold"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Anthony Turgis",
+      "alias": [
+        "Turgis"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Clément Russo",
+      "alias": [
+        "Russo"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Paul Penhoët",
+      "alias": [
+        "Penhoët"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Marius Mayrhofer",
+      "alias": [
+        "Mayrhofer"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-1-10",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Samuel Watson",
+      "alias": [
+        "Watson"
+      ],
+      "section": "Étape 1 · Lille Métropole – Lille Métropole"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-3",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Romain Grégoire",
+      "alias": [
+        "Grégoire"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Aurélien Paret-Peintre",
+      "alias": [
+        "Paret-Peintre"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Simone Velasco",
+      "alias": [
+        "Velasco"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-2-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Jenno Berckmoes",
+      "alias": [
+        "Berckmoes"
+      ],
+      "section": "Étape 2 · Lauwin-Planque – Boulogne-sur-Mer"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Tim Merlier",
+      "alias": [
+        "Merlier"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Jonathan Milan",
+      "alias": [
+        "Milan"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Phil Bauhaus",
+      "alias": [
+        "Bauhaus"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-4",
+      "indices": [
+        "NOR",
+        "4e"
+      ],
+      "affichee": "Søren Wærenskjold",
+      "alias": [
+        "Wærenskjold"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-5",
+      "indices": [
+        "CZE",
+        "5e"
+      ],
+      "affichee": "Pavel Bittner",
+      "alias": [
+        "Bittner"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-6",
+      "indices": [
+        "ERI",
+        "6e"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Danny van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-3-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Amaury Capiot",
+      "alias": [
+        "Capiot"
+      ],
+      "section": "Étape 3 · Valenciennes – Dunkerque"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-3",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Romain Grégoire",
+      "alias": [
+        "Grégoire"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-6",
+      "indices": [
+        "POR",
+        "6e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-9",
+      "indices": [
+        "DEN",
+        "9e"
+      ],
+      "affichee": "Mattias Skjelmose",
+      "alias": [
+        "Skjelmose"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-4-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ],
+      "section": "Étape 4 · Amiens Métropole – Rouen"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Edoardo Affini",
+      "alias": [
+        "Affini"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Bruno Armirail",
+      "alias": [
+        "Armirail"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Florian Lipowitz",
+      "alias": [
+        "Lipowitz"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Iván Romeo",
+      "alias": [
+        "Romeo"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-8",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Luke Plapp",
+      "alias": [
+        "Plapp"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-5-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Pablo Castrillo",
+      "alias": [
+        "Castrillo"
+      ],
+      "section": "Étape 5 · Caen – Caen · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-1",
+      "indices": [
+        "IRL",
+        "1er"
+      ],
+      "affichee": "Ben Healy",
+      "alias": [
+        "Healy"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-2",
+      "indices": [
+        "USA",
+        "2e"
+      ],
+      "affichee": "Quinn Simmons",
+      "alias": [
+        "Simmons"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Michael Storer",
+      "alias": [
+        "Storer"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-4",
+      "indices": [
+        "IRL",
+        "4e"
+      ],
+      "affichee": "Eddie Dunbar",
+      "alias": [
+        "Dunbar"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-6",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "William Barta",
+      "alias": [
+        "Barta"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Harold Tejada",
+      "alias": [
+        "Tejada"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-9",
+      "indices": [
+        "SVN",
+        "9e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-6-10",
+      "indices": [
+        "DEN",
+        "10e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 6 · Bayeux – Vire Normandie"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-4",
+      "indices": [
+        "AUT",
+        "4e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-5",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-8",
+      "indices": [
+        "ECU",
+        "8e"
+      ],
+      "affichee": "Jhonatan Narváez",
+      "alias": [
+        "Narváez"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Axel Laurance",
+      "alias": [
+        "Laurance"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-7-10",
+      "indices": [
+        "NOR",
+        "10e"
+      ],
+      "affichee": "Tobias Johannessen",
+      "alias": [
+        "Johannessen"
+      ],
+      "section": "Étape 7 · Saint-Malo – Mûr-de-Bretagne - Guerlédan"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Jonathan Milan",
+      "alias": [
+        "Milan"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Arnaud De Lie",
+      "alias": [
+        "Lie",
+        "De Lie"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-6",
+      "indices": [
+        "DEN",
+        "6e"
+      ],
+      "affichee": "Tobias Lund Andresen",
+      "alias": [
+        "Andresen"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Bryan Coquard",
+      "alias": [
+        "Coquard"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Vincenzo Albanese",
+      "alias": [
+        "Albanese"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-8-10",
+      "indices": [
+        "NOR",
+        "10e"
+      ],
+      "affichee": "Stian Edvardsen-Fredheim",
+      "alias": [
+        "Edvardsen-Fredheim"
+      ],
+      "section": "Étape 8 · Saint-Méen-le-Grand – Laval - Espace Mayenne · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Tim Merlier",
+      "alias": [
+        "Merlier"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Jonathan Milan",
+      "alias": [
+        "Milan"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Arnaud De Lie",
+      "alias": [
+        "Lie",
+        "De Lie"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-4",
+      "indices": [
+        "CZE",
+        "4e"
+      ],
+      "affichee": "Pavel Bittner",
+      "alias": [
+        "Bittner"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Paul Penhoët",
+      "alias": [
+        "Penhoët"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-6",
+      "indices": [
+        "ERI",
+        "6e"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Phil Bauhaus",
+      "alias": [
+        "Bauhaus"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Jordi Meeus",
+      "alias": [
+        "Meeus"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-9",
+      "indices": [
+        "NOR",
+        "9e"
+      ],
+      "affichee": "Stian Edvardsen-Fredheim",
+      "alias": [
+        "Edvardsen-Fredheim"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-9-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 9 · Chinon – Châteauroux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-3",
+      "indices": [
+        "IRL",
+        "3e"
+      ],
+      "affichee": "Ben Healy",
+      "alias": [
+        "Healy"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-5",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Michael Storer",
+      "alias": [
+        "Storer"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Joseph Blackmore",
+      "alias": [
+        "Blackmore"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-7",
+      "indices": [
+        "NOR",
+        "7e"
+      ],
+      "affichee": "Anders Johannessen",
+      "alias": [
+        "Johannessen"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Lenny Martinez",
+      "alias": [
+        "Martinez"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-9",
+      "indices": [
+        "SVN",
+        "9e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-10-10",
+      "indices": [
+        "DEN",
+        "10e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 10 · Ennezat – Le Mont-Dore - Puy de Sancy"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-1",
+      "indices": [
+        "NOR",
+        "1er"
+      ],
+      "affichee": "Jonas Abrahamsen",
+      "alias": [
+        "Abrahamsen"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-2",
+      "indices": [
+        "SUI",
+        "2e"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Arnaud De Lie",
+      "alias": [
+        "Lie",
+        "De Lie"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Axel Laurance",
+      "alias": [
+        "Laurance"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Fred Wright",
+      "alias": [
+        "Wright"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Mathieu Burgaudeau",
+      "alias": [
+        "Burgaudeau"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-9",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Quinn Simmons",
+      "alias": [
+        "Simmons"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-11-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Davide Ballerini",
+      "alias": [
+        "Ballerini"
+      ],
+      "section": "Étape 11 · Toulouse – Toulouse"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Florian Lipowitz",
+      "alias": [
+        "Lipowitz"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-4",
+      "indices": [
+        "NOR",
+        "4e"
+      ],
+      "affichee": "Tobias Johannessen",
+      "alias": [
+        "Johannessen"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-8",
+      "indices": [
+        "AUT",
+        "8e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-9",
+      "indices": [
+        "SVN",
+        "9e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-12-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Cristian Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "Étape 12 · Auch – Hautacam"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-3",
+      "indices": [
+        "SVN",
+        "3e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Florian Lipowitz",
+      "alias": [
+        "Lipowitz"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-5",
+      "indices": [
+        "AUS",
+        "5e"
+      ],
+      "affichee": "Luke Plapp",
+      "alias": [
+        "Plapp"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-6",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-7",
+      "indices": [
+        "GBR",
+        "7e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Lenny Martinez",
+      "alias": [
+        "Martinez"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-13-10",
+      "indices": [
+        "AUT",
+        "10e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "Étape 13 · Loudenvielle – Peyragudes · CLM"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-3",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-4",
+      "indices": [
+        "AUT",
+        "4e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-5",
+      "indices": [
+        "GER",
+        "5e"
+      ],
+      "affichee": "Florian Lipowitz",
+      "alias": [
+        "Lipowitz"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-7",
+      "indices": [
+        "IRL",
+        "7e"
+      ],
+      "affichee": "Ben Healy",
+      "alias": [
+        "Healy"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-8",
+      "indices": [
+        "SVN",
+        "8e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-9",
+      "indices": [
+        "NOR",
+        "9e"
+      ],
+      "affichee": "Tobias Johannessen",
+      "alias": [
+        "Johannessen"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-14-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ],
+      "section": "Étape 14 · Pau – Luchon-Superbagnères"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Tim Wellens",
+      "alias": [
+        "Wellens"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Victor Campenaerts",
+      "alias": [
+        "Campenaerts"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Axel Laurance",
+      "alias": [
+        "Laurance"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-6",
+      "indices": [
+        "RUS",
+        "6e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Paul Penhoët",
+      "alias": [
+        "Penhoët"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Jordan Jegat",
+      "alias": [
+        "Jegat"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-9",
+      "indices": [
+        "DEN",
+        "9e"
+      ],
+      "affichee": "Michael Valgren",
+      "alias": [
+        "Valgren"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-15-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Valentin Madouas",
+      "alias": [
+        "Madouas"
+      ],
+      "section": "Étape 15 · Muret – Carcassonne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Valentin Paret-Peintre",
+      "alias": [
+        "Paret-Peintre"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-2",
+      "indices": [
+        "IRL",
+        "2e"
+      ],
+      "affichee": "Ben Healy",
+      "alias": [
+        "Healy"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-3",
+      "indices": [
+        "COL",
+        "3e"
+      ],
+      "affichee": "Santiago Buitrago",
+      "alias": [
+        "Buitrago"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Ilan Van Wilder",
+      "alias": [
+        "Wilder",
+        "Van Wilder"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-5",
+      "indices": [
+        "SVN",
+        "5e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-6",
+      "indices": [
+        "DEN",
+        "6e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-9",
+      "indices": [
+        "SVN",
+        "9e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-16-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Florian Lipowitz",
+      "alias": [
+        "Lipowitz"
+      ],
+      "section": "Étape 16 · Montpellier – Mont Ventoux"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Jonathan Milan",
+      "alias": [
+        "Milan"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Jordi Meeus",
+      "alias": [
+        "Meeus"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-3",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Tobias Lund Andresen",
+      "alias": [
+        "Andresen"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Arnaud De Lie",
+      "alias": [
+        "Lie",
+        "De Lie"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Davide Ballerini",
+      "alias": [
+        "Ballerini"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Paul Penhoët",
+      "alias": [
+        "Penhoët"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-8",
+      "indices": [
+        "KAZ",
+        "8e"
+      ],
+      "affichee": "Yevgeniy Fedorov",
+      "alias": [
+        "Fedorov"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Clément Russo",
+      "alias": [
+        "Russo"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-17-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "Étape 17 · Bollène – Valence"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-3",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Einer Rubio Reyes",
+      "alias": [
+        "Reyes"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-6",
+      "indices": [
+        "AUT",
+        "6e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-7",
+      "indices": [
+        "SVN",
+        "7e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-9",
+      "indices": [
+        "NOR",
+        "9e"
+      ],
+      "affichee": "Tobias Johannessen",
+      "alias": [
+        "Johannessen"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-18-10",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ],
+      "section": "Étape 18 · Vif – Courchevel - Col de la Loze"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-3",
+      "indices": [
+        "SVN",
+        "3e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Florian Lipowitz",
+      "alias": [
+        "Lipowitz"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-6",
+      "indices": [
+        "AUT",
+        "6e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-7",
+      "indices": [
+        "NOR",
+        "7e"
+      ],
+      "affichee": "Tobias Johannessen",
+      "alias": [
+        "Johannessen"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-8",
+      "indices": [
+        "IRL",
+        "8e"
+      ],
+      "affichee": "Ben Healy",
+      "alias": [
+        "Healy"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Valentin Paret-Peintre",
+      "alias": [
+        "Paret-Peintre"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-19-10",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 19 · Albertville – La Plagne"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Frank van den Broek",
+      "alias": [
+        "Broek",
+        "van den Broek"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Pascal Eenkhoorn",
+      "alias": [
+        "Eenkhoorn"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Simone Velasco",
+      "alias": [
+        "Velasco"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Romain Grégoire",
+      "alias": [
+        "Grégoire"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Jake Stewart",
+      "alias": [
+        "Stewart"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Jordan Jegat",
+      "alias": [
+        "Jegat"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Tim Wellens",
+      "alias": [
+        "Wellens"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-9",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-20-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Harry Sweeny",
+      "alias": [
+        "Sweeny"
+      ],
+      "section": "Étape 20 · Nantua – Pontarlier"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Davide Ballerini",
+      "alias": [
+        "Ballerini"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-3",
+      "indices": [
+        "SVN",
+        "3e"
+      ],
+      "affichee": "Matej Mohorič",
+      "alias": [
+        "Mohorič"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-4",
+      "indices": [
+        "SVN",
+        "4e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-5",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Arnaud De Lie",
+      "alias": [
+        "Lie",
+        "De Lie"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-9",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Mike Teunissen",
+      "alias": [
+        "Teunissen"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    },
+    {
+      "id": "velo-tdf-2025-etapes-etape-21-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Dylan Teuns",
+      "alias": [
+        "Teuns"
+      ],
+      "section": "Étape 21 · Mantes-la-Ville – Paris - Champs-Élysées"
+    }
+  ],
+  "sous_categorie": "etapes-tdf"
+}

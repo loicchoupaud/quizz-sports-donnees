@@ -7,19 +7,20 @@
   "id": "velo-tdf-2024-etapes",
   "categorie": "grands-tours",
   "titre": "Tour de France 2024 - Top 10 de chaque étape",
-  "type_indice": "Rang",
-  "question": "Cite les dix premiers de chacune des 21 étapes du Tour de France 2024 (une ligne par place)",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour de France 2024 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
   "jusqu_a_edition": "2024",
   "duree_secondes": 1200,
   "source": {
-    "nom": "Wikipédia FR (pages « Ne étape du Tour de France 2024 »)",
+    "nom": "Wikipédia FR (pages d'étapes du Tour de France 2024)",
     "repli": null,
     "date_import": "2026-12-08"
   },
   "reponses": [
     {
-      "id": "velo-tdf-2024-etapes-1-1-romain-bardet",
+      "id": "velo-tdf-2024-etapes-etape-1-1",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Romain Bardet",
@@ -29,8 +30,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-2-frank-van-den-broek",
+      "id": "velo-tdf-2024-etapes-etape-1-2",
       "indices": [
+        "NED",
         "2e"
       ],
       "affichee": "Frank van den Broek",
@@ -41,8 +43,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-3-wout-van-aert",
+      "id": "velo-tdf-2024-etapes-etape-1-3",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Wout van Aert",
@@ -53,8 +56,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-4-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-1-4",
       "indices": [
+        "SVN",
         "4e"
       ],
       "affichee": "Tadej Pogačar",
@@ -64,8 +68,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-5-maxim-van-gils",
+      "id": "velo-tdf-2024-etapes-etape-1-5",
       "indices": [
+        "BEL",
         "5e"
       ],
       "affichee": "Maxim Van Gils",
@@ -76,8 +81,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-6-alex-aranburu",
+      "id": "velo-tdf-2024-etapes-etape-1-6",
       "indices": [
+        "ESP",
         "6e"
       ],
       "affichee": "Alex Aranburu",
@@ -87,8 +93,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-7-mads-pedersen",
+      "id": "velo-tdf-2024-etapes-etape-1-7",
       "indices": [
+        "DEN",
         "7e"
       ],
       "affichee": "Mads Pedersen",
@@ -98,8 +105,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-8-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-1-8",
       "indices": [
+        "BEL",
         "8e"
       ],
       "affichee": "Remco Evenepoel",
@@ -109,8 +117,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-9-pello-bilbao",
+      "id": "velo-tdf-2024-etapes-etape-1-9",
       "indices": [
+        "ESP",
         "9e"
       ],
       "affichee": "Pello Bilbao",
@@ -120,8 +129,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-1-10-alberto-bettiol",
+      "id": "velo-tdf-2024-etapes-etape-1-10",
       "indices": [
+        "ITA",
         "10e"
       ],
       "affichee": "Alberto Bettiol",
@@ -131,8 +141,9 @@
       "section": "Étape 1 · Florence – Rimini"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-1-kevin-vauquelin",
+      "id": "velo-tdf-2024-etapes-etape-2-1",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Kévin Vauquelin",
@@ -142,8 +153,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-2-jonas-abrahamsen",
+      "id": "velo-tdf-2024-etapes-etape-2-2",
       "indices": [
+        "NOR",
         "2e"
       ],
       "affichee": "Jonas Abrahamsen",
@@ -153,8 +165,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-3-quentin-pacher",
+      "id": "velo-tdf-2024-etapes-etape-2-3",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Quentin Pacher",
@@ -164,8 +177,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-4-cristian-rodriguez",
+      "id": "velo-tdf-2024-etapes-etape-2-4",
       "indices": [
+        "ESP",
         "4e"
       ],
       "affichee": "Cristian Rodríguez",
@@ -175,8 +189,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-5-harold-tejada",
+      "id": "velo-tdf-2024-etapes-etape-2-5",
       "indices": [
+        "COL",
         "5e"
       ],
       "affichee": "Harold Tejada",
@@ -186,8 +201,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-6-nelson-oliveira",
+      "id": "velo-tdf-2024-etapes-etape-2-6",
       "indices": [
+        "POR",
         "6e"
       ],
       "affichee": "Nélson Oliveira",
@@ -197,8 +213,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-7-axel-laurance",
+      "id": "velo-tdf-2024-etapes-etape-2-7",
       "indices": [
+        "FRA",
         "7e"
       ],
       "affichee": "Axel Laurance",
@@ -208,8 +225,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-8-mike-teunissen",
+      "id": "velo-tdf-2024-etapes-etape-2-8",
       "indices": [
+        "NED",
         "8e"
       ],
       "affichee": "Mike Teunissen",
@@ -219,8 +237,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-9-hugo-houle",
+      "id": "velo-tdf-2024-etapes-etape-2-9",
       "indices": [
+        "CAN",
         "9e"
       ],
       "affichee": "Hugo Houle",
@@ -230,8 +249,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-2-10-richard-carapaz",
+      "id": "velo-tdf-2024-etapes-etape-2-10",
       "indices": [
+        "ECU",
         "10e"
       ],
       "affichee": "Richard Carapaz",
@@ -241,8 +261,9 @@
       "section": "Étape 2 · Cesenatico – Bologne"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-1-biniam-girmay",
+      "id": "velo-tdf-2024-etapes-etape-3-1",
       "indices": [
+        "ERI",
         "1er"
       ],
       "affichee": "Biniam Girmay",
@@ -252,8 +273,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-2-fernando-gaviria",
+      "id": "velo-tdf-2024-etapes-etape-3-2",
       "indices": [
+        "COL",
         "2e"
       ],
       "affichee": "Fernando Gaviria",
@@ -263,8 +285,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-3-arnaud-de-lie",
+      "id": "velo-tdf-2024-etapes-etape-3-3",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Arnaud De Lie",
@@ -275,8 +298,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-4-mads-pedersen",
+      "id": "velo-tdf-2024-etapes-etape-3-4",
       "indices": [
+        "DEN",
         "4e"
       ],
       "affichee": "Mads Pedersen",
@@ -286,8 +310,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-5-dylan-groenewegen",
+      "id": "velo-tdf-2024-etapes-etape-3-5",
       "indices": [
+        "NED",
         "5e"
       ],
       "affichee": "Dylan Groenewegen",
@@ -297,8 +322,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-6-phil-bauhaus",
+      "id": "velo-tdf-2024-etapes-etape-3-6",
       "indices": [
+        "GER",
         "6e"
       ],
       "affichee": "Phil Bauhaus",
@@ -308,8 +334,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-7-fabio-jakobsen",
+      "id": "velo-tdf-2024-etapes-etape-3-7",
       "indices": [
+        "NED",
         "7e"
       ],
       "affichee": "Fabio Jakobsen",
@@ -319,8 +346,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-8-davide-ballerini",
+      "id": "velo-tdf-2024-etapes-etape-3-8",
       "indices": [
+        "ITA",
         "8e"
       ],
       "affichee": "Davide Ballerini",
@@ -330,8 +358,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-9-sam-bennett",
+      "id": "velo-tdf-2024-etapes-etape-3-9",
       "indices": [
+        "IRL",
         "9e"
       ],
       "affichee": "Sam Bennett",
@@ -341,8 +370,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-3-10-bryan-coquard",
+      "id": "velo-tdf-2024-etapes-etape-3-10",
       "indices": [
+        "FRA",
         "10e"
       ],
       "affichee": "Bryan Coquard",
@@ -352,8 +382,9 @@
       "section": "Étape 3 · Plaisance – Turin"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-1-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-4-1",
       "indices": [
+        "SVN",
         "1er"
       ],
       "affichee": "Tadej Pogačar",
@@ -363,8 +394,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-2-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-4-2",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Remco Evenepoel",
@@ -374,8 +406,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-3-juan-ayuso",
+      "id": "velo-tdf-2024-etapes-etape-4-3",
       "indices": [
+        "ESP",
         "3e"
       ],
       "affichee": "Juan Ayuso",
@@ -385,8 +418,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-4-primoz-roglic",
+      "id": "velo-tdf-2024-etapes-etape-4-4",
       "indices": [
+        "SVN",
         "4e"
       ],
       "affichee": "Primož Roglič",
@@ -396,8 +430,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-5-jonas-vingegaard",
+      "id": "velo-tdf-2024-etapes-etape-4-5",
       "indices": [
+        "DEN",
         "5e"
       ],
       "affichee": "Jonas Vingegaard",
@@ -407,8 +442,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-6-carlos-rodriguez",
+      "id": "velo-tdf-2024-etapes-etape-4-6",
       "indices": [
+        "ESP",
         "6e"
       ],
       "affichee": "Carlos Rodríguez",
@@ -418,8 +454,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-7-mikel-landa",
+      "id": "velo-tdf-2024-etapes-etape-4-7",
       "indices": [
+        "ESP",
         "7e"
       ],
       "affichee": "Mikel Landa",
@@ -429,8 +466,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-8-joao-almeida",
+      "id": "velo-tdf-2024-etapes-etape-4-8",
       "indices": [
+        "POR",
         "8e"
       ],
       "affichee": "João Almeida",
@@ -440,8 +478,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-9-giulio-ciccone",
+      "id": "velo-tdf-2024-etapes-etape-4-9",
       "indices": [
+        "ITA",
         "9e"
       ],
       "affichee": "Giulio Ciccone",
@@ -451,8 +490,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-4-10-santiago-buitrago",
+      "id": "velo-tdf-2024-etapes-etape-4-10",
       "indices": [
+        "COL",
         "10e"
       ],
       "affichee": "Santiago Buitrago",
@@ -462,8 +502,9 @@
       "section": "Étape 4 · Pinerolo – Valloire"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-1-mark-cavendish",
+      "id": "velo-tdf-2024-etapes-etape-5-1",
       "indices": [
+        "GBR",
         "1er"
       ],
       "affichee": "Mark Cavendish",
@@ -473,8 +514,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-2-jasper-philipsen",
+      "id": "velo-tdf-2024-etapes-etape-5-2",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Jasper Philipsen",
@@ -484,8 +526,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-3-alexander-kristoff",
+      "id": "velo-tdf-2024-etapes-etape-5-3",
       "indices": [
+        "NOR",
         "3e"
       ],
       "affichee": "Alexander Kristoff",
@@ -495,8 +538,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-4-arnaud-de-lie",
+      "id": "velo-tdf-2024-etapes-etape-5-4",
       "indices": [
+        "BEL",
         "4e"
       ],
       "affichee": "Arnaud De Lie",
@@ -507,8 +551,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-5-fabio-jakobsen",
+      "id": "velo-tdf-2024-etapes-etape-5-5",
       "indices": [
+        "NED",
         "5e"
       ],
       "affichee": "Fabio Jakobsen",
@@ -518,8 +563,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-6-pascal-ackermann",
+      "id": "velo-tdf-2024-etapes-etape-5-6",
       "indices": [
+        "GER",
         "6e"
       ],
       "affichee": "Pascal Ackermann",
@@ -529,8 +575,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-7-arnaud-demare",
+      "id": "velo-tdf-2024-etapes-etape-5-7",
       "indices": [
+        "FRA",
         "7e"
       ],
       "affichee": "Arnaud Démare",
@@ -540,8 +587,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-8-gerben-thijssen",
+      "id": "velo-tdf-2024-etapes-etape-5-8",
       "indices": [
+        "BEL",
         "8e"
       ],
       "affichee": "Gerben Thijssen",
@@ -551,8 +599,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-9-biniam-girmay",
+      "id": "velo-tdf-2024-etapes-etape-5-9",
       "indices": [
+        "ERI",
         "9e"
       ],
       "affichee": "Biniam Girmay",
@@ -562,8 +611,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-5-10-marijn-van-den-berg",
+      "id": "velo-tdf-2024-etapes-etape-5-10",
       "indices": [
+        "NED",
         "10e"
       ],
       "affichee": "Marijn van den Berg",
@@ -574,8 +624,9 @@
       "section": "Étape 5 · Saint-Jean-de-Maurienne – Saint-Vulbas"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-1-dylan-groenewegen",
+      "id": "velo-tdf-2024-etapes-etape-6-1",
       "indices": [
+        "NED",
         "1er"
       ],
       "affichee": "Dylan Groenewegen",
@@ -585,8 +636,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-2-biniam-girmay",
+      "id": "velo-tdf-2024-etapes-etape-6-2",
       "indices": [
+        "ERI",
         "2e"
       ],
       "affichee": "Biniam Girmay",
@@ -596,8 +648,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-3-fernando-gaviria",
+      "id": "velo-tdf-2024-etapes-etape-6-3",
       "indices": [
+        "COL",
         "3e"
       ],
       "affichee": "Fernando Gaviria",
@@ -607,8 +660,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-4-phil-bauhaus",
+      "id": "velo-tdf-2024-etapes-etape-6-4",
       "indices": [
+        "GER",
         "4e"
       ],
       "affichee": "Phil Bauhaus",
@@ -618,8 +672,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-5-arnaud-de-lie",
+      "id": "velo-tdf-2024-etapes-etape-6-5",
       "indices": [
+        "BEL",
         "5e"
       ],
       "affichee": "Arnaud De Lie",
@@ -630,8 +685,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-6-wout-van-aert",
+      "id": "velo-tdf-2024-etapes-etape-6-6",
       "indices": [
+        "BEL",
         "6e"
       ],
       "affichee": "Wout van Aert",
@@ -642,8 +698,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-7-arnaud-demare",
+      "id": "velo-tdf-2024-etapes-etape-6-7",
       "indices": [
+        "FRA",
         "7e"
       ],
       "affichee": "Arnaud Démare",
@@ -653,8 +710,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-8-alexander-kristoff",
+      "id": "velo-tdf-2024-etapes-etape-6-8",
       "indices": [
+        "NOR",
         "8e"
       ],
       "affichee": "Alexander Kristoff",
@@ -664,8 +722,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-9-pascal-ackermann",
+      "id": "velo-tdf-2024-etapes-etape-6-9",
       "indices": [
+        "GER",
         "9e"
       ],
       "affichee": "Pascal Ackermann",
@@ -675,8 +734,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-6-10-piet-allegaert",
+      "id": "velo-tdf-2024-etapes-etape-6-10",
       "indices": [
+        "BEL",
         "10e"
       ],
       "affichee": "Piet Allegaert",
@@ -686,8 +746,9 @@
       "section": "Étape 6 · Mâcon – Dijon"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-1-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-7-1",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Remco Evenepoel",
@@ -697,8 +758,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-2-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-7-2",
       "indices": [
+        "SVN",
         "2e"
       ],
       "affichee": "Tadej Pogačar",
@@ -708,8 +770,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-3-primoz-roglic",
+      "id": "velo-tdf-2024-etapes-etape-7-3",
       "indices": [
+        "SVN",
         "3e"
       ],
       "affichee": "Primož Roglič",
@@ -719,8 +782,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-4-jonas-vingegaard",
+      "id": "velo-tdf-2024-etapes-etape-7-4",
       "indices": [
+        "DEN",
         "4e"
       ],
       "affichee": "Jonas Vingegaard",
@@ -730,8 +794,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-5-victor-campenaerts",
+      "id": "velo-tdf-2024-etapes-etape-7-5",
       "indices": [
+        "BEL",
         "5e"
       ],
       "affichee": "Victor Campenaerts",
@@ -741,8 +806,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-6-kevin-vauquelin",
+      "id": "velo-tdf-2024-etapes-etape-7-6",
       "indices": [
+        "FRA",
         "6e"
       ],
       "affichee": "Kévin Vauquelin",
@@ -752,8 +818,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-7-matteo-jorgenson",
+      "id": "velo-tdf-2024-etapes-etape-7-7",
       "indices": [
+        "USA",
         "7e"
       ],
       "affichee": "Matteo Jorgenson",
@@ -763,8 +830,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-8-joao-almeida",
+      "id": "velo-tdf-2024-etapes-etape-7-8",
       "indices": [
+        "POR",
         "8e"
       ],
       "affichee": "João Almeida",
@@ -774,8 +842,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-9-ben-healy",
+      "id": "velo-tdf-2024-etapes-etape-7-9",
       "indices": [
+        "IRL",
         "9e"
       ],
       "affichee": "Ben Healy",
@@ -785,8 +854,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-7-10-stefan-kung",
+      "id": "velo-tdf-2024-etapes-etape-7-10",
       "indices": [
+        "SUI",
         "10e"
       ],
       "affichee": "Stefan Küng",
@@ -796,8 +866,9 @@
       "section": "Étape 7 · Nuits-Saint-Georges – Gevrey-Chambertin · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-1-biniam-girmay",
+      "id": "velo-tdf-2024-etapes-etape-8-1",
       "indices": [
+        "ERI",
         "1er"
       ],
       "affichee": "Biniam Girmay",
@@ -807,8 +878,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-2-jasper-philipsen",
+      "id": "velo-tdf-2024-etapes-etape-8-2",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Jasper Philipsen",
@@ -818,8 +890,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-3-arnaud-de-lie",
+      "id": "velo-tdf-2024-etapes-etape-8-3",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Arnaud De Lie",
@@ -830,8 +903,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-4-pascal-ackermann",
+      "id": "velo-tdf-2024-etapes-etape-8-4",
       "indices": [
+        "GER",
         "4e"
       ],
       "affichee": "Pascal Ackermann",
@@ -841,8 +915,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-5-marijn-van-den-berg",
+      "id": "velo-tdf-2024-etapes-etape-8-5",
       "indices": [
+        "NED",
         "5e"
       ],
       "affichee": "Marijn van den Berg",
@@ -853,8 +928,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-6-ryan-gibbons",
+      "id": "velo-tdf-2024-etapes-etape-8-6",
       "indices": [
+        "RSA",
         "6e"
       ],
       "affichee": "Ryan Gibbons",
@@ -864,8 +940,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-7-anthony-turgis",
+      "id": "velo-tdf-2024-etapes-etape-8-7",
       "indices": [
+        "FRA",
         "7e"
       ],
       "affichee": "Anthony Turgis",
@@ -875,8 +952,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-8-fred-wright",
+      "id": "velo-tdf-2024-etapes-etape-8-8",
       "indices": [
+        "GBR",
         "8e"
       ],
       "affichee": "Fred Wright",
@@ -886,8 +964,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-9-alex-aranburu",
+      "id": "velo-tdf-2024-etapes-etape-8-9",
       "indices": [
+        "ESP",
         "9e"
       ],
       "affichee": "Alex Aranburu",
@@ -897,8 +976,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-8-10-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-8-10",
       "indices": [
+        "BEL",
         "10e"
       ],
       "affichee": "Remco Evenepoel",
@@ -908,8 +988,9 @@
       "section": "Étape 8 · Semur-en-Auxois – Colombey-les-Deux-Églises"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-1-anthony-turgis",
+      "id": "velo-tdf-2024-etapes-etape-9-1",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Anthony Turgis",
@@ -919,8 +1000,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-2-tom-pidcock",
+      "id": "velo-tdf-2024-etapes-etape-9-2",
       "indices": [
+        "GBR",
         "2e"
       ],
       "affichee": "Tom Pidcock",
@@ -930,8 +1012,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-3-derek-gee",
+      "id": "velo-tdf-2024-etapes-etape-9-3",
       "indices": [
+        "CAN",
         "3e"
       ],
       "affichee": "Derek Gee",
@@ -941,8 +1024,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-4-alex-aranburu",
+      "id": "velo-tdf-2024-etapes-etape-9-4",
       "indices": [
+        "ESP",
         "4e"
       ],
       "affichee": "Alex Aranburu",
@@ -952,8 +1036,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-5-ben-healy",
+      "id": "velo-tdf-2024-etapes-etape-9-5",
       "indices": [
+        "IRL",
         "5e"
       ],
       "affichee": "Ben Healy",
@@ -963,8 +1048,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-6-alexey-lutsenko",
+      "id": "velo-tdf-2024-etapes-etape-9-6",
       "indices": [
+        "KAZ",
         "6e"
       ],
       "affichee": "Alexey Lutsenko",
@@ -974,8 +1060,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-7-javier-romo",
+      "id": "velo-tdf-2024-etapes-etape-9-7",
       "indices": [
+        "ESP",
         "7e"
       ],
       "affichee": "Javier Romo",
@@ -985,8 +1072,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-8-jasper-stuyven",
+      "id": "velo-tdf-2024-etapes-etape-9-8",
       "indices": [
+        "BEL",
         "8e"
       ],
       "affichee": "Jasper Stuyven",
@@ -996,8 +1084,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-9-biniam-girmay",
+      "id": "velo-tdf-2024-etapes-etape-9-9",
       "indices": [
+        "ERI",
         "9e"
       ],
       "affichee": "Biniam Girmay",
@@ -1007,8 +1096,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-9-10-michael-matthews",
+      "id": "velo-tdf-2024-etapes-etape-9-10",
       "indices": [
+        "AUS",
         "10e"
       ],
       "affichee": "Michael Matthews",
@@ -1018,8 +1108,9 @@
       "section": "Étape 9 · Troyes – Troyes"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-1-jasper-philipsen",
+      "id": "velo-tdf-2024-etapes-etape-10-1",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Jasper Philipsen",
@@ -1029,8 +1120,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-2-biniam-girmay",
+      "id": "velo-tdf-2024-etapes-etape-10-2",
       "indices": [
+        "ERI",
         "2e"
       ],
       "affichee": "Biniam Girmay",
@@ -1040,8 +1132,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-3-pascal-ackermann",
+      "id": "velo-tdf-2024-etapes-etape-10-3",
       "indices": [
+        "GER",
         "3e"
       ],
       "affichee": "Pascal Ackermann",
@@ -1051,8 +1144,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-4-wout-van-aert",
+      "id": "velo-tdf-2024-etapes-etape-10-4",
       "indices": [
+        "BEL",
         "4e"
       ],
       "affichee": "Wout van Aert",
@@ -1063,8 +1157,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-5-fernando-gaviria",
+      "id": "velo-tdf-2024-etapes-etape-10-5",
       "indices": [
+        "COL",
         "5e"
       ],
       "affichee": "Fernando Gaviria",
@@ -1074,8 +1169,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-6-sam-bennett",
+      "id": "velo-tdf-2024-etapes-etape-10-6",
       "indices": [
+        "IRL",
         "6e"
       ],
       "affichee": "Sam Bennett",
@@ -1085,8 +1181,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-7-john-degenkolb",
+      "id": "velo-tdf-2024-etapes-etape-10-7",
       "indices": [
+        "GER",
         "7e"
       ],
       "affichee": "John Degenkolb",
@@ -1096,8 +1193,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-8-phil-bauhaus",
+      "id": "velo-tdf-2024-etapes-etape-10-8",
       "indices": [
+        "GER",
         "8e"
       ],
       "affichee": "Phil Bauhaus",
@@ -1107,8 +1205,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-9-dylan-groenewegen",
+      "id": "velo-tdf-2024-etapes-etape-10-9",
       "indices": [
+        "NED",
         "9e"
       ],
       "affichee": "Dylan Groenewegen",
@@ -1118,8 +1217,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-10-10-axel-zingle",
+      "id": "velo-tdf-2024-etapes-etape-10-10",
       "indices": [
+        "FRA",
         "10e"
       ],
       "affichee": "Axel Zingle",
@@ -1129,8 +1229,9 @@
       "section": "Étape 10 · Orléans – Saint-Amand-Montrond"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-1-jonas-vingegaard",
+      "id": "velo-tdf-2024-etapes-etape-11-1",
       "indices": [
+        "DEN",
         "1er"
       ],
       "affichee": "Jonas Vingegaard",
@@ -1140,8 +1241,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-2-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-11-2",
       "indices": [
+        "SVN",
         "2e"
       ],
       "affichee": "Tadej Pogačar",
@@ -1151,8 +1253,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-3-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-11-3",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Remco Evenepoel",
@@ -1162,8 +1265,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-4-primoz-roglic",
+      "id": "velo-tdf-2024-etapes-etape-11-4",
       "indices": [
+        "SVN",
         "4e"
       ],
       "affichee": "Primož Roglič",
@@ -1173,8 +1277,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-5-giulio-ciccone",
+      "id": "velo-tdf-2024-etapes-etape-11-5",
       "indices": [
+        "ITA",
         "5e"
       ],
       "affichee": "Giulio Ciccone",
@@ -1184,8 +1289,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-6-joao-almeida",
+      "id": "velo-tdf-2024-etapes-etape-11-6",
       "indices": [
+        "POR",
         "6e"
       ],
       "affichee": "João Almeida",
@@ -1195,8 +1301,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-7-adam-yates",
+      "id": "velo-tdf-2024-etapes-etape-11-7",
       "indices": [
+        "GBR",
         "7e"
       ],
       "affichee": "Adam Yates",
@@ -1206,8 +1313,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-8-mikel-landa",
+      "id": "velo-tdf-2024-etapes-etape-11-8",
       "indices": [
+        "ESP",
         "8e"
       ],
       "affichee": "Mikel Landa",
@@ -1217,8 +1325,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-9-carlos-rodriguez",
+      "id": "velo-tdf-2024-etapes-etape-11-9",
       "indices": [
+        "ESP",
         "9e"
       ],
       "affichee": "Carlos Rodríguez",
@@ -1228,8 +1337,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-11-10-felix-gall",
+      "id": "velo-tdf-2024-etapes-etape-11-10",
       "indices": [
+        "AUT",
         "10e"
       ],
       "affichee": "Felix Gall",
@@ -1239,8 +1349,9 @@
       "section": "Étape 11 · Évaux-les-Bains – Le Lioran"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-1-biniam-girmay",
+      "id": "velo-tdf-2024-etapes-etape-12-1",
       "indices": [
+        "ERI",
         "1er"
       ],
       "affichee": "Biniam Girmay",
@@ -1250,8 +1361,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-2-wout-van-aert",
+      "id": "velo-tdf-2024-etapes-etape-12-2",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Wout van Aert",
@@ -1262,8 +1374,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-3-pascal-ackermann",
+      "id": "velo-tdf-2024-etapes-etape-12-3",
       "indices": [
+        "GER",
         "3e"
       ],
       "affichee": "Pascal Ackermann",
@@ -1273,8 +1386,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-4-jasper-philipsen",
+      "id": "velo-tdf-2024-etapes-etape-12-4",
       "indices": [
+        "BEL",
         "4e"
       ],
       "affichee": "Jasper Philipsen",
@@ -1284,8 +1398,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-5-arnaud-de-lie",
+      "id": "velo-tdf-2024-etapes-etape-12-5",
       "indices": [
+        "BEL",
         "5e"
       ],
       "affichee": "Arnaud De Lie",
@@ -1296,8 +1411,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-6-alexander-kristoff",
+      "id": "velo-tdf-2024-etapes-etape-12-6",
       "indices": [
+        "NOR",
         "6e"
       ],
       "affichee": "Alexander Kristoff",
@@ -1307,8 +1423,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-7-phil-bauhaus",
+      "id": "velo-tdf-2024-etapes-etape-12-7",
       "indices": [
+        "GER",
         "7e"
       ],
       "affichee": "Phil Bauhaus",
@@ -1318,8 +1435,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-8-bryan-coquard",
+      "id": "velo-tdf-2024-etapes-etape-12-8",
       "indices": [
+        "FRA",
         "8e"
       ],
       "affichee": "Bryan Coquard",
@@ -1329,8 +1447,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-9-dylan-groenewegen",
+      "id": "velo-tdf-2024-etapes-etape-12-9",
       "indices": [
+        "NED",
         "9e"
       ],
       "affichee": "Dylan Groenewegen",
@@ -1340,8 +1459,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-12-10-ryan-gibbons",
+      "id": "velo-tdf-2024-etapes-etape-12-10",
       "indices": [
+        "RSA",
         "10e"
       ],
       "affichee": "Ryan Gibbons",
@@ -1351,8 +1471,9 @@
       "section": "Étape 12 · Aurillac – Villeneuve-sur-Lot · CLM"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-1-jasper-philipsen",
+      "id": "velo-tdf-2024-etapes-etape-13-1",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Jasper Philipsen",
@@ -1362,8 +1483,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-2-wout-van-aert",
+      "id": "velo-tdf-2024-etapes-etape-13-2",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Wout van Aert",
@@ -1374,8 +1496,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-3-pascal-ackermann",
+      "id": "velo-tdf-2024-etapes-etape-13-3",
       "indices": [
+        "GER",
         "3e"
       ],
       "affichee": "Pascal Ackermann",
@@ -1385,8 +1508,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-4-biniam-girmay",
+      "id": "velo-tdf-2024-etapes-etape-13-4",
       "indices": [
+        "ERI",
         "4e"
       ],
       "affichee": "Biniam Girmay",
@@ -1396,8 +1520,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-5-nikias-arndt",
+      "id": "velo-tdf-2024-etapes-etape-13-5",
       "indices": [
+        "GER",
         "5e"
       ],
       "affichee": "Nikias Arndt",
@@ -1407,8 +1532,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-6-jasper-stuyven",
+      "id": "velo-tdf-2024-etapes-etape-13-6",
       "indices": [
+        "BEL",
         "6e"
       ],
       "affichee": "Jasper Stuyven",
@@ -1418,8 +1544,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-7-clement-russo",
+      "id": "velo-tdf-2024-etapes-etape-13-7",
       "indices": [
+        "FRA",
         "7e"
       ],
       "affichee": "Clément Russo",
@@ -1429,8 +1556,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-8-bryan-coquard",
+      "id": "velo-tdf-2024-etapes-etape-13-8",
       "indices": [
+        "FRA",
         "8e"
       ],
       "affichee": "Bryan Coquard",
@@ -1440,8 +1568,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-9-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-13-9",
       "indices": [
+        "SVN",
         "9e"
       ],
       "affichee": "Tadej Pogačar",
@@ -1451,8 +1580,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-13-10-s-ren-w-renskjold",
+      "id": "velo-tdf-2024-etapes-etape-13-10",
       "indices": [
+        "NOR",
         "10e"
       ],
       "affichee": "Søren Wærenskjold",
@@ -1462,8 +1592,9 @@
       "section": "Étape 13 · Agen – Pau"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-1-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-14-1",
       "indices": [
+        "SVN",
         "1er"
       ],
       "affichee": "Tadej Pogačar",
@@ -1473,8 +1604,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-2-jonas-vingegaard",
+      "id": "velo-tdf-2024-etapes-etape-14-2",
       "indices": [
+        "DEN",
         "2e"
       ],
       "affichee": "Jonas Vingegaard",
@@ -1484,8 +1616,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-3-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-14-3",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Remco Evenepoel",
@@ -1495,8 +1628,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-4-carlos-rodriguez",
+      "id": "velo-tdf-2024-etapes-etape-14-4",
       "indices": [
+        "ESP",
         "4e"
       ],
       "affichee": "Carlos Rodríguez",
@@ -1506,8 +1640,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-5-giulio-ciccone",
+      "id": "velo-tdf-2024-etapes-etape-14-5",
       "indices": [
+        "ITA",
         "5e"
       ],
       "affichee": "Giulio Ciccone",
@@ -1517,8 +1652,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-6-santiago-buitrago",
+      "id": "velo-tdf-2024-etapes-etape-14-6",
       "indices": [
+        "COL",
         "6e"
       ],
       "affichee": "Santiago Buitrago",
@@ -1528,8 +1664,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-7-adam-yates",
+      "id": "velo-tdf-2024-etapes-etape-14-7",
       "indices": [
+        "GBR",
         "7e"
       ],
       "affichee": "Adam Yates",
@@ -1539,8 +1676,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-8-felix-gall",
+      "id": "velo-tdf-2024-etapes-etape-14-8",
       "indices": [
+        "AUT",
         "8e"
       ],
       "affichee": "Felix Gall",
@@ -1550,8 +1688,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-9-matteo-jorgenson",
+      "id": "velo-tdf-2024-etapes-etape-14-9",
       "indices": [
+        "USA",
         "9e"
       ],
       "affichee": "Matteo Jorgenson",
@@ -1561,8 +1700,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-14-10-derek-gee",
+      "id": "velo-tdf-2024-etapes-etape-14-10",
       "indices": [
+        "CAN",
         "10e"
       ],
       "affichee": "Derek Gee",
@@ -1572,8 +1712,9 @@
       "section": "Étape 14 · Pau – Saint-Lary-Soulan - Pla d'Adet"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-1-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-15-1",
       "indices": [
+        "SVN",
         "1er"
       ],
       "affichee": "Tadej Pogačar",
@@ -1583,8 +1724,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-2-jonas-vingegaard",
+      "id": "velo-tdf-2024-etapes-etape-15-2",
       "indices": [
+        "DEN",
         "2e"
       ],
       "affichee": "Jonas Vingegaard",
@@ -1594,8 +1736,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-3-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-15-3",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Remco Evenepoel",
@@ -1605,8 +1748,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-4-mikel-landa",
+      "id": "velo-tdf-2024-etapes-etape-15-4",
       "indices": [
+        "ESP",
         "4e"
       ],
       "affichee": "Mikel Landa",
@@ -1616,8 +1760,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-5-joao-almeida",
+      "id": "velo-tdf-2024-etapes-etape-15-5",
       "indices": [
+        "POR",
         "5e"
       ],
       "affichee": "João Almeida",
@@ -1627,8 +1772,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-6-adam-yates",
+      "id": "velo-tdf-2024-etapes-etape-15-6",
       "indices": [
+        "GBR",
         "6e"
       ],
       "affichee": "Adam Yates",
@@ -1638,8 +1784,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-7-santiago-buitrago",
+      "id": "velo-tdf-2024-etapes-etape-15-7",
       "indices": [
+        "COL",
         "7e"
       ],
       "affichee": "Santiago Buitrago",
@@ -1649,8 +1796,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-8-carlos-rodriguez",
+      "id": "velo-tdf-2024-etapes-etape-15-8",
       "indices": [
+        "ESP",
         "8e"
       ],
       "affichee": "Carlos Rodríguez",
@@ -1660,8 +1808,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-9-richard-carapaz",
+      "id": "velo-tdf-2024-etapes-etape-15-9",
       "indices": [
+        "ECU",
         "9e"
       ],
       "affichee": "Richard Carapaz",
@@ -1671,8 +1820,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-15-10-felix-gall",
+      "id": "velo-tdf-2024-etapes-etape-15-10",
       "indices": [
+        "AUT",
         "10e"
       ],
       "affichee": "Felix Gall",
@@ -1682,8 +1832,9 @@
       "section": "Étape 15 · Loudenvielle – Plateau de Beille"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-1-jasper-philipsen",
+      "id": "velo-tdf-2024-etapes-etape-16-1",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Jasper Philipsen",
@@ -1693,8 +1844,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-2-phil-bauhaus",
+      "id": "velo-tdf-2024-etapes-etape-16-2",
       "indices": [
+        "GER",
         "2e"
       ],
       "affichee": "Phil Bauhaus",
@@ -1704,8 +1856,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-3-alexander-kristoff",
+      "id": "velo-tdf-2024-etapes-etape-16-3",
       "indices": [
+        "NOR",
         "3e"
       ],
       "affichee": "Alexander Kristoff",
@@ -1715,8 +1868,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-4-sam-bennett",
+      "id": "velo-tdf-2024-etapes-etape-16-4",
       "indices": [
+        "IRL",
         "4e"
       ],
       "affichee": "Sam Bennett",
@@ -1726,8 +1880,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-5-wout-van-aert",
+      "id": "velo-tdf-2024-etapes-etape-16-5",
       "indices": [
+        "BEL",
         "5e"
       ],
       "affichee": "Wout van Aert",
@@ -1738,8 +1893,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-6-pascal-ackermann",
+      "id": "velo-tdf-2024-etapes-etape-16-6",
       "indices": [
+        "GER",
         "6e"
       ],
       "affichee": "Pascal Ackermann",
@@ -1749,8 +1905,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-7-bryan-coquard",
+      "id": "velo-tdf-2024-etapes-etape-16-7",
       "indices": [
+        "FRA",
         "7e"
       ],
       "affichee": "Bryan Coquard",
@@ -1760,8 +1917,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-8-s-ren-w-renskjold",
+      "id": "velo-tdf-2024-etapes-etape-16-8",
       "indices": [
+        "NOR",
         "8e"
       ],
       "affichee": "Søren Wærenskjold",
@@ -1771,8 +1929,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-9-ryan-gibbons",
+      "id": "velo-tdf-2024-etapes-etape-16-9",
       "indices": [
+        "RSA",
         "9e"
       ],
       "affichee": "Ryan Gibbons",
@@ -1782,8 +1941,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-16-10-danny-van-poppel",
+      "id": "velo-tdf-2024-etapes-etape-16-10",
       "indices": [
+        "NED",
         "10e"
       ],
       "affichee": "Danny van Poppel",
@@ -1794,8 +1954,9 @@
       "section": "Étape 16 · Gruissan – Nîmes"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-1-richard-carapaz",
+      "id": "velo-tdf-2024-etapes-etape-17-1",
       "indices": [
+        "ECU",
         "1er"
       ],
       "affichee": "Richard Carapaz",
@@ -1805,8 +1966,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-2-simon-yates",
+      "id": "velo-tdf-2024-etapes-etape-17-2",
       "indices": [
+        "GBR",
         "2e"
       ],
       "affichee": "Simon Yates",
@@ -1816,8 +1978,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-3-enric-mas",
+      "id": "velo-tdf-2024-etapes-etape-17-3",
       "indices": [
+        "ESP",
         "3e"
       ],
       "affichee": "Enric Mas",
@@ -1827,8 +1990,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-4-laurens-de-plus",
+      "id": "velo-tdf-2024-etapes-etape-17-4",
       "indices": [
+        "BEL",
         "4e"
       ],
       "affichee": "Laurens De Plus",
@@ -1839,8 +2003,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-5-oscar-onley",
+      "id": "velo-tdf-2024-etapes-etape-17-5",
       "indices": [
+        "GBR",
         "5e"
       ],
       "affichee": "Oscar Onley",
@@ -1850,8 +2015,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-6-guillaume-martin",
+      "id": "velo-tdf-2024-etapes-etape-17-6",
       "indices": [
+        "FRA",
         "6e"
       ],
       "affichee": "Guillaume Martin",
@@ -1861,8 +2027,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-7-magnus-cort-nielsen",
+      "id": "velo-tdf-2024-etapes-etape-17-7",
       "indices": [
+        "DEN",
         "7e"
       ],
       "affichee": "Magnus Cort Nielsen",
@@ -1872,8 +2039,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-8-wout-poels",
+      "id": "velo-tdf-2024-etapes-etape-17-8",
       "indices": [
+        "NED",
         "8e"
       ],
       "affichee": "Wout Poels",
@@ -1883,8 +2051,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-9-jordan-jegat",
+      "id": "velo-tdf-2024-etapes-etape-17-9",
       "indices": [
+        "FRA",
         "9e"
       ],
       "affichee": "Jordan Jegat",
@@ -1894,8 +2063,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-17-10-alex-aranburu",
+      "id": "velo-tdf-2024-etapes-etape-17-10",
       "indices": [
+        "ESP",
         "10e"
       ],
       "affichee": "Alex Aranburu",
@@ -1905,8 +2075,9 @@
       "section": "Étape 17 · Saint-Paul-Trois-Châteaux – SuperDévoluy"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-1-victor-campenaerts",
+      "id": "velo-tdf-2024-etapes-etape-18-1",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Victor Campenaerts",
@@ -1916,8 +2087,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-2-matteo-vercher",
+      "id": "velo-tdf-2024-etapes-etape-18-2",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Mattéo Vercher",
@@ -1927,8 +2099,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-3-micha-kwiatkowski",
+      "id": "velo-tdf-2024-etapes-etape-18-3",
       "indices": [
+        "POL",
         "3e"
       ],
       "affichee": "Michał Kwiatkowski",
@@ -1938,8 +2111,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-4-toms-skujins",
+      "id": "velo-tdf-2024-etapes-etape-18-4",
       "indices": [
+        "LVA",
         "4e"
       ],
       "affichee": "Toms Skujiņš",
@@ -1949,8 +2123,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-5-oier-lazkano",
+      "id": "velo-tdf-2024-etapes-etape-18-5",
       "indices": [
+        "ESP",
         "5e"
       ],
       "affichee": "Oier Lazkano",
@@ -1960,8 +2135,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-6-bart-lemmen",
+      "id": "velo-tdf-2024-etapes-etape-18-6",
       "indices": [
+        "NED",
         "6e"
       ],
       "affichee": "Bart Lemmen",
@@ -1971,8 +2147,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-7-krists-neilands",
+      "id": "velo-tdf-2024-etapes-etape-18-7",
       "indices": [
+        "LVA",
         "7e"
       ],
       "affichee": "Krists Neilands",
@@ -1982,8 +2159,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-8-jai-hindley",
+      "id": "velo-tdf-2024-etapes-etape-18-8",
       "indices": [
+        "AUS",
         "8e"
       ],
       "affichee": "Jai Hindley",
@@ -1993,8 +2171,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-9-wout-van-aert",
+      "id": "velo-tdf-2024-etapes-etape-18-9",
       "indices": [
+        "BEL",
         "9e"
       ],
       "affichee": "Wout van Aert",
@@ -2005,8 +2184,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-18-10-michael-matthews",
+      "id": "velo-tdf-2024-etapes-etape-18-10",
       "indices": [
+        "AUS",
         "10e"
       ],
       "affichee": "Michael Matthews",
@@ -2016,8 +2196,9 @@
       "section": "Étape 18 · Gap – Barcelonnette"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-1-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-19-1",
       "indices": [
+        "SVN",
         "1er"
       ],
       "affichee": "Tadej Pogačar",
@@ -2027,8 +2208,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-2-matteo-jorgenson",
+      "id": "velo-tdf-2024-etapes-etape-19-2",
       "indices": [
+        "USA",
         "2e"
       ],
       "affichee": "Matteo Jorgenson",
@@ -2038,8 +2220,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-3-simon-yates",
+      "id": "velo-tdf-2024-etapes-etape-19-3",
       "indices": [
+        "GBR",
         "3e"
       ],
       "affichee": "Simon Yates",
@@ -2049,8 +2232,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-4-richard-carapaz",
+      "id": "velo-tdf-2024-etapes-etape-19-4",
       "indices": [
+        "ECU",
         "4e"
       ],
       "affichee": "Richard Carapaz",
@@ -2060,8 +2244,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-5-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-19-5",
       "indices": [
+        "BEL",
         "5e"
       ],
       "affichee": "Remco Evenepoel",
@@ -2071,8 +2256,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-6-jonas-vingegaard",
+      "id": "velo-tdf-2024-etapes-etape-19-6",
       "indices": [
+        "DEN",
         "6e"
       ],
       "affichee": "Jonas Vingegaard",
@@ -2082,8 +2268,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-7-joao-almeida",
+      "id": "velo-tdf-2024-etapes-etape-19-7",
       "indices": [
+        "POR",
         "7e"
       ],
       "affichee": "João Almeida",
@@ -2093,8 +2280,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-8-mikel-landa",
+      "id": "velo-tdf-2024-etapes-etape-19-8",
       "indices": [
+        "ESP",
         "8e"
       ],
       "affichee": "Mikel Landa",
@@ -2104,8 +2292,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-9-wilco-kelderman",
+      "id": "velo-tdf-2024-etapes-etape-19-9",
       "indices": [
+        "NED",
         "9e"
       ],
       "affichee": "Wilco Kelderman",
@@ -2115,8 +2304,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-19-10-derek-gee",
+      "id": "velo-tdf-2024-etapes-etape-19-10",
       "indices": [
+        "CAN",
         "10e"
       ],
       "affichee": "Derek Gee",
@@ -2126,8 +2316,9 @@
       "section": "Étape 19 · Embrun – Isola 2000"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-1-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-20-1",
       "indices": [
+        "SVN",
         "1er"
       ],
       "affichee": "Tadej Pogačar",
@@ -2137,8 +2328,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-2-jonas-vingegaard",
+      "id": "velo-tdf-2024-etapes-etape-20-2",
       "indices": [
+        "DEN",
         "2e"
       ],
       "affichee": "Jonas Vingegaard",
@@ -2148,8 +2340,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-3-richard-carapaz",
+      "id": "velo-tdf-2024-etapes-etape-20-3",
       "indices": [
+        "ECU",
         "3e"
       ],
       "affichee": "Richard Carapaz",
@@ -2159,8 +2352,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-4-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-20-4",
       "indices": [
+        "BEL",
         "4e"
       ],
       "affichee": "Remco Evenepoel",
@@ -2170,8 +2364,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-5-enric-mas",
+      "id": "velo-tdf-2024-etapes-etape-20-5",
       "indices": [
+        "ESP",
         "5e"
       ],
       "affichee": "Enric Mas",
@@ -2181,8 +2376,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-6-joao-almeida",
+      "id": "velo-tdf-2024-etapes-etape-20-6",
       "indices": [
+        "POR",
         "6e"
       ],
       "affichee": "João Almeida",
@@ -2192,8 +2388,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-7-matteo-jorgenson",
+      "id": "velo-tdf-2024-etapes-etape-20-7",
       "indices": [
+        "USA",
         "7e"
       ],
       "affichee": "Matteo Jorgenson",
@@ -2203,8 +2400,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-8-mikel-landa",
+      "id": "velo-tdf-2024-etapes-etape-20-8",
       "indices": [
+        "ESP",
         "8e"
       ],
       "affichee": "Mikel Landa",
@@ -2214,8 +2412,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-9-adam-yates",
+      "id": "velo-tdf-2024-etapes-etape-20-9",
       "indices": [
+        "GBR",
         "9e"
       ],
       "affichee": "Adam Yates",
@@ -2225,8 +2424,9 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-20-10-romain-bardet",
+      "id": "velo-tdf-2024-etapes-etape-20-10",
       "indices": [
+        "FRA",
         "10e"
       ],
       "affichee": "Romain Bardet",
@@ -2236,115 +2436,125 @@
       "section": "Étape 20 · Nice – Col de la Couillole"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-1-tadej-pogacar",
+      "id": "velo-tdf-2024-etapes-etape-21-1",
       "indices": [
+        "SVN",
         "1er"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [
         "Pogačar"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-2-jonas-vingegaard",
+      "id": "velo-tdf-2024-etapes-etape-21-2",
       "indices": [
+        "DEN",
         "2e"
       ],
       "affichee": "Jonas Vingegaard",
       "alias": [
         "Vingegaard"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-3-remco-evenepoel",
+      "id": "velo-tdf-2024-etapes-etape-21-3",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Remco Evenepoel",
       "alias": [
         "Evenepoel"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-4-matteo-jorgenson",
+      "id": "velo-tdf-2024-etapes-etape-21-4",
       "indices": [
+        "USA",
         "4e"
       ],
       "affichee": "Matteo Jorgenson",
       "alias": [
         "Jorgenson"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-5-joao-almeida",
+      "id": "velo-tdf-2024-etapes-etape-21-5",
       "indices": [
+        "POR",
         "5e"
       ],
       "affichee": "João Almeida",
       "alias": [
         "Almeida"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-6-derek-gee",
+      "id": "velo-tdf-2024-etapes-etape-21-6",
       "indices": [
+        "CAN",
         "6e"
       ],
       "affichee": "Derek Gee",
       "alias": [
         "Gee"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-7-mikel-landa",
+      "id": "velo-tdf-2024-etapes-etape-21-7",
       "indices": [
+        "ESP",
         "7e"
       ],
       "affichee": "Mikel Landa",
       "alias": [
         "Landa"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-8-harold-tejada",
+      "id": "velo-tdf-2024-etapes-etape-21-8",
       "indices": [
+        "COL",
         "8e"
       ],
       "affichee": "Harold Tejada",
       "alias": [
         "Tejada"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-9-santiago-buitrago",
+      "id": "velo-tdf-2024-etapes-etape-21-9",
       "indices": [
+        "COL",
         "9e"
       ],
       "affichee": "Santiago Buitrago",
       "alias": [
         "Buitrago"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     },
     {
-      "id": "velo-tdf-2024-etapes-21-10-adam-yates",
+      "id": "velo-tdf-2024-etapes-etape-21-10",
       "indices": [
+        "GBR",
         "10e"
       ],
       "affichee": "Adam Yates",
       "alias": [
         "Yates"
       ],
-      "section": "Étape 21 · Monaco – Nice · CLM"
+      "section": "Étape 21 · Monaco – Nice"
     }
   ],
-  "sous_categorie": "tour-de-france"
+  "sous_categorie": "etapes-tdf"
 }

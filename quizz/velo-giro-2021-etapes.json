@@ -1,0 +1,2548 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-giro-2021-etapes",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie 2021 - Top 10 de chaque étape",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers de chacune des 21 étapes du Tour d’Italie 2021 (une ligne par place ; équipes pour un contre-la-montre par équipes)",
+  "jusqu_a_edition": "2021",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages d'étapes du Tour d’Italie 2021)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-2021-etapes-etape-1-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Filippo Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Edoardo Affini",
+      "alias": [
+        "Affini"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-3",
+      "indices": [
+        "NOR",
+        "3e"
+      ],
+      "affichee": "Tobias Foss",
+      "alias": [
+        "Foss"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-4",
+      "indices": [
+        "POR",
+        "4e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Rémi Cavagna",
+      "alias": [
+        "Cavagna"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Jos van Emden",
+      "alias": [
+        "Emden",
+        "van Emden"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Max Walscheid",
+      "alias": [
+        "Walscheid"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-9",
+      "indices": [
+        "AUT",
+        "9e"
+      ],
+      "affichee": "Matthias Brändle",
+      "alias": [
+        "Brändle"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-1-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Gianni Moscon",
+      "alias": [
+        "Moscon"
+      ],
+      "section": "Étape 1 · Turin – Turin · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Tim Merlier",
+      "alias": [
+        "Merlier"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-4",
+      "indices": [
+        "NED",
+        "4e"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-5",
+      "indices": [
+        "SVK",
+        "5e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Matteo Moschetti",
+      "alias": [
+        "Moschetti"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Filippo Fiorelli",
+      "alias": [
+        "Fiorelli"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Lawrence Naesen",
+      "alias": [
+        "Naesen"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-2-10",
+      "indices": [
+        "AUS",
+        "10e"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 2 · Stupinigi – Novare"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-1",
+      "indices": [
+        "NED",
+        "1er"
+      ],
+      "affichee": "Taco van der Hoorn",
+      "alias": [
+        "Hoorn",
+        "van der Hoorn"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-3",
+      "indices": [
+        "SVK",
+        "3e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-5",
+      "indices": [
+        "NZL",
+        "5e"
+      ],
+      "affichee": "Patrick Bevin",
+      "alias": [
+        "Bevin"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Gianni Vermeersch",
+      "alias": [
+        "Vermeersch"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Alberto Bettiol",
+      "alias": [
+        "Bettiol"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Stefano Oldani",
+      "alias": [
+        "Oldani"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-3-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Jacopo Mosca",
+      "alias": [
+        "Mosca"
+      ],
+      "section": "Étape 3 · Biella – Canale"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-1",
+      "indices": [
+        "USA",
+        "1er"
+      ],
+      "affichee": "Joe Dombrowski",
+      "alias": [
+        "Dombrowski"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Alessandro De Marchi",
+      "alias": [
+        "Marchi",
+        "De Marchi"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Filippo Fiorelli",
+      "alias": [
+        "Fiorelli"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Louis Vervaeke",
+      "alias": [
+        "Vervaeke"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-5",
+      "indices": [
+        "SVN",
+        "5e"
+      ],
+      "affichee": "Jan Tratnik",
+      "alias": [
+        "Tratnik"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-6",
+      "indices": [
+        "HUN",
+        "6e"
+      ],
+      "affichee": "Attila Valter",
+      "alias": [
+        "Valter"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Nicolas Edet",
+      "alias": [
+        "Edet"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-8",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "Nélson Oliveira",
+      "alias": [
+        "Oliveira"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-9",
+      "indices": [
+        "EST",
+        "9e"
+      ],
+      "affichee": "Rein Taaramäe",
+      "alias": [
+        "Taaramäe"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-4-10",
+      "indices": [
+        "DEN",
+        "10e"
+      ],
+      "affichee": "Christopher Juul Jensen",
+      "alias": [
+        "Jensen"
+      ],
+      "section": "Étape 4 · Plaisance – Sestola"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-4",
+      "indices": [
+        "SVK",
+        "4e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Matteo Moschetti",
+      "alias": [
+        "Moschetti"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Andrea Pasqualon",
+      "alias": [
+        "Pasqualon"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Manuel Belletti",
+      "alias": [
+        "Belletti"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-5-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 5 · Modène – Cattolica"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-1",
+      "indices": [
+        "SUI",
+        "1er"
+      ],
+      "affichee": "Gino Mäder",
+      "alias": [
+        "Mäder"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-3",
+      "indices": [
+        "IRL",
+        "3e"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Daniel Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Marc Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-9",
+      "indices": [
+        "GBR",
+        "9e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-6-10",
+      "indices": [
+        "RUS",
+        "10e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "Étape 6 · Grottes de Frasassi – San Giacomo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-1",
+      "indices": [
+        "AUS",
+        "1er"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Tim Merlier",
+      "alias": [
+        "Merlier"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Matteo Moschetti",
+      "alias": [
+        "Moschetti"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Andrea Pasqualon",
+      "alias": [
+        "Pasqualon"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-6",
+      "indices": [
+        "COL",
+        "6e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Max Kanter",
+      "alias": [
+        "Kanter"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Filippo Fiorelli",
+      "alias": [
+        "Fiorelli"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-7-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Sebastián Molano",
+      "alias": [
+        "Molano"
+      ],
+      "section": "Étape 7 · Notaresco – Termoli"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Victor Lafay",
+      "alias": [
+        "Lafay"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Francesco Gavazzi",
+      "alias": [
+        "Gavazzi"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Nikias Arndt",
+      "alias": [
+        "Arndt"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-4",
+      "indices": [
+        "POR",
+        "4e"
+      ],
+      "affichee": "Nélson Oliveira",
+      "alias": [
+        "Oliveira"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Giovanni Carboni",
+      "alias": [
+        "Carboni"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Kobe Goossens",
+      "alias": [
+        "Goossens"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Victor Campenaerts",
+      "alias": [
+        "Campenaerts"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Alexis Gougeard",
+      "alias": [
+        "Gougeard"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-8-10",
+      "indices": [
+        "POR",
+        "10e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 8 · Foggia – Guardia Sanframondi"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-3",
+      "indices": [
+        "RUS",
+        "3e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-5",
+      "indices": [
+        "IRL",
+        "5e"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Marc Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Daniel Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-9-10",
+      "indices": [
+        "POR",
+        "10e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 9 · Castel di Sangro – Campo Felice"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-1",
+      "indices": [
+        "SVK",
+        "1er"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Stefano Oldani",
+      "alias": [
+        "Oldani"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Gianni Vermeersch",
+      "alias": [
+        "Vermeersch"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Dries De Bondt",
+      "alias": [
+        "Bondt",
+        "De Bondt"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Vincenzo Albanese",
+      "alias": [
+        "Albanese"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-10-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Sebastián Molano",
+      "alias": [
+        "Molano"
+      ],
+      "section": "Étape 10 · L'Aquila – Foligno"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-1",
+      "indices": [
+        "SUI",
+        "1er"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Alessandro Covi",
+      "alias": [
+        "Covi"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Harm Vanhoucke",
+      "alias": [
+        "Vanhoucke"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-4",
+      "indices": [
+        "BEL",
+        "4e"
+      ],
+      "affichee": "Dries De Bondt",
+      "alias": [
+        "Bondt",
+        "De Bondt"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Simon Guglielmi",
+      "alias": [
+        "Guglielmi"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Enrico Battaglin",
+      "alias": [
+        "Battaglin"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Roger Kluge",
+      "alias": [
+        "Kluge"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Francesco Gavazzi",
+      "alias": [
+        "Gavazzi"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-9",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Taco van der Hoorn",
+      "alias": [
+        "Hoorn",
+        "van der Hoorn"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-11-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Lawrence Naesen",
+      "alias": [
+        "Naesen"
+      ],
+      "section": "Étape 11 · Pérouse – Montalcino"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Chris Hamilton",
+      "alias": [
+        "Hamilton"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-3",
+      "indices": [
+        "NZL",
+        "3e"
+      ],
+      "affichee": "George Bennett",
+      "alias": [
+        "Bennett"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Gianluca Brambilla",
+      "alias": [
+        "Brambilla"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Giovanni Visconti",
+      "alias": [
+        "Visconti"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Geoffrey Bouchard",
+      "alias": [
+        "Bouchard"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Nicolas Edet",
+      "alias": [
+        "Edet"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Simone Petilli",
+      "alias": [
+        "Petilli"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-9",
+      "indices": [
+        "DEN",
+        "9e"
+      ],
+      "affichee": "Mikkel Honoré",
+      "alias": [
+        "Honoré"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-12-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Simone Ravanelli",
+      "alias": [
+        "Ravanelli"
+      ],
+      "section": "Étape 12 · Sienne – Bagno di Romagna"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Edoardo Affini",
+      "alias": [
+        "Affini"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-3",
+      "indices": [
+        "SVK",
+        "3e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Davide Cimolai",
+      "alias": [
+        "Cimolai"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Stefano Oldani",
+      "alias": [
+        "Oldani"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Andrea Pasqualon",
+      "alias": [
+        "Pasqualon"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-8",
+      "indices": [
+        "GER",
+        "8e"
+      ],
+      "affichee": "Max Kanter",
+      "alias": [
+        "Kanter"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-13-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
+      ],
+      "section": "Étape 13 · Ravenne – Vérone"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Lorenzo Fortunato",
+      "alias": [
+        "Fortunato"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Jan Tratnik",
+      "alias": [
+        "Tratnik"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Alessandro Covi",
+      "alias": [
+        "Covi"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-7",
+      "indices": [
+        "NZL",
+        "7e"
+      ],
+      "affichee": "George Bennett",
+      "alias": [
+        "Bennett"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-8",
+      "indices": [
+        "POR",
+        "8e"
+      ],
+      "affichee": "Nélson Oliveira",
+      "alias": [
+        "Oliveira"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Daniel Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-14-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 14 · Cittadella – Monte Zoncolan"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Victor Campenaerts",
+      "alias": [
+        "Campenaerts"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-2",
+      "indices": [
+        "NED",
+        "2e"
+      ],
+      "affichee": "Oscar Riesebeek",
+      "alias": [
+        "Riesebeek"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Nikias Arndt",
+      "alias": [
+        "Arndt"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Quinten Hermans",
+      "alias": [
+        "Hermans"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Dario Cataldo",
+      "alias": [
+        "Cataldo"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Albert Torres",
+      "alias": [
+        "Torres"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Sebastián Molano",
+      "alias": [
+        "Molano"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-15-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Max Walscheid",
+      "alias": [
+        "Walscheid"
+      ],
+      "section": "Étape 15 · Grado – Gorizia"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-1",
+      "indices": [
+        "COL",
+        "1er"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-5",
+      "indices": [
+        "GBR",
+        "5e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-6",
+      "indices": [
+        "POR",
+        "6e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-7",
+      "indices": [
+        "RUS",
+        "7e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Gorka Izagirre",
+      "alias": [
+        "Izagirre"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Davide Formolo",
+      "alias": [
+        "Formolo"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-16-10",
+      "indices": [
+        "NOR",
+        "10e"
+      ],
+      "affichee": "Tobias Foss",
+      "alias": [
+        "Foss"
+      ],
+      "section": "Étape 16 · Sacile – Cortina d'Ampezzo"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-1",
+      "indices": [
+        "IRL",
+        "1er"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-2",
+      "indices": [
+        "POR",
+        "2e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Diego Ulissi",
+      "alias": [
+        "Ulissi"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-6",
+      "indices": [
+        "COL",
+        "6e"
+      ],
+      "affichee": "Daniel Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Antonio Pedrero",
+      "alias": [
+        "Pedrero"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-17-10",
+      "indices": [
+        "NZL",
+        "10e"
+      ],
+      "affichee": "George Bennett",
+      "alias": [
+        "Bennett"
+      ],
+      "section": "Étape 17 · Canazei – Sega di Ala"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Alberto Bettiol",
+      "alias": [
+        "Bettiol"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Simone Consonni",
+      "alias": [
+        "Consonni"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-3",
+      "indices": [
+        "IRL",
+        "3e"
+      ],
+      "affichee": "Nicolas Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-4",
+      "indices": [
+        "GER",
+        "4e"
+      ],
+      "affichee": "Nikias Arndt",
+      "alias": [
+        "Arndt"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Diego Ulissi",
+      "alias": [
+        "Ulissi"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Samuele Battistella",
+      "alias": [
+        "Battistella"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Filippo Zana",
+      "alias": [
+        "Zana"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-8",
+      "indices": [
+        "ERI",
+        "8e"
+      ],
+      "affichee": "Natnael Tesfatsion",
+      "alias": [
+        "Tesfatsion"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Rémi Cavagna",
+      "alias": [
+        "Cavagna"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-18-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Jacopo Mosca",
+      "alias": [
+        "Mosca"
+      ],
+      "section": "Étape 18 · Rovereto – Stradella"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-1",
+      "indices": [
+        "GBR",
+        "1er"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-2",
+      "indices": [
+        "POR",
+        "2e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-3",
+      "indices": [
+        "COL",
+        "3e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-5",
+      "indices": [
+        "RUS",
+        "5e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-6",
+      "indices": [
+        "IRL",
+        "6e"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Daniel Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-8",
+      "indices": [
+        "NED",
+        "8e"
+      ],
+      "affichee": "Koen Bouwman",
+      "alias": [
+        "Bouwman"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-9",
+      "indices": [
+        "NOR",
+        "9e"
+      ],
+      "affichee": "Tobias Foss",
+      "alias": [
+        "Foss"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-19-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "Étape 19 · Abbiategrasso – Alpe di Mera"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-2",
+      "indices": [
+        "COL",
+        "2e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-3",
+      "indices": [
+        "COL",
+        "3e"
+      ],
+      "affichee": "Daniel Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-5",
+      "indices": [
+        "POR",
+        "5e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-7",
+      "indices": [
+        "RUS",
+        "7e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-8",
+      "indices": [
+        "GBR",
+        "8e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Lorenzo Fortunato",
+      "alias": [
+        "Fortunato"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-20-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Antonio Pedrero",
+      "alias": [
+        "Pedrero"
+      ],
+      "section": "Étape 20 · Verbania – Alpe Motta"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Filippo Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Rémi Cavagna",
+      "alias": [
+        "Cavagna"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Edoardo Affini",
+      "alias": [
+        "Affini"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Matteo Sobrero",
+      "alias": [
+        "Sobrero"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-5",
+      "indices": [
+        "POR",
+        "5e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-6",
+      "indices": [
+        "GER",
+        "6e"
+      ],
+      "affichee": "Max Walscheid",
+      "alias": [
+        "Walscheid"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Alberto Bettiol",
+      "alias": [
+        "Bettiol"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-8",
+      "indices": [
+        "SVN",
+        "8e"
+      ],
+      "affichee": "Jan Tratnik",
+      "alias": [
+        "Tratnik"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Gianni Moscon",
+      "alias": [
+        "Moscon"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    },
+    {
+      "id": "velo-giro-2021-etapes-etape-21-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Iljo Keisse",
+      "alias": [
+        "Keisse"
+      ],
+      "section": "Étape 21 · Senago – Milan · CLM"
+    }
+  ],
+  "sous_categorie": "etapes-giro"
+}
