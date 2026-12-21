@@ -394,6 +394,34 @@
           "sous_titre": "Exploits d’un joueur"
         }
       ]
+    },
+    {
+      "id": "cyclisme",
+      "nom": "Cyclisme",
+      "categories": [
+        {
+          "id": "monuments",
+          "nom": "Monuments",
+          "sous_titre": "Vainqueurs et podiums des cinq grandes classiques",
+          "sous_categories": [
+            {
+              "id": "paris-roubaix",
+              "nom": "Paris-Roubaix"
+            }
+          ]
+        },
+        {
+          "id": "grands-tours",
+          "nom": "Grands tours",
+          "sous_titre": "Vainqueurs, étapes, maillots",
+          "sous_categories": [
+            {
+              "id": "tour-de-france",
+              "nom": "Tour de France"
+            }
+          ]
+        }
+      ]
     }
   ],
   "quizz": [
@@ -3302,6 +3330,123 @@
       "categorie": "ballon-dor",
       "sous_categorie": "trophee-yachine",
       "titre": "Trophée Yachine - Tous les vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-paris-roubaix-podiums-1896-1919",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Podiums 1896-1919",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-roubaix-podiums-1920-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Podiums 1920-1939",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-roubaix-podiums-1940-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Podiums 1940-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-roubaix-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-roubaix-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-roubaix-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Podiums 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-roubaix-vainqueurs-1896-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Vainqueurs 1896-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-roubaix-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-roubaix-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "paris-roubaix",
+      "titre": "Paris-Roubaix - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tdf-2024-etapes",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France 2024 - Top 10 de chaque étape",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-vainqueurs-1903-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Vainqueurs 1903-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tdf-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Vainqueurs 1960-1999",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tdf-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Vainqueurs 2000-2026",
       "duree_secondes": 300
     }
   ]
