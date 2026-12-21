@@ -7,7 +7,7 @@
   "id": "velo-vuelta-vainqueurs-1935-1959",
   "categorie": "grands-tours",
   "titre": "Tour d’Espagne - Vainqueurs 1935-1959",
-  "type_indice": "Année",
+  "type_indice": "Année, pays",
   "question": "Cite les vainqueurs du Tour d’Espagne, édition par édition, de 1935 à 1959 (une ligne par victoire)",
   "jusqu_a_edition": "1959",
   "duree_secondes": 300,
@@ -20,7 +20,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1935-gustaaf-deloor",
       "indices": [
-        "1935"
+        "1935",
+        "BEL"
       ],
       "affichee": "Gustaaf Deloor",
       "alias": [
@@ -30,7 +31,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1936-gustaaf-deloor",
       "indices": [
-        "1936"
+        "1936",
+        "BEL"
       ],
       "affichee": "Gustaaf Deloor",
       "alias": [
@@ -40,7 +42,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1941-julian-berrendero",
       "indices": [
-        "1941"
+        "1941",
+        "ESP"
       ],
       "affichee": "Julián Berrendero",
       "alias": [
@@ -50,7 +53,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1942-julian-berrendero",
       "indices": [
-        "1942"
+        "1942",
+        "ESP"
       ],
       "affichee": "Julián Berrendero",
       "alias": [
@@ -60,7 +64,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1945-delio-rodriguez",
       "indices": [
-        "1945"
+        "1945",
+        "ESP"
       ],
       "affichee": "Delio Rodríguez",
       "alias": [
@@ -70,7 +75,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1946-dalmacio-langarica",
       "indices": [
-        "1946"
+        "1946",
+        "ESP"
       ],
       "affichee": "Dalmacio Langarica",
       "alias": [
@@ -80,7 +86,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1947-edouard-van-dyck",
       "indices": [
-        "1947"
+        "1947",
+        "BEL"
       ],
       "affichee": "Édouard Van Dyck",
       "alias": [
@@ -91,7 +98,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1948-bernardo-ruiz",
       "indices": [
-        "1948"
+        "1948",
+        "ESP"
       ],
       "affichee": "Bernardo Ruiz",
       "alias": [
@@ -101,7 +109,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1950-emilio-rodriguez",
       "indices": [
-        "1950"
+        "1950",
+        "ESP"
       ],
       "affichee": "Emilio Rodríguez",
       "alias": [
@@ -111,7 +120,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1955-jean-dotto",
       "indices": [
-        "1955"
+        "1955",
+        "FRA"
       ],
       "affichee": "Jean Dotto",
       "alias": [
@@ -121,7 +131,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1956-angelo-conterno",
       "indices": [
-        "1956"
+        "1956",
+        "ITA"
       ],
       "affichee": "Angelo Conterno",
       "alias": [
@@ -131,7 +142,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1957-jesus-lorono",
       "indices": [
-        "1957"
+        "1957",
+        "ESP"
       ],
       "affichee": "Jesús Loroño",
       "alias": [
@@ -141,7 +153,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1958-jean-stablinski",
       "indices": [
-        "1958"
+        "1958",
+        "FRA"
       ],
       "affichee": "Jean Stablinski",
       "alias": [
@@ -151,7 +164,8 @@
     {
       "id": "velo-vuelta-vainqueurs-1959-antonio-suarez",
       "indices": [
-        "1959"
+        "1959",
+        "ESP"
       ],
       "affichee": "Antonio Suárez",
       "alias": [

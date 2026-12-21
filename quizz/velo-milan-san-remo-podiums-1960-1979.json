@@ -7,7 +7,7 @@
   "id": "velo-milan-san-remo-podiums-1960-1979",
   "categorie": "monuments",
   "titre": "Milan-San Remo - Podiums 1960-1979",
-  "type_indice": "Rang",
+  "type_indice": "Pays, rang",
   "question": "Cite les trois premiers de Milan-San Remo, édition par édition, de 1960 à 1979",
   "jusqu_a_edition": "1979",
   "duree_secondes": 600,
@@ -20,6 +20,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1960-0-rene-privat",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "René Privat",
@@ -31,6 +32,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1960-1-jean-graczyk",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Jean Graczyk",
@@ -42,6 +44,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1960-2-yvo-molenaers",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Yvo Molenaers",
@@ -53,6 +56,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1961-0-raymond-poulidor",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Raymond Poulidor",
@@ -64,6 +68,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1961-1-rik-van-looy",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Rik Van Looy",
@@ -76,6 +81,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1961-2-rino-benedetti",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Rino Benedetti",
@@ -87,6 +93,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1962-0-emile-daems",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Émile Daems",
@@ -98,6 +105,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1962-1-yvo-molenaers",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Yvo Molenaers",
@@ -109,6 +117,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1962-2-louis-proost",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Louis Proost",
@@ -120,6 +129,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1963-0-joseph-groussard",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Joseph Groussard",
@@ -131,6 +141,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1963-1-rolf-wolfshohl",
       "indices": [
+        "GER",
         "2e"
       ],
       "affichee": "Rolf Wolfshohl",
@@ -142,6 +153,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1963-2-willy-schroeders",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Willy Schroeders",
@@ -153,6 +165,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1964-0-tom-simpson",
       "indices": [
+        "GBR",
         "1er"
       ],
       "affichee": "Tom Simpson",
@@ -164,6 +177,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1964-1-raymond-poulidor",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Raymond Poulidor",
@@ -175,6 +189,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1964-2-willy-bocklant",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Willy Bocklant",
@@ -186,6 +201,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1965-0-arie-den-hartog",
       "indices": [
+        "NED",
         "1er"
       ],
       "affichee": "Arie den Hartog",
@@ -198,6 +214,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1965-1-vittorio-adorni",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Vittorio Adorni",
@@ -209,6 +226,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1965-2-franco-balmamion",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Franco Balmamion",
@@ -220,6 +238,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1966-0-eddy-merckx",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Eddy Merckx",
@@ -231,6 +250,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1966-1-adriano-durante",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Adriano Durante",
@@ -242,6 +262,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1966-2-herman-vanspringel",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Herman Vanspringel",
@@ -253,6 +274,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1967-0-eddy-merckx",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Eddy Merckx",
@@ -264,6 +286,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1967-1-gianni-motta",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Gianni Motta",
@@ -275,6 +298,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1967-2-franco-bitossi",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Franco Bitossi",
@@ -286,6 +310,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1968-0-rudi-altig",
       "indices": [
+        "GER",
         "1er"
       ],
       "affichee": "Rudi Altig",
@@ -297,6 +322,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1968-1-charly-grosskost",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Charly Grosskost",
@@ -308,6 +334,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1968-2-adriano-durante",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Adriano Durante",
@@ -319,6 +346,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1969-0-eddy-merckx",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Eddy Merckx",
@@ -330,6 +358,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1969-1-roger-de-vlaeminck",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Roger De Vlaeminck",
@@ -342,6 +371,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1969-2-marino-basso",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Marino Basso",
@@ -353,6 +383,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1970-0-michele-dancelli",
       "indices": [
+        "ITA",
         "1er"
       ],
       "affichee": "Michele Dancelli",
@@ -364,6 +395,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1970-1-gerben-karstens",
       "indices": [
+        "NED",
         "2e"
       ],
       "affichee": "Gerben Karstens",
@@ -375,6 +407,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1970-2-eric-leman",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Eric Leman",
@@ -386,6 +419,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1971-0-eddy-merckx",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Eddy Merckx",
@@ -397,6 +431,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1971-1-felice-gimondi",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Felice Gimondi",
@@ -408,6 +443,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1971-2-gosta-pettersson",
       "indices": [
+        "SWE",
         "3e"
       ],
       "affichee": "Gösta Pettersson",
@@ -419,6 +455,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1972-0-eddy-merckx",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Eddy Merckx",
@@ -430,6 +467,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1972-1-gianni-motta",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Gianni Motta",
@@ -441,6 +479,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1972-2-marino-basso",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Marino Basso",
@@ -452,6 +491,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1973-0-roger-de-vlaeminck",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Roger De Vlaeminck",
@@ -464,6 +504,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1973-1-wilmo-francioni",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Wilmo Francioni",
@@ -475,6 +516,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1973-2-felice-gimondi",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Felice Gimondi",
@@ -486,6 +528,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1974-0-felice-gimondi",
       "indices": [
+        "ITA",
         "1er"
       ],
       "affichee": "Felice Gimondi",
@@ -497,6 +540,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1974-1-eric-leman",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Eric Leman",
@@ -508,6 +552,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1974-2-roger-de-vlaeminck",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Roger De Vlaeminck",
@@ -520,6 +565,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1975-0-eddy-merckx",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Eddy Merckx",
@@ -531,6 +577,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1975-1-francesco-moser",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Francesco Moser",
@@ -542,6 +589,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1975-2-guy-sibille",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Guy Sibille",
@@ -553,6 +601,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1976-0-eddy-merckx",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Eddy Merckx",
@@ -564,6 +613,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1976-1-wladimiro-panizza",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Wladimiro Panizza",
@@ -575,6 +625,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1976-2-michel-laurent",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Michel Laurent",
@@ -586,6 +637,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1977-0-jan-raas",
       "indices": [
+        "NED",
         "1er"
       ],
       "affichee": "Jan Raas",
@@ -597,6 +649,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1977-1-roger-de-vlaeminck",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Roger De Vlaeminck",
@@ -609,6 +662,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1977-2-wilfried-wesemael",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Wilfried Wesemael",
@@ -620,6 +674,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1978-0-roger-de-vlaeminck",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Roger De Vlaeminck",
@@ -632,6 +687,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1978-1-giuseppe-saronni",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Giuseppe Saronni",
@@ -643,6 +699,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1978-2-alessio-antonini",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Alessio Antonini",
@@ -654,6 +711,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1979-0-roger-de-vlaeminck",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Roger De Vlaeminck",
@@ -666,6 +724,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1979-1-giuseppe-saronni",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Giuseppe Saronni",
@@ -677,6 +736,7 @@
     {
       "id": "velo-milan-san-remo-podiums-1960-1979-1979-2-knut-knudsen",
       "indices": [
+        "NOR",
         "3e"
       ],
       "affichee": "Knut Knudsen",

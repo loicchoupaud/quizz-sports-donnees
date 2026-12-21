@@ -7,7 +7,7 @@
   "id": "velo-tdf-vainqueurs-2000-2026",
   "categorie": "grands-tours",
   "titre": "Tour de France - Vainqueurs 2000-2026",
-  "type_indice": "Année",
+  "type_indice": "Année, pays",
   "question": "Cite les vainqueurs du Tour de France, édition par édition, de 2000 à 2026 (une ligne par victoire ; 1999 à 2005 non attribués)",
   "jusqu_a_edition": "2026",
   "duree_secondes": 300,
@@ -20,7 +20,8 @@
     {
       "id": "velo-tdf-vainqueurs-2006-oscar-pereiro",
       "indices": [
-        "2006"
+        "2006",
+        "ESP"
       ],
       "affichee": "Óscar Pereiro",
       "alias": [
@@ -30,7 +31,8 @@
     {
       "id": "velo-tdf-vainqueurs-2007-alberto-contador",
       "indices": [
-        "2007"
+        "2007",
+        "ESP"
       ],
       "affichee": "Alberto Contador",
       "alias": [
@@ -40,7 +42,8 @@
     {
       "id": "velo-tdf-vainqueurs-2008-carlos-sastre",
       "indices": [
-        "2008"
+        "2008",
+        "ESP"
       ],
       "affichee": "Carlos Sastre",
       "alias": [
@@ -50,7 +53,8 @@
     {
       "id": "velo-tdf-vainqueurs-2009-alberto-contador",
       "indices": [
-        "2009"
+        "2009",
+        "ESP"
       ],
       "affichee": "Alberto Contador",
       "alias": [
@@ -60,7 +64,8 @@
     {
       "id": "velo-tdf-vainqueurs-2010-andy-schleck",
       "indices": [
-        "2010"
+        "2010",
+        "LUX"
       ],
       "affichee": "Andy Schleck",
       "alias": [
@@ -70,7 +75,8 @@
     {
       "id": "velo-tdf-vainqueurs-2011-cadel-evans",
       "indices": [
-        "2011"
+        "2011",
+        "AUS"
       ],
       "affichee": "Cadel Evans",
       "alias": [
@@ -80,7 +86,8 @@
     {
       "id": "velo-tdf-vainqueurs-2012-bradley-wiggins",
       "indices": [
-        "2012"
+        "2012",
+        "GBR"
       ],
       "affichee": "Bradley Wiggins",
       "alias": [
@@ -90,7 +97,8 @@
     {
       "id": "velo-tdf-vainqueurs-2013-christopher-froome",
       "indices": [
-        "2013"
+        "2013",
+        "GBR"
       ],
       "affichee": "Christopher Froome",
       "alias": [
@@ -100,7 +108,8 @@
     {
       "id": "velo-tdf-vainqueurs-2014-vincenzo-nibali",
       "indices": [
-        "2014"
+        "2014",
+        "ITA"
       ],
       "affichee": "Vincenzo Nibali",
       "alias": [
@@ -110,7 +119,8 @@
     {
       "id": "velo-tdf-vainqueurs-2015-christopher-froome",
       "indices": [
-        "2015"
+        "2015",
+        "GBR"
       ],
       "affichee": "Christopher Froome",
       "alias": [
@@ -120,7 +130,8 @@
     {
       "id": "velo-tdf-vainqueurs-2016-christopher-froome",
       "indices": [
-        "2016"
+        "2016",
+        "GBR"
       ],
       "affichee": "Christopher Froome",
       "alias": [
@@ -130,7 +141,8 @@
     {
       "id": "velo-tdf-vainqueurs-2017-christopher-froome",
       "indices": [
-        "2017"
+        "2017",
+        "GBR"
       ],
       "affichee": "Christopher Froome",
       "alias": [
@@ -140,7 +152,8 @@
     {
       "id": "velo-tdf-vainqueurs-2018-geraint-thomas",
       "indices": [
-        "2018"
+        "2018",
+        "GBR"
       ],
       "affichee": "Geraint Thomas",
       "alias": [
@@ -150,7 +163,8 @@
     {
       "id": "velo-tdf-vainqueurs-2019-egan-bernal",
       "indices": [
-        "2019"
+        "2019",
+        "COL"
       ],
       "affichee": "Egan Bernal",
       "alias": [
@@ -160,7 +174,8 @@
     {
       "id": "velo-tdf-vainqueurs-2020-tadej-pogacar",
       "indices": [
-        "2020"
+        "2020",
+        "SVN"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [
@@ -170,7 +185,8 @@
     {
       "id": "velo-tdf-vainqueurs-2021-tadej-pogacar",
       "indices": [
-        "2021"
+        "2021",
+        "SVN"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [
@@ -180,7 +196,8 @@
     {
       "id": "velo-tdf-vainqueurs-2022-jonas-vingegaard",
       "indices": [
-        "2022"
+        "2022",
+        "DEN"
       ],
       "affichee": "Jonas Vingegaard",
       "alias": [
@@ -190,7 +207,8 @@
     {
       "id": "velo-tdf-vainqueurs-2023-jonas-vingegaard",
       "indices": [
-        "2023"
+        "2023",
+        "DEN"
       ],
       "affichee": "Jonas Vingegaard",
       "alias": [
@@ -200,7 +218,8 @@
     {
       "id": "velo-tdf-vainqueurs-2024-tadej-pogacar",
       "indices": [
-        "2024"
+        "2024",
+        "SVN"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [
@@ -210,7 +229,8 @@
     {
       "id": "velo-tdf-vainqueurs-2025-tadej-pogacar",
       "indices": [
-        "2025"
+        "2025",
+        "SVN"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [
@@ -220,7 +240,8 @@
     {
       "id": "velo-tdf-vainqueurs-2026-tadej-pogacar",
       "indices": [
-        "2026"
+        "2026",
+        "SVN"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [

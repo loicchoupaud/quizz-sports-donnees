@@ -7,7 +7,7 @@
   "id": "velo-monuments-vainqueurs-2010-2019",
   "categorie": "monuments",
   "titre": "Monuments - Vainqueurs 2010-2019",
-  "type_indice": "Monument",
+  "type_indice": "Monument, pays",
   "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 2010 à 2019 (une ligne par victoire)",
   "jusqu_a_edition": "2019",
   "duree_secondes": 600,
@@ -20,7 +20,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2010-milan-san-remo-oscar-freire",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ESP"
       ],
       "affichee": "Óscar Freire",
       "alias": [
@@ -31,7 +32,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2010-tour-des-flandres-fabian-cancellara",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "SUI"
       ],
       "affichee": "Fabian Cancellara",
       "alias": [
@@ -42,7 +44,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2010-paris-roubaix-fabian-cancellara",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "SUI"
       ],
       "affichee": "Fabian Cancellara",
       "alias": [
@@ -53,7 +56,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2010-liege-bastogne-liege-alexandre-vinokourov",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "KAZ"
       ],
       "affichee": "Alexandre Vinokourov",
       "alias": [
@@ -64,7 +68,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2010-tour-de-lombardie-philippe-gilbert",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "BEL"
       ],
       "affichee": "Philippe Gilbert",
       "alias": [
@@ -75,7 +80,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2011-milan-san-remo-matthew-goss",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "AUS"
       ],
       "affichee": "Matthew Goss",
       "alias": [
@@ -86,7 +92,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2011-tour-des-flandres-nick-nuyens",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Nick Nuyens",
       "alias": [
@@ -97,7 +104,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2011-paris-roubaix-johan-vansummeren",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Johan Vansummeren",
       "alias": [
@@ -108,7 +116,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2011-liege-bastogne-liege-philippe-gilbert",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Philippe Gilbert",
       "alias": [
@@ -119,7 +128,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2011-tour-de-lombardie-oliver-zaugg",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "SUI"
       ],
       "affichee": "Oliver Zaugg",
       "alias": [
@@ -130,7 +140,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2012-milan-san-remo-simon-gerrans",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "AUS"
       ],
       "affichee": "Simon Gerrans",
       "alias": [
@@ -141,7 +152,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2012-tour-des-flandres-tom-boonen",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Tom Boonen",
       "alias": [
@@ -152,7 +164,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2012-paris-roubaix-tom-boonen",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Tom Boonen",
       "alias": [
@@ -163,7 +176,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2012-liege-bastogne-liege-maxim-iglinskiy",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "KAZ"
       ],
       "affichee": "Maxim Iglinskiy",
       "alias": [
@@ -174,7 +188,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2012-tour-de-lombardie-joaquim-rodriguez",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ESP"
       ],
       "affichee": "Joaquim Rodríguez",
       "alias": [
@@ -185,7 +200,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2013-milan-san-remo-gerald-ciolek",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "GER"
       ],
       "affichee": "Gerald Ciolek",
       "alias": [
@@ -196,7 +212,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2013-tour-des-flandres-fabian-cancellara",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "SUI"
       ],
       "affichee": "Fabian Cancellara",
       "alias": [
@@ -207,7 +224,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2013-paris-roubaix-fabian-cancellara",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "SUI"
       ],
       "affichee": "Fabian Cancellara",
       "alias": [
@@ -218,7 +236,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2013-liege-bastogne-liege-dan-martin",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "IRL"
       ],
       "affichee": "Dan Martin",
       "alias": [
@@ -229,7 +248,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2013-tour-de-lombardie-joaquim-rodriguez",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ESP"
       ],
       "affichee": "Joaquim Rodríguez",
       "alias": [
@@ -240,7 +260,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2014-milan-san-remo-alexander-kristoff",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "NOR"
       ],
       "affichee": "Alexander Kristoff",
       "alias": [
@@ -251,7 +272,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2014-tour-des-flandres-fabian-cancellara",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "SUI"
       ],
       "affichee": "Fabian Cancellara",
       "alias": [
@@ -262,7 +284,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2014-paris-roubaix-niki-terpstra",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "NED"
       ],
       "affichee": "Niki Terpstra",
       "alias": [
@@ -273,7 +296,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2014-liege-bastogne-liege-simon-gerrans",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "AUS"
       ],
       "affichee": "Simon Gerrans",
       "alias": [
@@ -284,7 +308,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2014-tour-de-lombardie-dan-martin",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "IRL"
       ],
       "affichee": "Dan Martin",
       "alias": [
@@ -295,7 +320,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2015-milan-san-remo-john-degenkolb",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "GER"
       ],
       "affichee": "John Degenkolb",
       "alias": [
@@ -306,7 +332,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2015-tour-des-flandres-alexander-kristoff",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "NOR"
       ],
       "affichee": "Alexander Kristoff",
       "alias": [
@@ -317,7 +344,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2015-paris-roubaix-john-degenkolb",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "GER"
       ],
       "affichee": "John Degenkolb",
       "alias": [
@@ -328,7 +356,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2015-liege-bastogne-liege-alejandro-valverde",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "ESP"
       ],
       "affichee": "Alejandro Valverde",
       "alias": [
@@ -339,7 +368,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2015-tour-de-lombardie-vincenzo-nibali",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Vincenzo Nibali",
       "alias": [
@@ -350,7 +380,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2016-milan-san-remo-arnaud-demare",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "FRA"
       ],
       "affichee": "Arnaud Démare",
       "alias": [
@@ -361,7 +392,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2016-tour-des-flandres-peter-sagan",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "SVK"
       ],
       "affichee": "Peter Sagan",
       "alias": [
@@ -372,7 +404,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2016-paris-roubaix-mathew-hayman",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "AUS"
       ],
       "affichee": "Mathew Hayman",
       "alias": [
@@ -383,7 +416,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2016-liege-bastogne-liege-wout-poels",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "NED"
       ],
       "affichee": "Wout Poels",
       "alias": [
@@ -394,7 +428,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2016-tour-de-lombardie-esteban-chaves",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "COL"
       ],
       "affichee": "Esteban Chaves",
       "alias": [
@@ -405,7 +440,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2017-milan-san-remo-micha-kwiatkowski",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "POL"
       ],
       "affichee": "Michał Kwiatkowski",
       "alias": [
@@ -416,7 +452,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2017-tour-des-flandres-philippe-gilbert",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Philippe Gilbert",
       "alias": [
@@ -427,7 +464,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2017-paris-roubaix-greg-van-avermaet",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Greg Van Avermaet",
       "alias": [
@@ -439,7 +477,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2017-liege-bastogne-liege-alejandro-valverde",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "ESP"
       ],
       "affichee": "Alejandro Valverde",
       "alias": [
@@ -450,7 +489,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2017-tour-de-lombardie-vincenzo-nibali",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Vincenzo Nibali",
       "alias": [
@@ -461,7 +501,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2018-milan-san-remo-vincenzo-nibali",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Vincenzo Nibali",
       "alias": [
@@ -472,7 +513,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2018-tour-des-flandres-niki-terpstra",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "NED"
       ],
       "affichee": "Niki Terpstra",
       "alias": [
@@ -483,7 +525,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2018-paris-roubaix-peter-sagan",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "SVK"
       ],
       "affichee": "Peter Sagan",
       "alias": [
@@ -494,7 +537,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2018-liege-bastogne-liege-bob-jungels",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "LUX"
       ],
       "affichee": "Bob Jungels",
       "alias": [
@@ -505,7 +549,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2018-tour-de-lombardie-thibaut-pinot",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "FRA"
       ],
       "affichee": "Thibaut Pinot",
       "alias": [
@@ -516,7 +561,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2019-milan-san-remo-julian-alaphilippe",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "FRA"
       ],
       "affichee": "Julian Alaphilippe",
       "alias": [
@@ -527,7 +573,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2019-tour-des-flandres-alberto-bettiol",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "ITA"
       ],
       "affichee": "Alberto Bettiol",
       "alias": [
@@ -538,7 +585,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2019-paris-roubaix-philippe-gilbert",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Philippe Gilbert",
       "alias": [
@@ -549,7 +597,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2019-liege-bastogne-liege-jakob-fuglsang",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "DEN"
       ],
       "affichee": "Jakob Fuglsang",
       "alias": [
@@ -560,7 +609,8 @@
     {
       "id": "velo-monuments-vainqueurs-2010-2019-2019-tour-de-lombardie-bauke-mollema",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "NED"
       ],
       "affichee": "Bauke Mollema",
       "alias": [

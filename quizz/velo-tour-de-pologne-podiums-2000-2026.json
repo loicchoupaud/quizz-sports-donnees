@@ -7,7 +7,7 @@
   "id": "velo-tour-de-pologne-podiums-2000-2026",
   "categorie": "courses-world-tour",
   "titre": "Tour de Pologne - Podiums 2000-2026",
-  "type_indice": "Rang",
+  "type_indice": "Pays, rang",
   "question": "Cite les trois premiers de Tour de Pologne, édition par édition, de 2000 à 2026",
   "jusqu_a_edition": "2026",
   "duree_secondes": 900,
@@ -20,6 +20,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2000-0-piotr-przydzia",
       "indices": [
+        "POL",
         "1er"
       ],
       "affichee": "Piotr Przydział",
@@ -31,6 +32,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2000-1-piotr-wadecki",
       "indices": [
+        "POL",
         "2e"
       ],
       "affichee": "Piotr Wadecki",
@@ -42,6 +44,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2000-2-serguei-ivanov",
       "indices": [
+        "RUS",
         "3e"
       ],
       "affichee": "Sergueï Ivanov",
@@ -53,6 +56,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2001-0-ondrej-sosenka",
       "indices": [
+        "CZE",
         "1er"
       ],
       "affichee": "Ondřej Sosenka",
@@ -64,6 +68,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2001-1-jens-voigt",
       "indices": [
+        "GER",
         "2e"
       ],
       "affichee": "Jens Voigt",
@@ -75,6 +80,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2001-2-piotr-przydzia",
       "indices": [
+        "POL",
         "3e"
       ],
       "affichee": "Piotr Przydział",
@@ -86,6 +92,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2002-0-laurent-brochard",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Laurent Brochard",
@@ -97,6 +104,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2002-1-tomasz-brozyna",
       "indices": [
+        "POL",
         "2e"
       ],
       "affichee": "Tomasz Brożyna",
@@ -108,6 +116,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2002-2-marek-rutkiewicz",
       "indices": [
+        "POL",
         "3e"
       ],
       "affichee": "Marek Rutkiewicz",
@@ -119,6 +128,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2003-0-cezary-zamana",
       "indices": [
+        "POL",
         "1er"
       ],
       "affichee": "Cezary Zamana",
@@ -130,6 +140,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2003-1-andrea-noe",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Andrea Noè",
@@ -141,6 +152,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2003-2-dave-bruylandts",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Dave Bruylandts",
@@ -152,6 +164,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2004-0-ondrej-sosenka",
       "indices": [
+        "CZE",
         "1er"
       ],
       "affichee": "Ondřej Sosenka",
@@ -163,6 +176,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2004-1-hugo-sabido",
       "indices": [
+        "POR",
         "2e"
       ],
       "affichee": "Hugo Sabido",
@@ -174,6 +188,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2004-2-franco-pellizotti",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Franco Pellizotti",
@@ -185,6 +200,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2005-0-kim-kirchen",
       "indices": [
+        "LUX",
         "1er"
       ],
       "affichee": "Kim Kirchen",
@@ -196,6 +212,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2005-1-pieter-weening",
       "indices": [
+        "NED",
         "2e"
       ],
       "affichee": "Pieter Weening",
@@ -207,6 +224,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2005-2-thomas-dekker",
       "indices": [
+        "NED",
         "3e"
       ],
       "affichee": "Thomas Dekker",
@@ -218,6 +236,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2006-0-stefan-schumacher",
       "indices": [
+        "GER",
         "1er"
       ],
       "affichee": "Stefan Schumacher",
@@ -229,6 +248,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2006-1-cadel-evans",
       "indices": [
+        "AUS",
         "2e"
       ],
       "affichee": "Cadel Evans",
@@ -240,6 +260,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2006-2-alessandro-ballan",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Alessandro Ballan",
@@ -251,6 +272,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2007-0-johan-vansummeren",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Johan Vansummeren",
@@ -262,6 +284,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2007-1-robert-gesink",
       "indices": [
+        "NED",
         "2e"
       ],
       "affichee": "Robert Gesink",
@@ -273,6 +296,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2007-2-kim-kirchen",
       "indices": [
+        "LUX",
         "3e"
       ],
       "affichee": "Kim Kirchen",
@@ -284,6 +308,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2008-0-jens-voigt",
       "indices": [
+        "GER",
         "1er"
       ],
       "affichee": "Jens Voigt",
@@ -295,6 +320,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2008-1-lars-bak",
       "indices": [
+        "DEN",
         "2e"
       ],
       "affichee": "Lars Bak",
@@ -306,6 +332,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2008-2-franco-pellizotti",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Franco Pellizotti",
@@ -317,6 +344,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2009-0-alessandro-ballan",
       "indices": [
+        "ITA",
         "1er"
       ],
       "affichee": "Alessandro Ballan",
@@ -328,6 +356,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2009-1-daniel-moreno",
       "indices": [
+        "ESP",
         "2e"
       ],
       "affichee": "Daniel Moreno",
@@ -339,6 +368,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2009-2-edvald-boasson-hagen",
       "indices": [
+        "NOR",
         "3e"
       ],
       "affichee": "Edvald Boasson Hagen",
@@ -350,6 +380,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2010-0-dan-martin",
       "indices": [
+        "IRL",
         "1er"
       ],
       "affichee": "Dan Martin",
@@ -361,6 +392,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2010-1-grega-bole",
       "indices": [
+        "SVN",
         "2e"
       ],
       "affichee": "Grega Bole",
@@ -372,6 +404,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2010-2-bauke-mollema",
       "indices": [
+        "NED",
         "3e"
       ],
       "affichee": "Bauke Mollema",
@@ -383,6 +416,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2011-0-peter-sagan",
       "indices": [
+        "SVK",
         "1er"
       ],
       "affichee": "Peter Sagan",
@@ -394,6 +428,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2011-1-dan-martin",
       "indices": [
+        "IRL",
         "2e"
       ],
       "affichee": "Dan Martin",
@@ -405,6 +440,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2011-2-marco-marcato",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Marco Marcato",
@@ -416,6 +452,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2012-0-moreno-moser",
       "indices": [
+        "ITA",
         "1er"
       ],
       "affichee": "Moreno Moser",
@@ -427,6 +464,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2012-1-micha-kwiatkowski",
       "indices": [
+        "POL",
         "2e"
       ],
       "affichee": "Michał Kwiatkowski",
@@ -438,6 +476,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2012-2-sergio-henao",
       "indices": [
+        "COL",
         "3e"
       ],
       "affichee": "Sergio Henao",
@@ -449,6 +488,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2013-0-pieter-weening",
       "indices": [
+        "NED",
         "1er"
       ],
       "affichee": "Pieter Weening",
@@ -460,6 +500,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2013-1-ion-izagirre",
       "indices": [
+        "ESP",
         "2e"
       ],
       "affichee": "Ion Izagirre",
@@ -471,6 +512,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2013-2-christophe-riblon",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Christophe Riblon",
@@ -482,6 +524,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2014-0-rafa-majka",
       "indices": [
+        "POL",
         "1er"
       ],
       "affichee": "Rafał Majka",
@@ -493,6 +536,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2014-1-ion-izagirre",
       "indices": [
+        "ESP",
         "2e"
       ],
       "affichee": "Ion Izagirre",
@@ -504,6 +548,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2014-2-benat-intxausti",
       "indices": [
+        "ESP",
         "3e"
       ],
       "affichee": "Beñat Intxausti",
@@ -515,6 +560,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2015-0-ion-izagirre",
       "indices": [
+        "ESP",
         "1er"
       ],
       "affichee": "Ion Izagirre",
@@ -526,6 +572,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2015-1-bart-de-clercq",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Bart De Clercq",
@@ -538,6 +585,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2015-2-ben-hermans",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Ben Hermans",
@@ -549,6 +597,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2016-0-tim-wellens",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Tim Wellens",
@@ -560,6 +609,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2016-1-fabio-felline",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Fabio Felline",
@@ -571,6 +621,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2016-2-alberto-bettiol",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Alberto Bettiol",
@@ -582,6 +633,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2017-0-dylan-teuns",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Dylan Teuns",
@@ -593,6 +645,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2017-1-rafa-majka",
       "indices": [
+        "POL",
         "2e"
       ],
       "affichee": "Rafał Majka",
@@ -604,6 +657,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2017-2-wout-poels",
       "indices": [
+        "NED",
         "3e"
       ],
       "affichee": "Wout Poels",
@@ -615,6 +669,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2018-0-micha-kwiatkowski",
       "indices": [
+        "POL",
         "1er"
       ],
       "affichee": "Michał Kwiatkowski",
@@ -626,6 +681,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2018-1-simon-yates",
       "indices": [
+        "GBR",
         "2e"
       ],
       "affichee": "Simon Yates",
@@ -637,6 +693,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2018-2-thibaut-pinot",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Thibaut Pinot",
@@ -648,6 +705,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2019-0-pavel-sivakov",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Pavel Sivakov",
@@ -659,6 +717,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2019-1-jai-hindley",
       "indices": [
+        "AUS",
         "2e"
       ],
       "affichee": "Jai Hindley",
@@ -670,6 +729,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2019-2-diego-ulissi",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Diego Ulissi",
@@ -681,6 +741,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2020-0-remco-evenepoel",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Remco Evenepoel",
@@ -692,6 +753,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2020-1-jakob-fuglsang",
       "indices": [
+        "DEN",
         "2e"
       ],
       "affichee": "Jakob Fuglsang",
@@ -703,6 +765,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2020-2-simon-yates",
       "indices": [
+        "GBR",
         "3e"
       ],
       "affichee": "Simon Yates",
@@ -714,6 +777,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2021-0-joao-almeida",
       "indices": [
+        "POR",
         "1er"
       ],
       "affichee": "João Almeida",
@@ -725,6 +789,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2021-1-matej-mohoric",
       "indices": [
+        "SVN",
         "2e"
       ],
       "affichee": "Matej Mohorič",
@@ -736,6 +801,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2021-2-micha-kwiatkowski",
       "indices": [
+        "POL",
         "3e"
       ],
       "affichee": "Michał Kwiatkowski",
@@ -747,6 +813,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2022-0-ethan-hayter",
       "indices": [
+        "GBR",
         "1er"
       ],
       "affichee": "Ethan Hayter",
@@ -758,6 +825,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2022-1-thymen-arensman",
       "indices": [
+        "NED",
         "2e"
       ],
       "affichee": "Thymen Arensman",
@@ -769,6 +837,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2022-2-pello-bilbao",
       "indices": [
+        "ESP",
         "3e"
       ],
       "affichee": "Pello Bilbao",
@@ -780,6 +849,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2023-0-matej-mohoric",
       "indices": [
+        "SVN",
         "1er"
       ],
       "affichee": "Matej Mohorič",
@@ -791,6 +861,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2023-1-joao-almeida",
       "indices": [
+        "POR",
         "2e"
       ],
       "affichee": "João Almeida",
@@ -802,6 +873,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2023-2-micha-kwiatkowski",
       "indices": [
+        "POL",
         "3e"
       ],
       "affichee": "Michał Kwiatkowski",
@@ -813,6 +885,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2024-0-jonas-vingegaard",
       "indices": [
+        "DEN",
         "1er"
       ],
       "affichee": "Jonas Vingegaard",
@@ -824,6 +897,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2024-1-diego-ulissi",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Diego Ulissi",
@@ -835,6 +909,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2024-2-wilco-kelderman",
       "indices": [
+        "NED",
         "3e"
       ],
       "affichee": "Wilco Kelderman",
@@ -846,6 +921,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2025-0-brandon-mcnulty",
       "indices": [
+        "USA",
         "1er"
       ],
       "affichee": "Brandon McNulty",
@@ -857,6 +933,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2025-1-antonio-tiberi",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Antonio Tiberi",
@@ -868,6 +945,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2025-2-matteo-sobrero",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Matteo Sobrero",
@@ -879,6 +957,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2026-0-marco-brenner",
       "indices": [
+        "GER",
         "1er"
       ],
       "affichee": "Marco Brenner",
@@ -890,6 +969,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2026-1-finn-fisher-black",
       "indices": [
+        "NZL",
         "2e"
       ],
       "affichee": "Finn Fisher-Black",
@@ -901,6 +981,7 @@
     {
       "id": "velo-tour-de-pologne-podiums-2000-2026-2026-2-ivan-romeo",
       "indices": [
+        "ESP",
         "3e"
       ],
       "affichee": "Iván Romeo",

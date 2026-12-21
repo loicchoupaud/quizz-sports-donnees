@@ -7,7 +7,7 @@
   "id": "velo-eschborn-francfort-podiums-1962-1979",
   "categorie": "courses-world-tour",
   "titre": "Eschborn-Francfort - Podiums 1962-1979",
-  "type_indice": "Rang",
+  "type_indice": "Pays, rang",
   "question": "Cite les trois premiers de Eschborn-Francfort, édition par édition, de 1962 à 1979",
   "jusqu_a_edition": "1979",
   "duree_secondes": 600,
@@ -20,6 +20,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1962-0-armand-desmet",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Armand Desmet",
@@ -31,6 +32,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1962-1-huub-zilverberg",
       "indices": [
+        "NED",
         "2e"
       ],
       "affichee": "Huub Zilverberg",
@@ -42,6 +44,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1962-2-rik-van-looy",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Rik Van Looy",
@@ -54,6 +57,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1963-0-hans-junkermann",
       "indices": [
+        "GER",
         "1er"
       ],
       "affichee": "Hans Junkermann",
@@ -65,6 +69,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1963-1-willi-altig",
       "indices": [
+        "GER",
         "2e"
       ],
       "affichee": "Willi Altig",
@@ -76,6 +81,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1963-2-jean-stablinski",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Jean Stablinski",
@@ -87,6 +93,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1964-0-clement-roman",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Clément Roman",
@@ -98,6 +105,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1964-1-francois-mahe",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "François Mahé",
@@ -109,6 +117,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1964-2-yvo-molenaers",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Yvo Molenaers",
@@ -120,6 +129,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1965-0-jean-stablinski",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Jean Stablinski",
@@ -131,6 +141,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1965-1-frans-verbeeck",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Frans Verbeeck",
@@ -142,6 +153,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1965-2-georges-van-coningsloo",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Georges Van Coningsloo",
@@ -154,6 +166,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1966-0-barry-hoban",
       "indices": [
+        "GBR",
         "1er"
       ],
       "affichee": "Barry Hoban",
@@ -165,6 +178,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1966-1-walter-godefroot",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Walter Godefroot",
@@ -176,6 +190,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1966-2-willy-planckaert",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Willy Planckaert",
@@ -187,6 +202,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1967-0-daniel-van-ryckeghem",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Daniel Van Ryckeghem",
@@ -199,6 +215,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1967-1-willy-planckaert",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Willy Planckaert",
@@ -210,6 +227,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1967-2-georges-van-coningsloo",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Georges Van Coningsloo",
@@ -222,6 +240,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1968-0-eddy-beugels",
       "indices": [
+        "NED",
         "1er"
       ],
       "affichee": "Eddy Beugels",
@@ -233,6 +252,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1968-1-valere-van-sweevelt",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Valère Van Sweevelt",
@@ -245,6 +265,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1968-2-herman-van-springel",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Herman Van Springel",
@@ -257,6 +278,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1969-0-georges-pintens",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Georges Pintens",
@@ -268,6 +290,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1969-1-michele-dancelli",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Michele Dancelli",
@@ -279,6 +302,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1969-2-herman-van-springel",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Herman Van Springel",
@@ -291,6 +315,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1970-0-rudi-altig",
       "indices": [
+        "GER",
         "1er"
       ],
       "affichee": "Rudi Altig",
@@ -302,6 +327,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1970-1-joop-zoetemelk",
       "indices": [
+        "NED",
         "2e"
       ],
       "affichee": "Joop Zoetemelk",
@@ -313,6 +339,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1970-2-ottavio-crepaldi",
       "indices": [
+        "ITA",
         "3e"
       ],
       "affichee": "Ottavio Crepaldi",
@@ -324,6 +351,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1971-0-eddy-merckx",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Eddy Merckx",
@@ -335,6 +363,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1971-1-jos-deschoenmaecker",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Jos Deschoenmaecker",
@@ -346,6 +375,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1971-2-lucien-aimar",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Lucien Aimar",
@@ -357,6 +387,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1972-0-gilbert-bellone",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Gilbert Bellone",
@@ -368,6 +399,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1972-1-eddy-merckx",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Eddy Merckx",
@@ -379,6 +411,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1972-2-noel-vantyghem",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Noël Vantyghem",
@@ -390,6 +423,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1973-0-georges-pintens",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Georges Pintens",
@@ -401,6 +435,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1973-1-jurgen-tschan",
       "indices": [
+        "GER",
         "2e"
       ],
       "affichee": "Jürgen Tschan",
@@ -412,6 +447,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1973-2-freddy-maertens",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Freddy Maertens",
@@ -423,6 +459,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1974-0-walter-godefroot",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Walter Godefroot",
@@ -434,6 +471,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1974-1-eddy-merckx",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Eddy Merckx",
@@ -445,6 +483,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1974-2-frans-verbeeck",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Frans Verbeeck",
@@ -456,6 +495,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1975-0-roy-schuiten",
       "indices": [
+        "NED",
         "1er"
       ],
       "affichee": "Roy Schuiten",
@@ -467,6 +507,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1975-1-frans-verbeeck",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Frans Verbeeck",
@@ -478,6 +519,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1975-2-walter-godefroot",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Walter Godefroot",
@@ -489,6 +531,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1976-0-freddy-maertens",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Freddy Maertens",
@@ -500,6 +543,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1976-1-frans-verbeeck",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Frans Verbeeck",
@@ -511,6 +555,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1976-2-roger-de-vlaeminck",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Roger De Vlaeminck",
@@ -523,6 +568,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1977-0-gerrie-knetemann",
       "indices": [
+        "NED",
         "1er"
       ],
       "affichee": "Gerrie Knetemann",
@@ -534,6 +580,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1977-1-dietrich-thurau",
       "indices": [
+        "GER",
         "2e"
       ],
       "affichee": "Dietrich Thurau",
@@ -545,6 +592,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1977-2-frans-verbeeck",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Frans Verbeeck",
@@ -556,6 +604,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1978-0-gregor-braun",
       "indices": [
+        "GER",
         "1er"
       ],
       "affichee": "Gregor Braun",
@@ -567,6 +616,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1978-1-rudy-pevenage",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Rudy Pevenage",
@@ -578,6 +628,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1978-2-hennie-kuiper",
       "indices": [
+        "NED",
         "3e"
       ],
       "affichee": "Hennie Kuiper",
@@ -589,6 +640,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1979-0-daniel-willems",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Daniel Willems",
@@ -600,6 +652,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1979-1-henk-lubberding",
       "indices": [
+        "NED",
         "2e"
       ],
       "affichee": "Henk Lubberding",
@@ -611,6 +664,7 @@
     {
       "id": "velo-eschborn-francfort-podiums-1962-1979-1979-2-gregor-braun",
       "indices": [
+        "GER",
         "3e"
       ],
       "affichee": "Gregor Braun",

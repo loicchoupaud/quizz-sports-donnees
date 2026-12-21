@@ -7,7 +7,7 @@
   "id": "velo-monuments-vainqueurs-1990-1999",
   "categorie": "monuments",
   "titre": "Monuments - Vainqueurs 1990-1999",
-  "type_indice": "Monument",
+  "type_indice": "Monument, pays",
   "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1990 à 1999 (une ligne par victoire)",
   "jusqu_a_edition": "1999",
   "duree_secondes": 600,
@@ -20,7 +20,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1990-milan-san-remo-gianni-bugno",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Gianni Bugno",
       "alias": [
@@ -31,7 +32,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1990-tour-des-flandres-moreno-argentin",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "ITA"
       ],
       "affichee": "Moreno Argentin",
       "alias": [
@@ -42,7 +44,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1990-paris-roubaix-eddy-planckaert",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Eddy Planckaert",
       "alias": [
@@ -53,7 +56,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1990-liege-bastogne-liege-eric-van-lancker",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Eric Van Lancker",
       "alias": [
@@ -65,7 +69,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1990-tour-de-lombardie-gilles-delion",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "FRA"
       ],
       "affichee": "Gilles Delion",
       "alias": [
@@ -76,7 +81,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1991-milan-san-remo-claudio-chiappucci",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Claudio Chiappucci",
       "alias": [
@@ -87,7 +93,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1991-tour-des-flandres-edwig-van-hooydonck",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Edwig Van Hooydonck",
       "alias": [
@@ -99,7 +106,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1991-paris-roubaix-marc-madiot",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Marc Madiot",
       "alias": [
@@ -110,7 +118,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1991-liege-bastogne-liege-moreno-argentin",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "ITA"
       ],
       "affichee": "Moreno Argentin",
       "alias": [
@@ -121,7 +130,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1991-tour-de-lombardie-sean-kelly",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "IRL"
       ],
       "affichee": "Sean Kelly",
       "alias": [
@@ -132,7 +142,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1992-milan-san-remo-sean-kelly",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "IRL"
       ],
       "affichee": "Sean Kelly",
       "alias": [
@@ -143,7 +154,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1992-tour-des-flandres-jacky-durand",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "FRA"
       ],
       "affichee": "Jacky Durand",
       "alias": [
@@ -154,7 +166,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1992-paris-roubaix-gilbert-duclos-lassalle",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Gilbert Duclos-Lassalle",
       "alias": [
@@ -165,7 +178,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1992-liege-bastogne-liege-dirk-de-wolf",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Dirk De Wolf",
       "alias": [
@@ -177,7 +191,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1992-tour-de-lombardie-tony-rominger",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "SUI"
       ],
       "affichee": "Tony Rominger",
       "alias": [
@@ -188,7 +203,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1993-milan-san-remo-maurizio-fondriest",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Maurizio Fondriest",
       "alias": [
@@ -199,7 +215,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1993-tour-des-flandres-johan-museeuw",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Johan Museeuw",
       "alias": [
@@ -210,7 +227,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1993-paris-roubaix-gilbert-duclos-lassalle",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Gilbert Duclos-Lassalle",
       "alias": [
@@ -221,7 +239,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1993-liege-bastogne-liege-rolf-s-rensen",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "DEN"
       ],
       "affichee": "Rolf Sørensen",
       "alias": [
@@ -232,7 +251,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1993-tour-de-lombardie-pascal-richard",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "SUI"
       ],
       "affichee": "Pascal Richard",
       "alias": [
@@ -243,7 +263,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1994-milan-san-remo-giorgio-furlan",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Giorgio Furlan",
       "alias": [
@@ -254,7 +275,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1994-tour-des-flandres-gianni-bugno",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "ITA"
       ],
       "affichee": "Gianni Bugno",
       "alias": [
@@ -265,7 +287,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1994-paris-roubaix-andrei-tchmil",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Andreï Tchmil",
       "alias": [
@@ -276,7 +299,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1994-liege-bastogne-liege-evgueni-berzin",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "RUS"
       ],
       "affichee": "Evgueni Berzin",
       "alias": [
@@ -287,7 +311,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1994-tour-de-lombardie-vladislav-bobrik",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "RUS"
       ],
       "affichee": "Vladislav Bobrik",
       "alias": [
@@ -298,7 +323,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1995-milan-san-remo-laurent-jalabert",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "FRA"
       ],
       "affichee": "Laurent Jalabert",
       "alias": [
@@ -309,7 +335,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1995-tour-des-flandres-johan-museeuw",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Johan Museeuw",
       "alias": [
@@ -320,7 +347,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1995-paris-roubaix-franco-ballerini",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "ITA"
       ],
       "affichee": "Franco Ballerini",
       "alias": [
@@ -331,7 +359,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1995-liege-bastogne-liege-mauro-gianetti",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "SUI"
       ],
       "affichee": "Mauro Gianetti",
       "alias": [
@@ -342,7 +371,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1995-tour-de-lombardie-gianni-faresin",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Gianni Faresin",
       "alias": [
@@ -353,7 +383,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1996-milan-san-remo-gabriele-colombo",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Gabriele Colombo",
       "alias": [
@@ -364,7 +395,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1996-tour-des-flandres-michele-bartoli",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "ITA"
       ],
       "affichee": "Michele Bartoli",
       "alias": [
@@ -375,7 +407,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1996-paris-roubaix-johan-museeuw",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Johan Museeuw",
       "alias": [
@@ -386,7 +419,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1996-liege-bastogne-liege-pascal-richard",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "SUI"
       ],
       "affichee": "Pascal Richard",
       "alias": [
@@ -397,7 +431,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1996-tour-de-lombardie-andrea-tafi",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Andrea Tafi",
       "alias": [
@@ -408,7 +443,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1997-milan-san-remo-erik-zabel",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "GER"
       ],
       "affichee": "Erik Zabel",
       "alias": [
@@ -419,7 +455,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1997-tour-des-flandres-rolf-s-rensen",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "DEN"
       ],
       "affichee": "Rolf Sørensen",
       "alias": [
@@ -430,7 +467,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1997-paris-roubaix-frederic-guesdon",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Frédéric Guesdon",
       "alias": [
@@ -441,7 +479,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1997-liege-bastogne-liege-michele-bartoli",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "ITA"
       ],
       "affichee": "Michele Bartoli",
       "alias": [
@@ -452,7 +491,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1997-tour-de-lombardie-laurent-jalabert",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "FRA"
       ],
       "affichee": "Laurent Jalabert",
       "alias": [
@@ -463,7 +503,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1998-milan-san-remo-erik-zabel",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "GER"
       ],
       "affichee": "Erik Zabel",
       "alias": [
@@ -474,7 +515,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1998-tour-des-flandres-johan-museeuw",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Johan Museeuw",
       "alias": [
@@ -485,7 +527,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1998-paris-roubaix-franco-ballerini",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "ITA"
       ],
       "affichee": "Franco Ballerini",
       "alias": [
@@ -496,7 +539,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1998-liege-bastogne-liege-michele-bartoli",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "ITA"
       ],
       "affichee": "Michele Bartoli",
       "alias": [
@@ -507,7 +551,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1998-tour-de-lombardie-oscar-camenzind",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "SUI"
       ],
       "affichee": "Oscar Camenzind",
       "alias": [
@@ -518,7 +563,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1999-milan-san-remo-andrei-tchmil",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "BEL"
       ],
       "affichee": "Andreï Tchmil",
       "alias": [
@@ -529,7 +575,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1999-tour-des-flandres-peter-van-petegem",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Peter Van Petegem",
       "alias": [
@@ -541,7 +588,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1999-paris-roubaix-andrea-tafi",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "ITA"
       ],
       "affichee": "Andrea Tafi",
       "alias": [
@@ -552,7 +600,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1999-liege-bastogne-liege-frank-vandenbroucke",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Frank Vandenbroucke",
       "alias": [
@@ -563,7 +612,8 @@
     {
       "id": "velo-monuments-vainqueurs-1990-1999-1999-tour-de-lombardie-mirko-celestino",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Mirko Celestino",
       "alias": [

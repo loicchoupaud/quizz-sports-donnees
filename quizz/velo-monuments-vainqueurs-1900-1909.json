@@ -7,7 +7,7 @@
   "id": "velo-monuments-vainqueurs-1900-1909",
   "categorie": "monuments",
   "titre": "Monuments - Vainqueurs 1900-1909",
-  "type_indice": "Monument",
+  "type_indice": "Monument, pays",
   "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1900 à 1909 (une ligne par victoire)",
   "jusqu_a_edition": "1909",
   "duree_secondes": 300,
@@ -20,7 +20,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1900-paris-roubaix-emile-bouhours",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Émile Bouhours",
       "alias": [
@@ -31,7 +32,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1901-paris-roubaix-lucien-lesna",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Lucien Lesna",
       "alias": [
@@ -42,7 +44,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1902-paris-roubaix-lucien-lesna",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Lucien Lesna",
       "alias": [
@@ -53,7 +56,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1903-paris-roubaix-hippolyte-aucouturier",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Hippolyte Aucouturier",
       "alias": [
@@ -64,7 +68,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1904-paris-roubaix-hippolyte-aucouturier",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Hippolyte Aucouturier",
       "alias": [
@@ -75,7 +80,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1905-paris-roubaix-louis-trousselier",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Louis Trousselier",
       "alias": [
@@ -86,7 +92,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1905-tour-de-lombardie-giovanni-gerbi",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Giovanni Gerbi",
       "alias": [
@@ -97,7 +104,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1906-paris-roubaix-henri-cornet",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Henri Cornet",
       "alias": [
@@ -108,7 +116,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1906-tour-de-lombardie-cesare-brambilla",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Cesare Brambilla",
       "alias": [
@@ -119,7 +128,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1907-milan-san-remo-lucien-petit-breton",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "FRA"
       ],
       "affichee": "Lucien Petit-Breton",
       "alias": [
@@ -130,7 +140,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1907-paris-roubaix-georges-passerieu",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Georges Passerieu",
       "alias": [
@@ -141,7 +152,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1907-tour-de-lombardie-gustave-garrigou",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "FRA"
       ],
       "affichee": "Gustave Garrigou",
       "alias": [
@@ -152,7 +164,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1908-milan-san-remo-cyrille-van-hauwaert",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "BEL"
       ],
       "affichee": "Cyrille Van Hauwaert",
       "alias": [
@@ -164,7 +177,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1908-paris-roubaix-cyrille-van-hauwaert",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Cyrille Van Hauwaert",
       "alias": [
@@ -176,7 +190,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1908-liege-bastogne-liege-andre-trousselier",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "FRA"
       ],
       "affichee": "André Trousselier",
       "alias": [
@@ -187,7 +202,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1908-tour-de-lombardie-francois-faber",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "LUX"
       ],
       "affichee": "François Faber",
       "alias": [
@@ -198,7 +214,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1909-milan-san-remo-luigi-ganna",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Luigi Ganna",
       "alias": [
@@ -209,7 +226,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1909-paris-roubaix-octave-lapize",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Octave Lapize",
       "alias": [
@@ -220,7 +238,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1909-liege-bastogne-liege-victor-fastre",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Victor Fastre",
       "alias": [
@@ -231,7 +250,8 @@
     {
       "id": "velo-monuments-vainqueurs-1900-1909-1909-tour-de-lombardie-giovanni-cuniolo",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Giovanni Cuniolo",
       "alias": [

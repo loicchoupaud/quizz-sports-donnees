@@ -7,7 +7,7 @@
   "id": "velo-monuments-vainqueurs-1960-1969",
   "categorie": "monuments",
   "titre": "Monuments - Vainqueurs 1960-1969",
-  "type_indice": "Monument",
+  "type_indice": "Monument, pays",
   "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1960 à 1969 (une ligne par victoire)",
   "jusqu_a_edition": "1969",
   "duree_secondes": 600,
@@ -20,7 +20,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1960-milan-san-remo-rene-privat",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "FRA"
       ],
       "affichee": "René Privat",
       "alias": [
@@ -31,7 +32,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1960-tour-des-flandres-arthur-decabooter",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Arthur Decabooter",
       "alias": [
@@ -42,7 +44,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1960-paris-roubaix-pino-cerami",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Pino Cerami",
       "alias": [
@@ -53,7 +56,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1960-liege-bastogne-liege-albertus-geldermans",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "NED"
       ],
       "affichee": "Albertus Geldermans",
       "alias": [
@@ -64,7 +68,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1960-tour-de-lombardie-emile-daems",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "BEL"
       ],
       "affichee": "Émile Daems",
       "alias": [
@@ -75,7 +80,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1961-milan-san-remo-raymond-poulidor",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "FRA"
       ],
       "affichee": "Raymond Poulidor",
       "alias": [
@@ -86,7 +92,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1961-tour-des-flandres-tom-simpson",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "GBR"
       ],
       "affichee": "Tom Simpson",
       "alias": [
@@ -97,7 +104,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1961-paris-roubaix-rik-van-looy",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Rik Van Looy",
       "alias": [
@@ -109,7 +117,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1961-liege-bastogne-liege-rik-van-looy",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Rik Van Looy",
       "alias": [
@@ -121,7 +130,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1961-tour-de-lombardie-vito-taccone",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Vito Taccone",
       "alias": [
@@ -132,7 +142,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1962-milan-san-remo-emile-daems",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "BEL"
       ],
       "affichee": "Émile Daems",
       "alias": [
@@ -143,7 +154,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1962-tour-des-flandres-rik-van-looy",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Rik Van Looy",
       "alias": [
@@ -155,7 +167,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1962-paris-roubaix-rik-van-looy",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Rik Van Looy",
       "alias": [
@@ -167,7 +180,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1962-liege-bastogne-liege-jef-planckaert",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Jef Planckaert",
       "alias": [
@@ -178,7 +192,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1962-tour-de-lombardie-jo-de-roo",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "NED"
       ],
       "affichee": "Jo de Roo",
       "alias": [
@@ -190,7 +205,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1963-milan-san-remo-joseph-groussard",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "FRA"
       ],
       "affichee": "Joseph Groussard",
       "alias": [
@@ -201,7 +217,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1963-tour-des-flandres-noel-fore",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Noël Foré",
       "alias": [
@@ -212,7 +229,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1963-paris-roubaix-emile-daems",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Emile Daems",
       "alias": [
@@ -223,7 +241,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1963-liege-bastogne-liege-frans-melckenbeeck",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Frans Melckenbeeck",
       "alias": [
@@ -234,7 +253,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1963-tour-de-lombardie-jo-de-roo",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "NED"
       ],
       "affichee": "Jo de Roo",
       "alias": [
@@ -246,7 +266,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1964-milan-san-remo-tom-simpson",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "GBR"
       ],
       "affichee": "Tom Simpson",
       "alias": [
@@ -257,7 +278,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1964-tour-des-flandres-rudi-altig",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "GER"
       ],
       "affichee": "Rudi Altig",
       "alias": [
@@ -268,7 +290,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1964-paris-roubaix-peter-post",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "NED"
       ],
       "affichee": "Peter Post",
       "alias": [
@@ -279,7 +302,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1964-liege-bastogne-liege-willy-bocklant",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Willy Bocklant",
       "alias": [
@@ -290,7 +314,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1964-tour-de-lombardie-gianni-motta",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Gianni Motta",
       "alias": [
@@ -301,7 +326,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1965-milan-san-remo-arie-den-hartog",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "NED"
       ],
       "affichee": "Arie den Hartog",
       "alias": [
@@ -313,7 +339,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1965-tour-des-flandres-jo-de-roo",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "NED"
       ],
       "affichee": "Jo de Roo",
       "alias": [
@@ -325,7 +352,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1965-paris-roubaix-rik-van-looy",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Rik Van Looy",
       "alias": [
@@ -337,7 +365,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1965-liege-bastogne-liege-carmine-preziosi",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "ITA"
       ],
       "affichee": "Carmine Preziosi",
       "alias": [
@@ -348,7 +377,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1965-tour-de-lombardie-tom-simpson",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "GBR"
       ],
       "affichee": "Tom Simpson",
       "alias": [
@@ -359,7 +389,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1966-milan-san-remo-eddy-merckx",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "BEL"
       ],
       "affichee": "Eddy Merckx",
       "alias": [
@@ -370,7 +401,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1966-tour-des-flandres-edward-sels",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Edward Sels",
       "alias": [
@@ -381,7 +413,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1966-paris-roubaix-felice-gimondi",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "ITA"
       ],
       "affichee": "Felice Gimondi",
       "alias": [
@@ -392,7 +425,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1966-liege-bastogne-liege-jacques-anquetil",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "FRA"
       ],
       "affichee": "Jacques Anquetil",
       "alias": [
@@ -403,7 +437,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1966-tour-de-lombardie-felice-gimondi",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Felice Gimondi",
       "alias": [
@@ -414,7 +449,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1967-milan-san-remo-eddy-merckx",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "BEL"
       ],
       "affichee": "Eddy Merckx",
       "alias": [
@@ -425,7 +461,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1967-tour-des-flandres-dino-zandegu",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "ITA"
       ],
       "affichee": "Dino Zandegù",
       "alias": [
@@ -436,7 +473,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1967-paris-roubaix-jan-janssen",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "NED"
       ],
       "affichee": "Jan Janssen",
       "alias": [
@@ -447,7 +485,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1967-liege-bastogne-liege-walter-godefroot",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Walter Godefroot",
       "alias": [
@@ -458,7 +497,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1967-tour-de-lombardie-franco-bitossi",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Franco Bitossi",
       "alias": [
@@ -469,7 +509,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1968-milan-san-remo-rudi-altig",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "GER"
       ],
       "affichee": "Rudi Altig",
       "alias": [
@@ -480,7 +521,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1968-tour-des-flandres-walter-godefroot",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Walter Godefroot",
       "alias": [
@@ -491,7 +533,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1968-paris-roubaix-eddy-merckx",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Eddy Merckx",
       "alias": [
@@ -502,7 +545,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1968-liege-bastogne-liege-valere-van-sweevelt",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Valere Van Sweevelt",
       "alias": [
@@ -514,7 +558,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1968-tour-de-lombardie-herman-van-springel",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "BEL"
       ],
       "affichee": "Herman Van Springel",
       "alias": [
@@ -526,7 +571,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1969-milan-san-remo-eddy-merckx",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "BEL"
       ],
       "affichee": "Eddy Merckx",
       "alias": [
@@ -537,7 +583,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1969-tour-des-flandres-eddy-merckx",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Eddy Merckx",
       "alias": [
@@ -548,7 +595,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1969-paris-roubaix-walter-godefroot",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Walter Godefroot",
       "alias": [
@@ -559,7 +607,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1969-liege-bastogne-liege-eddy-merckx",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Eddy Merckx",
       "alias": [
@@ -570,7 +619,8 @@
     {
       "id": "velo-monuments-vainqueurs-1960-1969-1969-tour-de-lombardie-jean-pierre-monsere",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "BEL"
       ],
       "affichee": "Jean-Pierre Monseré",
       "alias": [

@@ -7,7 +7,7 @@
   "id": "velo-monuments-vainqueurs-1940-1949",
   "categorie": "monuments",
   "titre": "Monuments - Vainqueurs 1940-1949",
-  "type_indice": "Monument",
+  "type_indice": "Monument, pays",
   "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1940 à 1949 (une ligne par victoire)",
   "jusqu_a_edition": "1949",
   "duree_secondes": 300,
@@ -20,7 +20,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1940-milan-san-remo-gino-bartali",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Gino Bartali",
       "alias": [
@@ -31,7 +32,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1940-tour-des-flandres-achiel-buysse",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Achiel Buysse",
       "alias": [
@@ -42,7 +44,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1940-tour-de-lombardie-gino-bartali",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Gino Bartali",
       "alias": [
@@ -53,7 +56,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1941-milan-san-remo-pierino-favalli",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Pierino Favalli",
       "alias": [
@@ -64,7 +68,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1941-tour-des-flandres-achiel-buysse",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Achiel Buysse",
       "alias": [
@@ -75,7 +80,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1941-tour-de-lombardie-mario-ricci",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Mario Ricci",
       "alias": [
@@ -86,7 +92,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1942-milan-san-remo-adolfo-leoni",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Adolfo Leoni",
       "alias": [
@@ -97,7 +104,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1942-tour-des-flandres-briek-schotte",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Briek Schotte",
       "alias": [
@@ -108,7 +116,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1942-tour-de-lombardie-aldo-bini",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Aldo Bini",
       "alias": [
@@ -119,7 +128,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1943-milan-san-remo-cino-cinelli",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Cino Cinelli",
       "alias": [
@@ -130,7 +140,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1943-tour-des-flandres-achiel-buysse",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Achiel Buysse",
       "alias": [
@@ -141,7 +152,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1943-paris-roubaix-marcel-kint",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Marcel Kint",
       "alias": [
@@ -152,7 +164,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1943-liege-bastogne-liege-richard-depoorter",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Richard Depoorter",
       "alias": [
@@ -163,7 +176,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1944-tour-des-flandres-rik-van-steenbergen",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Rik Van Steenbergen",
       "alias": [
@@ -175,7 +189,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1944-paris-roubaix-maurice-desimpelaere",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Maurice Desimpelaere",
       "alias": [
@@ -186,7 +201,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1945-tour-des-flandres-sylvain-grysolle",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Sylvain Grysolle",
       "alias": [
@@ -197,7 +213,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1945-paris-roubaix-paul-maye",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "Paul Maye",
       "alias": [
@@ -208,7 +225,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1945-liege-bastogne-liege-jean-engels",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Jean Engels",
       "alias": [
@@ -219,7 +237,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1945-tour-de-lombardie-mario-ricci",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Mario Ricci",
       "alias": [
@@ -230,7 +249,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1946-milan-san-remo-fausto-coppi",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Fausto Coppi",
       "alias": [
@@ -241,7 +261,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1946-tour-des-flandres-rik-van-steenbergen",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Rik Van Steenbergen",
       "alias": [
@@ -253,7 +274,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1946-paris-roubaix-georges-claes",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Georges Claes",
       "alias": [
@@ -264,7 +286,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1946-liege-bastogne-liege-prosper-depredomme",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Prosper Depredomme",
       "alias": [
@@ -275,7 +298,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1946-tour-de-lombardie-fausto-coppi",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Fausto Coppi",
       "alias": [
@@ -286,7 +310,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1947-milan-san-remo-gino-bartali",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Gino Bartali",
       "alias": [
@@ -297,7 +322,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1947-tour-des-flandres-emiel-faignaert",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Emiel Faignaert",
       "alias": [
@@ -308,7 +334,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1947-paris-roubaix-georges-claes",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Georges Claes",
       "alias": [
@@ -319,7 +346,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1947-liege-bastogne-liege-richard-depoorter",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Richard Depoorter",
       "alias": [
@@ -330,7 +358,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1947-tour-de-lombardie-fausto-coppi",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Fausto Coppi",
       "alias": [
@@ -341,7 +370,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1948-milan-san-remo-fausto-coppi",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Fausto Coppi",
       "alias": [
@@ -352,7 +382,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1948-tour-des-flandres-briek-schotte",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "BEL"
       ],
       "affichee": "Briek Schotte",
       "alias": [
@@ -363,7 +394,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1948-paris-roubaix-rik-van-steenbergen",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "BEL"
       ],
       "affichee": "Rik Van Steenbergen",
       "alias": [
@@ -375,7 +407,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1948-liege-bastogne-liege-maurice-mollin",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "BEL"
       ],
       "affichee": "Maurice Mollin",
       "alias": [
@@ -386,7 +419,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1948-tour-de-lombardie-fausto-coppi",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Fausto Coppi",
       "alias": [
@@ -397,7 +431,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1949-milan-san-remo-fausto-coppi",
       "indices": [
-        "Milan-San Remo"
+        "Milan-San Remo",
+        "ITA"
       ],
       "affichee": "Fausto Coppi",
       "alias": [
@@ -408,7 +443,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1949-tour-des-flandres-fiorenzo-magni",
       "indices": [
-        "Tour des Flandres"
+        "Tour des Flandres",
+        "ITA"
       ],
       "affichee": "Fiorenzo Magni",
       "alias": [
@@ -419,7 +455,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1949-paris-roubaix-serse-coppi",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "ITA"
       ],
       "affichee": "Serse Coppi",
       "alias": [
@@ -430,7 +467,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1949-paris-roubaix-andre-mahe",
       "indices": [
-        "Paris-Roubaix"
+        "Paris-Roubaix",
+        "FRA"
       ],
       "affichee": "André Mahé",
       "alias": [
@@ -441,7 +479,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1949-liege-bastogne-liege-camille-danguillaume",
       "indices": [
-        "Liège-Bastogne-Liège"
+        "Liège-Bastogne-Liège",
+        "FRA"
       ],
       "affichee": "Camille Danguillaume",
       "alias": [
@@ -452,7 +491,8 @@
     {
       "id": "velo-monuments-vainqueurs-1940-1949-1949-tour-de-lombardie-fausto-coppi",
       "indices": [
-        "Tour de Lombardie"
+        "Tour de Lombardie",
+        "ITA"
       ],
       "affichee": "Fausto Coppi",
       "alias": [

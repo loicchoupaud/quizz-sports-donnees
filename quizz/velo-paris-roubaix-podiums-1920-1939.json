@@ -7,7 +7,7 @@
   "id": "velo-paris-roubaix-podiums-1920-1939",
   "categorie": "monuments",
   "titre": "Paris-Roubaix - Podiums 1920-1939",
-  "type_indice": "Rang",
+  "type_indice": "Pays, rang",
   "question": "Cite les trois premiers de Paris-Roubaix, édition par édition, de 1920 à 1939",
   "jusqu_a_edition": "1939",
   "duree_secondes": 600,
@@ -20,6 +20,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1920-0-paul-deman",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Paul Deman",
@@ -31,6 +32,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1920-1-eugene-christophe",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Eugène Christophe",
@@ -42,6 +44,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1920-2-lucien-buysse",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Lucien Buysse",
@@ -53,6 +56,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1921-0-henri-pelissier",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Henri Pélissier",
@@ -64,6 +68,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1921-1-francis-pelissier",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Francis Pélissier",
@@ -75,6 +80,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1921-2-leon-scieur",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Léon Scieur",
@@ -86,6 +92,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1922-0-albert-dejonghe",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Albert Dejonghe",
@@ -97,6 +104,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1922-1-jean-rossius",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Jean Rossius",
@@ -108,6 +116,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1922-2-emile-masson",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Émile Masson",
@@ -119,6 +128,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1923-0-henri-suter",
       "indices": [
+        "SUI",
         "1er"
       ],
       "affichee": "Henri Suter",
@@ -130,6 +140,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1923-1-rene-vermandel",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "René Vermandel",
@@ -141,6 +152,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1923-2-felix-sellier",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Félix Sellier",
@@ -152,6 +164,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1924-0-jules-van-hevel",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Jules Van Hevel",
@@ -164,6 +177,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1924-1-maurice-ville",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Maurice Ville",
@@ -175,6 +189,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1924-2-felix-sellier",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Félix Sellier",
@@ -186,6 +201,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1925-0-felix-sellier",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Félix Sellier",
@@ -197,6 +213,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1925-1-pietro-bestetti",
       "indices": [
+        "ITA",
         "2e"
       ],
       "affichee": "Pietro Bestetti",
@@ -208,6 +225,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1925-2-jules-van-hevel",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Jules Van Hevel",
@@ -220,6 +238,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1926-0-julien-delbecque",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Julien Delbecque",
@@ -231,6 +250,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1926-1-gustave-van-slembrouck",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Gustave Van Slembrouck",
@@ -243,6 +263,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1926-2-gaston-rebry",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Gaston Rebry",
@@ -254,6 +275,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1927-0-georges-ronsse",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Georges Ronsse",
@@ -265,6 +287,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1927-1-joseph-curtel",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Joseph Curtel",
@@ -276,6 +299,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1927-2-charles-pelissier",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Charles Pélissier",
@@ -287,6 +311,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1928-0-andre-leducq",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "André Leducq",
@@ -298,6 +323,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1928-1-georges-ronsse",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Georges Ronsse",
@@ -309,6 +335,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1928-2-charles-meunier",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Charles Meunier",
@@ -320,6 +347,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1929-0-charles-meunier",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Charles Meunier",
@@ -331,6 +359,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1929-1-georges-ronsse",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Georges Ronsse",
@@ -342,6 +371,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1929-2-aime-deolet",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Aimé Deolet",
@@ -353,6 +383,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1930-0-julien-vervaecke",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Julien Vervaecke",
@@ -364,6 +395,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1930-1-jean-marechal",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Jean Maréchal",
@@ -375,6 +407,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1930-2-antonin-magne",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Antonin Magne",
@@ -386,6 +419,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1931-0-gaston-rebry",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Gaston Rebry",
@@ -397,6 +431,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1931-1-charles-pelissier",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "Charles Pélissier",
@@ -408,6 +443,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1931-2-emile-decroix",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Émile Decroix",
@@ -419,6 +455,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1932-0-romain-gijssels",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Romain Gijssels",
@@ -430,6 +467,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1932-1-georges-ronsse",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Georges Ronsse",
@@ -441,6 +479,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1932-2-herbert-sieronski",
       "indices": [
+        "GER",
         "3e"
       ],
       "affichee": "Herbert Sieronski",
@@ -452,6 +491,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1933-0-sylvere-maes",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Sylvère Maes",
@@ -463,6 +503,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1933-1-julien-vervaecke",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Julien Vervaecke",
@@ -474,6 +515,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1933-2-leon-le-calvez",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Léon Le Calvez",
@@ -486,6 +528,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1934-0-gaston-rebry",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Gaston Rebry",
@@ -497,6 +540,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1934-1-jean-wauters",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Jean Wauters",
@@ -508,6 +552,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1934-2-frans-bonduel",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Frans Bonduel",
@@ -519,6 +564,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1935-0-gaston-rebry",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Gaston Rebry",
@@ -530,6 +576,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1935-1-andre-leducq",
       "indices": [
+        "FRA",
         "2e"
       ],
       "affichee": "André Leducq",
@@ -541,6 +588,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1935-2-jean-aerts",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Jean Aerts",
@@ -552,6 +600,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1936-0-georges-speicher",
       "indices": [
+        "FRA",
         "1er"
       ],
       "affichee": "Georges Speicher",
@@ -563,6 +612,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1936-1-romain-maes",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Romain Maes",
@@ -574,6 +624,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1936-2-gaston-rebry",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Gaston Rebry",
@@ -585,6 +636,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1937-0-jules-rossi",
       "indices": [
+        "ITA",
         "1er"
       ],
       "affichee": "Jules Rossi",
@@ -596,6 +648,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1937-1-albert-hendrickx",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Albert Hendrickx",
@@ -607,6 +660,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1937-2-noel-declercq",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Noël Declercq",
@@ -618,6 +672,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1938-0-lucien-storme",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Lucien Storme",
@@ -629,6 +684,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1938-1-louis-hardiquest",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Louis Hardiquest",
@@ -640,6 +696,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1938-2-marcel-van-houtte",
       "indices": [
+        "BEL",
         "3e"
       ],
       "affichee": "Marcel Van Houtte",
@@ -652,6 +709,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1939-0-emile-masson",
       "indices": [
+        "BEL",
         "1er"
       ],
       "affichee": "Émile Masson",
@@ -663,6 +721,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1939-1-marcel-kint",
       "indices": [
+        "BEL",
         "2e"
       ],
       "affichee": "Marcel Kint",
@@ -674,6 +733,7 @@
     {
       "id": "velo-paris-roubaix-podiums-1920-1939-1939-2-roger-lapebie",
       "indices": [
+        "FRA",
         "3e"
       ],
       "affichee": "Roger Lapebie",

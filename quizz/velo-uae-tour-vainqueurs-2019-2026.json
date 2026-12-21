@@ -7,7 +7,7 @@
   "id": "velo-uae-tour-vainqueurs-2019-2026",
   "categorie": "courses-world-tour",
   "titre": "UAE Tour - Vainqueurs 2019-2026",
-  "type_indice": "Année",
+  "type_indice": "Année, pays",
   "question": "Cite les vainqueurs de UAE Tour, édition par édition, de 2019 à 2026 (une ligne par victoire)",
   "jusqu_a_edition": "2026",
   "duree_secondes": 300,
@@ -20,7 +20,8 @@
     {
       "id": "velo-uae-tour-vainqueurs-2019-2026-2019-primoz-roglic",
       "indices": [
-        "2019"
+        "2019",
+        "SVN"
       ],
       "affichee": "Primož Roglič",
       "alias": [
@@ -30,7 +31,8 @@
     {
       "id": "velo-uae-tour-vainqueurs-2019-2026-2020-adam-yates",
       "indices": [
-        "2020"
+        "2020",
+        "GBR"
       ],
       "affichee": "Adam Yates",
       "alias": [
@@ -40,7 +42,8 @@
     {
       "id": "velo-uae-tour-vainqueurs-2019-2026-2021-tadej-pogacar",
       "indices": [
-        "2021"
+        "2021",
+        "SVN"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [
@@ -50,7 +53,8 @@
     {
       "id": "velo-uae-tour-vainqueurs-2019-2026-2022-tadej-pogacar",
       "indices": [
-        "2022"
+        "2022",
+        "SVN"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [
@@ -60,7 +64,8 @@
     {
       "id": "velo-uae-tour-vainqueurs-2019-2026-2023-remco-evenepoel",
       "indices": [
-        "2023"
+        "2023",
+        "BEL"
       ],
       "affichee": "Remco Evenepoel",
       "alias": [
@@ -70,7 +75,8 @@
     {
       "id": "velo-uae-tour-vainqueurs-2019-2026-2024-lennert-van-eetvelt",
       "indices": [
-        "2024"
+        "2024",
+        "BEL"
       ],
       "affichee": "Lennert Van Eetvelt",
       "alias": [
@@ -81,7 +87,8 @@
     {
       "id": "velo-uae-tour-vainqueurs-2019-2026-2025-tadej-pogacar",
       "indices": [
-        "2025"
+        "2025",
+        "SVN"
       ],
       "affichee": "Tadej Pogačar",
       "alias": [
@@ -91,7 +98,8 @@
     {
       "id": "velo-uae-tour-vainqueurs-2019-2026-2026-isaac-del-toro",
       "indices": [
-        "2026"
+        "2026",
+        "MEX"
       ],
       "affichee": "Isaac del Toro",
       "alias": [
