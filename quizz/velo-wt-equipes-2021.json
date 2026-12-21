@@ -1,0 +1,183 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "velo-wt-equipes-2021",
+  "categorie": "equipes-world-tour",
+  "titre": "Équipes World Tour - Saison 2021",
+  "type_indice": "Pays",
+  "question": "Cite les équipes de première division UCI (World Tour) de la saison 2021",
+  "jusqu_a_edition": "2021",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (liste des équipes cyclistes UCI WorldTeam)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-wt-equipes-2021-ag2r-citroen-team",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AG2R Citroën Team",
+      "alias": [
+        "AG2R Citroën"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2021-astana-premier-tech",
+      "indices": [
+        "KAZ"
+      ],
+      "affichee": "Astana-Premier Tech",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-bahrain-victorious",
+      "indices": [
+        "BHR"
+      ],
+      "affichee": "Bahrain Victorious",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-bora-hansgrohe",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bora-Hansgrohe",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-cofidis",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Cofidis",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-deceuninck-quick-step",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Deceuninck-Quick Step",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-ef-education-nippo",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "EF Education-Nippo",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-groupama-fdj",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Groupama-FDJ",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-ineos-grenadiers",
+      "indices": [
+        "GBR"
+      ],
+      "affichee": "Ineos Grenadiers",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-intermarche-wanty-gobert-materiaux",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Intermarché-Wanty-Gobert Matériaux",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-israel-start-up-nation",
+      "indices": [
+        "ISR"
+      ],
+      "affichee": "Israel Start-Up Nation",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-jumbo-visma",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Jumbo-Visma",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-lotto-soudal",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Lotto-Soudal",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-movistar-team",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Movistar Team",
+      "alias": [
+        "Movistar"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2021-team-bikeexchange",
+      "indices": [
+        "AUS"
+      ],
+      "affichee": "Team BikeExchange",
+      "alias": [
+        "BikeExchange"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2021-team-dsm",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Team DSM",
+      "alias": [
+        "DSM"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2021-team-qhubeka-assos-nexthash",
+      "indices": [
+        "RSA"
+      ],
+      "affichee": "Team Qhubeka Assos/NextHash",
+      "alias": [
+        "Qhubeka Assos/NextHash"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2021-trek-segafredo",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "Trek-Segafredo",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2021-uae-team-emirates",
+      "indices": [
+        "UAE"
+      ],
+      "affichee": "UAE Team Emirates",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "equipes-par-saison"
+}

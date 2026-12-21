@@ -1,0 +1,151 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "velo-vuelta-pays-vainqueurs",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Espagne - Pays des vainqueurs",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont un coureur a remporté le classement général du Tour d’Espagne, avec leur nombre de victoires",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du Tour d’Espagne)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-vuelta-pays-vainqueurs-ESP",
+      "indices": [
+        "33 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-FRA",
+      "indices": [
+        "9 victoires"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-BEL",
+      "indices": [
+        "8 victoires"
+      ],
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-ITA",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-SUI",
+      "indices": [
+        "5 victoires"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-SVN",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Slovénie",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-GER",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-GBR",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Royaume-Uni",
+      "alias": [
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-COL",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Colombie",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-USA",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-NED",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-DEN",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-IRL",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Irlande",
+      "alias": [
+        "République d'Irlande",
+        "Eire"
+      ]
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-KAZ",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Kazakhstan",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-pays-vainqueurs-RUS",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "tour-d-espagne"
+}

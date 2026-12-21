@@ -1,0 +1,157 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "velo-wt-equipes-2015",
+  "categorie": "equipes-world-tour",
+  "titre": "Équipes World Tour - Saison 2015",
+  "type_indice": "Pays",
+  "question": "Cite les équipes de première division UCI (World Tour) de la saison 2015",
+  "jusqu_a_edition": "2015",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (liste des équipes cyclistes UCI WorldTeam)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-wt-equipes-2015-ag2r-la-mondiale",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AG2R La Mondiale",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-astana",
+      "indices": [
+        "KAZ"
+      ],
+      "affichee": "Astana",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-bmc-racing",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "BMC Racing",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-cannondale-garmin",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "Cannondale-Garmin",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-etixx-quick-step",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Etixx-Quick Step",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-fdj",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "FDJ",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-giant-alpecin",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Giant-Alpecin",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-iam",
+      "indices": [
+        "SUI"
+      ],
+      "affichee": "IAM",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-katusha",
+      "indices": [
+        "RUS"
+      ],
+      "affichee": "Katusha",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-lampre-merida",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "Lampre-Merida",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-lotto-nl-jumbo",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Lotto NL-Jumbo",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-lotto-soudal",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Lotto-Soudal",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-movistar",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Movistar",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-orica-greenedge",
+      "indices": [
+        "AUS"
+      ],
+      "affichee": "Orica-GreenEDGE",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-sky",
+      "indices": [
+        "GBR"
+      ],
+      "affichee": "Sky",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-tinkoff-saxo",
+      "indices": [
+        "RUS"
+      ],
+      "affichee": "Tinkoff-Saxo",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2015-trek-factory-racing",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "Trek Factory Racing",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "equipes-par-saison"
+}

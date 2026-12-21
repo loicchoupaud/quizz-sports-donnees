@@ -1,0 +1,1419 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tdf-victoires-1980-1989",
+  "categorie": "grands-tours",
+  "titre": "Tour de France - Victoires d’étape 1980-1989",
+  "type_indice": "Pays, victoires",
+  "question": "Cite les coureurs qui ont gagné au moins une étape du Tour de France de 1980 à 1989, avec leur nombre de victoires d’étape",
+  "jusqu_a_edition": "1989",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour de France AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tdf-victoires-1980-1989-bernard-hinault-fra",
+      "indices": [
+        "FRA",
+        "18 victoires"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-laurent-fignon-fra",
+      "indices": [
+        "FRA",
+        "8 victoires"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jean-paul-van-poppel-ned",
+      "indices": [
+        "NED",
+        "6 victoires"
+      ],
+      "affichee": "Jean-Paul van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-eric-vanderaerden-bel",
+      "indices": [
+        "BEL",
+        "5 victoires"
+      ],
+      "affichee": "Eric Vanderaerden",
+      "alias": [
+        "Vanderaerden"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-frank-hoste-bel",
+      "indices": [
+        "BEL",
+        "5 victoires"
+      ],
+      "affichee": "Frank Hoste",
+      "alias": [
+        "Hoste"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-freddy-maertens-bel",
+      "indices": [
+        "BEL",
+        "5 victoires"
+      ],
+      "affichee": "Freddy Maertens",
+      "alias": [
+        "Maertens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-greg-lemond-usa",
+      "indices": [
+        "USA",
+        "5 victoires"
+      ],
+      "affichee": "Greg LeMond",
+      "alias": [
+        "LeMond"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jan-raas-ned",
+      "indices": [
+        "NED",
+        "5 victoires"
+      ],
+      "affichee": "Jan Raas",
+      "alias": [
+        "Raas"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-daniel-willems-bel",
+      "indices": [
+        "BEL",
+        "4 victoires"
+      ],
+      "affichee": "Daniel Willems",
+      "alias": [
+        "Willems"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jelle-nijdam-ned",
+      "indices": [
+        "NED",
+        "4 victoires"
+      ],
+      "affichee": "Jelle Nijdam",
+      "alias": [
+        "Nijdam"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pedro-delgado-esp",
+      "indices": [
+        "ESP",
+        "4 victoires"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-rudy-matthijs-bel",
+      "indices": [
+        "BEL",
+        "4 victoires"
+      ],
+      "affichee": "Rudy Matthijs",
+      "alias": [
+        "Matthijs"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-sean-kelly-irl",
+      "indices": [
+        "IRL",
+        "4 victoires"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-ti-raleigh-creda-ned",
+      "indices": [
+        "NED",
+        "4 victoires"
+      ],
+      "affichee": "TI-Raleigh-Creda",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-acacio-da-silva-por",
+      "indices": [
+        "POR",
+        "3 victoires"
+      ],
+      "affichee": "Acácio da Silva",
+      "alias": [
+        "Silva",
+        "da Silva"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-bert-oosterbosch-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Bert Oosterbosch",
+      "alias": [
+        "Oosterbosch"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-eduardo-chozas-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Eduardo Chozas",
+      "alias": [
+        "Chozas"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-gerrie-knetemann-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Gerrie Knetemann",
+      "alias": [
+        "Knetemann"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-guido-bontempi-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Guido Bontempi",
+      "alias": [
+        "Bontempi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jean-francois-bernard-fra",
+      "indices": [
+        "FRA",
+        "3 victoires"
+      ],
+      "affichee": "Jean-François Bernard",
+      "alias": [
+        "Bernard"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-johan-van-der-velde-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Johan van der Velde",
+      "alias": [
+        "Velde",
+        "van der Velde"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-ludo-peeters-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Ludo Peeters",
+      "alias": [
+        "Peeters"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-luis-herrera-col",
+      "indices": [
+        "COL",
+        "3 victoires"
+      ],
+      "affichee": "Luis Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-peter-winnen-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Peter Winnen",
+      "alias": [
+        "Winnen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pol-verschuere-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Pol Verschuere",
+      "alias": [
+        "Verschuere"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-regis-clere-fra",
+      "indices": [
+        "FRA",
+        "3 victoires"
+      ],
+      "affichee": "Régis Clère",
+      "alias": [
+        "Clère"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-robert-millar-gbr",
+      "indices": [
+        "GBR",
+        "3 victoires"
+      ],
+      "affichee": "Robert Millar",
+      "alias": [
+        "Millar"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-ad-wijnands-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Ad Wijnands",
+      "alias": [
+        "Wijnands"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-adrie-van-der-poel-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Adrie van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-angel-arroyo-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Ángel Arroyo",
+      "alias": [
+        "Arroyo"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-beat-breu-sui",
+      "indices": [
+        "SUI",
+        "2 victoires"
+      ],
+      "affichee": "Beat Breu",
+      "alias": [
+        "Breu"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-davis-phinney-usa",
+      "indices": [
+        "USA",
+        "2 victoires"
+      ],
+      "affichee": "Davis Phinney",
+      "alias": [
+        "Phinney"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-eddy-planckaert-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Eddy Planckaert",
+      "alias": [
+        "Planckaert"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-erik-breukink-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Erik Breukink",
+      "alias": [
+        "Breukink"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-fabio-parra-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Fabio Parra",
+      "alias": [
+        "Parra"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-frederic-vichot-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Frédéric Vichot",
+      "alias": [
+        "Vichot"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-henk-lubberding-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Henk Lubberding",
+      "alias": [
+        "Lubberding"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-joop-zoetemelk-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Joop Zoetemelk",
+      "alias": [
+        "Zoetemelk"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-lucien-van-impe-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Lucien Van Impe",
+      "alias": [
+        "Impe",
+        "Van Impe"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-rolf-golz-ger",
+      "indices": [
+        "GER",
+        "2 victoires"
+      ],
+      "affichee": "Rolf Gölz",
+      "alias": [
+        "Gölz"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-stephen-roche-irl",
+      "indices": [
+        "IRL",
+        "2 victoires"
+      ],
+      "affichee": "Stephen Roche",
+      "alias": [
+        "Roche"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-steven-rooks-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Steven Rooks",
+      "alias": [
+        "Rooks"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-thierry-marie-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Thierry Marie",
+      "alias": [
+        "Marie"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-valerio-tebaldi-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Valerio Tebaldi",
+      "alias": [
+        "Tebaldi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-adri-van-houwelingen-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Adri van Houwelingen",
+      "alias": [
+        "Houwelingen",
+        "van Houwelingen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-alfons-de-wolf-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Alfons De Wolf",
+      "alias": [
+        "Wolf",
+        "De Wolf"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-bernard-vallet-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Bernard Vallet",
+      "alias": [
+        "Vallet"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-carrera-jeans-vagabond-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Carrera Jeans-Vagabond",
+      "alias": [
+        "Jeans-Vagabond"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-cees-priem-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Cees Priem",
+      "alias": [
+        "Priem"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-christophe-lavainne-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Christophe Lavainne",
+      "alias": [
+        "Lavainne"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-coop-mercier-mavic-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Coop-Mercier-Mavic",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-dag-otto-lauritzen-nor",
+      "indices": [
+        "NOR",
+        "1 victoire"
+      ],
+      "affichee": "Dag Otto Lauritzen",
+      "alias": [
+        "Lauritzen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-dominique-gaigne-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Dominique Gaigne",
+      "alias": [
+        "Gaigne"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-erich-maechler-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Erich Maechler",
+      "alias": [
+        "Maechler"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-etienne-de-wilde-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Etienne De Wilde",
+      "alias": [
+        "Wilde",
+        "De Wilde"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-federico-echave-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Federico Echave",
+      "alias": [
+        "Echave"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-ferdi-van-den-haute-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Ferdi Van Den Haute",
+      "alias": [
+        "Haute",
+        "Van Den Haute"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-francis-castaing-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Francis Castaing",
+      "alias": [
+        "Castaing"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-frits-pirard-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Frits Pirard",
+      "alias": [
+        "Pirard"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-gerrit-solleveld-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Gerrit Solleveld",
+      "alias": [
+        "Solleveld"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-gert-jan-theunisse-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Gert-Jan Theunisse",
+      "alias": [
+        "Theunisse"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-gianni-bugno-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Gianni Bugno",
+      "alias": [
+        "Bugno"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-gilbert-glaus-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Gilbert Glaus",
+      "alias": [
+        "Glaus"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-giovanni-fidanza-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giovanni Fidanza",
+      "alias": [
+        "Fidanza"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-henri-manders-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Henri Manders",
+      "alias": [
+        "Manders"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-herman-frison-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Herman Frison",
+      "alias": [
+        "Frison"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jacques-michaud-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jacques Michaud",
+      "alias": [
+        "Michaud"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jean-louis-gauthier-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-Louis Gauthier",
+      "alias": [
+        "Gauthier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jeff-pierce-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Jeff Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jerome-simon-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jérôme Simon",
+      "alias": [
+        "Simon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-joel-pelier-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Joël Pelier",
+      "alias": [
+        "Pelier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-johan-lammerts-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Johan Lammerts",
+      "alias": [
+        "Lammerts"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-johnny-weltz-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Johnny Weltz",
+      "alias": [
+        "Weltz"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-j-rgen-vagn-pedersen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Jørgen Vagn Pedersen",
+      "alias": [
+        "Pedersen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-jose-angel-sarrapio-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Ángel Sarrapio",
+      "alias": [
+        "Sarrapio"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-joseph-deschoenmaecker-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Joseph Deschoenmaecker",
+      "alias": [
+        "Deschoenmaecker"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-juan-martinez-oliver-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Martínez Oliver",
+      "alias": [
+        "Oliver"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-julian-gorospe-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Julián Gorospe",
+      "alias": [
+        "Gorospe"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-kim-andersen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Kim Andersen",
+      "alias": [
+        "Andersen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-la-vie-claire-wonder-radar-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "La Vie Claire-Wonder-Radar",
+      "alias": [
+        "Claire-Wonder-Radar"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-laudelino-cubino-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Laudelino Cubino",
+      "alias": [
+        "Cubino"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-ludo-loos-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Ludo Loos",
+      "alias": [
+        "Loos"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-ludwig-wijnants-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Ludwig Wijnants",
+      "alias": [
+        "Wijnants"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-maarten-ducrot-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Maarten Ducrot",
+      "alias": [
+        "Ducrot"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-manuel-jorge-dominguez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Manuel Jorge Domínguez",
+      "alias": [
+        "Domínguez"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-marc-madiot-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Marc Madiot",
+      "alias": [
+        "Madiot"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-marc-sergeant-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Marc Sergeant",
+      "alias": [
+        "Sergeant"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-mariano-martinez-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Mariano Martinez",
+      "alias": [
+        "Martinez"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-martial-gayant-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Martial Gayant",
+      "alias": [
+        "Gayant"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-martin-earley-irl",
+      "indices": [
+        "IRL",
+        "1 victoire"
+      ],
+      "affichee": "Martin Earley",
+      "alias": [
+        "Earley"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-massimo-ghirotto-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Massimo Ghirotto",
+      "alias": [
+        "Ghirotto"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-mathieu-hermans-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Mathieu Hermans",
+      "alias": [
+        "Hermans"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-michel-laurent-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Michel Laurent",
+      "alias": [
+        "Laurent"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-miguel-indurain-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-nico-verhoeven-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Nico Verhoeven",
+      "alias": [
+        "Verhoeven"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-niki-ruttimann-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Niki Rüttimann",
+      "alias": [
+        "Rüttimann"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-panasonic-isostar-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Panasonic-Isostar",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pascal-jules-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pascal Jules",
+      "alias": [
+        "Jules"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pascal-poisson-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pascal Poisson",
+      "alias": [
+        "Poisson"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pascal-richard-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Pascal Richard",
+      "alias": [
+        "Richard"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pascal-simon-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pascal Simon",
+      "alias": [
+        "Simon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-paulo-ferreira-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "Paulo Ferreira",
+      "alias": [
+        "Ferreira"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pello-ruiz-cabestany-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Pello Ruiz Cabestany",
+      "alias": [
+        "Cabestany"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-phil-anderson-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Phil Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-philippe-chevallier-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Philippe Chevallier",
+      "alias": [
+        "Chevallier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-philippe-leleu-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Philippe Leleu",
+      "alias": [
+        "Leleu"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pierre-le-bigaut-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pierre Le Bigaut",
+      "alias": [
+        "Bigaut",
+        "Le Bigaut"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pierre-henri-mentheour-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pierre-Henri Menthéour",
+      "alias": [
+        "Menthéour"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-pierre-raymond-villemiane-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pierre-Raymond Villemiane",
+      "alias": [
+        "Villemiane"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-raul-alcala-mex",
+      "indices": [
+        "MEX",
+        "1 victoire"
+      ],
+      "affichee": "Raúl Alcalá",
+      "alias": [
+        "Alcalá"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-raymond-martin-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Raymond Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-regis-simon-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Régis Simon",
+      "alias": [
+        "Simon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-renault-elf-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Renault-Elf",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-rene-martens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "René Martens",
+      "alias": [
+        "Martens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-riccardo-magrini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Riccardo Magrini",
+      "alias": [
+        "Magrini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-robert-alban-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Robert Alban",
+      "alias": [
+        "Alban"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-rudy-dhaenens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Rudy Dhaenens",
+      "alias": [
+        "Dhaenens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-rudy-pevenage-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Rudy Pevenage",
+      "alias": [
+        "Pevenage"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-sean-yates-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Sean Yates",
+      "alias": [
+        "Yates"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-serge-demierre-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Serge Demierre",
+      "alias": [
+        "Demierre"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-stefan-mutter-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Stefan Mutter",
+      "alias": [
+        "Mutter"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-steve-bauer-can",
+      "indices": [
+        "CAN",
+        "1 victoire"
+      ],
+      "affichee": "Steve Bauer",
+      "alias": [
+        "Bauer"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-super-u-raleigh-fiat-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Super U-Raleigh-Fiat",
+      "alias": [
+        "U-Raleigh-Fiat"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-systeme-u-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Système U",
+      "alias": [
+        "U"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-ti-raleigh-campagnolo-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Ti-Raleigh-Campagnolo",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-urs-freuler-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Urs Freuler",
+      "alias": [
+        "Freuler"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989-vincent-barteau-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Vincent Barteau",
+      "alias": [
+        "Barteau"
+      ]
+    }
+  ],
+  "sous_categorie": "tour-de-france"
+}

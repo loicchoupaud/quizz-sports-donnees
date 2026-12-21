@@ -1,0 +1,177 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "velo-wt-equipes-2022",
+  "categorie": "equipes-world-tour",
+  "titre": "Équipes World Tour - Saison 2022",
+  "type_indice": "Pays",
+  "question": "Cite les équipes de première division UCI (World Tour) de la saison 2022",
+  "jusqu_a_edition": "2022",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (liste des équipes cyclistes UCI WorldTeam)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-wt-equipes-2022-ag2r-citroen-team",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AG2R Citroën Team",
+      "alias": [
+        "AG2R Citroën"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2022-astana-qazaqstan-team",
+      "indices": [
+        "KAZ"
+      ],
+      "affichee": "Astana Qazaqstan Team",
+      "alias": [
+        "Astana Qazaqstan"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2022-bahrain-victorious",
+      "indices": [
+        "BHR"
+      ],
+      "affichee": "Bahrain Victorious",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-bora-hansgrohe",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bora-Hansgrohe",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-cofidis",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Cofidis",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-ef-education-easypost",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "EF Education-EasyPost",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-groupama-fdj",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Groupama-FDJ",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-ineos-grenadiers",
+      "indices": [
+        "GBR"
+      ],
+      "affichee": "Ineos Grenadiers",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-intermarche-wanty-gobert-materiaux",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Intermarché-Wanty-Gobert Matériaux",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-israel-premier-tech",
+      "indices": [
+        "ISR"
+      ],
+      "affichee": "Israel-Premier Tech",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-jumbo-visma",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Jumbo-Visma",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-lotto-soudal",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Lotto-Soudal",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-movistar-team",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Movistar Team",
+      "alias": [
+        "Movistar"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2022-quick-step-alpha-vinyl-team",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Quick-Step Alpha Vinyl Team",
+      "alias": [
+        "Quick-Step Alpha Vinyl"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2022-team-bikeexchange-jayco",
+      "indices": [
+        "AUS"
+      ],
+      "affichee": "Team BikeExchange Jayco",
+      "alias": [
+        "BikeExchange Jayco"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2022-team-dsm",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Team DSM",
+      "alias": [
+        "DSM"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2022-trek-segafredo",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "Trek-Segafredo",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2022-uae-team-emirates",
+      "indices": [
+        "UAE"
+      ],
+      "affichee": "UAE Team Emirates",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "equipes-par-saison"
+}

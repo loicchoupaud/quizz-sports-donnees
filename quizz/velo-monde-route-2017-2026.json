@@ -1,0 +1,133 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monde-route-2017-2026",
+  "categorie": "mondiaux-jo",
+  "titre": "Championnats du monde - Course en ligne 2017-2026",
+  "type_indice": "Année, pays",
+  "question": "Cite les champions du monde de la course en ligne, année par année, de 2017 à 2026 (une ligne par titre)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (championnats du monde de cyclisme sur route)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monde-route-2017-2026-2017",
+      "indices": [
+        "2017",
+        "SVK"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2018",
+      "indices": [
+        "2018",
+        "ESP"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2019",
+      "indices": [
+        "2019",
+        "DEN"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2020",
+      "indices": [
+        "2020",
+        "FRA"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2021",
+      "indices": [
+        "2021",
+        "FRA"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2022",
+      "indices": [
+        "2022",
+        "BEL"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2023",
+      "indices": [
+        "2023",
+        "NED"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2024",
+      "indices": [
+        "2024",
+        "SVN"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2025",
+      "indices": [
+        "2025",
+        "SVN"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ]
+    },
+    {
+      "id": "velo-monde-route-2017-2026-2026",
+      "indices": [
+        "2026",
+        "USA"
+      ],
+      "affichee": "Brandon McNulty",
+      "alias": [
+        "McNulty"
+      ]
+    }
+  ],
+  "sous_categorie": "championnats-du-monde"
+}

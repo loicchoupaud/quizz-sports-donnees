@@ -1,0 +1,623 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-giro-classement-1940-1949",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie - Top 10 du classement général 1940-1949",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers du classement général final du Tour d’Italie, édition par édition, de 1940 à 1949 (places retirées pour dopage absentes : Tour de France 1999 à 2005, 1re place non attribuée ; éditions non courues ou sans classement complet absentes)",
+  "jusqu_a_edition": "1949",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Italie AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-classement-1940-1949-1940-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Enrico Mollo",
+      "alias": [
+        "Mollo"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giordano Cottur",
+      "alias": [
+        "Cottur"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Mario Vicini",
+      "alias": [
+        "Vicini"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Severino Canavesi",
+      "alias": [
+        "Canavesi"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Ezio Cecchi",
+      "alias": [
+        "Cecchi"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Walter Generati",
+      "alias": [
+        "Generati"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Giovanni De Stefanis",
+      "alias": [
+        "Stefanis",
+        "De Stefanis"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1940-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Settimio Simonini",
+      "alias": [
+        "Simonini"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Vito Ortelli",
+      "alias": [
+        "Ortelli"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Salvatore Crippa",
+      "alias": [
+        "Crippa"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Aldo Ronconi",
+      "alias": [
+        "Ronconi"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Giulio Bresci",
+      "alias": [
+        "Bresci"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Ezio Cecchi",
+      "alias": [
+        "Cecchi"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Giordano Cottur",
+      "alias": [
+        "Cottur"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Alfredo Martini",
+      "alias": [
+        "Martini"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1946-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Primo Volpi",
+      "alias": [
+        "Volpi"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giulio Bresci",
+      "alias": [
+        "Bresci"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Ezio Cecchi",
+      "alias": [
+        "Cecchi"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Sylvère Maes",
+      "alias": [
+        "Maes"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Alfredo Martini",
+      "alias": [
+        "Martini"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Mario Vicini",
+      "alias": [
+        "Vicini"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Salvatore Crippa",
+      "alias": [
+        "Crippa"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Fiorenzo Magni",
+      "alias": [
+        "Magni"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1947-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Angelo Menon",
+      "alias": [
+        "Menon"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Fiorenzo Magni",
+      "alias": [
+        "Magni"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Ezio Cecchi",
+      "alias": [
+        "Cecchi"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giordano Cottur",
+      "alias": [
+        "Cottur"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Vito Ortelli",
+      "alias": [
+        "Ortelli"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Primo Volpi",
+      "alias": [
+        "Volpi"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Angelo Brignole",
+      "alias": [
+        "Brignole"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Giulio Bresci",
+      "alias": [
+        "Bresci"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Serafino Biagioni",
+      "alias": [
+        "Biagioni"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1948-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Alfredo Martini",
+      "alias": [
+        "Martini"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giordano Cottur",
+      "alias": [
+        "Cottur"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Adolfo Leoni",
+      "alias": [
+        "Leoni"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Giancarlo Astrua",
+      "alias": [
+        "Astrua"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Alfredo Martini",
+      "alias": [
+        "Martini"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Giulio Bresci",
+      "alias": [
+        "Bresci"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Serafino Biagioni",
+      "alias": [
+        "Biagioni"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Nedo Logli",
+      "alias": [
+        "Logli"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-giro-classement-1940-1949-1949-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Silvio Pedroni",
+      "alias": [
+        "Pedroni"
+      ],
+      "section": "1949"
+    }
+  ],
+  "sous_categorie": "tour-d-italie"
+}

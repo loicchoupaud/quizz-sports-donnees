@@ -1,0 +1,175 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "velo-giro-pays-vainqueurs",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie - Pays des vainqueurs",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont un coureur a remporté le classement général du Tour d’Italie, avec leur nombre de victoires",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du Tour d’Italie)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-pays-vainqueurs-ITA",
+      "indices": [
+        "69 victoires"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-BEL",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-FRA",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-ESP",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-GBR",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Royaume-Uni",
+      "alias": [
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-RUS",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-SUI",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-COL",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Colombie",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-LUX",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Luxembourg",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-SVN",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Slovénie",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-AUS",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-CAN",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Canada",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-DEN",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-ECU",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Équateur",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-USA",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-IRL",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Irlande",
+      "alias": [
+        "République d'Irlande",
+        "Eire"
+      ]
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-NED",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "velo-giro-pays-vainqueurs-SWE",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "tour-d-italie"
+}

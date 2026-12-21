@@ -1,0 +1,863 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tdf-classement-1903-1909",
+  "categorie": "grands-tours",
+  "titre": "Tour de France - Top 10 du classement général 1903-1909",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers du classement général final du Tour de France, édition par édition, de 1903 à 1909 (places retirées pour dopage absentes : Tour de France 1999 à 2005, 1re place non attribuée ; éditions non courues ou sans classement complet absentes)",
+  "jusqu_a_edition": "1909",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour de France AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Maurice Garin",
+      "alias": [
+        "Garin"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Lucien Pothier",
+      "alias": [
+        "Pothier"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Fernand Augereau",
+      "alias": [
+        "Augereau"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Rodolfo Muller",
+      "alias": [
+        "Muller"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Jean Fischer",
+      "alias": [
+        "Fischer"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Marcel Kerff",
+      "alias": [
+        "Kerff"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Julien Lootens",
+      "alias": [
+        "Lootens"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Gustave Pasquier",
+      "alias": [
+        "Pasquier"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "François Beaugendre",
+      "alias": [
+        "Beaugendre"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1903-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Aloïs Catteau",
+      "alias": [
+        "Catteau"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Henri Cornet",
+      "alias": [
+        "Cornet"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Jean-Baptiste Dortignacq",
+      "alias": [
+        "Dortignacq"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Aloïs Catteau",
+      "alias": [
+        "Catteau"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Jean Dargassies",
+      "alias": [
+        "Dargassies"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Julien Maitron",
+      "alias": [
+        "Maitron"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Auguste Daumain",
+      "alias": [
+        "Daumain"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Louis Coolset",
+      "alias": [
+        "Coolset"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Achille Colas",
+      "alias": [
+        "Colas"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "René Saget",
+      "alias": [
+        "Saget"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1904-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Gustave Drioul",
+      "alias": [
+        "Drioul"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Louis Trousselier",
+      "alias": [
+        "Trousselier"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Hippolyte Aucouturier",
+      "alias": [
+        "Aucouturier"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Jean-Baptiste Dortignacq",
+      "alias": [
+        "Dortignacq"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Émile Georget",
+      "alias": [
+        "Georget"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Lucien Petit-Breton",
+      "alias": [
+        "Petit-Breton"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Augustin Ringeval",
+      "alias": [
+        "Ringeval"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Paul Chauvet",
+      "alias": [
+        "Chauvet"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Philippe Pautrat",
+      "alias": [
+        "Pautrat"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Julien Maitron",
+      "alias": [
+        "Maitron"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1905-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Julien Gabory",
+      "alias": [
+        "Gabory"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "René Pottier",
+      "alias": [
+        "Pottier"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Georges Passerieu",
+      "alias": [
+        "Passerieu"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Louis Trousselier",
+      "alias": [
+        "Trousselier"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Lucien Petit-Breton",
+      "alias": [
+        "Petit-Breton"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Émile Georget",
+      "alias": [
+        "Georget"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-6",
+      "indices": [
+        "BEL",
+        "6e"
+      ],
+      "affichee": "Aloïs Catteau",
+      "alias": [
+        "Catteau"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Édouard Wattelier",
+      "alias": [
+        "Wattelier"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Léon Georget",
+      "alias": [
+        "Georget"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Eugène Christophe",
+      "alias": [
+        "Christophe"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1906-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Antony Wattelier",
+      "alias": [
+        "Wattelier"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Lucien Petit-Breton",
+      "alias": [
+        "Petit-Breton"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Gustave Garrigou",
+      "alias": [
+        "Garrigou"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Émile Georget",
+      "alias": [
+        "Georget"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Georges Passerieu",
+      "alias": [
+        "Passerieu"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "François Beaugendre",
+      "alias": [
+        "Beaugendre"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Eberardo Pavesi",
+      "alias": [
+        "Pavesi"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-7",
+      "indices": [
+        "LUX",
+        "7e"
+      ],
+      "affichee": "François Faber",
+      "alias": [
+        "Faber"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Augustin Ringeval",
+      "alias": [
+        "Ringeval"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Aloïs Catteau",
+      "alias": [
+        "Catteau"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1907-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Ferdinand Payan",
+      "alias": [
+        "Payan"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Lucien Petit-Breton",
+      "alias": [
+        "Petit-Breton"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-2",
+      "indices": [
+        "LUX",
+        "2e"
+      ],
+      "affichee": "François Faber",
+      "alias": [
+        "Faber"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Georges Passerieu",
+      "alias": [
+        "Passerieu"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Gustave Garrigou",
+      "alias": [
+        "Garrigou"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Luigi Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Georges Paulmier",
+      "alias": [
+        "Paulmier"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Georges Fleury",
+      "alias": [
+        "Fleury"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Henri Cornet",
+      "alias": [
+        "Cornet"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Marcel Godivier",
+      "alias": [
+        "Godivier"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1908-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Giovanni Rossignoli",
+      "alias": [
+        "Rossignoli"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-1",
+      "indices": [
+        "LUX",
+        "1er"
+      ],
+      "affichee": "François Faber",
+      "alias": [
+        "Faber"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Gustave Garrigou",
+      "alias": [
+        "Garrigou"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Jean Alavoine",
+      "alias": [
+        "Alavoine"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Paul Duboc",
+      "alias": [
+        "Duboc"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-5",
+      "indices": [
+        "BEL",
+        "5e"
+      ],
+      "affichee": "Cyrille Van Hauwaert",
+      "alias": [
+        "Hauwaert",
+        "Van Hauwaert"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Ernest Paul",
+      "alias": [
+        "Paul"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Constant Ménager",
+      "alias": [
+        "Ménager"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Louis Trousselier",
+      "alias": [
+        "Trousselier"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Eugène Christophe",
+      "alias": [
+        "Christophe"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-tdf-classement-1903-1909-1909-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Aldo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "1909"
+    }
+  ],
+  "sous_categorie": "tour-de-france"
+}

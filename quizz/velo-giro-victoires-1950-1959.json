@@ -1,0 +1,911 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-giro-victoires-1950-1959",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie - Victoires d’étape 1950-1959",
+  "type_indice": "Pays, victoires",
+  "question": "Cite les coureurs qui ont gagné au moins une étape du Tour d’Italie de 1950 à 1959, avec leur nombre de victoires d’étape",
+  "jusqu_a_edition": "1959",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Italie AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-victoires-1950-1959-rik-van-steenbergen-bel",
+      "indices": [
+        "BEL",
+        "15 victoires"
+      ],
+      "affichee": "Rik Van Steenbergen",
+      "alias": [
+        "Steenbergen",
+        "Van Steenbergen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-miguel-poblet-esp",
+      "indices": [
+        "ESP",
+        "14 victoires"
+      ],
+      "affichee": "Miguel Poblet",
+      "alias": [
+        "Poblet"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-fausto-coppi-ita",
+      "indices": [
+        "ITA",
+        "10 victoires"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-charly-gaul-lux",
+      "indices": [
+        "LUX",
+        "9 victoires"
+      ],
+      "affichee": "Charly Gaul",
+      "alias": [
+        "Gaul"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-alessandro-fantini-ita",
+      "indices": [
+        "ITA",
+        "7 victoires"
+      ],
+      "affichee": "Alessandro Fantini",
+      "alias": [
+        "Fantini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-giorgio-albani-ita",
+      "indices": [
+        "ITA",
+        "7 victoires"
+      ],
+      "affichee": "Giorgio Albani",
+      "alias": [
+        "Albani"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-hugo-koblet-sui",
+      "indices": [
+        "SUI",
+        "7 victoires"
+      ],
+      "affichee": "Hugo Koblet",
+      "alias": [
+        "Koblet"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-antonio-bevilacqua-ita",
+      "indices": [
+        "ITA",
+        "6 victoires"
+      ],
+      "affichee": "Antonio Bevilacqua",
+      "alias": [
+        "Bevilacqua"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-nino-defilippis-ita",
+      "indices": [
+        "ITA",
+        "6 victoires"
+      ],
+      "affichee": "Nino Defilippis",
+      "alias": [
+        "Defilippis"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-ercole-baldini-ita",
+      "indices": [
+        "ITA",
+        "5 victoires"
+      ],
+      "affichee": "Ercole Baldini",
+      "alias": [
+        "Baldini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-fiorenzo-magni-ita",
+      "indices": [
+        "ITA",
+        "5 victoires"
+      ],
+      "affichee": "Fiorenzo Magni",
+      "alias": [
+        "Magni"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-gastone-nencini-ita",
+      "indices": [
+        "ITA",
+        "5 victoires"
+      ],
+      "affichee": "Gastone Nencini",
+      "alias": [
+        "Nencini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-giuseppe-minardi-ita",
+      "indices": [
+        "ITA",
+        "5 victoires"
+      ],
+      "affichee": "Giuseppe Minardi",
+      "alias": [
+        "Minardi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-giovanni-corrieri-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Giovanni Corrieri",
+      "alias": [
+        "Corrieri"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-oreste-conte-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Oreste Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-pasquale-fornara-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Pasquale Fornara",
+      "alias": [
+        "Fornara"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-rik-van-looy-bel",
+      "indices": [
+        "BEL",
+        "4 victoires"
+      ],
+      "affichee": "Rik Van Looy",
+      "alias": [
+        "Looy",
+        "Van Looy"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-rino-benedetti-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Rino Benedetti",
+      "alias": [
+        "Benedetti"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-alfredo-sabbadin-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Alfredo Sabbadin",
+      "alias": [
+        "Sabbadin"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-angelo-conterno-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Angelo Conterno",
+      "alias": [
+        "Conterno"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-annibale-brasola-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Annibale Brasola",
+      "alias": [
+        "Brasola"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-bruno-monti-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Bruno Monti",
+      "alias": [
+        "Monti"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-giancarlo-astrua-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Giancarlo Astrua",
+      "alias": [
+        "Astrua"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-luciano-maggini-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Luciano Maggini",
+      "alias": [
+        "Maggini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-pietro-giudici-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Pietro Giudici",
+      "alias": [
+        "Giudici"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-wout-wagtmans-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Wout Wagtmans",
+      "alias": [
+        "Wagtmans"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-adolfo-leoni-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Adolfo Leoni",
+      "alias": [
+        "Leoni"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-arrigo-padovan-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Arrigo Padovan",
+      "alias": [
+        "Padovan"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-bianchi-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Bianchi",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-fritz-schar-sui",
+      "indices": [
+        "SUI",
+        "2 victoires"
+      ],
+      "affichee": "Fritz Schär",
+      "alias": [
+        "Schär"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-jacques-anquetil-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-louison-bobet-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Louison Bobet",
+      "alias": [
+        "Bobet"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-pierino-baffi-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Pierino Baffi",
+      "alias": [
+        "Baffi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-vito-favero-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Vito Favero",
+      "alias": [
+        "Favero"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-adolfo-grosso-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Adolfo Grosso",
+      "alias": [
+        "Grosso"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-albino-crespi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Albino Crespi",
+      "alias": [
+        "Crespi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-alfredo-martini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alfredo Martini",
+      "alias": [
+        "Martini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-alfredo-pasotti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alfredo Pasotti",
+      "alias": [
+        "Pasotti"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-andre-vlayen-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "André Vlayen",
+      "alias": [
+        "Vlayen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-angelo-menon-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Angelo Menon",
+      "alias": [
+        "Menon"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-antonin-rolland-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Antonin Rolland",
+      "alias": [
+        "Rolland"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-antonino-catalano-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Antonino Catalano",
+      "alias": [
+        "Catalano"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-armando-pellegrini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Armando Pellegrini",
+      "alias": [
+        "Pellegrini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-bernardo-ruiz-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Bernardo Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-bruno-tognaccini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Bruno Tognaccini",
+      "alias": [
+        "Tognaccini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-carlo-clerici-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Carlo Clerici",
+      "alias": [
+        "Clerici"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-cleto-maule-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Cleto Maule",
+      "alias": [
+        "Maule"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-desire-keteleer-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Désiré Keteleer",
+      "alias": [
+        "Keteleer"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-donato-piazza-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Donato Piazza",
+      "alias": [
+        "Piazza"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-ettore-milano-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ettore Milano",
+      "alias": [
+        "Milano"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-federico-bahamontes-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Federico Bahamontes",
+      "alias": [
+        "Bahamontes"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-franco-franchi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Franco Franchi",
+      "alias": [
+        "Franchi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-gino-bartali-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-giovanni-pettinati-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giovanni Pettinati",
+      "alias": [
+        "Pettinati"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-giovannino-assirelli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giovannino Assirelli",
+      "alias": [
+        "Assirelli"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-guido-boni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Guido Boni",
+      "alias": [
+        "Boni"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-guido-carlesi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Guido Carlesi",
+      "alias": [
+        "Carlesi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-guido-de-santi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Guido De Santi",
+      "alias": [
+        "Santi",
+        "De Santi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-guido-messina-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Guido Messina",
+      "alias": [
+        "Messina"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-hilaire-couvreur-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Hilaire Couvreur",
+      "alias": [
+        "Couvreur"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-jan-nolten-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jan Nolten",
+      "alias": [
+        "Nolten"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-jean-dotto-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean Dotto",
+      "alias": [
+        "Dotto"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-leo-chlorodont-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Leo-Chlorodont",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-luciano-frosini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Luciano Frosini",
+      "alias": [
+        "Frosini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-luigi-casola-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Luigi Casola",
+      "alias": [
+        "Casola"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-mario-baroni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Mario Baroni",
+      "alias": [
+        "Baroni"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-mario-fazio-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Mario Fazio",
+      "alias": [
+        "Fazio"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-mauro-gianneschi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Mauro Gianneschi",
+      "alias": [
+        "Gianneschi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-michel-stolker-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Michel Stolker",
+      "alias": [
+        "Stolker"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-olimpio-bizzi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Olimpio Bizzi",
+      "alias": [
+        "Bizzi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-pietro-nascimbene-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Pietro Nascimbene",
+      "alias": [
+        "Nascimbene"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-raffaele-marcoli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Raffaele Marcoli",
+      "alias": [
+        "Marcoli"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-rodolfo-falzoni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Rodolfo Falzoni",
+      "alias": [
+        "Falzoni"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-rolf-graf-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Rolf Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-salvador-botella-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Salvador Botella",
+      "alias": [
+        "Botella"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-serafino-biagioni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Serafino Biagioni",
+      "alias": [
+        "Biagioni"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-silvano-ciampi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Silvano Ciampi",
+      "alias": [
+        "Ciampi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-torpado-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Torpado",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-vincenzo-zucconelli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Vincenzo Zucconelli",
+      "alias": [
+        "Zucconelli"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-willy-vannitsen-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Willy Vannitsen",
+      "alias": [
+        "Vannitsen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959-wim-van-est-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Wim van Est",
+      "alias": [
+        "Est",
+        "van Est"
+      ]
+    }
+  ],
+  "sous_categorie": "tour-d-italie"
+}

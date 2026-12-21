@@ -1,0 +1,187 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "velo-wt-equipes-2020",
+  "categorie": "equipes-world-tour",
+  "titre": "Équipes World Tour - Saison 2020",
+  "type_indice": "Pays",
+  "question": "Cite les équipes de première division UCI (World Tour) de la saison 2020",
+  "jusqu_a_edition": "2020",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (liste des équipes cyclistes UCI WorldTeam)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-wt-equipes-2020-ag2r-la-mondiale",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AG2R La Mondiale",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-astana-pro-team",
+      "indices": [
+        "KAZ"
+      ],
+      "affichee": "Astana Pro Team",
+      "alias": [
+        "Astana"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2020-bahrain-mclaren",
+      "indices": [
+        "BHR"
+      ],
+      "affichee": "Bahrain-McLaren",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-bora-hansgrohe",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bora-Hansgrohe",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-ccc-team",
+      "indices": [
+        "POL"
+      ],
+      "affichee": "CCC Team",
+      "alias": [
+        "CCC"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2020-cofidis",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Cofidis",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-deceuninck-quick-step",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Deceuninck-Quick Step",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-ef-pro-cycling",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "EF Pro Cycling",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-groupama-fdj",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Groupama-FDJ",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-israel-start-up-nation",
+      "indices": [
+        "ISR"
+      ],
+      "affichee": "Israel Start-Up Nation",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-lotto-soudal",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Lotto-Soudal",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-mitchelton-scott",
+      "indices": [
+        "AUS"
+      ],
+      "affichee": "Mitchelton-Scott",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-movistar-team",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Movistar Team",
+      "alias": [
+        "Movistar"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2020-ntt-pro-cycling",
+      "indices": [
+        "RSA"
+      ],
+      "affichee": "NTT Pro Cycling",
+      "alias": [
+        "NTT"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2020-team-ineos-team-ineos-grenadiers",
+      "indices": [
+        "GBR"
+      ],
+      "affichee": "Team Ineos/Team Ineos Grenadiers",
+      "alias": [
+        "Ineos/Team Ineos Grenadiers"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2020-team-jumbo-visma",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Team Jumbo-Visma",
+      "alias": [
+        "Jumbo-Visma"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2020-team-sunweb",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Team Sunweb",
+      "alias": [
+        "Sunweb"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2020-trek-segafredo",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "Trek-Segafredo",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2020-uae-team-emirates",
+      "indices": [
+        "UAE"
+      ],
+      "affichee": "UAE Team Emirates",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "equipes-par-saison"
+}

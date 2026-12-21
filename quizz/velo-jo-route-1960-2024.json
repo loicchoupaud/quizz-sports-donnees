@@ -1,0 +1,639 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-jo-route-1960-2024",
+  "categorie": "mondiaux-jo",
+  "titre": "Jeux olympiques - Course en ligne 1960-2024",
+  "type_indice": "Pays, médaille",
+  "question": "Cite les trois médaillés olympiques de la course en ligne, édition par édition, de 1960 à 2024 (médailles retirées ou non décernées : « Non attribuée »)",
+  "jusqu_a_edition": "2024",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (liste des médaillés olympiques masculins en cyclisme)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-jo-route-1960-2024-rome-1960-1",
+      "indices": [
+        "URS",
+        "Or"
+      ],
+      "affichee": "Viktor Kapitonov",
+      "alias": [
+        "Kapitonov"
+      ],
+      "section": "Rome 1960"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-rome-1960-2",
+      "indices": [
+        "ITA",
+        "Argent"
+      ],
+      "affichee": "Livio Trapè",
+      "alias": [
+        "Trapè"
+      ],
+      "section": "Rome 1960"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-rome-1960-3",
+      "indices": [
+        "BEL",
+        "Bronze"
+      ],
+      "affichee": "Willy Vanden Berghen",
+      "alias": [
+        "Berghen"
+      ],
+      "section": "Rome 1960"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-tokyo-1964-1",
+      "indices": [
+        "ITA",
+        "Or"
+      ],
+      "affichee": "Mario Zanin",
+      "alias": [
+        "Zanin"
+      ],
+      "section": "Tokyo 1964"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-tokyo-1964-2",
+      "indices": [
+        "DEN",
+        "Argent"
+      ],
+      "affichee": "Kjell Rodian",
+      "alias": [
+        "Rodian"
+      ],
+      "section": "Tokyo 1964"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-tokyo-1964-3",
+      "indices": [
+        "BEL",
+        "Bronze"
+      ],
+      "affichee": "Walter Godefroot",
+      "alias": [
+        "Godefroot"
+      ],
+      "section": "Tokyo 1964"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-mexico-1968-1",
+      "indices": [
+        "ITA",
+        "Or"
+      ],
+      "affichee": "Pierfranco Vianelli",
+      "alias": [
+        "Vianelli"
+      ],
+      "section": "Mexico 1968"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-mexico-1968-2",
+      "indices": [
+        "DEN",
+        "Argent"
+      ],
+      "affichee": "Leif Mortensen",
+      "alias": [
+        "Mortensen"
+      ],
+      "section": "Mexico 1968"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-mexico-1968-3",
+      "indices": [
+        "SWE",
+        "Bronze"
+      ],
+      "affichee": "Gösta Pettersson",
+      "alias": [
+        "Pettersson"
+      ],
+      "section": "Mexico 1968"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-munich-1972-1",
+      "indices": [
+        "NED",
+        "Or"
+      ],
+      "affichee": "Hennie Kuiper",
+      "alias": [
+        "Kuiper"
+      ],
+      "section": "Munich 1972"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-munich-1972-2",
+      "indices": [
+        "AUS",
+        "Argent"
+      ],
+      "affichee": "Clyde Sefton",
+      "alias": [
+        "Sefton"
+      ],
+      "section": "Munich 1972"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-munich-1972-3",
+      "indices": [
+        "—",
+        "Bronze"
+      ],
+      "affichee": "Non attribuée",
+      "alias": [
+        "Non attribué",
+        "Pas de médaillé",
+        "Aucun",
+        "Personne"
+      ],
+      "section": "Munich 1972"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-montreal-1976-1",
+      "indices": [
+        "SWE",
+        "Or"
+      ],
+      "affichee": "Bernt Johansson",
+      "alias": [
+        "Johansson"
+      ],
+      "section": "Montréal 1976"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-montreal-1976-2",
+      "indices": [
+        "ITA",
+        "Argent"
+      ],
+      "affichee": "Giuseppe Martinelli",
+      "alias": [
+        "Martinelli"
+      ],
+      "section": "Montréal 1976"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-montreal-1976-3",
+      "indices": [
+        "POL",
+        "Bronze"
+      ],
+      "affichee": "Mieczysław Nowicki",
+      "alias": [
+        "Nowicki"
+      ],
+      "section": "Montréal 1976"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-moscou-1980-1",
+      "indices": [
+        "URS",
+        "Or"
+      ],
+      "affichee": "Sergueï Soukhoroutchenkov",
+      "alias": [
+        "Soukhoroutchenkov"
+      ],
+      "section": "Moscou 1980"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-moscou-1980-2",
+      "indices": [
+        "POL",
+        "Argent"
+      ],
+      "affichee": "Czesław Lang",
+      "alias": [
+        "Lang"
+      ],
+      "section": "Moscou 1980"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-moscou-1980-3",
+      "indices": [
+        "URS",
+        "Bronze"
+      ],
+      "affichee": "Youri Barinov",
+      "alias": [
+        "Barinov"
+      ],
+      "section": "Moscou 1980"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-los-angeles-1984-1",
+      "indices": [
+        "USA",
+        "Or"
+      ],
+      "affichee": "Alexi Grewal",
+      "alias": [
+        "Grewal"
+      ],
+      "section": "Los Angeles 1984"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-los-angeles-1984-2",
+      "indices": [
+        "CAN",
+        "Argent"
+      ],
+      "affichee": "Steve Bauer",
+      "alias": [
+        "Bauer"
+      ],
+      "section": "Los Angeles 1984"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-los-angeles-1984-3",
+      "indices": [
+        "NOR",
+        "Bronze"
+      ],
+      "affichee": "Dag Otto Lauritzen",
+      "alias": [
+        "Lauritzen"
+      ],
+      "section": "Los Angeles 1984"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-seoul-1988-1",
+      "indices": [
+        "GER",
+        "Or"
+      ],
+      "affichee": "Olaf Ludwig",
+      "alias": [
+        "Ludwig"
+      ],
+      "section": "Séoul 1988"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-seoul-1988-2",
+      "indices": [
+        "GER",
+        "Argent"
+      ],
+      "affichee": "Bernd Gröne",
+      "alias": [
+        "Gröne"
+      ],
+      "section": "Séoul 1988"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-seoul-1988-3",
+      "indices": [
+        "GER",
+        "Bronze"
+      ],
+      "affichee": "Christian Henn",
+      "alias": [
+        "Henn"
+      ],
+      "section": "Séoul 1988"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-barcelone-1992-1",
+      "indices": [
+        "ITA",
+        "Or"
+      ],
+      "affichee": "Fabio Casartelli",
+      "alias": [
+        "Casartelli"
+      ],
+      "section": "Barcelone 1992"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-barcelone-1992-2",
+      "indices": [
+        "NED",
+        "Argent"
+      ],
+      "affichee": "Erik Dekker",
+      "alias": [
+        "Dekker"
+      ],
+      "section": "Barcelone 1992"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-barcelone-1992-3",
+      "indices": [
+        "LVA",
+        "Bronze"
+      ],
+      "affichee": "Dainis Ozols",
+      "alias": [
+        "Ozols"
+      ],
+      "section": "Barcelone 1992"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-atlanta-1996-1",
+      "indices": [
+        "SUI",
+        "Or"
+      ],
+      "affichee": "Pascal Richard",
+      "alias": [
+        "Richard"
+      ],
+      "section": "Atlanta 1996"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-atlanta-1996-2",
+      "indices": [
+        "DEN",
+        "Argent"
+      ],
+      "affichee": "Rolf Sørensen",
+      "alias": [
+        "Sørensen"
+      ],
+      "section": "Atlanta 1996"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-atlanta-1996-3",
+      "indices": [
+        "GBR",
+        "Bronze"
+      ],
+      "affichee": "Max Sciandri",
+      "alias": [
+        "Sciandri"
+      ],
+      "section": "Atlanta 1996"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-sydney-2000-1",
+      "indices": [
+        "GER",
+        "Or"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ],
+      "section": "Sydney 2000"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-sydney-2000-2",
+      "indices": [
+        "KAZ",
+        "Argent"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ],
+      "section": "Sydney 2000"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-sydney-2000-3",
+      "indices": [
+        "GER",
+        "Bronze"
+      ],
+      "affichee": "Andreas Klöden",
+      "alias": [
+        "Klöden"
+      ],
+      "section": "Sydney 2000"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-athenes-2004-1",
+      "indices": [
+        "ITA",
+        "Or"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "Athènes 2004"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-athenes-2004-2",
+      "indices": [
+        "POR",
+        "Argent"
+      ],
+      "affichee": "Sérgio Paulinho",
+      "alias": [
+        "Paulinho"
+      ],
+      "section": "Athènes 2004"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-athenes-2004-3",
+      "indices": [
+        "BEL",
+        "Bronze"
+      ],
+      "affichee": "Axel Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "Athènes 2004"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-pekin-2008-1",
+      "indices": [
+        "ESP",
+        "Or"
+      ],
+      "affichee": "Samuel Sánchez",
+      "alias": [
+        "Sánchez"
+      ],
+      "section": "Pékin 2008"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-pekin-2008-2",
+      "indices": [
+        "SUI",
+        "Argent"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "Pékin 2008"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-pekin-2008-3",
+      "indices": [
+        "RUS",
+        "Bronze"
+      ],
+      "affichee": "Alexandr Kolobnev",
+      "alias": [
+        "Kolobnev"
+      ],
+      "section": "Pékin 2008"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-londres-2012-1",
+      "indices": [
+        "KAZ",
+        "Or"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ],
+      "section": "Londres 2012"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-londres-2012-2",
+      "indices": [
+        "COL",
+        "Argent"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "Londres 2012"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-londres-2012-3",
+      "indices": [
+        "NOR",
+        "Bronze"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "Londres 2012"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-rio-de-janeiro-2016-1",
+      "indices": [
+        "BEL",
+        "Or"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "Rio de Janeiro 2016"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-rio-de-janeiro-2016-2",
+      "indices": [
+        "DEN",
+        "Argent"
+      ],
+      "affichee": "Jakob Fuglsang",
+      "alias": [
+        "Fuglsang"
+      ],
+      "section": "Rio de Janeiro 2016"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-rio-de-janeiro-2016-3",
+      "indices": [
+        "POL",
+        "Bronze"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "Rio de Janeiro 2016"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-tokyo-2020-1",
+      "indices": [
+        "ECU",
+        "Or"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "Tokyo 2020"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-tokyo-2020-2",
+      "indices": [
+        "BEL",
+        "Argent"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Tokyo 2020"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-tokyo-2020-3",
+      "indices": [
+        "SVN",
+        "Bronze"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "Tokyo 2020"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-paris-2024-1",
+      "indices": [
+        "BEL",
+        "Or"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Paris 2024"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-paris-2024-2",
+      "indices": [
+        "FRA",
+        "Argent"
+      ],
+      "affichee": "Valentin Madouas",
+      "alias": [
+        "Madouas"
+      ],
+      "section": "Paris 2024"
+    },
+    {
+      "id": "velo-jo-route-1960-2024-paris-2024-3",
+      "indices": [
+        "FRA",
+        "Bronze"
+      ],
+      "affichee": "Christophe Laporte",
+      "alias": [
+        "Laporte"
+      ],
+      "section": "Paris 2024"
+    }
+  ],
+  "sous_categorie": "jeux-olympiques"
+}

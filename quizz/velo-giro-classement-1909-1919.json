@@ -1,0 +1,626 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-giro-classement-1909-1919",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie - Top 10 du classement général 1909-1919",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers du classement général final du Tour d’Italie, édition par édition, de 1909 à 1919 (places retirées pour dopage absentes : Tour de France 1999 à 2005, 1re place non attribuée ; éditions non courues ou sans classement complet absentes)",
+  "jusqu_a_edition": "1919",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Italie AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-classement-1909-1919-1909-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Luigi Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Carlo Galetti",
+      "alias": [
+        "Galetti"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giovanni Rossignoli",
+      "alias": [
+        "Rossignoli"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Clemente Canepari",
+      "alias": [
+        "Canepari"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Carlo Oriani",
+      "alias": [
+        "Oriani"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Ernesto Azzini",
+      "alias": [
+        "Azzini"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Dario Beni",
+      "alias": [
+        "Beni"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Enrico Sala",
+      "alias": [
+        "Sala"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Ottorino Celli",
+      "alias": [
+        "Celli"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1909-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Giovanni Marchese",
+      "alias": [
+        "Marchese"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Carlo Galetti",
+      "alias": [
+        "Galetti"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Eberardo Pavesi",
+      "alias": [
+        "Pavesi"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Luigi Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Ezio Corlaita",
+      "alias": [
+        "Corlaita"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Emilio Chironi",
+      "alias": [
+        "Chironi"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Battista Danesi",
+      "alias": [
+        "Danesi"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Clemente Canepari",
+      "alias": [
+        "Canepari"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Giovanni Marchese",
+      "alias": [
+        "Marchese"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Ildebrando Gamberini",
+      "alias": [
+        "Gamberini"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1910-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Giuseppe Galbai",
+      "alias": [
+        "Galbai"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Carlo Galetti",
+      "alias": [
+        "Galetti"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Giovanni Rossignoli",
+      "alias": [
+        "Rossignoli"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giovanni Gerbi",
+      "alias": [
+        "Gerbi"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Giuseppe Santhià",
+      "alias": [
+        "Santhià"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Ezio Corlaita",
+      "alias": [
+        "Corlaita"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Dario Beni",
+      "alias": [
+        "Beni"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Alfredo Sivocci",
+      "alias": [
+        "Sivocci"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Eberardo Pavesi",
+      "alias": [
+        "Pavesi"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Giuseppe Contesini",
+      "alias": [
+        "Contesini"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1911-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Gino Brizzi",
+      "alias": [
+        "Brizzi"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Carlo Oriani",
+      "alias": [
+        "Oriani"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Eberardo Pavesi",
+      "alias": [
+        "Pavesi"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Giuseppe Azzini",
+      "alias": [
+        "Azzini"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Pierino Albini",
+      "alias": [
+        "Albini"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Luigi Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-7",
+      "indices": [
+        "—",
+        "7e"
+      ],
+      "affichee": "Non attribué",
+      "alias": [
+        "Pas de vainqueur",
+        "Non attribuée",
+        "Place vacante",
+        "Aucun",
+        "Personne"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Giuseppe Contesini",
+      "alias": [
+        "Contesini"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Giovanni Cervi",
+      "alias": [
+        "Cervi"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1913-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Giovanni Rossignoli",
+      "alias": [
+        "Rossignoli"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Gaetano Belloni",
+      "alias": [
+        "Belloni"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Marcel Buysse",
+      "alias": [
+        "Buysse"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Clemente Canepari",
+      "alias": [
+        "Canepari"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Ugo Agostoni",
+      "alias": [
+        "Agostoni"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Angelo Gremo",
+      "alias": [
+        "Gremo"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Ezio Corlaita",
+      "alias": [
+        "Corlaita"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Lauro Bordin",
+      "alias": [
+        "Bordin"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Giosuè Lombardi",
+      "alias": [
+        "Lombardi"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-giro-classement-1909-1919-1919-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Ugo Ruggeri",
+      "alias": [
+        "Ruggeri"
+      ],
+      "section": "1919"
+    }
+  ],
+  "sous_categorie": "tour-d-italie"
+}

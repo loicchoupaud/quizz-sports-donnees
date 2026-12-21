@@ -1,0 +1,1207 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tdf-victoires-2000-2009",
+  "categorie": "grands-tours",
+  "titre": "Tour de France - Victoires d’étape 2000-2009",
+  "type_indice": "Pays, victoires",
+  "question": "Cite les coureurs qui ont gagné au moins une étape du Tour de France de 2000 à 2009, avec leur nombre de victoires d’étape (victoires de Lance Armstrong de 1999 à 2005 non comptées)",
+  "jusqu_a_edition": "2009",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour de France AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tdf-victoires-2000-2009-robbie-mcewen-aus",
+      "indices": [
+        "AUS",
+        "11 victoires"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-mark-cavendish-gbr",
+      "indices": [
+        "GBR",
+        "10 victoires"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-thor-hushovd-nor",
+      "indices": [
+        "NOR",
+        "7 victoires"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-tom-boonen-bel",
+      "indices": [
+        "BEL",
+        "6 victoires"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-erik-zabel-ger",
+      "indices": [
+        "GER",
+        "5 victoires"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-fabian-cancellara-sui",
+      "indices": [
+        "SUI",
+        "5 victoires"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-alessandro-petacchi-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-erik-dekker-ned",
+      "indices": [
+        "NED",
+        "4 victoires"
+      ],
+      "affichee": "Erik Dekker",
+      "alias": [
+        "Dekker"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-michael-rasmussen-den",
+      "indices": [
+        "DEN",
+        "4 victoires"
+      ],
+      "affichee": "Michael Rasmussen",
+      "alias": [
+        "Rasmussen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-oscar-freire-esp",
+      "indices": [
+        "ESP",
+        "4 victoires"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-richard-virenque-fra",
+      "indices": [
+        "FRA",
+        "4 victoires"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-alberto-contador-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-alejandro-valverde-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-alexandre-vinokourov-kaz",
+      "indices": [
+        "KAZ",
+        "3 victoires"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-carlos-sastre-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-david-millar-gbr",
+      "indices": [
+        "GBR",
+        "3 victoires"
+      ],
+      "affichee": "David Millar",
+      "alias": [
+        "Millar"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-jaan-kirsipuu-est",
+      "indices": [
+        "EST",
+        "3 victoires"
+      ],
+      "affichee": "Jaan Kirsipuu",
+      "alias": [
+        "Kirsipuu"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-santiago-botero-col",
+      "indices": [
+        "COL",
+        "3 victoires"
+      ],
+      "affichee": "Santiago Botero",
+      "alias": [
+        "Botero"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-bradley-mcgee-aus",
+      "indices": [
+        "AUS",
+        "2 victoires"
+      ],
+      "affichee": "Bradley McGee",
+      "alias": [
+        "McGee"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-daniele-bennati-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Daniele Bennati",
+      "alias": [
+        "Bennati"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-david-moncoutie-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "David Moncoutié",
+      "alias": [
+        "Moncoutié"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-filippo-pozzato-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Filippo Pozzato",
+      "alias": [
+        "Pozzato"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-frank-schleck-lux",
+      "indices": [
+        "LUX",
+        "2 victoires"
+      ],
+      "affichee": "Fränk Schleck",
+      "alias": [
+        "Schleck"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-gert-steegmans-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Gert Steegmans",
+      "alias": [
+        "Steegmans"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-jean-patrick-nazon-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Jean-Patrick Nazon",
+      "alias": [
+        "Nazon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-jens-voigt-ger",
+      "indices": [
+        "GER",
+        "2 victoires"
+      ],
+      "affichee": "Jens Voigt",
+      "alias": [
+        "Voigt"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-juan-miguel-mercado-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Juan Miguel Mercado",
+      "alias": [
+        "Mercado"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-kim-kirchen-lux",
+      "indices": [
+        "LUX",
+        "2 victoires"
+      ],
+      "affichee": "Kim Kirchen",
+      "alias": [
+        "Kirchen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-laurent-jalabert-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Laurent Jalabert",
+      "alias": [
+        "Jalabert"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-luis-leon-sanchez-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Luis León Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-marco-pantani-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Marco Pantani",
+      "alias": [
+        "Pantani"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-pierrick-fedrigo-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Pierrick Fédrigo",
+      "alias": [
+        "Fédrigo"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-sandy-casar-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Sandy Casar",
+      "alias": [
+        "Casar"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-serguei-ivanov-rus",
+      "indices": [
+        "RUS",
+        "2 victoires"
+      ],
+      "affichee": "Sergueï Ivanov",
+      "alias": [
+        "Ivanov"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-serhiy-honchar-ukr",
+      "indices": [
+        "UKR",
+        "2 victoires"
+      ],
+      "affichee": "Serhiy Honchar",
+      "alias": [
+        "Honchar"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-tom-steels-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Tom Steels",
+      "alias": [
+        "Steels"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-us-postal-service-berry-floor-usa",
+      "indices": [
+        "USA",
+        "2 victoires"
+      ],
+      "affichee": "US Postal Service-Berry Floor",
+      "alias": [
+        "Floor"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-aitor-gonzalez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Aitor González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-astana-kaz",
+      "indices": [
+        "KAZ",
+        "1 victoire"
+      ],
+      "affichee": "Astana",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-baden-cooke-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Baden Cooke",
+      "alias": [
+        "Cooke"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-brice-feillu-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Brice Feillu",
+      "alias": [
+        "Feillu"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-cadel-evans-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-cedric-vasseur-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Cédric Vasseur",
+      "alias": [
+        "Vasseur"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-christophe-agnolutto-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Christophe Agnolutto",
+      "alias": [
+        "Agnolutto"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-christophe-moreau-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Christophe Moreau",
+      "alias": [
+        "Moreau"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-credit-agricole-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Crédit Agricole",
+      "alias": [
+        "Agricole"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-cyril-dessel-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Cyril Dessel",
+      "alias": [
+        "Dessel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-dario-frigo-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Dario Frigo",
+      "alias": [
+        "Frigo"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-david-zabriskie-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "David Zabriskie",
+      "alias": [
+        "Zabriskie"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-denis-menchov-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Denis Menchov",
+      "alias": [
+        "Menchov"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-discovery-channel-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Discovery Channel",
+      "alias": [
+        "Channel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-felix-cardenas-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Félix Cárdenas",
+      "alias": [
+        "Cárdenas"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-georg-totschnig-aut",
+      "indices": [
+        "AUT",
+        "1 victoire"
+      ],
+      "affichee": "Georg Totschnig",
+      "alias": [
+        "Totschnig"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-george-hincapie-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "George Hincapie",
+      "alias": [
+        "Hincapie"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-gilberto-simoni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-giuseppe-guerini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giuseppe Guerini",
+      "alias": [
+        "Guerini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-heinrich-haussler-ger",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Heinrich Haussler",
+      "alias": [
+        "Haussler"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-iban-mayo-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Iban Mayo",
+      "alias": [
+        "Mayo"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-ivan-basso-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-jakob-piil-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Jakob Piil",
+      "alias": [
+        "Piil"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-jan-svorada-cze",
+      "indices": [
+        "CZE",
+        "1 victoire"
+      ],
+      "affichee": "Ján Svorada",
+      "alias": [
+        "Svorada"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-jan-ullrich-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-javier-otxoa-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Javier Otxoa",
+      "alias": [
+        "Otxoa"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-jimmy-casper-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jimmy Casper",
+      "alias": [
+        "Casper"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-jose-vicente-garcia-acosta-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Vicente García Acosta",
+      "alias": [
+        "Acosta"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-juan-antonio-flecha-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Antonio Flecha",
+      "alias": [
+        "Flecha"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-juan-jose-cobo-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan José Cobo",
+      "alias": [
+        "Cobo"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-juan-manuel-garate-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Manuel Gárate",
+      "alias": [
+        "Gárate"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-karsten-kroon-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Karsten Kroon",
+      "alias": [
+        "Kroon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-kurt-asle-arvesen-nor",
+      "indices": [
+        "NOR",
+        "1 victoire"
+      ],
+      "affichee": "Kurt Asle Arvesen",
+      "alias": [
+        "Arvesen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-leon-van-bon-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Léon van Bon",
+      "alias": [
+        "Bon",
+        "van Bon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-levi-leipheimer-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Levi Leipheimer",
+      "alias": [
+        "Leipheimer"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-linus-gerdemann-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Linus Gerdemann",
+      "alias": [
+        "Gerdemann"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-lorenzo-bernucci-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Lorenzo Bernucci",
+      "alias": [
+        "Bernucci"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-marc-wauters-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Marc Wauters",
+      "alias": [
+        "Wauters"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-marcel-wust-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Marcel Wüst",
+      "alias": [
+        "Wüst"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-marcos-serrano-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Marcos Serrano",
+      "alias": [
+        "Serrano"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-marcus-burghardt-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Marcus Burghardt",
+      "alias": [
+        "Burghardt"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-matteo-tosatto-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Matteo Tosatto",
+      "alias": [
+        "Tosatto"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-matthias-kessler-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Matthias Kessler",
+      "alias": [
+        "Kessler"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-mauricio-soler-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Mauricio Soler",
+      "alias": [
+        "Soler"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-michael-boogerd-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Michael Boogerd",
+      "alias": [
+        "Boogerd"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-nicki-s-rensen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Nicki Sørensen",
+      "alias": [
+        "Sørensen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-once-deutsche-bank-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "ONCE-Deutsche Bank",
+      "alias": [
+        "Bank"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-once-eroski-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "ONCE-Eroski",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-oscar-pereiro-sio-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Óscar Pereiro Sío",
+      "alias": [
+        "Sío"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-pablo-lastras-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Pablo Lastras",
+      "alias": [
+        "Lastras"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-paolo-bettini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-paolo-savoldelli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-patrice-halgand-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Patrice Halgand",
+      "alias": [
+        "Halgand"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-pieter-weening-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Pieter Weening",
+      "alias": [
+        "Weening"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-rik-verbrugghe-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Rik Verbrugghe",
+      "alias": [
+        "Verbrugghe"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-robert-hunter-rsa",
+      "indices": [
+        "RSA",
+        "1 victoire"
+      ],
+      "affichee": "Robert Hunter",
+      "alias": [
+        "Hunter"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-roberto-laiseka-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Roberto Laiseka",
+      "alias": [
+        "Laiseka"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-rubens-bertogliati-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Rubens Bertogliati",
+      "alias": [
+        "Bertogliati"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-salvatore-commesso-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Salvatore Commesso",
+      "alias": [
+        "Commesso"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-samuel-dumoulin-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Samuel Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-serge-baguet-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Serge Baguet",
+      "alias": [
+        "Baguet"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-servais-knaven-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Servais Knaven",
+      "alias": [
+        "Knaven"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-simon-gerrans-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Simon Gerrans",
+      "alias": [
+        "Gerrans"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-stefano-zanini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Stefano Zanini",
+      "alias": [
+        "Zanini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-stuart-o-grady-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-sylvain-calzati-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Sylvain Calzati",
+      "alias": [
+        "Calzati"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-sylvain-chavanel-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Sylvain Chavanel",
+      "alias": [
+        "Chavanel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-thomas-voeckler-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Thomas Voeckler",
+      "alias": [
+        "Voeckler"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-tyler-hamilton-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Tyler Hamilton",
+      "alias": [
+        "Hamilton"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-vladimir-efimkin-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Vladimir Efimkin",
+      "alias": [
+        "Efimkin"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009-yaroslav-popovych-ukr",
+      "indices": [
+        "UKR",
+        "1 victoire"
+      ],
+      "affichee": "Yaroslav Popovych",
+      "alias": [
+        "Popovych"
+      ]
+    }
+  ],
+  "sous_categorie": "tour-de-france"
+}

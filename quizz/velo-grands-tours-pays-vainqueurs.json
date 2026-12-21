@@ -1,0 +1,191 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "velo-grands-tours-pays-vainqueurs",
+  "categorie": "grands-tours",
+  "titre": "Grands tours - Pays des vainqueurs",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont un coureur a remporté le classement général d’un des trois grands tours, avec leur nombre de victoires",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des trois grands tours)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-ITA",
+      "indices": [
+        "85 victoires"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-FRA",
+      "indices": [
+        "51 victoires"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-ESP",
+      "indices": [
+        "49 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-BEL",
+      "indices": [
+        "33 victoires"
+      ],
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-GBR",
+      "indices": [
+        "12 victoires"
+      ],
+      "affichee": "Royaume-Uni",
+      "alias": [
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-SVN",
+      "indices": [
+        "11 victoires"
+      ],
+      "affichee": "Slovénie",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-SUI",
+      "indices": [
+        "10 victoires"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-LUX",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Luxembourg",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-USA",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-COL",
+      "indices": [
+        "5 victoires"
+      ],
+      "affichee": "Colombie",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-DEN",
+      "indices": [
+        "5 victoires"
+      ],
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-NED",
+      "indices": [
+        "5 victoires"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-GER",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-RUS",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-IRL",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Irlande",
+      "alias": [
+        "République d'Irlande",
+        "Eire"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-AUS",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-CAN",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Canada",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-ECU",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Équateur",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-KAZ",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Kazakhstan",
+      "alias": []
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs-SWE",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "tous-les-grands-tours"
+}

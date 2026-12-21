@@ -1,0 +1,314 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-jo-clm",
+  "categorie": "mondiaux-jo",
+  "titre": "Jeux olympiques - Contre-la-montre",
+  "type_indice": "Pays, médaille",
+  "question": "Cite les trois médaillés olympiques du contre-la-montre individuel, édition par édition, de 1996 à 2024 (médailles retirées ou non décernées : « Non attribuée »)",
+  "jusqu_a_edition": "2024",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (liste des médaillés olympiques masculins en cyclisme)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-jo-clm-atlanta-1996-1",
+      "indices": [
+        "ESP",
+        "Or"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "Atlanta 1996"
+    },
+    {
+      "id": "velo-jo-clm-atlanta-1996-2",
+      "indices": [
+        "ESP",
+        "Argent"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "Atlanta 1996"
+    },
+    {
+      "id": "velo-jo-clm-atlanta-1996-3",
+      "indices": [
+        "GBR",
+        "Bronze"
+      ],
+      "affichee": "Chris Boardman",
+      "alias": [
+        "Boardman"
+      ],
+      "section": "Atlanta 1996"
+    },
+    {
+      "id": "velo-jo-clm-sydney-2000-1",
+      "indices": [
+        "RUS",
+        "Or"
+      ],
+      "affichee": "Viatcheslav Ekimov",
+      "alias": [
+        "Ekimov"
+      ],
+      "section": "Sydney 2000"
+    },
+    {
+      "id": "velo-jo-clm-sydney-2000-2",
+      "indices": [
+        "GER",
+        "Argent"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ],
+      "section": "Sydney 2000"
+    },
+    {
+      "id": "velo-jo-clm-sydney-2000-3",
+      "indices": [
+        "—",
+        "Bronze"
+      ],
+      "affichee": "Non attribuée",
+      "alias": [
+        "Non attribué",
+        "Pas de médaillé",
+        "Aucun",
+        "Personne"
+      ],
+      "section": "Sydney 2000"
+    },
+    {
+      "id": "velo-jo-clm-athenes-2004-1",
+      "indices": [
+        "RUS",
+        "Or"
+      ],
+      "affichee": "Viatcheslav Ekimov",
+      "alias": [
+        "Ekimov"
+      ],
+      "section": "Athènes 2004"
+    },
+    {
+      "id": "velo-jo-clm-athenes-2004-2",
+      "indices": [
+        "USA",
+        "Argent"
+      ],
+      "affichee": "Bobby Julich",
+      "alias": [
+        "Julich"
+      ],
+      "section": "Athènes 2004"
+    },
+    {
+      "id": "velo-jo-clm-athenes-2004-3",
+      "indices": [
+        "AUS",
+        "Bronze"
+      ],
+      "affichee": "Michael Rogers",
+      "alias": [
+        "Rogers"
+      ],
+      "section": "Athènes 2004"
+    },
+    {
+      "id": "velo-jo-clm-pekin-2008-1",
+      "indices": [
+        "SUI",
+        "Or"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "Pékin 2008"
+    },
+    {
+      "id": "velo-jo-clm-pekin-2008-2",
+      "indices": [
+        "SWE",
+        "Argent"
+      ],
+      "affichee": "Gustav-Erik Larsson",
+      "alias": [
+        "Larsson"
+      ],
+      "section": "Pékin 2008"
+    },
+    {
+      "id": "velo-jo-clm-pekin-2008-3",
+      "indices": [
+        "USA",
+        "Bronze"
+      ],
+      "affichee": "Levi Leipheimer",
+      "alias": [
+        "Leipheimer"
+      ],
+      "section": "Pékin 2008"
+    },
+    {
+      "id": "velo-jo-clm-londres-2012-1",
+      "indices": [
+        "GBR",
+        "Or"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
+      ],
+      "section": "Londres 2012"
+    },
+    {
+      "id": "velo-jo-clm-londres-2012-2",
+      "indices": [
+        "GER",
+        "Argent"
+      ],
+      "affichee": "Tony Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "Londres 2012"
+    },
+    {
+      "id": "velo-jo-clm-londres-2012-3",
+      "indices": [
+        "GBR",
+        "Bronze"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "Londres 2012"
+    },
+    {
+      "id": "velo-jo-clm-rio-de-janeiro-2016-1",
+      "indices": [
+        "SUI",
+        "Or"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "Rio de Janeiro 2016"
+    },
+    {
+      "id": "velo-jo-clm-rio-de-janeiro-2016-2",
+      "indices": [
+        "NED",
+        "Argent"
+      ],
+      "affichee": "Tom Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ],
+      "section": "Rio de Janeiro 2016"
+    },
+    {
+      "id": "velo-jo-clm-rio-de-janeiro-2016-3",
+      "indices": [
+        "GBR",
+        "Bronze"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "Rio de Janeiro 2016"
+    },
+    {
+      "id": "velo-jo-clm-tokyo-2020-1",
+      "indices": [
+        "SVN",
+        "Or"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "Tokyo 2020"
+    },
+    {
+      "id": "velo-jo-clm-tokyo-2020-2",
+      "indices": [
+        "NED",
+        "Argent"
+      ],
+      "affichee": "Tom Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ],
+      "section": "Tokyo 2020"
+    },
+    {
+      "id": "velo-jo-clm-tokyo-2020-3",
+      "indices": [
+        "AUS",
+        "Bronze"
+      ],
+      "affichee": "Rohan Dennis",
+      "alias": [
+        "Dennis"
+      ],
+      "section": "Tokyo 2020"
+    },
+    {
+      "id": "velo-jo-clm-paris-2024-1",
+      "indices": [
+        "BEL",
+        "Or"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "Paris 2024"
+    },
+    {
+      "id": "velo-jo-clm-paris-2024-2",
+      "indices": [
+        "ITA",
+        "Argent"
+      ],
+      "affichee": "Filippo Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "Paris 2024"
+    },
+    {
+      "id": "velo-jo-clm-paris-2024-3",
+      "indices": [
+        "BEL",
+        "Bronze"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "Paris 2024"
+    }
+  ],
+  "sous_categorie": "jeux-olympiques"
+}

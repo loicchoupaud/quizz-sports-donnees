@@ -1,0 +1,758 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-vuelta-victoires-2020-2026",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Espagne - Victoires d’étape 2020-2026",
+  "type_indice": "Pays, victoires",
+  "question": "Cite les coureurs qui ont gagné au moins une étape du Tour d’Espagne de 2020 à 2026, avec leur nombre de victoires d’étape",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Espagne AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-vuelta-victoires-2020-2026-primoz-roglic-svn",
+      "indices": [
+        "SVN",
+        "14 victoires"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-kaden-groves-aus",
+      "indices": [
+        "AUS",
+        "7 victoires"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-jasper-philipsen-bel",
+      "indices": [
+        "BEL",
+        "6 victoires"
+      ],
+      "affichee": "Jasper Philipsen",
+      "alias": [
+        "Philipsen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-jonas-vingegaard-den",
+      "indices": [
+        "DEN",
+        "5 victoires"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-matthew-brennan-gbr",
+      "indices": [
+        "GBR",
+        "5 victoires"
+      ],
+      "affichee": "Matthew Brennan",
+      "alias": [
+        "Brennan"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-remco-evenepoel-bel",
+      "indices": [
+        "BEL",
+        "5 victoires"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-wout-van-aert-bel",
+      "indices": [
+        "BEL",
+        "5 victoires"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-jay-vine-aus",
+      "indices": [
+        "AUS",
+        "4 victoires"
+      ],
+      "affichee": "Jay Vine",
+      "alias": [
+        "Vine"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-mads-pedersen-den",
+      "indices": [
+        "DEN",
+        "4 victoires"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-magnus-cort-nielsen-den",
+      "indices": [
+        "DEN",
+        "4 victoires"
+      ],
+      "affichee": "Magnus Cort Nielsen",
+      "alias": [
+        "Nielsen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-marc-soler-esp",
+      "indices": [
+        "ESP",
+        "4 victoires"
+      ],
+      "affichee": "Marc Soler",
+      "alias": [
+        "Soler"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-david-gaudu-fra",
+      "indices": [
+        "FRA",
+        "3 victoires"
+      ],
+      "affichee": "David Gaudu",
+      "alias": [
+        "Gaudu"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-eddie-dunbar-irl",
+      "indices": [
+        "IRL",
+        "3 victoires"
+      ],
+      "affichee": "Eddie Dunbar",
+      "alias": [
+        "Dunbar"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-fabio-jakobsen-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Fabio Jakobsen",
+      "alias": [
+        "Jakobsen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-richard-carapaz-ecu",
+      "indices": [
+        "ECU",
+        "3 victoires"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-sam-bennett-irl",
+      "indices": [
+        "IRL",
+        "3 victoires"
+      ],
+      "affichee": "Sam Bennett",
+      "alias": [
+        "Bennett"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-tadej-pogacar-svn",
+      "indices": [
+        "SVN",
+        "3 victoires"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-filippo-ganna-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Filippo Ganna",
+      "alias": [
+        "Ganna"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-jesus-herrada-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Jesús Herrada",
+      "alias": [
+        "Herrada"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-juan-ayuso-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-michael-storer-aus",
+      "indices": [
+        "AUS",
+        "2 victoires"
+      ],
+      "affichee": "Michael Storer",
+      "alias": [
+        "Storer"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-michael-woods-can",
+      "indices": [
+        "CAN",
+        "2 victoires"
+      ],
+      "affichee": "Michael Woods",
+      "alias": [
+        "Woods"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-pablo-castrillo-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Pablo Castrillo",
+      "alias": [
+        "Castrillo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-pascal-ackermann-ger",
+      "indices": [
+        "GER",
+        "2 victoires"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-sebastian-molano-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Sebastián Molano",
+      "alias": [
+        "Molano"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-stefan-kung-sui",
+      "indices": [
+        "SUI",
+        "2 victoires"
+      ],
+      "affichee": "Stefan Küng",
+      "alias": [
+        "Küng"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-tim-wellens-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Tim Wellens",
+      "alias": [
+        "Wellens"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-adam-yates-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-alberto-dainese-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-andreas-kron-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Andreas Kron",
+      "alias": [
+        "Kron"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-andreas-leknessund-nor",
+      "indices": [
+        "NOR",
+        "1 victoire"
+      ],
+      "affichee": "Andreas Leknessund",
+      "alias": [
+        "Leknessund"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-bastien-tronchon-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Bastien Tronchon",
+      "alias": [
+        "Tronchon"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-ben-o-connor-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-ben-turner-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Ben Turner",
+      "alias": [
+        "Turner"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-brandon-mcnulty-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Brandon McNulty",
+      "alias": [
+        "McNulty"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-bryan-coquard-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Bryan Coquard",
+      "alias": [
+        "Coquard"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-clement-champoussin-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Clément Champoussin",
+      "alias": [
+        "Champoussin"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-damiano-caruso-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-dan-martin-irl",
+      "indices": [
+        "IRL",
+        "1 victoire"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-egan-bernal-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-enric-mas-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-florian-senechal-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Florian Sénéchal",
+      "alias": [
+        "Sénéchal"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-geoffrey-soupe-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Geoffrey Soupe",
+      "alias": [
+        "Soupe"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-giulio-pellizzari-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giulio Pellizzari",
+      "alias": [
+        "Pellizzari"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-hugh-carthy-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-ion-izagirre-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Ion Izagirre",
+      "alias": [
+        "Izagirre"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-jakob-omrzel-svn",
+      "indices": [
+        "SVN",
+        "1 victoire"
+      ],
+      "affichee": "Jakob Omrzel",
+      "alias": [
+        "Omrzel"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-joao-almeida-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-jumbo-visma-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jumbo-Visma",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-lennard-kamna-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-louis-meintjes-rsa",
+      "indices": [
+        "RSA",
+        "1 victoire"
+      ],
+      "affichee": "Louis Meintjes",
+      "alias": [
+        "Meintjes"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-marco-brenner-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Marco Brenner",
+      "alias": [
+        "Brenner"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-miguel-angel-lopez-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-mikel-landa-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-pavel-bittner-cze",
+      "indices": [
+        "CZE",
+        "1 victoire"
+      ],
+      "affichee": "Pavel Bittner",
+      "alias": [
+        "Bittner"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-rafa-majka-pol",
+      "indices": [
+        "POL",
+        "1 victoire"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-rein-taaramae-est",
+      "indices": [
+        "EST",
+        "1 victoire"
+      ],
+      "affichee": "Rein Taaramäe",
+      "alias": [
+        "Taaramäe"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-rigoberto-uran-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-romain-bardet-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-rui-costa-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "Rui Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-sepp-kuss-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-team-dsm-firmenich-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Team DSM-Firmenich",
+      "alias": [
+        "DSM-Firmenich"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-thymen-arensman-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-tobias-johannessen-nor",
+      "indices": [
+        "NOR",
+        "1 victoire"
+      ],
+      "affichee": "Tobias Johannessen",
+      "alias": [
+        "Johannessen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-uae-emirates-xrg-uae",
+      "indices": [
+        "UAE",
+        "1 victoire"
+      ],
+      "affichee": "UAE Emirates XRG",
+      "alias": [
+        "XRG"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-urko-berrade-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Urko Berrade",
+      "alias": [
+        "Berrade"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026-wout-poels-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Wout Poels",
+      "alias": [
+        "Poels"
+      ]
+    }
+  ],
+  "sous_categorie": "tour-d-espagne"
+}

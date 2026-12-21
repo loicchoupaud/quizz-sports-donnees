@@ -587,6 +587,32 @@
               ]
             }
           ]
+        },
+        {
+          "id": "mondiaux-jo",
+          "nom": "Mondiaux et JO",
+          "sous_titre": "Champions du monde et médaillés olympiques",
+          "sous_categories": [
+            {
+              "id": "championnats-du-monde",
+              "nom": "Championnats du monde"
+            },
+            {
+              "id": "jeux-olympiques",
+              "nom": "Jeux olympiques"
+            }
+          ]
+        },
+        {
+          "id": "equipes-world-tour",
+          "nom": "Équipes World Tour",
+          "sous_titre": "Les équipes de première division, saison par saison",
+          "sous_categories": [
+            {
+              "id": "equipes-par-saison",
+              "nom": "Équipes par saison"
+            }
+          ]
         }
       ]
     }
@@ -4229,6 +4255,114 @@
       "duree_secondes": 1200
     },
     {
+      "id": "velo-giro-classement-1909-1919",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1909-1919",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-1920-1929",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1920-1929",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-1930-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1930-1939",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-1940-1949",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1940-1949",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-1950-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1950-1959",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-1960-1969",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1960-1969",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-1970-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1970-1979",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-1980-1989",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1980-1989",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-1990-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 1990-1999",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-2000-2009",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 2000-2009",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-2010-2019",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 2010-2019",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-classement-2020-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Top 10 du classement général 2020-2026",
+      "duree_secondes": 1200
+    },
+    {
       "id": "velo-giro-maillots-1933-1959",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -4265,6 +4399,15 @@
       "duree_secondes": 600
     },
     {
+      "id": "velo-giro-pays-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Pays des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-giro-vainqueurs-1909-1959",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -4290,6 +4433,114 @@
       "sous_categorie": "tour-d-italie",
       "titre": "Tour d’Italie - Vainqueurs 2000-2026",
       "duree_secondes": 300
+    },
+    {
+      "id": "velo-giro-victoires-1910-1919",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1910-1919",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-giro-victoires-1920-1929",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1920-1929",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-giro-victoires-1930-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1930-1939",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-giro-victoires-1940-1949",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1940-1949",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-giro-victoires-1950-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1950-1959",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1960-1969",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1970-1979",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1980-1989",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 1990-1999",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 2000-2009",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 2010-2019",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Victoires d’étape 2020-2026",
+      "duree_secondes": 1200
     },
     {
       "id": "velo-gp-montreal-podiums-2010-2026",
@@ -4325,6 +4576,15 @@
       "categorie": "courses-world-tour",
       "sous_categorie": "gp-quebec",
       "titre": "Grand Prix de Québec - Vainqueurs 2010-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-grands-tours-pays-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tous-les-grands-tours",
+      "titre": "Grands tours - Pays des vainqueurs",
       "duree_secondes": 300
     },
     {
@@ -4371,6 +4631,42 @@
       "sous_categorie": "tous-les-grands-tours",
       "titre": "Grands tours - Vainqueurs 2010-2026",
       "duree_secondes": 300
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tous-les-grands-tours",
+      "titre": "Grands tours - Vainqueurs d’étape sur les trois tours",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-jo-clm",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "mondiaux-jo",
+      "sous_categorie": "jeux-olympiques",
+      "titre": "Jeux olympiques - Contre-la-montre",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-jo-route-1896-1956",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "mondiaux-jo",
+      "sous_categorie": "jeux-olympiques",
+      "titre": "Jeux olympiques - Course en ligne 1896-1956",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-jo-route-1960-2024",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "mondiaux-jo",
+      "sous_categorie": "jeux-olympiques",
+      "titre": "Jeux olympiques - Course en ligne 1960-2024",
+      "duree_secondes": 600
     },
     {
       "id": "velo-liege-bastogne-liege-podiums-1892-1939",
@@ -4523,6 +4819,51 @@
       "categorie": "monuments",
       "sous_categorie": "milan-san-remo",
       "titre": "Milan-San Remo - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monde-clm-1994-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "mondiaux-jo",
+      "sous_categorie": "championnats-du-monde",
+      "titre": "Championnats du monde - Contre-la-montre 1994-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monde-route-1927-1956",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "mondiaux-jo",
+      "sous_categorie": "championnats-du-monde",
+      "titre": "Championnats du monde - Course en ligne 1927-1956",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monde-route-1957-1986",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "mondiaux-jo",
+      "sous_categorie": "championnats-du-monde",
+      "titre": "Championnats du monde - Course en ligne 1957-1986",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monde-route-1987-2016",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "mondiaux-jo",
+      "sous_categorie": "championnats-du-monde",
+      "titre": "Championnats du monde - Course en ligne 1987-2016",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monde-route-2017-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "mondiaux-jo",
+      "sous_categorie": "championnats-du-monde",
+      "titre": "Championnats du monde - Course en ligne 2017-2026",
       "duree_secondes": 300
     },
     {
@@ -5156,6 +5497,114 @@
       "duree_secondes": 1200
     },
     {
+      "id": "velo-tdf-classement-1903-1909",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1903-1909",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-1910-1919",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1910-1919",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-1920-1929",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1920-1929",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-1930-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1930-1939",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-1940-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1940-1959",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-1960-1969",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1960-1969",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-1970-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1970-1979",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-1980-1989",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1980-1989",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 1990-1999",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-2000-2009",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 2000-2009",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-2010-2019",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 2010-2019",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Top 10 du classement général 2020-2026",
+      "duree_secondes": 1200
+    },
+    {
       "id": "velo-tdf-maillots-1933-1959",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -5192,6 +5641,15 @@
       "duree_secondes": 900
     },
     {
+      "id": "velo-tdf-pays-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Pays des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-tdf-vainqueurs-1903-1959",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -5217,6 +5675,114 @@
       "sous_categorie": "tour-de-france",
       "titre": "Tour de France - Vainqueurs 2000-2026",
       "duree_secondes": 300
+    },
+    {
+      "id": "velo-tdf-victoires-1903-1909",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1903-1909",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1910-1919",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1920-1929",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1930-1939",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1940-1959",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1960-1969",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1970-1979",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-victoires-1980-1989",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1980-1989",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 1990-1999",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-victoires-2000-2009",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 2000-2009",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 2010-2019",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Victoires d’étape 2020-2026",
+      "duree_secondes": 900
     },
     {
       "id": "velo-tirreno-adriatico-podiums-1966-1979",
@@ -6029,6 +6595,87 @@
       "duree_secondes": 1200
     },
     {
+      "id": "velo-vuelta-classement-1935-1949",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 1935-1949",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-classement-1950-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 1950-1959",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-classement-1960-1969",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 1960-1969",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-classement-1970-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 1970-1979",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-classement-1980-1989",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 1980-1989",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 1990-1999",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 2000-2009",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-classement-2010-2019",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 2010-2019",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Top 10 du classement général 2020-2026",
+      "duree_secondes": 1200
+    },
+    {
       "id": "velo-vuelta-maillots-1935-1959",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -6065,6 +6712,15 @@
       "duree_secondes": 600
     },
     {
+      "id": "velo-vuelta-pays-vainqueurs",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Pays des vainqueurs",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-vuelta-vainqueurs-1935-1959",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -6089,6 +6745,231 @@
       "categorie": "grands-tours",
       "sous_categorie": "tour-d-espagne",
       "titre": "Tour d’Espagne - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 1935-1949",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 1950-1959",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 1960-1969",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 1970-1979",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-victoires-1980-1989",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 1980-1989",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 1990-1999",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-victoires-2000-2009",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 2000-2009",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 2010-2019",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-victoires-2020-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Victoires d’étape 2020-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-wt-equipes-2011",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2011",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2012",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2012",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2013",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2013",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2014",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2014",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2015",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2015",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2016",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2016",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2017",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2017",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2018",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2018",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2019",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2019",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2020",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2020",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2021",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2021",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2022",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2022",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2023",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2023",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2024",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2024",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2025",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2025",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-wt-equipes-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "equipes-world-tour",
+      "sous_categorie": "equipes-par-saison",
+      "titre": "Équipes World Tour - Saison 2026",
       "duree_secondes": 300
     }
   ]

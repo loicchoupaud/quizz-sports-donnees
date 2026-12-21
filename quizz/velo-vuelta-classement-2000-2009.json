@@ -1,0 +1,1223 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-vuelta-classement-2000-2009",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Espagne - Top 10 du classement général 2000-2009",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers du classement général final du Tour d’Espagne, édition par édition, de 2000 à 2009 (places retirées pour dopage absentes : Tour de France 1999 à 2005, 1re place non attribuée ; éditions non courues ou sans classement complet absentes)",
+  "jusqu_a_edition": "2009",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Espagne AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Ángel Casero",
+      "alias": [
+        "Casero"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-3",
+      "indices": [
+        "RUS",
+        "3e"
+      ],
+      "affichee": "Pavel Tonkov",
+      "alias": [
+        "Tonkov"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Santos González",
+      "alias": [
+        "González"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-5",
+      "indices": [
+        "LTU",
+        "5e"
+      ],
+      "affichee": "Raimondas Rumšas",
+      "alias": [
+        "Rumšas"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Roberto Laiseka",
+      "alias": [
+        "Laiseka"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Massimiliano Gentili",
+      "alias": [
+        "Gentili"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2000-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Haimar Zubeldia",
+      "alias": [
+        "Zubeldia"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Ángel Casero",
+      "alias": [
+        "Casero"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Óscar Sevilla",
+      "alias": [
+        "Sevilla"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-3",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Levi Leipheimer",
+      "alias": [
+        "Leipheimer"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Juan Miguel Mercado",
+      "alias": [
+        "Mercado"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "David Plaza",
+      "alias": [
+        "Plaza"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "José Luis Rubiera",
+      "alias": [
+        "Rubiera"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-8",
+      "indices": [
+        "DEN",
+        "8e"
+      ],
+      "affichee": "Claus Michael Møller",
+      "alias": [
+        "Møller"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Aitor Osa",
+      "alias": [
+        "Osa"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2001-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Aitor González",
+      "alias": [
+        "González"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Joseba Beloki",
+      "alias": [
+        "Beloki"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Óscar Sevilla",
+      "alias": [
+        "Sevilla"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Iban Mayo",
+      "alias": [
+        "Mayo"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Ángel Casero",
+      "alias": [
+        "Casero"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Francesco Casagrande",
+      "alias": [
+        "Casagrande"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Félix García Casas",
+      "alias": [
+        "Casas"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Manuel Beltrán",
+      "alias": [
+        "Beltrán"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2002-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Isidro Nozal",
+      "alias": [
+        "Nozal"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Igor González de Galdeano",
+      "alias": [
+        "Galdeano",
+        "de Galdeano"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Francisco Mancebo",
+      "alias": [
+        "Mancebo"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Manuel Beltrán",
+      "alias": [
+        "Beltrán"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-7",
+      "indices": [
+        "DEN",
+        "7e"
+      ],
+      "affichee": "Michael Rasmussen",
+      "alias": [
+        "Rasmussen"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-8",
+      "indices": [
+        "COL",
+        "8e"
+      ],
+      "affichee": "Félix Cárdenas",
+      "alias": [
+        "Cárdenas"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Unai Osa",
+      "alias": [
+        "Osa"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2003-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Luis Pérez Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Santiago Pérez",
+      "alias": [
+        "Pérez"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Francisco Mancebo",
+      "alias": [
+        "Mancebo"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Carlos García Quesada",
+      "alias": [
+        "Quesada"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Isidro Nozal",
+      "alias": [
+        "Nozal"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "José Ángel Gómez Marchante",
+      "alias": [
+        "Marchante"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Luis Pérez Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2004-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "David Blanco",
+      "alias": [
+        "Blanco"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-2",
+      "indices": [
+        "RUS",
+        "2e"
+      ],
+      "affichee": "Denis Menchov",
+      "alias": [
+        "Menchov"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Francisco Mancebo",
+      "alias": [
+        "Mancebo"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Carlos García Quesada",
+      "alias": [
+        "Quesada"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Rubén Plaza",
+      "alias": [
+        "Plaza"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Óscar Sevilla",
+      "alias": [
+        "Sevilla"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Tom Danielson",
+      "alias": [
+        "Danielson"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Mauricio Ardila",
+      "alias": [
+        "Ardila"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2005-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Juan Miguel Mercado",
+      "alias": [
+        "Mercado"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-1",
+      "indices": [
+        "KAZ",
+        "1er"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-3",
+      "indices": [
+        "KAZ",
+        "3e"
+      ],
+      "affichee": "Andrey Kashechkin",
+      "alias": [
+        "Kashechkin"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "José Ángel Gómez Marchante",
+      "alias": [
+        "Marchante"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-6",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "Tom Danielson",
+      "alias": [
+        "Danielson"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Samuel Sánchez",
+      "alias": [
+        "Sánchez"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-8",
+      "indices": [
+        "RUS",
+        "8e"
+      ],
+      "affichee": "Vladimir Karpets",
+      "alias": [
+        "Karpets"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Manuel Beltrán",
+      "alias": [
+        "Beltrán"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2006-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Luis Pérez Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-1",
+      "indices": [
+        "RUS",
+        "1er"
+      ],
+      "affichee": "Denis Menchov",
+      "alias": [
+        "Menchov"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Samuel Sánchez",
+      "alias": [
+        "Sánchez"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Ezequiel Mosquera",
+      "alias": [
+        "Mosquera"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-6",
+      "indices": [
+        "RUS",
+        "6e"
+      ],
+      "affichee": "Vladimir Efimkin",
+      "alias": [
+        "Efimkin"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-7",
+      "indices": [
+        "RUS",
+        "7e"
+      ],
+      "affichee": "Vladimir Karpets",
+      "alias": [
+        "Karpets"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Igor Antón",
+      "alias": [
+        "Antón"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Manuel Beltrán",
+      "alias": [
+        "Beltrán"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2007-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Carlos Barredo",
+      "alias": [
+        "Barredo"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-2",
+      "indices": [
+        "USA",
+        "2e"
+      ],
+      "affichee": "Levi Leipheimer",
+      "alias": [
+        "Leipheimer"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Ezequiel Mosquera",
+      "alias": [
+        "Mosquera"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Joaquim Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Robert Gesink",
+      "alias": [
+        "Gesink"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "David Moncoutié",
+      "alias": [
+        "Moncoutié"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Egoi Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2008-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Marzio Bruseghin",
+      "alias": [
+        "Bruseghin"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Samuel Sánchez",
+      "alias": [
+        "Sánchez"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Ezequiel Mosquera",
+      "alias": [
+        "Mosquera"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Robert Gesink",
+      "alias": [
+        "Gesink"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Joaquim Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Paolo Tiralongo",
+      "alias": [
+        "Tiralongo"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-9",
+      "indices": [
+        "IRL",
+        "9e"
+      ],
+      "affichee": "Philip Deignan",
+      "alias": [
+        "Deignan"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-vuelta-classement-2000-2009-2009-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Juan José Cobo",
+      "alias": [
+        "Cobo"
+      ],
+      "section": "2009"
+    }
+  ],
+  "sous_categorie": "tour-d-espagne"
+}

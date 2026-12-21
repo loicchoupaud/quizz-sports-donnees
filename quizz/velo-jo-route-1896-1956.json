@@ -1,0 +1,383 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-jo-route-1896-1956",
+  "categorie": "mondiaux-jo",
+  "titre": "Jeux olympiques - Course en ligne 1896-1956",
+  "type_indice": "Pays, médaille",
+  "question": "Cite les trois médaillés olympiques de la course en ligne, édition par édition, de 1896 à 1956 (médailles retirées ou non décernées : « Non attribuée »)",
+  "jusqu_a_edition": "1956",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (liste des médaillés olympiques masculins en cyclisme)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-jo-route-1896-1956-athenes-1896-1",
+      "indices": [
+        "GRE",
+        "Or"
+      ],
+      "affichee": "Aristidis Konstantinidis",
+      "alias": [
+        "Konstantinidis"
+      ],
+      "section": "Athènes 1896"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-athenes-1896-2",
+      "indices": [
+        "GER",
+        "Argent"
+      ],
+      "affichee": "August von Gödrich",
+      "alias": [
+        "Gödrich",
+        "von Gödrich"
+      ],
+      "section": "Athènes 1896"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-athenes-1896-3",
+      "indices": [
+        "GBR",
+        "Bronze"
+      ],
+      "affichee": "Edward Battell",
+      "alias": [
+        "Battell"
+      ],
+      "section": "Athènes 1896"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-stockholm-1912-1",
+      "indices": [
+        "RSA",
+        "Or"
+      ],
+      "affichee": "Rudolph Lewis",
+      "alias": [
+        "Lewis"
+      ],
+      "section": "Stockholm 1912"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-stockholm-1912-2",
+      "indices": [
+        "GBR",
+        "Argent"
+      ],
+      "affichee": "Freddie Grubb",
+      "alias": [
+        "Grubb"
+      ],
+      "section": "Stockholm 1912"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-stockholm-1912-3",
+      "indices": [
+        "USA",
+        "Bronze"
+      ],
+      "affichee": "Carl Schutte",
+      "alias": [
+        "Schutte"
+      ],
+      "section": "Stockholm 1912"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-anvers-1920-1",
+      "indices": [
+        "SWE",
+        "Or"
+      ],
+      "affichee": "Harry Stenqvist",
+      "alias": [
+        "Stenqvist"
+      ],
+      "section": "Anvers 1920"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-anvers-1920-2",
+      "indices": [
+        "RSA",
+        "Argent"
+      ],
+      "affichee": "Henry Kaltenbrunn",
+      "alias": [
+        "Kaltenbrunn"
+      ],
+      "section": "Anvers 1920"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-anvers-1920-3",
+      "indices": [
+        "FRA",
+        "Bronze"
+      ],
+      "affichee": "Fernand Canteloube",
+      "alias": [
+        "Canteloube"
+      ],
+      "section": "Anvers 1920"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-paris-1924-1",
+      "indices": [
+        "FRA",
+        "Or"
+      ],
+      "affichee": "Armand Blanchonnet",
+      "alias": [
+        "Blanchonnet"
+      ],
+      "section": "Paris 1924"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-paris-1924-2",
+      "indices": [
+        "BEL",
+        "Argent"
+      ],
+      "affichee": "Henri Hoevenaers",
+      "alias": [
+        "Hoevenaers"
+      ],
+      "section": "Paris 1924"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-paris-1924-3",
+      "indices": [
+        "FRA",
+        "Bronze"
+      ],
+      "affichee": "René Hamel",
+      "alias": [
+        "Hamel"
+      ],
+      "section": "Paris 1924"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-amsterdam-1928-1",
+      "indices": [
+        "DEN",
+        "Or"
+      ],
+      "affichee": "Henry Hansen",
+      "alias": [
+        "Hansen"
+      ],
+      "section": "Amsterdam 1928"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-amsterdam-1928-2",
+      "indices": [
+        "GBR",
+        "Argent"
+      ],
+      "affichee": "Frank Southall",
+      "alias": [
+        "Southall"
+      ],
+      "section": "Amsterdam 1928"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-amsterdam-1928-3",
+      "indices": [
+        "SWE",
+        "Bronze"
+      ],
+      "affichee": "Gösta Carlsson",
+      "alias": [
+        "Carlsson"
+      ],
+      "section": "Amsterdam 1928"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-los-angeles-1932-1",
+      "indices": [
+        "ITA",
+        "Or"
+      ],
+      "affichee": "Attilio Pavesi",
+      "alias": [
+        "Pavesi"
+      ],
+      "section": "Los Angeles 1932"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-los-angeles-1932-2",
+      "indices": [
+        "ITA",
+        "Argent"
+      ],
+      "affichee": "Guglielmo Segato",
+      "alias": [
+        "Segato"
+      ],
+      "section": "Los Angeles 1932"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-los-angeles-1932-3",
+      "indices": [
+        "SWE",
+        "Bronze"
+      ],
+      "affichee": "Bernhard Britz",
+      "alias": [
+        "Britz"
+      ],
+      "section": "Los Angeles 1932"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-berlin-1936-1",
+      "indices": [
+        "FRA",
+        "Or"
+      ],
+      "affichee": "Robert Charpentier",
+      "alias": [
+        "Charpentier"
+      ],
+      "section": "Berlin 1936"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-berlin-1936-2",
+      "indices": [
+        "FRA",
+        "Argent"
+      ],
+      "affichee": "Guy Lapébie",
+      "alias": [
+        "Lapébie"
+      ],
+      "section": "Berlin 1936"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-berlin-1936-3",
+      "indices": [
+        "SUI",
+        "Bronze"
+      ],
+      "affichee": "Ernst Nievergelt",
+      "alias": [
+        "Nievergelt"
+      ],
+      "section": "Berlin 1936"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-londres-1948-1",
+      "indices": [
+        "FRA",
+        "Or"
+      ],
+      "affichee": "José Beyaert",
+      "alias": [
+        "Beyaert"
+      ],
+      "section": "Londres 1948"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-londres-1948-2",
+      "indices": [
+        "NED",
+        "Argent"
+      ],
+      "affichee": "Gerrit Voorting",
+      "alias": [
+        "Voorting"
+      ],
+      "section": "Londres 1948"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-londres-1948-3",
+      "indices": [
+        "BEL",
+        "Bronze"
+      ],
+      "affichee": "Lode Wouters",
+      "alias": [
+        "Wouters"
+      ],
+      "section": "Londres 1948"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-helsinki-1952-1",
+      "indices": [
+        "BEL",
+        "Or"
+      ],
+      "affichee": "André Noyelle",
+      "alias": [
+        "Noyelle"
+      ],
+      "section": "Helsinki 1952"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-helsinki-1952-2",
+      "indices": [
+        "BEL",
+        "Argent"
+      ],
+      "affichee": "Robert Grondelaers",
+      "alias": [
+        "Grondelaers"
+      ],
+      "section": "Helsinki 1952"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-helsinki-1952-3",
+      "indices": [
+        "GER",
+        "Bronze"
+      ],
+      "affichee": "Edi Ziegler",
+      "alias": [
+        "Ziegler"
+      ],
+      "section": "Helsinki 1952"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-melbourne-1956-1",
+      "indices": [
+        "ITA",
+        "Or"
+      ],
+      "affichee": "Ercole Baldini",
+      "alias": [
+        "Baldini"
+      ],
+      "section": "Melbourne 1956"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-melbourne-1956-2",
+      "indices": [
+        "FRA",
+        "Argent"
+      ],
+      "affichee": "Arnaud Geyre",
+      "alias": [
+        "Geyre"
+      ],
+      "section": "Melbourne 1956"
+    },
+    {
+      "id": "velo-jo-route-1896-1956-melbourne-1956-3",
+      "indices": [
+        "GBR",
+        "Bronze"
+      ],
+      "affichee": "Alan Jackson",
+      "alias": [
+        "Jackson"
+      ],
+      "section": "Melbourne 1956"
+    }
+  ],
+  "sous_categorie": "jeux-olympiques"
+}

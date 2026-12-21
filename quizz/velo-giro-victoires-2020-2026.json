@@ -1,0 +1,997 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-giro-victoires-2020-2026",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Italie - Victoires d’étape 2020-2026",
+  "type_indice": "Pays, victoires",
+  "question": "Cite les coureurs qui ont gagné au moins une étape du Tour d’Italie de 2020 à 2026, avec leur nombre de victoires d’étape",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Italie AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-giro-victoires-2020-2026-filippo-ganna-ita",
+      "indices": [
+        "ITA",
+        "8 victoires"
+      ],
+      "affichee": "Filippo Ganna",
+      "alias": [
+        "Ganna"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-arnaud-demare-fra",
+      "indices": [
+        "FRA",
+        "7 victoires"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-tadej-pogacar-svn",
+      "indices": [
+        "SVN",
+        "6 victoires"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-jhonatan-narvaez-ecu",
+      "indices": [
+        "ECU",
+        "5 victoires"
+      ],
+      "affichee": "Jhonatan Narváez",
+      "alias": [
+        "Narváez"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-jonas-vingegaard-den",
+      "indices": [
+        "DEN",
+        "5 victoires"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-jonathan-milan-ita",
+      "indices": [
+        "ITA",
+        "5 victoires"
+      ],
+      "affichee": "Jonathan Milan",
+      "alias": [
+        "Milan"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-mads-pedersen-den",
+      "indices": [
+        "DEN",
+        "5 victoires"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-tim-merlier-bel",
+      "indices": [
+        "BEL",
+        "4 victoires"
+      ],
+      "affichee": "Tim Merlier",
+      "alias": [
+        "Merlier"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-nico-denz-ger",
+      "indices": [
+        "GER",
+        "3 victoires"
+      ],
+      "affichee": "Nico Denz",
+      "alias": [
+        "Denz"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-olav-kooij-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Olav Kooij",
+      "alias": [
+        "Kooij"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-paul-magnier-fra",
+      "indices": [
+        "FRA",
+        "3 victoires"
+      ],
+      "affichee": "Paul Magnier",
+      "alias": [
+        "Magnier"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-simon-yates-gbr",
+      "indices": [
+        "GBR",
+        "3 victoires"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-alberto-bettiol-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Alberto Bettiol",
+      "alias": [
+        "Bettiol"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-alberto-dainese-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Alberto Dainese",
+      "alias": [
+        "Dainese"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-andrea-vendrame-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Andrea Vendrame",
+      "alias": [
+        "Vendrame"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-caleb-ewan-aus",
+      "indices": [
+        "AUS",
+        "2 victoires"
+      ],
+      "affichee": "Caleb Ewan",
+      "alias": [
+        "Ewan"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-diego-ulissi-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Diego Ulissi",
+      "alias": [
+        "Ulissi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-egan-bernal-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-jai-hindley-aus",
+      "indices": [
+        "AUS",
+        "2 victoires"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-kaden-groves-aus",
+      "indices": [
+        "AUS",
+        "2 victoires"
+      ],
+      "affichee": "Kaden Groves",
+      "alias": [
+        "Groves"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-koen-bouwman-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Koen Bouwman",
+      "alias": [
+        "Bouwman"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-mark-cavendish-gbr",
+      "indices": [
+        "GBR",
+        "2 victoires"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-peter-sagan-svk",
+      "indices": [
+        "SVK",
+        "2 victoires"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-remco-evenepoel-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-santiago-buitrago-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Santiago Buitrago",
+      "alias": [
+        "Buitrago"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-tao-geoghegan-hart-gbr",
+      "indices": [
+        "GBR",
+        "2 victoires"
+      ],
+      "affichee": "Tao Geoghegan Hart",
+      "alias": [
+        "Hart"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-alec-segaert-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Alec Segaert",
+      "alias": [
+        "Segaert"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-alessandro-covi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alessandro Covi",
+      "alias": [
+        "Covi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-alex-dowsett-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Alex Dowsett",
+      "alias": [
+        "Dowsett"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-aurelien-paret-peintre-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Aurélien Paret-Peintre",
+      "alias": [
+        "Paret-Peintre"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-ben-healy-irl",
+      "indices": [
+        "IRL",
+        "1 victoire"
+      ],
+      "affichee": "Ben Healy",
+      "alias": [
+        "Healy"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-ben-o-connor-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-benjamin-thomas-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Benjamin Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-biniam-girmay-eri",
+      "indices": [
+        "ERI",
+        "1 victoire"
+      ],
+      "affichee": "Biniam Girmay",
+      "alias": [
+        "Girmay"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-brandon-mcnulty-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Brandon McNulty",
+      "alias": [
+        "McNulty"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-carlos-verona-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Carlos Verona",
+      "alias": [
+        "Verona"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-casper-van-uden-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Casper van Uden",
+      "alias": [
+        "Uden",
+        "van Uden"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-chris-harper-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Chris Harper",
+      "alias": [
+        "Harper"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-christian-scaroni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Christian Scaroni",
+      "alias": [
+        "Scaroni"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-daan-hoole-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Daan Hoole",
+      "alias": [
+        "Hoole"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-damiano-caruso-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-dan-martin-irl",
+      "indices": [
+        "IRL",
+        "1 victoire"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-davide-bais-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Davide Bais",
+      "alias": [
+        "Bais"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-davide-ballerini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Davide Ballerini",
+      "alias": [
+        "Ballerini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-dries-de-bondt-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Dries De Bondt",
+      "alias": [
+        "Bondt",
+        "De Bondt"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-einer-rubio-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Einer Rubio",
+      "alias": [
+        "Rubio"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-filippo-zana-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Filippo Zana",
+      "alias": [
+        "Zana"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-fredrik-dversnes-nor",
+      "indices": [
+        "NOR",
+        "1 victoire"
+      ],
+      "affichee": "Fredrik Dversnes",
+      "alias": [
+        "Dversnes"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-georg-steinhauser-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Georg Steinhauser",
+      "alias": [
+        "Steinhauser"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-giacomo-nizzolo-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giacomo Nizzolo",
+      "alias": [
+        "Nizzolo"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-gino-mader-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Gino Mäder",
+      "alias": [
+        "Mäder"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-giulio-ciccone-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-guillermo-thomas-silva-uru",
+      "indices": [
+        "URU",
+        "1 victoire"
+      ],
+      "affichee": "Guillermo Thomas Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-igor-arrieta-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Igor Arrieta",
+      "alias": [
+        "Arrieta"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-isaac-del-toro-mex",
+      "indices": [
+        "MEX",
+        "1 victoire"
+      ],
+      "affichee": "Isaac Del Toro",
+      "alias": [
+        "Toro",
+        "Del Toro"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-jan-hirt-cze",
+      "indices": [
+        "CZE",
+        "1 victoire"
+      ],
+      "affichee": "Jan Hirt",
+      "alias": [
+        "Hirt"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-jan-tratnik-svn",
+      "indices": [
+        "SVN",
+        "1 victoire"
+      ],
+      "affichee": "Jan Tratnik",
+      "alias": [
+        "Tratnik"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-joao-almeida-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-joe-dombrowski-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Joe Dombrowski",
+      "alias": [
+        "Dombrowski"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-jonathan-caicedo-ecu",
+      "indices": [
+        "ECU",
+        "1 victoire"
+      ],
+      "affichee": "Jonathan Caicedo",
+      "alias": [
+        "Caicedo"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-josef-cerny-cze",
+      "indices": [
+        "CZE",
+        "1 victoire"
+      ],
+      "affichee": "Josef Černý",
+      "alias": [
+        "Černý"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-joshua-tarling-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Joshua Tarling",
+      "alias": [
+        "Tarling"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-juan-ayuso-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-julian-alaphilippe-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-kasper-asgreen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Kasper Asgreen",
+      "alias": [
+        "Asgreen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-lennard-kamna-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Lennard Kämna",
+      "alias": [
+        "Kämna"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-lorenzo-fortunato-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Lorenzo Fortunato",
+      "alias": [
+        "Fortunato"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-luke-plapp-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Luke Plapp",
+      "alias": [
+        "Plapp"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-magnus-cort-nielsen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Magnus Cort Nielsen",
+      "alias": [
+        "Nielsen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-mathieu-van-der-poel-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-matteo-sobrero-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Matteo Sobrero",
+      "alias": [
+        "Sobrero"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-mauro-schmid-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-michael-matthews-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Michael Matthews",
+      "alias": [
+        "Matthews"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-michael-valgren-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Michael Valgren",
+      "alias": [
+        "Valgren"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-nicolas-prodhomme-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Nicolas Prodhomme",
+      "alias": [
+        "Prodhomme"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-pascal-ackermann-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Pascal Ackermann",
+      "alias": [
+        "Ackermann"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-pelayo-sanchez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Pelayo Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-primoz-roglic-svn",
+      "indices": [
+        "SVN",
+        "1 victoire"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-richard-carapaz-ecu",
+      "indices": [
+        "ECU",
+        "1 victoire"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-ruben-guerreiro-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "Ruben Guerreiro",
+      "alias": [
+        "Guerreiro"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-sepp-kuss-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-stefano-oldani-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Stefano Oldani",
+      "alias": [
+        "Oldani"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-taco-van-der-hoorn-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Taco van der Hoorn",
+      "alias": [
+        "Hoorn",
+        "van der Hoorn"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-thomas-de-gendt-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Thomas De Gendt",
+      "alias": [
+        "Gendt",
+        "De Gendt"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-valentin-paret-peintre-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Valentin Paret-Peintre",
+      "alias": [
+        "Paret-Peintre"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-victor-campenaerts-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Victor Campenaerts",
+      "alias": [
+        "Campenaerts"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-victor-lafay-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Victor Lafay",
+      "alias": [
+        "Lafay"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2020-2026-wout-van-aert-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ]
+    }
+  ],
+  "sous_categorie": "tour-d-italie"
+}

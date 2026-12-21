@@ -1,0 +1,863 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tdf-classement-2020-2026",
+  "categorie": "grands-tours",
+  "titre": "Tour de France - Top 10 du classement général 2020-2026",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers du classement général final du Tour de France, édition par édition, de 2020 à 2026 (places retirées pour dopage absentes : Tour de France 1999 à 2005, 1re place non attribuée ; éditions non courues ou sans classement complet absentes)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour de France AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Richie Porte",
+      "alias": [
+        "Porte"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-6",
+      "indices": [
+        "COL",
+        "6e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Tom Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-8",
+      "indices": [
+        "COL",
+        "8e"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-9",
+      "indices": [
+        "GBR",
+        "9e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2020-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-3",
+      "indices": [
+        "ECU",
+        "3e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-7",
+      "indices": [
+        "KAZ",
+        "7e"
+      ],
+      "affichee": "Alexey Lutsenko",
+      "alias": [
+        "Lutsenko"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Guillaume Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2021-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-1",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "David Gaudu",
+      "alias": [
+        "Gaudu"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-5",
+      "indices": [
+        "RUS",
+        "5e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-7",
+      "indices": [
+        "RSA",
+        "7e"
+      ],
+      "affichee": "Louis Meintjes",
+      "alias": [
+        "Meintjes"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-8",
+      "indices": [
+        "KAZ",
+        "8e"
+      ],
+      "affichee": "Alexey Lutsenko",
+      "alias": [
+        "Lutsenko"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-9",
+      "indices": [
+        "GBR",
+        "9e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2022-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Valentin Madouas",
+      "alias": [
+        "Madouas"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-1",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-8",
+      "indices": [
+        "AUT",
+        "8e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "David Gaudu",
+      "alias": [
+        "Gaudu"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2023-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Guillaume Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-4",
+      "indices": [
+        "POR",
+        "4e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-9",
+      "indices": [
+        "CAN",
+        "9e"
+      ],
+      "affichee": "Derek Gee",
+      "alias": [
+        "Gee"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2024-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Santiago Buitrago",
+      "alias": [
+        "Buitrago"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-3",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Florian Lipowitz",
+      "alias": [
+        "Lipowitz"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-5",
+      "indices": [
+        "AUT",
+        "5e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-6",
+      "indices": [
+        "NOR",
+        "6e"
+      ],
+      "affichee": "Tobias Johannessen",
+      "alias": [
+        "Johannessen"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-8",
+      "indices": [
+        "SVN",
+        "8e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-9",
+      "indices": [
+        "IRL",
+        "9e"
+      ],
+      "affichee": "Ben Healy",
+      "alias": [
+        "Healy"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2025-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Jordan Jegat",
+      "alias": [
+        "Jegat"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-2",
+      "indices": [
+        "BEL",
+        "2e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-3",
+      "indices": [
+        "MEX",
+        "3e"
+      ],
+      "affichee": "Isaac Del Toro",
+      "alias": [
+        "Toro",
+        "Del Toro"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Paul Seixas",
+      "alias": [
+        "Seixas"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Lenny Martinez",
+      "alias": [
+        "Martinez"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-6",
+      "indices": [
+        "DEN",
+        "6e"
+      ],
+      "affichee": "Mattias Skjelmose",
+      "alias": [
+        "Skjelmose"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-8",
+      "indices": [
+        "ECU",
+        "8e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-9",
+      "indices": [
+        "GBR",
+        "9e"
+      ],
+      "affichee": "Tom Pidcock",
+      "alias": [
+        "Pidcock"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tdf-classement-2020-2026-2026-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Jordan Jegat",
+      "alias": [
+        "Jegat"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "tour-de-france"
+}

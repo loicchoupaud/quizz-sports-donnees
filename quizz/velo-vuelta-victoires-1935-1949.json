@@ -1,0 +1,615 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-vuelta-victoires-1935-1949",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Espagne - Victoires d’étape 1935-1949",
+  "type_indice": "Pays, victoires",
+  "question": "Cite les coureurs qui ont gagné au moins une étape du Tour d’Espagne de 1935 à 1949, avec leur nombre de victoires d’étape",
+  "jusqu_a_edition": "1949",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Espagne AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-vuelta-victoires-1935-1949-delio-rodriguez-esp",
+      "indices": [
+        "ESP",
+        "39 victoires"
+      ],
+      "affichee": "Delio Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-julian-berrendero-esp",
+      "indices": [
+        "ESP",
+        "10 victoires"
+      ],
+      "affichee": "Julián Berrendero",
+      "alias": [
+        "Berrendero"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-dalmacio-langarica-esp",
+      "indices": [
+        "ESP",
+        "8 victoires"
+      ],
+      "affichee": "Dalmacio Langarica",
+      "alias": [
+        "Langarica"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-miguel-gual-esp",
+      "indices": [
+        "ESP",
+        "8 victoires"
+      ],
+      "affichee": "Miguel Gual",
+      "alias": [
+        "Gual"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-gustaaf-deloor-bel",
+      "indices": [
+        "BEL",
+        "6 victoires"
+      ],
+      "affichee": "Gustaaf Deloor",
+      "alias": [
+        "Deloor"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-vicente-carretero-esp",
+      "indices": [
+        "ESP",
+        "6 victoires"
+      ],
+      "affichee": "Vicente Carretero",
+      "alias": [
+        "Carretero"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-alejandro-fombellida-esp",
+      "indices": [
+        "ESP",
+        "5 victoires"
+      ],
+      "affichee": "Alejandro Fombellida",
+      "alias": [
+        "Fombellida"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-joaquin-olmos-esp",
+      "indices": [
+        "ESP",
+        "5 victoires"
+      ],
+      "affichee": "Joaquín Olmos",
+      "alias": [
+        "Olmos"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-felix-adriano-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Félix Adriano",
+      "alias": [
+        "Adriano"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-senen-mesa-esp",
+      "indices": [
+        "ESP",
+        "4 victoires"
+      ],
+      "affichee": "Senén Mesa",
+      "alias": [
+        "Mesa"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-alfons-schepers-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Alfons Schepers",
+      "alias": [
+        "Schepers"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-antonio-andres-sancho-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Antonio Andrés Sancho",
+      "alias": [
+        "Sancho"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-antonio-montes-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Antonio Montes",
+      "alias": [
+        "Montes"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-fermin-trueba-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Fermín Trueba",
+      "alias": [
+        "Trueba"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-jean-lesage-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Jean Lesage",
+      "alias": [
+        "Lesage"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-mariano-canardo-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Mariano Cañardo",
+      "alias": [
+        "Cañardo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-antoine-dignef-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Antoine Dignef",
+      "alias": [
+        "Dignef"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-antonio-bertola-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Antonio Bertola",
+      "alias": [
+        "Bertola"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-antonio-escuriet-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Antonio Escuriet",
+      "alias": [
+        "Escuriet"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-bernardo-ruiz-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Bernardo Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-celestino-camilla-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Celestino Camilla",
+      "alias": [
+        "Camilla"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-cipriano-aguirrezabal-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Cipriano Aguirrezábal",
+      "alias": [
+        "Aguirrezábal"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-edouard-van-dyck-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Édouard Van Dyck",
+      "alias": [
+        "Dyck",
+        "Van Dyck"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-francois-adam-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "François Adam",
+      "alias": [
+        "Adam"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-joao-rebelo-por",
+      "indices": [
+        "POR",
+        "2 victoires"
+      ],
+      "affichee": "João Rebelo",
+      "alias": [
+        "Rebelo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-louis-thietard-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Louis Thiétard",
+      "alias": [
+        "Thiétard"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-max-bulla-aut",
+      "indices": [
+        "AUT",
+        "2 victoires"
+      ],
+      "affichee": "Max Bulla",
+      "alias": [
+        "Bulla"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-rene-vietto-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "René Vietto",
+      "alias": [
+        "Vietto"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-salvador-cardona-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Salvador Cardona",
+      "alias": [
+        "Cardona"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-adolfo-deledda-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Adolfo Deledda",
+      "alias": [
+        "Deledda"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-alfons-deloor-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Alfons Deloor",
+      "alias": [
+        "Deloor"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-antonio-martin-eguia-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Martín Eguia",
+      "alias": [
+        "Eguia"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-bernardo-ruiz-julian-berrendero-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Bernardo Ruiz / Julián Berrendero",
+      "alias": [
+        "Berrendero"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-bruno-bertolucci-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Bruno Bertolucci",
+      "alias": [
+        "Bertolucci"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-edoardo-molinar-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Edoardo Molinar",
+      "alias": [
+        "Molinar"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-emiliano-alvarez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Emiliano Álvarez",
+      "alias": [
+        "Álvarez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-emilio-rodriguez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Emilio Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-federico-ezquerra-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Federico Ezquerra",
+      "alias": [
+        "Ezquerra"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-frans-gielen-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Frans Gielen",
+      "alias": [
+        "Gielen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-ignacio-orbaiceta-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Ignacio Orbaiceta",
+      "alias": [
+        "Orbaiceta"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-jan-lambrichs-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jan Lambrichs",
+      "alias": [
+        "Lambrichs"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-joao-lourenco-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "João Lourenço",
+      "alias": [
+        "Lourenço"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-joaquin-jimenez-mata-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Joaquín Jiménez Mata",
+      "alias": [
+        "Mata"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-jose-gutierrez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Gutiérrez",
+      "alias": [
+        "Gutiérrez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-jose-jabardo-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Jabardo",
+      "alias": [
+        "Jabardo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-jose-perez-llacer-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Pérez Llácer",
+      "alias": [
+        "Llácer"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-joseph-huts-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Joseph Huts",
+      "alias": [
+        "Huts"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-juan-gimeno-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Gimeno",
+      "alias": [
+        "Gimeno"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-pays-bas-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-pierre-brambilla-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Pierre Brambilla",
+      "alias": [
+        "Brambilla"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-rafael-ramos-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Rafael Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-roberto-vercellone-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Roberto Vercellone",
+      "alias": [
+        "Vercellone"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-vicente-miro-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Vicente Miró",
+      "alias": [
+        "Miró"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1935-1949-victorio-ruiz-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Victorio Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    }
+  ],
+  "sous_categorie": "tour-d-espagne"
+}

@@ -1,0 +1,181 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "velo-wt-equipes-2019",
+  "categorie": "equipes-world-tour",
+  "titre": "Équipes World Tour - Saison 2019",
+  "type_indice": "Pays",
+  "question": "Cite les équipes de première division UCI (World Tour) de la saison 2019",
+  "jusqu_a_edition": "2019",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (liste des équipes cyclistes UCI WorldTeam)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-wt-equipes-2019-ag2r-la-mondiale",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AG2R La Mondiale",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-astana-pro-team",
+      "indices": [
+        "KAZ"
+      ],
+      "affichee": "Astana Pro Team",
+      "alias": [
+        "Astana"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2019-bahrain-merida",
+      "indices": [
+        "BHR"
+      ],
+      "affichee": "Bahrain-Merida",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-bora-hansgrohe",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bora-Hansgrohe",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-ccc-team",
+      "indices": [
+        "POL"
+      ],
+      "affichee": "CCC Team",
+      "alias": [
+        "CCC"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2019-deceuninck-quick-step",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Deceuninck-Quick Step",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-ef-education-first",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "EF Education First",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-groupama-fdj",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Groupama-FDJ",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-lotto-soudal",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Lotto-Soudal",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-mitchelton-scott",
+      "indices": [
+        "AUS"
+      ],
+      "affichee": "Mitchelton-Scott",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-movistar-team",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Movistar Team",
+      "alias": [
+        "Movistar"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2019-team-dimension-data",
+      "indices": [
+        "RSA"
+      ],
+      "affichee": "Team Dimension Data",
+      "alias": [
+        "Dimension Data"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2019-team-jumbo-visma",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Team Jumbo-Visma",
+      "alias": [
+        "Jumbo-Visma"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2019-team-katusha-alpecin",
+      "indices": [
+        "SUI"
+      ],
+      "affichee": "Team Katusha-Alpecin",
+      "alias": [
+        "Katusha-Alpecin"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2019-team-sky-ineos",
+      "indices": [
+        "GBR"
+      ],
+      "affichee": "Team Sky/Ineos",
+      "alias": [
+        "Sky/Ineos"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2019-team-sunweb",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Team Sunweb",
+      "alias": [
+        "Sunweb"
+      ]
+    },
+    {
+      "id": "velo-wt-equipes-2019-trek-segafredo",
+      "indices": [
+        "USA"
+      ],
+      "affichee": "Trek-Segafredo",
+      "alias": []
+    },
+    {
+      "id": "velo-wt-equipes-2019-uae-team-emirates",
+      "indices": [
+        "UAE"
+      ],
+      "affichee": "UAE Team Emirates",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "equipes-par-saison"
+}

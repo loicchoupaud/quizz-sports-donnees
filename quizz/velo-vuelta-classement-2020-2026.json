@@ -1,0 +1,864 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-vuelta-classement-2020-2026",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Espagne - Top 10 du classement général 2020-2026",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers du classement général final du Tour d’Espagne, édition par édition, de 2020 à 2026 (places retirées pour dopage absentes : Tour de France 1999 à 2005, 1re place non attribuée ; éditions non courues ou sans classement complet absentes)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Espagne AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-2",
+      "indices": [
+        "ECU",
+        "2e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Hugh Carthy",
+      "alias": [
+        "Carthy"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-4",
+      "indices": [
+        "IRL",
+        "4e"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-6",
+      "indices": [
+        "NED",
+        "6e"
+      ],
+      "affichee": "Wout Poels",
+      "alias": [
+        "Poels"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "David de la Cruz",
+      "alias": [
+        "Cruz",
+        "de la Cruz"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "David Gaudu",
+      "alias": [
+        "Gaudu"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-9",
+      "indices": [
+        "AUT",
+        "9e"
+      ],
+      "affichee": "Felix Großschartner",
+      "alias": [
+        "Großschartner"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2020-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-3",
+      "indices": [
+        "AUS",
+        "3e"
+      ],
+      "affichee": "Jack Haig",
+      "alias": [
+        "Haig"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-4",
+      "indices": [
+        "GBR",
+        "4e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-5",
+      "indices": [
+        "SUI",
+        "5e"
+      ],
+      "affichee": "Gino Mäder",
+      "alias": [
+        "Mäder"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-6",
+      "indices": [
+        "COL",
+        "6e"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "David de la Cruz",
+      "alias": [
+        "Cruz",
+        "de la Cruz"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Guillaume Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2021-10",
+      "indices": [
+        "AUT",
+        "10e"
+      ],
+      "affichee": "Felix Großschartner",
+      "alias": [
+        "Großschartner"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-1",
+      "indices": [
+        "BEL",
+        "1er"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-4",
+      "indices": [
+        "POR",
+        "4e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-7",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-8",
+      "indices": [
+        "COL",
+        "8e"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-9",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2022-10",
+      "indices": [
+        "RSA",
+        "10e"
+      ],
+      "affichee": "Louis Meintjes",
+      "alias": [
+        "Meintjes"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-1",
+      "indices": [
+        "USA",
+        "1er"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-2",
+      "indices": [
+        "DEN",
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-3",
+      "indices": [
+        "SVN",
+        "3e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-7",
+      "indices": [
+        "RUS",
+        "7e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-8",
+      "indices": [
+        "BEL",
+        "8e"
+      ],
+      "affichee": "Cian Uijtdebroeks",
+      "alias": [
+        "Uijtdebroeks"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-9",
+      "indices": [
+        "POR",
+        "9e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2023-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Santiago Buitrago",
+      "alias": [
+        "Buitrago"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-1",
+      "indices": [
+        "SVN",
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-2",
+      "indices": [
+        "AUS",
+        "2e"
+      ],
+      "affichee": "Ben O'Connor",
+      "alias": [
+        "O'Connor"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-4",
+      "indices": [
+        "ECU",
+        "4e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-5",
+      "indices": [
+        "DEN",
+        "5e"
+      ],
+      "affichee": "Mattias Skjelmose",
+      "alias": [
+        "Skjelmose"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "David Gaudu",
+      "alias": [
+        "Gaudu"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-7",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Florian Lipowitz",
+      "alias": [
+        "Lipowitz"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Pavel Sivakov",
+      "alias": [
+        "Sivakov"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2024-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-1",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-2",
+      "indices": [
+        "POR",
+        "2e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-3",
+      "indices": [
+        "GBR",
+        "3e"
+      ],
+      "affichee": "Tom Pidcock",
+      "alias": [
+        "Pidcock"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-4",
+      "indices": [
+        "AUS",
+        "4e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-5",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Matthew Riccitello",
+      "alias": [
+        "Riccitello"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Giulio Pellizzari",
+      "alias": [
+        "Pellizzari"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-7",
+      "indices": [
+        "USA",
+        "7e"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-8",
+      "indices": [
+        "AUT",
+        "8e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-9",
+      "indices": [
+        "NOR",
+        "9e"
+      ],
+      "affichee": "Torstein Træen",
+      "alias": [
+        "Træen"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2025-10",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-2",
+      "indices": [
+        "SVN",
+        "2e"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-3",
+      "indices": [
+        "AUT",
+        "3e"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-4",
+      "indices": [
+        "ECU",
+        "4e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-5",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-6",
+      "indices": [
+        "GBR",
+        "6e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-7",
+      "indices": [
+        "SVN",
+        "7e"
+      ],
+      "affichee": "Jakob Omrzel",
+      "alias": [
+        "Omrzel"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Clément Berthet",
+      "alias": [
+        "Berthet"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Cristián Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-vuelta-classement-2020-2026-2026-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Harold Tejada",
+      "alias": [
+        "Tejada"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "tour-d-espagne"
+}

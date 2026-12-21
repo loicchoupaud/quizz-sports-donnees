@@ -1,0 +1,1225 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-vuelta-classement-1990-1999",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Espagne - Top 10 du classement général 1990-1999",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers du classement général final du Tour d’Espagne, édition par édition, de 1990 à 1999 (places retirées pour dopage absentes : Tour de France 1999 à 2005, 1re place non attribuée ; éditions non courues ou sans classement complet absentes)",
+  "jusqu_a_edition": "1999",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour d’Espagne AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Marco Giovannetti",
+      "alias": [
+        "Giovannetti"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Anselmo Fuerte",
+      "alias": [
+        "Fuerte"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Pello Ruiz Cabestany",
+      "alias": [
+        "Cabestany"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Fabio Parra",
+      "alias": [
+        "Parra"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Federico Echave",
+      "alias": [
+        "Echave"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-8",
+      "indices": [
+        "URS",
+        "8e"
+      ],
+      "affichee": "Ivan Ivanov",
+      "alias": [
+        "Ivanov"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-9",
+      "indices": [
+        "GDR",
+        "9e"
+      ],
+      "affichee": "Uwe Ampler",
+      "alias": [
+        "Ampler"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1990-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Denis Roux",
+      "alias": [
+        "Roux"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Melchor Mauri",
+      "alias": [
+        "Mauri"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Federico Echave",
+      "alias": [
+        "Echave"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Fabio Parra",
+      "alias": [
+        "Parra"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Pello Ruiz Cabestany",
+      "alias": [
+        "Cabestany"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-7",
+      "indices": [
+        "MEX",
+        "7e"
+      ],
+      "affichee": "Raúl Alcalá",
+      "alias": [
+        "Alcalá"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-8",
+      "indices": [
+        "LVA",
+        "8e"
+      ],
+      "affichee": "Piotr Ugrumov",
+      "alias": [
+        "Ugrumov"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-9",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Steven Rooks",
+      "alias": [
+        "Rooks"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1991-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Oliverio Rincón",
+      "alias": [
+        "Rincón"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-1",
+      "indices": [
+        "SUI",
+        "1er"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Jesús Montoya",
+      "alias": [
+        "Montoya"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Marco Giovannetti",
+      "alias": [
+        "Giovannetti"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Federico Echave",
+      "alias": [
+        "Echave"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Laudelino Cubino",
+      "alias": [
+        "Cubino"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-7",
+      "indices": [
+        "COL",
+        "7e"
+      ],
+      "affichee": "Fabio Parra",
+      "alias": [
+        "Parra"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-8",
+      "indices": [
+        "MEX",
+        "8e"
+      ],
+      "affichee": "Raúl Alcalá",
+      "alias": [
+        "Alcalá"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Francisco Javier Mauleón",
+      "alias": [
+        "Mauleón"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1992-10",
+      "indices": [
+        "NED",
+        "10e"
+      ],
+      "affichee": "Steven Rooks",
+      "alias": [
+        "Rooks"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-1",
+      "indices": [
+        "SUI",
+        "1er"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-2",
+      "indices": [
+        "SUI",
+        "2e"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Laudelino Cubino",
+      "alias": [
+        "Cubino"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Oliverio Rincón",
+      "alias": [
+        "Rincón"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Jesús Montoya",
+      "alias": [
+        "Montoya"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Erik Breukink",
+      "alias": [
+        "Breukink"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Melchor Mauri",
+      "alias": [
+        "Mauri"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Johan Bruyneel",
+      "alias": [
+        "Bruyneel"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1993-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-1",
+      "indices": [
+        "SUI",
+        "1er"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Mikel Zarrabeitia",
+      "alias": [
+        "Zarrabeitia"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-4",
+      "indices": [
+        "SUI",
+        "4e"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-5",
+      "indices": [
+        "COL",
+        "5e"
+      ],
+      "affichee": "Oliverio Rincón",
+      "alias": [
+        "Rincón"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Luc Leblanc",
+      "alias": [
+        "Leblanc"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Vicente Aparicio",
+      "alias": [
+        "Aparicio"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Luis Pérez",
+      "alias": [
+        "Pérez"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1994-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Alberto Camargo",
+      "alias": [
+        "Camargo"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-1",
+      "indices": [
+        "FRA",
+        "1er"
+      ],
+      "affichee": "Laurent Jalabert",
+      "alias": [
+        "Jalabert"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-3",
+      "indices": [
+        "BEL",
+        "3e"
+      ],
+      "affichee": "Johan Bruyneel",
+      "alias": [
+        "Bruyneel"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Melchor Mauri",
+      "alias": [
+        "Mauri"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Roberto Pistore",
+      "alias": [
+        "Pistore"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "David García Marquina",
+      "alias": [
+        "Marquina"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Daniel Clavero",
+      "alias": [
+        "Clavero"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Michele Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1995-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Stefano Della Santa",
+      "alias": [
+        "Santa",
+        "Della Santa"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-1",
+      "indices": [
+        "SUI",
+        "1er"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-2",
+      "indices": [
+        "SUI",
+        "2e"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-3",
+      "indices": [
+        "SUI",
+        "3e"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Roberto Pistore",
+      "alias": [
+        "Pistore"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Stefano Faustini",
+      "alias": [
+        "Faustini"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-6",
+      "indices": [
+        "AUT",
+        "6e"
+      ],
+      "affichee": "Georg Totschnig",
+      "alias": [
+        "Totschnig"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Davide Rebellin",
+      "alias": [
+        "Rebellin"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Andrea Peron",
+      "alias": [
+        "Peron"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-9",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Bobby Julich",
+      "alias": [
+        "Julich"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1996-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-1",
+      "indices": [
+        "SUI",
+        "1er"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-3",
+      "indices": [
+        "SUI",
+        "3e"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-4",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Enrico Zaina",
+      "alias": [
+        "Zaina"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Daniel Clavero",
+      "alias": [
+        "Clavero"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-7",
+      "indices": [
+        "FRA",
+        "7e"
+      ],
+      "affichee": "Laurent Jalabert",
+      "alias": [
+        "Jalabert"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Marcos Serrano",
+      "alias": [
+        "Serrano"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Gianni Faresin",
+      "alias": [
+        "Faresin"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1997-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Yvon Ledanois",
+      "alias": [
+        "Ledanois"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "José María Jiménez",
+      "alias": [
+        "Jiménez"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-4",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Lance Armstrong",
+      "alias": [
+        "Armstrong"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Laurent Jalabert",
+      "alias": [
+        "Jalabert"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Álvaro González de Galdeano",
+      "alias": [
+        "Galdeano",
+        "de Galdeano"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-8",
+      "indices": [
+        "SUI",
+        "8e"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Marco Serpellini",
+      "alias": [
+        "Serpellini"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1998-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Marcos Serrano",
+      "alias": [
+        "Serrano"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-1",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-2",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Igor González de Galdeano",
+      "alias": [
+        "Galdeano",
+        "de Galdeano"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-4",
+      "indices": [
+        "RUS",
+        "4e"
+      ],
+      "affichee": "Pavel Tonkov",
+      "alias": [
+        "Tonkov"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "José María Jiménez",
+      "alias": [
+        "Jiménez"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "José Luis Rubiera",
+      "alias": [
+        "Rubiera"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Manuel Beltrán",
+      "alias": [
+        "Beltrán"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Leonardo Piepoli",
+      "alias": [
+        "Piepoli"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-9",
+      "indices": [
+        "COL",
+        "9e"
+      ],
+      "affichee": "Iván Parra",
+      "alias": [
+        "Parra"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-vuelta-classement-1990-1999-1999-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Santiago Blanco",
+      "alias": [
+        "Blanco"
+      ],
+      "section": "1999"
+    }
+  ],
+  "sous_categorie": "tour-d-espagne"
+}

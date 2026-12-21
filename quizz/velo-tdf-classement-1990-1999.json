@@ -1,0 +1,1227 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tdf-classement-1990-1999",
+  "categorie": "grands-tours",
+  "titre": "Tour de France - Top 10 du classement général 1990-1999",
+  "type_indice": "Pays, rang",
+  "question": "Cite les dix premiers du classement général final du Tour de France, édition par édition, de 1990 à 1999 (places retirées pour dopage absentes : Tour de France 1999 à 2005, 1re place non attribuée ; éditions non courues ou sans classement complet absentes)",
+  "jusqu_a_edition": "1999",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia FR (pages « Tour de France AAAA »)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-1",
+      "indices": [
+        "USA",
+        "1er"
+      ],
+      "affichee": "Greg LeMond",
+      "alias": [
+        "LeMond"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Claudio Chiappucci",
+      "alias": [
+        "Chiappucci"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-3",
+      "indices": [
+        "NED",
+        "3e"
+      ],
+      "affichee": "Erik Breukink",
+      "alias": [
+        "Breukink"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Eduardo Chozas",
+      "alias": [
+        "Chozas"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Gianni Bugno",
+      "alias": [
+        "Bugno"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-8",
+      "indices": [
+        "MEX",
+        "8e"
+      ],
+      "affichee": "Raúl Alcalá",
+      "alias": [
+        "Alcalá"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-9",
+      "indices": [
+        "BEL",
+        "9e"
+      ],
+      "affichee": "Claude Criquielion",
+      "alias": [
+        "Criquielion"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1990-10",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Gianni Bugno",
+      "alias": [
+        "Bugno"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Claudio Chiappucci",
+      "alias": [
+        "Chiappucci"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Charly Mottet",
+      "alias": [
+        "Mottet"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Luc Leblanc",
+      "alias": [
+        "Leblanc"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-7",
+      "indices": [
+        "USA",
+        "7e"
+      ],
+      "affichee": "Greg LeMond",
+      "alias": [
+        "LeMond"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Andrew Hampsten",
+      "alias": [
+        "Hampsten"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1991-10",
+      "indices": [
+        "FRA",
+        "10e"
+      ],
+      "affichee": "Gérard Rué",
+      "alias": [
+        "Rué"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-2",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Claudio Chiappucci",
+      "alias": [
+        "Chiappucci"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Gianni Bugno",
+      "alias": [
+        "Bugno"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-4",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Andrew Hampsten",
+      "alias": [
+        "Hampsten"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Pascal Lino",
+      "alias": [
+        "Lino"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-7",
+      "indices": [
+        "NED",
+        "7e"
+      ],
+      "affichee": "Erik Breukink",
+      "alias": [
+        "Breukink"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Giancarlo Perini",
+      "alias": [
+        "Perini"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-9",
+      "indices": [
+        "IRL",
+        "9e"
+      ],
+      "affichee": "Stephen Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1992-10",
+      "indices": [
+        "GER",
+        "10e"
+      ],
+      "affichee": "Jens Heppner",
+      "alias": [
+        "Heppner"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-2",
+      "indices": [
+        "SUI",
+        "2e"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-3",
+      "indices": [
+        "POL",
+        "3e"
+      ],
+      "affichee": "Zenon Jaskuła",
+      "alias": [
+        "Jaskuła"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-4",
+      "indices": [
+        "COL",
+        "4e"
+      ],
+      "affichee": "Álvaro Mejía",
+      "alias": [
+        "Mejía"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-5",
+      "indices": [
+        "DEN",
+        "5e"
+      ],
+      "affichee": "Bjarne Riis",
+      "alias": [
+        "Riis"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Claudio Chiappucci",
+      "alias": [
+        "Chiappucci"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-7",
+      "indices": [
+        "BEL",
+        "7e"
+      ],
+      "affichee": "Johan Bruyneel",
+      "alias": [
+        "Bruyneel"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-8",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Andrew Hampsten",
+      "alias": [
+        "Hampsten"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1993-10",
+      "indices": [
+        "UKR",
+        "10e"
+      ],
+      "affichee": "Vladimir Poulnikov",
+      "alias": [
+        "Poulnikov"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-2",
+      "indices": [
+        "LVA",
+        "2e"
+      ],
+      "affichee": "Piotr Ugrumov",
+      "alias": [
+        "Ugrumov"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Marco Pantani",
+      "alias": [
+        "Pantani"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Luc Leblanc",
+      "alias": [
+        "Leblanc"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-5",
+      "indices": [
+        "FRA",
+        "5e"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Roberto Conti",
+      "alias": [
+        "Conti"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Alberto Elli",
+      "alias": [
+        "Elli"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-8",
+      "indices": [
+        "SUI",
+        "8e"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-9",
+      "indices": [
+        "GER",
+        "9e"
+      ],
+      "affichee": "Udo Bölts",
+      "alias": [
+        "Bölts"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1994-10",
+      "indices": [
+        "UKR",
+        "10e"
+      ],
+      "affichee": "Vladimir Poulnikov",
+      "alias": [
+        "Poulnikov"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-1",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-2",
+      "indices": [
+        "SUI",
+        "2e"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-3",
+      "indices": [
+        "DEN",
+        "3e"
+      ],
+      "affichee": "Bjarne Riis",
+      "alias": [
+        "Riis"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Laurent Jalabert",
+      "alias": [
+        "Jalabert"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-5",
+      "indices": [
+        "ITA",
+        "5e"
+      ],
+      "affichee": "Ivan Gotti",
+      "alias": [
+        "Gotti"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Melchor Mauri",
+      "alias": [
+        "Mauri"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-7",
+      "indices": [
+        "ESP",
+        "7e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-8",
+      "indices": [
+        "SUI",
+        "8e"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-9",
+      "indices": [
+        "FRA",
+        "9e"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1995-10",
+      "indices": [
+        "COL",
+        "10e"
+      ],
+      "affichee": "Hernán Buenahora",
+      "alias": [
+        "Buenahora"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-1",
+      "indices": [
+        "DEN",
+        "1er"
+      ],
+      "affichee": "Bjarne Riis",
+      "alias": [
+        "Riis"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-2",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-3",
+      "indices": [
+        "FRA",
+        "3e"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-4",
+      "indices": [
+        "SUI",
+        "4e"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-5",
+      "indices": [
+        "AUT",
+        "5e"
+      ],
+      "affichee": "Peter Luttenberger",
+      "alias": [
+        "Luttenberger"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Luc Leblanc",
+      "alias": [
+        "Leblanc"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-7",
+      "indices": [
+        "LVA",
+        "7e"
+      ],
+      "affichee": "Piotr Ugrumov",
+      "alias": [
+        "Ugrumov"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-9",
+      "indices": [
+        "ESP",
+        "9e"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1996-10",
+      "indices": [
+        "SUI",
+        "10e"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-1",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-2",
+      "indices": [
+        "FRA",
+        "2e"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-3",
+      "indices": [
+        "ITA",
+        "3e"
+      ],
+      "affichee": "Marco Pantani",
+      "alias": [
+        "Pantani"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-4",
+      "indices": [
+        "ESP",
+        "4e"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-6",
+      "indices": [
+        "ITA",
+        "6e"
+      ],
+      "affichee": "Francesco Casagrande",
+      "alias": [
+        "Casagrande"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-7",
+      "indices": [
+        "DEN",
+        "7e"
+      ],
+      "affichee": "Bjarne Riis",
+      "alias": [
+        "Riis"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-8",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "José María Jiménez",
+      "alias": [
+        "Jiménez"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-9",
+      "indices": [
+        "SUI",
+        "9e"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1997-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Roberto Conti",
+      "alias": [
+        "Conti"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-1",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Marco Pantani",
+      "alias": [
+        "Pantani"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-2",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-3",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Bobby Julich",
+      "alias": [
+        "Julich"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-4",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Christophe Rinero",
+      "alias": [
+        "Rinero"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-5",
+      "indices": [
+        "NED",
+        "5e"
+      ],
+      "affichee": "Michael Boogerd",
+      "alias": [
+        "Boogerd"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-6",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Jean-Cyril Robin",
+      "alias": [
+        "Robin"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-7",
+      "indices": [
+        "SUI",
+        "7e"
+      ],
+      "affichee": "Roland Meier",
+      "alias": [
+        "Meier"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-8",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Daniele Nardello",
+      "alias": [
+        "Nardello"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Giuseppe Di Grande",
+      "alias": [
+        "Grande",
+        "Di Grande"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1998-10",
+      "indices": [
+        "BEL",
+        "10e"
+      ],
+      "affichee": "Axel Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-1",
+      "indices": [
+        "—",
+        "1er"
+      ],
+      "affichee": "Pas de vainqueur",
+      "alias": [
+        "Non attribué",
+        "Non attribuée",
+        "Place vacante",
+        "Aucun",
+        "Personne"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-2",
+      "indices": [
+        "SUI",
+        "2e"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-3",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-4",
+      "indices": [
+        "SUI",
+        "4e"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-5",
+      "indices": [
+        "ESP",
+        "5e"
+      ],
+      "affichee": "Ángel Casero",
+      "alias": [
+        "Casero"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-6",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-7",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Daniele Nardello",
+      "alias": [
+        "Nardello"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-8",
+      "indices": [
+        "FRA",
+        "8e"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-9",
+      "indices": [
+        "ITA",
+        "9e"
+      ],
+      "affichee": "Wladimir Belli",
+      "alias": [
+        "Belli"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tdf-classement-1990-1999-1999-10",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Andrea Peron",
+      "alias": [
+        "Peron"
+      ],
+      "section": "1999"
+    }
+  ],
+  "sous_categorie": "tour-de-france"
+}
