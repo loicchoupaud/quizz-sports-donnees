@@ -1,0 +1,684 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tour-de-catalogne-podiums-1940-1959",
+  "categorie": "courses-world-tour",
+  "titre": "Tour de Catalogne - Podiums 1940-1959",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Tour de Catalogne, édition par édition, de 1940 à 1959",
+  "jusqu_a_edition": "1959",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Tour de Catalogne)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1940-0-christophe-didier",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Christophe Didier",
+      "alias": [
+        "Didier"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1940-1-mathias-clemens",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mathias Clemens",
+      "alias": [
+        "Clemens"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1940-2-mariano-canardo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mariano Cañardo",
+      "alias": [
+        "Cañardo"
+      ],
+      "section": "1940"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1941-0-antonio-andres-sancho",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Antonio Andrés Sancho",
+      "alias": [
+        "Sancho"
+      ],
+      "section": "1941"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1941-1-andres-canals",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Andres Canals",
+      "alias": [
+        "Canals"
+      ],
+      "section": "1941"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1941-2-jose-campama",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "José Campama",
+      "alias": [
+        "Campama"
+      ],
+      "section": "1941"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1942-0-federico-ezquerra",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Federico Ezquerra",
+      "alias": [
+        "Ezquerra"
+      ],
+      "section": "1942"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1942-1-julian-berrendero",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Julián Berrendero",
+      "alias": [
+        "Berrendero"
+      ],
+      "section": "1942"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1942-2-diego-chafer",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Diego Cháfer",
+      "alias": [
+        "Cháfer"
+      ],
+      "section": "1942"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1943-0-julian-berrendero",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Julián Berrendero",
+      "alias": [
+        "Berrendero"
+      ],
+      "section": "1943"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1943-1-vicente-miro",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Vicente Miró",
+      "alias": [
+        "Miró"
+      ],
+      "section": "1943"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1943-2-antonio-destrieux",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Antonio Destrieux",
+      "alias": [
+        "Destrieux"
+      ],
+      "section": "1943"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1944-0-miguel-casas",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Miguel Casas",
+      "alias": [
+        "Casas"
+      ],
+      "section": "1944"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1944-1-dalmacio-langarica",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Dalmacio Langarica",
+      "alias": [
+        "Langarica"
+      ],
+      "section": "1944"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1944-2-vicente-miro",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Vicente Miró",
+      "alias": [
+        "Miró"
+      ],
+      "section": "1944"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1945-0-bernardo-ruiz",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Bernardo Ruiz",
+      "alias": [
+        "Ruiz"
+      ],
+      "section": "1945"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1945-1-juan-gimeno",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Juan Gimeno",
+      "alias": [
+        "Gimeno"
+      ],
+      "section": "1945"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1945-2-robert-zimmermann",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Robert Zimmermann",
+      "alias": [
+        "Zimmermann"
+      ],
+      "section": "1945"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1946-0-julian-berrendero",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Julián Berrendero",
+      "alias": [
+        "Berrendero"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1946-1-gottfried-weilenmann",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gottfried Weilenmann",
+      "alias": [
+        "Weilenmann"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1946-2-bernardo-capo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Bernardo Capó",
+      "alias": [
+        "Capó"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1947-0-emilio-rodriguez",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Emilio Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1947-1-miguel-gual",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Miguel Gual",
+      "alias": [
+        "Gual"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1947-2-georges-aeschlimann",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Georges Aeschlimann",
+      "alias": [
+        "Aeschlimann"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1948-0-emilio-rodriguez",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Emilio Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1948-1-giuliano-bresci",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Giuliano Bresci",
+      "alias": [
+        "Bresci"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1948-2-ezio-cecchi",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Ezio Cecchi",
+      "alias": [
+        "Cecchi"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1949-0-emile-rol",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Émile Rol",
+      "alias": [
+        "Rol"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1949-1-miguel-poblet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Miguel Poblet",
+      "alias": [
+        "Poblet"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1949-2-robert-desbats",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Robert Desbats",
+      "alias": [
+        "Desbats"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1950-0-antonio-gelabert",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Antonio Gelabert",
+      "alias": [
+        "Gelabert"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1950-1-jose-serra-gil",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "José Serra Gil",
+      "alias": [
+        "Gil"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1950-2-francisco-masip",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Francisco Masip",
+      "alias": [
+        "Masip"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1951-0-primo-volpi",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Primo Volpi",
+      "alias": [
+        "Volpi"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1951-1-francisco-masip",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Francisco Masip",
+      "alias": [
+        "Masip"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1951-2-manuel-rodriguez-cyclisme",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Manuel Rodríguez (cyclisme)",
+      "alias": [
+        "(cyclisme)"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1952-0-miguel-poblet",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Miguel Poblet",
+      "alias": [
+        "Poblet"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1952-1-salvador-botella",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Salvador Botella",
+      "alias": [
+        "Botella"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1952-2-jose-serra-gil",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "José Serra Gil",
+      "alias": [
+        "Gil"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1953-0-salvador-botella",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Salvador Botella",
+      "alias": [
+        "Botella"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1953-1-francisco-masip",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Francisco Masip",
+      "alias": [
+        "Masip"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1953-2-jose-serra-gil",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "José Serra Gil",
+      "alias": [
+        "Gil"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1954-0-walter-serena",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Walter Serena",
+      "alias": [
+        "Serena"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1954-1-alberto-sant",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Alberto Sant",
+      "alias": [
+        "Sant"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1954-2-miguel-poblet",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Miguel Poblet",
+      "alias": [
+        "Poblet"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1955-0-jose-gomez-del-moral",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "José Gómez del Moral",
+      "alias": [
+        "Moral",
+        "del Moral"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1955-1-gabriel-company",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gabriel Company",
+      "alias": [
+        "Company"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1955-2-emilio-rodriguez",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Emilio Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1956-0-aniceto-utset",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Aniceto Utset",
+      "alias": [
+        "Utset"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1956-1-vicente-iturat",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Vicente Iturat",
+      "alias": [
+        "Iturat"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1956-2-francisco-masip",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Francisco Masip",
+      "alias": [
+        "Masip"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1957-0-jesus-lorono",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jesús Loroño",
+      "alias": [
+        "Loroño"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1957-1-salvador-botella",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Salvador Botella",
+      "alias": [
+        "Botella"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1957-2-rene-marigil",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "René Marigil",
+      "alias": [
+        "Marigil"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1958-0-richard-van-genechten",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Richard Van Genechten",
+      "alias": [
+        "Genechten",
+        "Van Genechten"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1958-1-gabriel-mas",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gabriel Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1958-2-aniceto-utset",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Aniceto Utset",
+      "alias": [
+        "Utset"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1959-0-salvador-botella",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Salvador Botella",
+      "alias": [
+        "Botella"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1959-1-fernando-manzaneque",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Fernando Manzaneque",
+      "alias": [
+        "Manzaneque"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959-1959-2-jose-herrero-berrendero",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "José Herrero Berrendero",
+      "alias": [
+        "Berrendero"
+      ],
+      "section": "1959"
+    }
+  ],
+  "sous_categorie": "tour-de-catalogne"
+}

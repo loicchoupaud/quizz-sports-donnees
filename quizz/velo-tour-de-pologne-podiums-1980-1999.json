@@ -1,0 +1,682 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tour-de-pologne-podiums-1980-1999",
+  "categorie": "courses-world-tour",
+  "titre": "Tour de Pologne - Podiums 1980-1999",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Tour de Pologne, édition par édition, de 1980 à 1999",
+  "jusqu_a_edition": "1999",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Tour de Pologne)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1980-0-czes-aw-lang",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Czesław Lang",
+      "alias": [
+        "Lang"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1980-1-tadeusz-wojtas",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Tadeusz Wojtas",
+      "alias": [
+        "Wojtas"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1980-2-jan-jankiewicz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jan Jankiewicz",
+      "alias": [
+        "Jankiewicz"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1981-0-jan-brzezny",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jan Brzeźny",
+      "alias": [
+        "Brzeźny"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1981-1-roman-cieslak",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Roman Cieślak",
+      "alias": [
+        "Cieślak"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1981-2-s-awomir-podwojniak",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sławomir Podwójniak",
+      "alias": [
+        "Podwójniak"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1982-0-andrzej-mierzejewski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Andrzej Mierzejewski",
+      "alias": [
+        "Mierzejewski"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1982-1-jan-schur",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jan Schur",
+      "alias": [
+        "Schur"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1982-2-stanislaw-masiar",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Stanislaw Masiar",
+      "alias": [
+        "Masiar"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1983-0-tadeusz-krawczyk",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tadeusz Krawczyk",
+      "alias": [
+        "Krawczyk"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1983-1-andrzej-serediuk",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Andrzej Serediuk",
+      "alias": [
+        "Serediuk"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1983-2-andrzej-mierzejewski",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Andrzej Mierzejewski",
+      "alias": [
+        "Mierzejewski"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1984-0-andrzej-mierzejewski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Andrzej Mierzejewski",
+      "alias": [
+        "Mierzejewski"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1984-1-tadeusz-krawczyk",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Tadeusz Krawczyk",
+      "alias": [
+        "Krawczyk"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1984-2-tadeusz-piotrowicz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Tadeusz Piotrowicz",
+      "alias": [
+        "Piotrowicz"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1985-0-marek-lesniewski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marek Leśniewski",
+      "alias": [
+        "Leśniewski"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1985-1-zdzis-aw-wrona",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Zdzisław Wrona",
+      "alias": [
+        "Wrona"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1985-2-dariusz-zakrzewski",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Dariusz Zakrzewski",
+      "alias": [
+        "Zakrzewski"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1986-0-marek-kulas",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marek Kulas",
+      "alias": [
+        "Kulas"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1986-1-zbigniew-ludwiniak",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Zbigniew Ludwiniak",
+      "alias": [
+        "Ludwiniak"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1986-2-miros-aw-uryga",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mirosław Uryga",
+      "alias": [
+        "Uryga"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1987-0-zbigniew-piatek",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Zbigniew Piątek",
+      "alias": [
+        "Piątek"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1987-1-marek-lesniewski",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Marek Leśniewski",
+      "alias": [
+        "Leśniewski"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1987-2-czeslaw-lukaszewicz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Czeslaw Lukaszewicz",
+      "alias": [
+        "Lukaszewicz"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1988-0-andrzej-mierzejewski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Andrzej Mierzejewski",
+      "alias": [
+        "Mierzejewski"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1988-1-arvi-tammesalu",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Arvi Tammesalu",
+      "alias": [
+        "Tammesalu"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1988-2-mieczys-aw-kar-owicz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mieczysław Karłowicz",
+      "alias": [
+        "Karłowicz"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1989-0-marek-wrona",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marek Wrona",
+      "alias": [
+        "Wrona"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1989-1-s-awomir-krawczyk",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Sławomir Krawczyk",
+      "alias": [
+        "Krawczyk"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1989-2-robert-krzyzostaniak",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Robert Krzyżostaniak",
+      "alias": [
+        "Krzyżostaniak"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1990-0-mieczys-aw-kar-owicz",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Mieczysław Karłowicz",
+      "alias": [
+        "Karłowicz"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1990-1-grigorij-isczenko",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Grigorij Isczenko",
+      "alias": [
+        "Isczenko"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1990-2-tomasz-brozyna",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Tomasz Brożyna",
+      "alias": [
+        "Brożyna"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1991-0-dariusz-baranowski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Dariusz Baranowski",
+      "alias": [
+        "Baranowski"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1991-1-mariusz-bilewski",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mariusz Bilewski",
+      "alias": [
+        "Bilewski"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1991-2-marek-kaminski",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Marek Kamiński",
+      "alias": [
+        "Kamiński"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1992-0-dariusz-baranowski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Dariusz Baranowski",
+      "alias": [
+        "Baranowski"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1992-1-raimondas-rumsas",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Raimondas Rumšas",
+      "alias": [
+        "Rumšas"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1992-2-igor-pastaukhowicz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Igor Pastaukhowicz",
+      "alias": [
+        "Pastaukhowicz"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1993-0-dariusz-baranowski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Dariusz Baranowski",
+      "alias": [
+        "Baranowski"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1993-1-marek-lesniewski",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Marek Leśniewski",
+      "alias": [
+        "Leśniewski"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1993-2-ivan-romanov",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Ivan Romanov",
+      "alias": [
+        "Romanov"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1994-0-maurizio-fondriest",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Maurizio Fondriest",
+      "alias": [
+        "Fondriest"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1994-1-marco-lietti",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Marco Lietti",
+      "alias": [
+        "Lietti"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1994-2-tomasz-brozyna",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Tomasz Brożyna",
+      "alias": [
+        "Brożyna"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1995-0-zbigniew-spruch",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Zbigniew Spruch",
+      "alias": [
+        "Spruch"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1995-1-fabrizio-guidi",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Fabrizio Guidi",
+      "alias": [
+        "Guidi"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1995-2-dariusz-baranowski",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Dariusz Baranowski",
+      "alias": [
+        "Baranowski"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1996-0-viatcheslav-djavanian",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Viatcheslav Djavanian",
+      "alias": [
+        "Djavanian"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1996-1-maurizio-fondriest",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Maurizio Fondriest",
+      "alias": [
+        "Fondriest"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1996-2-andrea-noe",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Andrea Noè",
+      "alias": [
+        "Noè"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1997-0-rolf-jaermann",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Rolf Jaermann",
+      "alias": [
+        "Jaermann"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1997-1-zenon-jasku-a",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Zenon Jaskuła",
+      "alias": [
+        "Jaskuła"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1997-2-sasa-sviben",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sasa Sviben",
+      "alias": [
+        "Sviben"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1998-0-serguei-ivanov",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Sergueï Ivanov",
+      "alias": [
+        "Ivanov"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1998-1-jacky-durand",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jacky Durand",
+      "alias": [
+        "Durand"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1998-2-fabio-malberti",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Fabio Malberti",
+      "alias": [
+        "Malberti"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1999-0-tomasz-brozyna",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tomasz Brożyna",
+      "alias": [
+        "Brożyna"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1999-1-cezary-zamana",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Cezary Zamana",
+      "alias": [
+        "Zamana"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999-1999-2-jens-voigt",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jens Voigt",
+      "alias": [
+        "Voigt"
+      ],
+      "section": "1999"
+    }
+  ],
+  "sous_categorie": "tour-de-pologne"
+}

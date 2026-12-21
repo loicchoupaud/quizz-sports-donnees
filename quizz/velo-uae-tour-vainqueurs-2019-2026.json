@@ -1,0 +1,104 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-uae-tour-vainqueurs-2019-2026",
+  "categorie": "courses-world-tour",
+  "titre": "UAE Tour - Vainqueurs 2019-2026",
+  "type_indice": "Année",
+  "question": "Cite les vainqueurs de UAE Tour, édition par édition, de 2019 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (UAE Tour)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026-2019-primoz-roglic",
+      "indices": [
+        "2019"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ]
+    },
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026-2020-adam-yates",
+      "indices": [
+        "2020"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ]
+    },
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026-2021-tadej-pogacar",
+      "indices": [
+        "2021"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ]
+    },
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026-2022-tadej-pogacar",
+      "indices": [
+        "2022"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ]
+    },
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026-2023-remco-evenepoel",
+      "indices": [
+        "2023"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ]
+    },
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026-2024-lennert-van-eetvelt",
+      "indices": [
+        "2024"
+      ],
+      "affichee": "Lennert Van Eetvelt",
+      "alias": [
+        "Eetvelt",
+        "Van Eetvelt"
+      ]
+    },
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026-2025-tadej-pogacar",
+      "indices": [
+        "2025"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ]
+    },
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026-2026-isaac-del-toro",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "Isaac del Toro",
+      "alias": [
+        "Toro",
+        "del Toro"
+      ]
+    }
+  ],
+  "sous_categorie": "uae-tour"
+}

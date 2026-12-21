@@ -1,0 +1,624 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-eschborn-francfort-podiums-1962-1979",
+  "categorie": "courses-world-tour",
+  "titre": "Eschborn-Francfort - Podiums 1962-1979",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Eschborn-Francfort, édition par édition, de 1962 à 1979",
+  "jusqu_a_edition": "1979",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Eschborn-Francfort)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1962-0-armand-desmet",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Armand Desmet",
+      "alias": [
+        "Desmet"
+      ],
+      "section": "1962"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1962-1-huub-zilverberg",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Huub Zilverberg",
+      "alias": [
+        "Zilverberg"
+      ],
+      "section": "1962"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1962-2-rik-van-looy",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Rik Van Looy",
+      "alias": [
+        "Looy",
+        "Van Looy"
+      ],
+      "section": "1962"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1963-0-hans-junkermann",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Hans Junkermann",
+      "alias": [
+        "Junkermann"
+      ],
+      "section": "1963"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1963-1-willi-altig",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Willi Altig",
+      "alias": [
+        "Altig"
+      ],
+      "section": "1963"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1963-2-jean-stablinski",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jean Stablinski",
+      "alias": [
+        "Stablinski"
+      ],
+      "section": "1963"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1964-0-clement-roman",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Clément Roman",
+      "alias": [
+        "Roman"
+      ],
+      "section": "1964"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1964-1-francois-mahe",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "François Mahé",
+      "alias": [
+        "Mahé"
+      ],
+      "section": "1964"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1964-2-yvo-molenaers",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Yvo Molenaers",
+      "alias": [
+        "Molenaers"
+      ],
+      "section": "1964"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1965-0-jean-stablinski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jean Stablinski",
+      "alias": [
+        "Stablinski"
+      ],
+      "section": "1965"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1965-1-frans-verbeeck",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Frans Verbeeck",
+      "alias": [
+        "Verbeeck"
+      ],
+      "section": "1965"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1965-2-georges-van-coningsloo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Georges Van Coningsloo",
+      "alias": [
+        "Coningsloo",
+        "Van Coningsloo"
+      ],
+      "section": "1965"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1966-0-barry-hoban",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Barry Hoban",
+      "alias": [
+        "Hoban"
+      ],
+      "section": "1966"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1966-1-walter-godefroot",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Walter Godefroot",
+      "alias": [
+        "Godefroot"
+      ],
+      "section": "1966"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1966-2-willy-planckaert",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Willy Planckaert",
+      "alias": [
+        "Planckaert"
+      ],
+      "section": "1966"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1967-0-daniel-van-ryckeghem",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Daniel Van Ryckeghem",
+      "alias": [
+        "Ryckeghem",
+        "Van Ryckeghem"
+      ],
+      "section": "1967"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1967-1-willy-planckaert",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Willy Planckaert",
+      "alias": [
+        "Planckaert"
+      ],
+      "section": "1967"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1967-2-georges-van-coningsloo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Georges Van Coningsloo",
+      "alias": [
+        "Coningsloo",
+        "Van Coningsloo"
+      ],
+      "section": "1967"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1968-0-eddy-beugels",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Eddy Beugels",
+      "alias": [
+        "Beugels"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1968-1-valere-van-sweevelt",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Valère Van Sweevelt",
+      "alias": [
+        "Sweevelt",
+        "Van Sweevelt"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1968-2-herman-van-springel",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Herman Van Springel",
+      "alias": [
+        "Springel",
+        "Van Springel"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1969-0-georges-pintens",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Georges Pintens",
+      "alias": [
+        "Pintens"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1969-1-michele-dancelli",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Michele Dancelli",
+      "alias": [
+        "Dancelli"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1969-2-herman-van-springel",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Herman Van Springel",
+      "alias": [
+        "Springel",
+        "Van Springel"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1970-0-rudi-altig",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Rudi Altig",
+      "alias": [
+        "Altig"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1970-1-joop-zoetemelk",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Joop Zoetemelk",
+      "alias": [
+        "Zoetemelk"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1970-2-ottavio-crepaldi",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Ottavio Crepaldi",
+      "alias": [
+        "Crepaldi"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1971-0-eddy-merckx",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1971-1-jos-deschoenmaecker",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jos Deschoenmaecker",
+      "alias": [
+        "Deschoenmaecker"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1971-2-lucien-aimar",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Lucien Aimar",
+      "alias": [
+        "Aimar"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1972-0-gilbert-bellone",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Gilbert Bellone",
+      "alias": [
+        "Bellone"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1972-1-eddy-merckx",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1972-2-noel-vantyghem",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Noël Vantyghem",
+      "alias": [
+        "Vantyghem"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1973-0-georges-pintens",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Georges Pintens",
+      "alias": [
+        "Pintens"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1973-1-jurgen-tschan",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jürgen Tschan",
+      "alias": [
+        "Tschan"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1973-2-freddy-maertens",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Freddy Maertens",
+      "alias": [
+        "Maertens"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1974-0-walter-godefroot",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Walter Godefroot",
+      "alias": [
+        "Godefroot"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1974-1-eddy-merckx",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1974-2-frans-verbeeck",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Frans Verbeeck",
+      "alias": [
+        "Verbeeck"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1975-0-roy-schuiten",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Roy Schuiten",
+      "alias": [
+        "Schuiten"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1975-1-frans-verbeeck",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Frans Verbeeck",
+      "alias": [
+        "Verbeeck"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1975-2-walter-godefroot",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Walter Godefroot",
+      "alias": [
+        "Godefroot"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1976-0-freddy-maertens",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Freddy Maertens",
+      "alias": [
+        "Maertens"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1976-1-frans-verbeeck",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Frans Verbeeck",
+      "alias": [
+        "Verbeeck"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1976-2-roger-de-vlaeminck",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1977-0-gerrie-knetemann",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Gerrie Knetemann",
+      "alias": [
+        "Knetemann"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1977-1-dietrich-thurau",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Dietrich Thurau",
+      "alias": [
+        "Thurau"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1977-2-frans-verbeeck",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Frans Verbeeck",
+      "alias": [
+        "Verbeeck"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1978-0-gregor-braun",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Gregor Braun",
+      "alias": [
+        "Braun"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1978-1-rudy-pevenage",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Rudy Pevenage",
+      "alias": [
+        "Pevenage"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1978-2-hennie-kuiper",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Hennie Kuiper",
+      "alias": [
+        "Kuiper"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1979-0-daniel-willems",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Daniel Willems",
+      "alias": [
+        "Willems"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1979-1-henk-lubberding",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Henk Lubberding",
+      "alias": [
+        "Lubberding"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979-1979-2-gregor-braun",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Gregor Braun",
+      "alias": [
+        "Braun"
+      ],
+      "section": "1979"
+    }
+  ],
+  "sous_categorie": "eschborn-francfort"
+}

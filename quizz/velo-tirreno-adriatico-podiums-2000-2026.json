@@ -1,0 +1,918 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tirreno-adriatico-podiums-2000-2026",
+  "categorie": "courses-world-tour",
+  "titre": "Tirreno-Adriatico - Podiums 2000-2026",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Tirreno-Adriatico, édition par édition, de 2000 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (Tirreno-Adriatico)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2000-0-abraham-olano",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2000-1-jan-hruska",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jan Hruška",
+      "alias": [
+        "Hruška"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2000-2-juan-carlos-dominguez",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Juan Carlos Domínguez",
+      "alias": [
+        "Domínguez"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2001-0-davide-rebellin",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Davide Rebellin",
+      "alias": [
+        "Rebellin"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2001-1-gabriele-colombo",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gabriele Colombo",
+      "alias": [
+        "Colombo"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2001-2-michael-boogerd",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Michael Boogerd",
+      "alias": [
+        "Boogerd"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2002-0-erik-dekker",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Erik Dekker",
+      "alias": [
+        "Dekker"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2002-1-danilo-di-luca",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2002-2-oscar-freire",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2003-0-filippo-pozzato",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Filippo Pozzato",
+      "alias": [
+        "Pozzato"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2003-1-danilo-di-luca",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2003-2-ruggero-marzoli",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Ruggero Marzoli",
+      "alias": [
+        "Marzoli"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2004-0-paolo-bettini",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2004-1-oscar-freire",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2004-2-erik-zabel",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2005-0-oscar-freire",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2005-1-alessandro-petacchi",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2005-2-danilo-hondo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Danilo Hondo",
+      "alias": [
+        "Hondo"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2006-0-thomas-dekker",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Thomas Dekker",
+      "alias": [
+        "Dekker"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2006-1-jorg-jaksche",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jörg Jaksche",
+      "alias": [
+        "Jaksche"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2006-2-alessandro-ballan",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alessandro Ballan",
+      "alias": [
+        "Ballan"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2007-0-andreas-kloden",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Andreas Klöden",
+      "alias": [
+        "Klöden"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2007-1-kim-kirchen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Kim Kirchen",
+      "alias": [
+        "Kirchen"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2007-2-alexandre-vinokourov",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2008-0-fabian-cancellara",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2008-1-enrico-gasparotto",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Enrico Gasparotto",
+      "alias": [
+        "Gasparotto"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2008-2-thomas-lovkvist",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Thomas Lövkvist",
+      "alias": [
+        "Lövkvist"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2009-0-michele-scarponi",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Michele Scarponi",
+      "alias": [
+        "Scarponi"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2009-1-stefano-garzelli",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Stefano Garzelli",
+      "alias": [
+        "Garzelli"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2009-2-andreas-kloden",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Andreas Klöden",
+      "alias": [
+        "Klöden"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2010-0-stefano-garzelli",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Stefano Garzelli",
+      "alias": [
+        "Garzelli"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2010-1-michele-scarponi",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Michele Scarponi",
+      "alias": [
+        "Scarponi"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2010-2-cadel-evans",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2011-0-cadel-evans",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2011-1-robert-gesink",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Robert Gesink",
+      "alias": [
+        "Gesink"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2011-2-michele-scarponi",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Michele Scarponi",
+      "alias": [
+        "Scarponi"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2012-0-vincenzo-nibali",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2012-1-christopher-horner",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Christopher Horner",
+      "alias": [
+        "Horner"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2012-2-roman-kreuziger",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Roman Kreuziger",
+      "alias": [
+        "Kreuziger"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2013-0-vincenzo-nibali",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2013-1-christopher-froome",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2013-2-alberto-contador",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2014-0-alberto-contador",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2014-1-nairo-quintana",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2014-2-roman-kreuziger",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Roman Kreuziger",
+      "alias": [
+        "Kreuziger"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2015-0-nairo-quintana",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2015-1-bauke-mollema",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2015-2-rigoberto-uran",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2016-0-greg-van-avermaet",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2016-1-peter-sagan",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2016-2-bob-jungels",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Bob Jungels",
+      "alias": [
+        "Jungels"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2017-0-nairo-quintana",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2017-1-rohan-dennis",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Rohan Dennis",
+      "alias": [
+        "Dennis"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2017-2-thibaut-pinot",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2018-0-micha-kwiatkowski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Michał Kwiatkowski",
+      "alias": [
+        "Kwiatkowski"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2018-1-damiano-caruso",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Damiano Caruso",
+      "alias": [
+        "Caruso"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2018-2-geraint-thomas",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2019-0-primoz-roglic",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2019-1-adam-yates",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2019-2-jakob-fuglsang",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jakob Fuglsang",
+      "alias": [
+        "Fuglsang"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2020-0-simon-yates",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2020-1-geraint-thomas",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2020-2-rafa-majka",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2021-0-tadej-pogacar",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2021-1-wout-van-aert",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2021-2-mikel-landa",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2022-0-tadej-pogacar",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2022-1-jonas-vingegaard",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2022-2-mikel-landa",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2023-0-primoz-roglic",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2023-1-joao-almeida",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2023-2-tao-geoghegan-hart",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Tao Geoghegan Hart",
+      "alias": [
+        "Hart"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2024-0-jonas-vingegaard",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2024-1-juan-ayuso",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2024-2-jai-hindley",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2025-0-juan-ayuso",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Juan Ayuso",
+      "alias": [
+        "Ayuso"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2025-1-filippo-ganna",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Filippo Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2025-2-antonio-tiberi",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Antonio Tiberi",
+      "alias": [
+        "Tiberi"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2026-0-isaac-del-toro",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Isaac del Toro",
+      "alias": [
+        "Toro",
+        "del Toro"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2026-1-matteo-jorgenson",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Matteo Jorgenson",
+      "alias": [
+        "Jorgenson"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026-2026-2-giulio-pellizzari",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Giulio Pellizzari",
+      "alias": [
+        "Pellizzari"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "tirreno-adriatico"
+}

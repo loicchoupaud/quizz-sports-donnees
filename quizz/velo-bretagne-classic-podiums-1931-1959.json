@@ -1,0 +1,802 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-bretagne-classic-podiums-1931-1959",
+  "categorie": "courses-world-tour",
+  "titre": "Bretagne Classic - Podiums 1931-1959",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Bretagne Classic, édition par édition, de 1931 à 1959",
+  "jusqu_a_edition": "1959",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (Bretagne Classic)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1931-0-francois-fave",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "François Favé",
+      "alias": [
+        "Favé"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1931-1-pierre-le-doare",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Pierre Le Doaré",
+      "alias": [
+        "Doaré",
+        "Le Doaré"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1931-2-andre-godinat",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "André Godinat",
+      "alias": [
+        "Godinat"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1932-0-philippe-bono",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Philippe Bono",
+      "alias": [
+        "Bono"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1932-1-paul-le-drogo",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Paul Le Drogo",
+      "alias": [
+        "Drogo",
+        "Le Drogo"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1932-2-ferdinand-le-drogo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Ferdinand Le Drogo",
+      "alias": [
+        "Drogo",
+        "Le Drogo"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1933-0-philippe-bono",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Philippe Bono",
+      "alias": [
+        "Bono"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1933-1-raymond-louviot",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Raymond Louviot",
+      "alias": [
+        "Louviot"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1933-2-julien-grujon",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Julien Grujon",
+      "alias": [
+        "Grujon"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1934-0-lucien-tulot",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Lucien Tulot",
+      "alias": [
+        "Tulot"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1934-1-jean-keriel",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jean Keriel",
+      "alias": [
+        "Keriel"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1934-2-rene-durin",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "René Durin",
+      "alias": [
+        "Durin"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1935-0-jean-le-dilly",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jean Le Dilly",
+      "alias": [
+        "Dilly",
+        "Le Dilly"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1935-1-emile-le-gallo",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Emile Le Gallo",
+      "alias": [
+        "Gallo",
+        "Le Gallo"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1935-2-raymond-drouet",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Raymond Drouet",
+      "alias": [
+        "Drouet"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1936-0-pierre-cogan",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Pierre Cogan",
+      "alias": [
+        "Cogan"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1936-1-francois-lucas",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "François Lucas",
+      "alias": [
+        "Lucas"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1936-2-jean-le-dilly",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jean Le Dilly",
+      "alias": [
+        "Dilly",
+        "Le Dilly"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1937-0-jean-marie-goasmat",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jean-Marie Goasmat",
+      "alias": [
+        "Goasmat"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1937-1-robert-oubron",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Robert Oubron",
+      "alias": [
+        "Oubron"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1937-2-amedee-fournier",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Amédée Fournier",
+      "alias": [
+        "Fournier"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1938-0-pierre-cloarec",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Pierre Cloarec",
+      "alias": [
+        "Cloarec"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1938-1-robert-tanneveau",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Robert Tanneveau",
+      "alias": [
+        "Tanneveau"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1938-2-jean-marie-goasmat",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jean-Marie Goasmat",
+      "alias": [
+        "Goasmat"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1945-0-eloi-tassin",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Éloi Tassin",
+      "alias": [
+        "Tassin"
+      ],
+      "section": "1945"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1945-1-christophe-taeron",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Christophe Taeron",
+      "alias": [
+        "Taeron"
+      ],
+      "section": "1945"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1945-2-francois-gouyette",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "François Gouyette",
+      "alias": [
+        "Gouyette"
+      ],
+      "section": "1945"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1946-0-ange-le-strat",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ange Le Strat",
+      "alias": [
+        "Strat",
+        "Le Strat"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1946-1-roger-chupin",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Roger Chupin",
+      "alias": [
+        "Chupin"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1946-2-pierre-cogan",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Pierre Cogan",
+      "alias": [
+        "Cogan"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1947-0-raymond-louviot",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Raymond Louviot",
+      "alias": [
+        "Louviot"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1947-1-albert-bourlon",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Albert Bourlon",
+      "alias": [
+        "Bourlon"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1947-2-roger-chupin",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Roger Chupin",
+      "alias": [
+        "Chupin"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1948-0-eloi-tassin",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Éloi Tassin",
+      "alias": [
+        "Tassin"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1948-1-francis-chretien",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Francis Chretien",
+      "alias": [
+        "Chretien"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1948-2-raymond-louviot",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Raymond Louviot",
+      "alias": [
+        "Louviot"
+      ],
+      "section": "1948"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1949-0-amand-audaire",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Amand Audaire",
+      "alias": [
+        "Audaire"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1949-1-guy-butteux",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Guy Butteux",
+      "alias": [
+        "Butteux"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1949-2-rene-haugustaine",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "René Haugustaine",
+      "alias": [
+        "Haugustaine"
+      ],
+      "section": "1949"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1950-0-amand-audaire",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Amand Audaire",
+      "alias": [
+        "Audaire"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1950-1-andre-ruffet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "André Ruffet",
+      "alias": [
+        "Ruffet"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1950-2-germain-mercier",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Germain Mercier",
+      "alias": [
+        "Mercier"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1951-0-emile-guerinel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Émile Guérinel",
+      "alias": [
+        "Guérinel"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1951-1-guy-butteux",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Guy Butteux",
+      "alias": [
+        "Butteux"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1951-2-jean-erussard",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jean Erussard",
+      "alias": [
+        "Erussard"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1952-0-emile-guerinel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Émile Guérinel",
+      "alias": [
+        "Guérinel"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1952-1-francois-mahe",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "François Mahé",
+      "alias": [
+        "Mahé"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1952-2-jean-bobet",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jean Bobet",
+      "alias": [
+        "Bobet"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1953-0-serge-blusson",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Serge Blusson",
+      "alias": [
+        "Blusson"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1953-1-louis-gillet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Louis Gillet",
+      "alias": [
+        "Gillet"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1953-2-raymond-scardin",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Raymond Scardin",
+      "alias": [
+        "Scardin"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1954-0-ugo-anzile",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ugo Anzile",
+      "alias": [
+        "Anzile"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1954-1-jean-le-guilly",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jean Le Guilly",
+      "alias": [
+        "Guilly",
+        "Le Guilly"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1954-2-jean-cadras",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jean Cadras",
+      "alias": [
+        "Cadras"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1955-0-jean-jacques-petitjean",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jean-Jacques Petitjean",
+      "alias": [
+        "Petitjean"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1955-1-jacques-dupont",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jacques Dupont",
+      "alias": [
+        "Dupont"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1955-2-joseph-le-cadet",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Joseph Le Cadet",
+      "alias": [
+        "Cadet",
+        "Le Cadet"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1956-0-valentin-huot",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Valentin Huot",
+      "alias": [
+        "Huot"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1956-1-rene-fournier",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "René Fournier",
+      "alias": [
+        "Fournier"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1956-2-joseph-morvan",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Joseph Morvan",
+      "alias": [
+        "Morvan"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1957-0-isaac-vitre",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Isaac Vitré",
+      "alias": [
+        "Vitré"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1957-1-joseph-morvan",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Joseph Morvan",
+      "alias": [
+        "Morvan"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1957-2-joseph-groussard",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Joseph Groussard",
+      "alias": [
+        "Groussard"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1958-0-jean-gainche",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jean Gainche",
+      "alias": [
+        "Gainche"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1958-1-andre-ruffet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "André Ruffet",
+      "alias": [
+        "Ruffet"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1958-2-fernand-picot",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Fernand Picot",
+      "alias": [
+        "Picot"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1958-3-joseph-thomin",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Joseph Thomin",
+      "alias": [
+        "Thomin"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1959-0-emmanuel-crenn",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Emmanuel Crenn",
+      "alias": [
+        "Crenn"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1959-1-jean-gainche",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jean Gainche",
+      "alias": [
+        "Gainche"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959-1959-2-felix-le-buhotel",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Félix Le Buhotel",
+      "alias": [
+        "Buhotel",
+        "Le Buhotel"
+      ],
+      "section": "1959"
+    }
+  ],
+  "sous_categorie": "bretagne-classic"
+}

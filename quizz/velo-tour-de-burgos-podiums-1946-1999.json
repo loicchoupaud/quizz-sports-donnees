@@ -1,0 +1,717 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tour-de-burgos-podiums-1946-1999",
+  "categorie": "courses-world-tour",
+  "titre": "Tour de Burgos - Podiums 1946-1999",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Tour de Burgos, édition par édition, de 1946 à 1999",
+  "jusqu_a_edition": "1999",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Tour de Burgos)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1946-0-bernardo-capo",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Bernardo Capó",
+      "alias": [
+        "Capó"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1946-1-senen-mesa",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Senén Mesa",
+      "alias": [
+        "Mesa"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1946-2-victorio-ruiz-garcia",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Victorio Ruiz García",
+      "alias": [
+        "García"
+      ],
+      "section": "1946"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1947-0-bernardo-ruiz",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Bernardo Ruiz",
+      "alias": [
+        "Ruiz"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1947-1-manuel-rodriguez",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Manuel Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1947-2-bernardo-capo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Bernardo Capó",
+      "alias": [
+        "Capó"
+      ],
+      "section": "1947"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1981-0-faustino-ruperez",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Faustino Rupérez",
+      "alias": [
+        "Rupérez"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1981-1-eulalio-garcia-pereda",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Eulalio García Pereda",
+      "alias": [
+        "Pereda"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1981-2-jose-enrique-cima",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "José Enrique Cima",
+      "alias": [
+        "Cima"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1982-0-jose-luis-laguia",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "José Luis Laguía",
+      "alias": [
+        "Laguía"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1982-1-angel-ocana",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Ángel Ocaña",
+      "alias": [
+        "Ocaña"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1982-2-jose-luis-navarro",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "José Luis Navarro",
+      "alias": [
+        "Navarro"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1983-0-angel-de-las-heras",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ángel de las Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1983-1-felipe-yanez",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Felipe Yáñez",
+      "alias": [
+        "Yáñez"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1983-2-eduardo-chozas",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Eduardo Chozas",
+      "alias": [
+        "Chozas"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1984-0-federico-echave",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Federico Echave",
+      "alias": [
+        "Echave"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1984-1-faustino-ruperez",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Faustino Rupérez",
+      "alias": [
+        "Rupérez"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1984-2-celestino-prieto",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Celestino Prieto",
+      "alias": [
+        "Prieto"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1985-0-jose-recio",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "José Recio",
+      "alias": [
+        "Recio"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1985-1-reimund-dietzen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Reimund Dietzen",
+      "alias": [
+        "Dietzen"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1985-2-celestino-prieto",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Celestino Prieto",
+      "alias": [
+        "Prieto"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1986-0-marino-lejarreta",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1986-1-inaki-gaston",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Iñaki Gastón",
+      "alias": [
+        "Gastón"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1986-2-anselmo-fuerte",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Anselmo Fuerte",
+      "alias": [
+        "Fuerte"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1987-0-marino-lejarreta",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1987-1-angel-arroyo",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Ángel Arroyo",
+      "alias": [
+        "Arroyo"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1987-2-francisco-antequera",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Francisco Antequera",
+      "alias": [
+        "Antequera"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1988-0-marino-lejarreta",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1988-1-enrique-aja",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Enrique Aja",
+      "alias": [
+        "Aja"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1988-2-laudelino-cubino",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Laudelino Cubino",
+      "alias": [
+        "Cubino"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1989-0-francisco-antequera",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Francisco Antequera",
+      "alias": [
+        "Antequera"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1989-1-pedro-munoz",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Pedro Muñoz",
+      "alias": [
+        "Muñoz"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1989-2-pello-ruiz-cabestany",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Pello Ruiz Cabestany",
+      "alias": [
+        "Cabestany"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1990-0-marino-lejarreta",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1990-1-miguel-angel-martinez-torres",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Miguel Ángel Martínez Torres",
+      "alias": [
+        "Torres"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1990-2-miguel-indurain",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1991-0-pedro-delgado",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1991-1-gianni-bugno",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gianni Bugno",
+      "alias": [
+        "Bugno"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1991-2-martin-farfan",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Martín Farfán",
+      "alias": [
+        "Farfán"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1992-0-alex-zulle",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1992-1-raul-alcala",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Raúl Alcalá",
+      "alias": [
+        "Alcalá"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1992-2-federico-echave",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Federico Echave",
+      "alias": [
+        "Echave"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1993-0-laudelino-cubino",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Laudelino Cubino",
+      "alias": [
+        "Cubino"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1993-1-raul-alcala",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Raúl Alcalá",
+      "alias": [
+        "Alcalá"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1993-2-laurent-dufaux",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1994-0-armand-de-las-cuevas",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Armand de Las Cuevas",
+      "alias": [
+        "Cuevas"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1994-1-laudelino-cubino",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Laudelino Cubino",
+      "alias": [
+        "Cubino"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1994-2-jim-van-de-laer",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jim Van De Laer",
+      "alias": [
+        "Laer",
+        "Van De Laer"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1995-0-laurent-dufaux",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1995-1-stefano-della-santa",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Stefano Della Santa",
+      "alias": [
+        "Santa",
+        "Della Santa"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1995-2-gabriele-colombo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Gabriele Colombo",
+      "alias": [
+        "Colombo"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1996-0-tony-rominger",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1996-1-miguel-indurain",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1996-2-inigo-cuesta",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Íñigo Cuesta",
+      "alias": [
+        "Cuesta"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1997-0-laurent-jalabert",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Laurent Jalabert",
+      "alias": [
+        "Jalabert"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1997-1-abraham-olano",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1997-2-fernando-escartin",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1998-0-abraham-olano",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1998-1-leonardo-piepoli",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Leonardo Piepoli",
+      "alias": [
+        "Piepoli"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1998-2-angel-casero",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Ángel Casero",
+      "alias": [
+        "Casero"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1999-0-abraham-olano",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1999-1-dario-frigo",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Dario Frigo",
+      "alias": [
+        "Frigo"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999-1999-2-laurent-dufaux",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ],
+      "section": "1999"
+    }
+  ],
+  "sous_categorie": "tour-de-burgos"
+}

@@ -452,6 +452,129 @@
               "nom": "Tour d’Espagne"
             }
           ]
+        },
+        {
+          "id": "courses-world-tour",
+          "nom": "Courses World Tour",
+          "sous_titre": "Classiques et courses par étapes : vainqueurs et podiums",
+          "sous_categories": [
+            {
+              "id": "classiques",
+              "nom": "Classiques",
+              "sous_categories": [
+                {
+                  "id": "omloop-het-nieuwsblad",
+                  "nom": "Omloop Het Nieuwsblad"
+                },
+                {
+                  "id": "strade-bianche",
+                  "nom": "Strade Bianche"
+                },
+                {
+                  "id": "e3-harelbeke",
+                  "nom": "E3 Harelbeke"
+                },
+                {
+                  "id": "gand-wevelgem",
+                  "nom": "Gand-Wevelgem"
+                },
+                {
+                  "id": "dwars-door-vlaanderen",
+                  "nom": "Dwars door Vlaanderen"
+                },
+                {
+                  "id": "amstel-gold-race",
+                  "nom": "Amstel Gold Race"
+                },
+                {
+                  "id": "fleche-wallonne",
+                  "nom": "Flèche wallonne"
+                },
+                {
+                  "id": "eschborn-francfort",
+                  "nom": "Eschborn-Francfort"
+                },
+                {
+                  "id": "san-sebastian",
+                  "nom": "Classique de Saint-Sébastien"
+                },
+                {
+                  "id": "cyclassics-hambourg",
+                  "nom": "Cyclassics Hambourg"
+                },
+                {
+                  "id": "gp-quebec",
+                  "nom": "Grand Prix de Québec"
+                },
+                {
+                  "id": "gp-montreal",
+                  "nom": "Grand Prix de Montréal"
+                },
+                {
+                  "id": "bretagne-classic",
+                  "nom": "Bretagne Classic"
+                },
+                {
+                  "id": "cadel-evans",
+                  "nom": "Cadel Evans Great Ocean Road Race"
+                }
+              ]
+            },
+            {
+              "id": "courses-a-etapes",
+              "nom": "Courses par étapes",
+              "sous_categories": [
+                {
+                  "id": "tour-down-under",
+                  "nom": "Tour Down Under"
+                },
+                {
+                  "id": "uae-tour",
+                  "nom": "UAE Tour"
+                },
+                {
+                  "id": "paris-nice",
+                  "nom": "Paris-Nice"
+                },
+                {
+                  "id": "tirreno-adriatico",
+                  "nom": "Tirreno-Adriatico"
+                },
+                {
+                  "id": "tour-de-catalogne",
+                  "nom": "Tour de Catalogne"
+                },
+                {
+                  "id": "tour-du-pays-basque",
+                  "nom": "Tour du Pays basque"
+                },
+                {
+                  "id": "tour-de-romandie",
+                  "nom": "Tour de Romandie"
+                },
+                {
+                  "id": "criterium-du-dauphine",
+                  "nom": "Critérium du Dauphiné"
+                },
+                {
+                  "id": "tour-de-suisse",
+                  "nom": "Tour de Suisse"
+                },
+                {
+                  "id": "tour-de-pologne",
+                  "nom": "Tour de Pologne"
+                },
+                {
+                  "id": "renewi-tour",
+                  "nom": "Renewi Tour"
+                },
+                {
+                  "id": "tour-de-burgos",
+                  "nom": "Tour de Burgos"
+                }
+              ]
+            }
+          ]
         }
       ]
     }
@@ -3365,6 +3488,492 @@
       "duree_secondes": 300
     },
     {
+      "id": "velo-amstel-gold-race-podiums-1966-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "amstel-gold-race",
+      "titre": "Amstel Gold Race - Podiums 1966-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-amstel-gold-race-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "amstel-gold-race",
+      "titre": "Amstel Gold Race - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-amstel-gold-race-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "amstel-gold-race",
+      "titre": "Amstel Gold Race - Podiums 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-amstel-gold-race-vainqueurs-1966-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "amstel-gold-race",
+      "titre": "Amstel Gold Race - Vainqueurs 1966-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-amstel-gold-race-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "amstel-gold-race",
+      "titre": "Amstel Gold Race - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1931-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "bretagne-classic",
+      "titre": "Bretagne Classic - Podiums 1931-1959",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "bretagne-classic",
+      "titre": "Bretagne Classic - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "bretagne-classic",
+      "titre": "Bretagne Classic - Podiums 1980-1999",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-bretagne-classic-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "bretagne-classic",
+      "titre": "Bretagne Classic - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-bretagne-classic-vainqueurs-1931-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "bretagne-classic",
+      "titre": "Bretagne Classic - Vainqueurs 1931-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-bretagne-classic-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "bretagne-classic",
+      "titre": "Bretagne Classic - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-bretagne-classic-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "bretagne-classic",
+      "titre": "Bretagne Classic - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-cadel-evans-podiums-2015-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "cadel-evans",
+      "titre": "Cadel Evans Great Ocean Road Race - Podiums 2015-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-cadel-evans-vainqueurs-2015-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "cadel-evans",
+      "titre": "Cadel Evans Great Ocean Road Race - Vainqueurs 2015-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-criterium-du-dauphine-podiums-1947-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "criterium-du-dauphine",
+      "titre": "Critérium du Dauphiné - Podiums 1947-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-criterium-du-dauphine-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "criterium-du-dauphine",
+      "titre": "Critérium du Dauphiné - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-criterium-du-dauphine-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "criterium-du-dauphine",
+      "titre": "Critérium du Dauphiné - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-criterium-du-dauphine-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "criterium-du-dauphine",
+      "titre": "Critérium du Dauphiné - Podiums 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-criterium-du-dauphine-vainqueurs-1947-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "criterium-du-dauphine",
+      "titre": "Critérium du Dauphiné - Vainqueurs 1947-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-criterium-du-dauphine-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "criterium-du-dauphine",
+      "titre": "Critérium du Dauphiné - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-criterium-du-dauphine-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "criterium-du-dauphine",
+      "titre": "Critérium du Dauphiné - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-cyclassics-hambourg-podiums-1996-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "cyclassics-hambourg",
+      "titre": "Cyclassics Hambourg - Podiums 1996-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-cyclassics-hambourg-vainqueurs-1996-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "cyclassics-hambourg",
+      "titre": "Cyclassics Hambourg - Vainqueurs 1996-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-dwars-door-vlaanderen-podiums-1945-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "dwars-door-vlaanderen",
+      "titre": "Dwars door Vlaanderen - Podiums 1945-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-dwars-door-vlaanderen-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "dwars-door-vlaanderen",
+      "titre": "Dwars door Vlaanderen - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-dwars-door-vlaanderen-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "dwars-door-vlaanderen",
+      "titre": "Dwars door Vlaanderen - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-dwars-door-vlaanderen-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "dwars-door-vlaanderen",
+      "titre": "Dwars door Vlaanderen - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-dwars-door-vlaanderen-vainqueurs-1945-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "dwars-door-vlaanderen",
+      "titre": "Dwars door Vlaanderen - Vainqueurs 1945-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-dwars-door-vlaanderen-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "dwars-door-vlaanderen",
+      "titre": "Dwars door Vlaanderen - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-dwars-door-vlaanderen-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "dwars-door-vlaanderen",
+      "titre": "Dwars door Vlaanderen - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-e3-harelbeke-podiums-1958-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "e3-harelbeke",
+      "titre": "E3 Harelbeke - Podiums 1958-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-e3-harelbeke-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "e3-harelbeke",
+      "titre": "E3 Harelbeke - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-e3-harelbeke-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "e3-harelbeke",
+      "titre": "E3 Harelbeke - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-e3-harelbeke-vainqueurs-1958-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "e3-harelbeke",
+      "titre": "E3 Harelbeke - Vainqueurs 1958-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-e3-harelbeke-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "e3-harelbeke",
+      "titre": "E3 Harelbeke - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1962-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "eschborn-francfort",
+      "titre": "Eschborn-Francfort - Podiums 1962-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "eschborn-francfort",
+      "titre": "Eschborn-Francfort - Podiums 1980-1999",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "eschborn-francfort",
+      "titre": "Eschborn-Francfort - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-eschborn-francfort-vainqueurs-1962-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "eschborn-francfort",
+      "titre": "Eschborn-Francfort - Vainqueurs 1962-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-eschborn-francfort-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "eschborn-francfort",
+      "titre": "Eschborn-Francfort - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-fleche-wallonne-podiums-1936-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "fleche-wallonne",
+      "titre": "Flèche wallonne - Podiums 1936-1959",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-fleche-wallonne-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "fleche-wallonne",
+      "titre": "Flèche wallonne - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-fleche-wallonne-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "fleche-wallonne",
+      "titre": "Flèche wallonne - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-fleche-wallonne-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "fleche-wallonne",
+      "titre": "Flèche wallonne - Podiums 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-fleche-wallonne-vainqueurs-1936-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "fleche-wallonne",
+      "titre": "Flèche wallonne - Vainqueurs 1936-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-fleche-wallonne-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "fleche-wallonne",
+      "titre": "Flèche wallonne - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-fleche-wallonne-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "fleche-wallonne",
+      "titre": "Flèche wallonne - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-gand-wevelgem-podiums-1934-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gand-wevelgem",
+      "titre": "Gand-Wevelgem - Podiums 1934-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-gand-wevelgem-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gand-wevelgem",
+      "titre": "Gand-Wevelgem - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-gand-wevelgem-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gand-wevelgem",
+      "titre": "Gand-Wevelgem - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-gand-wevelgem-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gand-wevelgem",
+      "titre": "Gand-Wevelgem - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-gand-wevelgem-vainqueurs-1934-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gand-wevelgem",
+      "titre": "Gand-Wevelgem - Vainqueurs 1934-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-gand-wevelgem-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gand-wevelgem",
+      "titre": "Gand-Wevelgem - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-gand-wevelgem-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gand-wevelgem",
+      "titre": "Gand-Wevelgem - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-giro-maillots",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -3398,6 +4007,42 @@
       "categorie": "grands-tours",
       "sous_categorie": "tour-d-italie",
       "titre": "Tour d’Italie - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-gp-montreal-podiums-2010-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gp-montreal",
+      "titre": "Grand Prix de Montréal - Podiums 2010-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-gp-montreal-vainqueurs-2010-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gp-montreal",
+      "titre": "Grand Prix de Montréal - Vainqueurs 2010-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-gp-quebec-podiums-2010-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gp-quebec",
+      "titre": "Grand Prix de Québec - Podiums 2010-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-gp-quebec-vainqueurs-2010-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "gp-quebec",
+      "titre": "Grand Prix de Québec - Vainqueurs 2010-2026",
       "duree_secondes": 300
     },
     {
@@ -3716,6 +4361,132 @@
       "duree_secondes": 300
     },
     {
+      "id": "velo-omloop-het-nieuwsblad-podiums-1945-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "omloop-het-nieuwsblad",
+      "titre": "Omloop Het Nieuwsblad - Podiums 1945-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-omloop-het-nieuwsblad-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "omloop-het-nieuwsblad",
+      "titre": "Omloop Het Nieuwsblad - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-omloop-het-nieuwsblad-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "omloop-het-nieuwsblad",
+      "titre": "Omloop Het Nieuwsblad - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-omloop-het-nieuwsblad-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "omloop-het-nieuwsblad",
+      "titre": "Omloop Het Nieuwsblad - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-omloop-het-nieuwsblad-vainqueurs-1945-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "omloop-het-nieuwsblad",
+      "titre": "Omloop Het Nieuwsblad - Vainqueurs 1945-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-omloop-het-nieuwsblad-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "omloop-het-nieuwsblad",
+      "titre": "Omloop Het Nieuwsblad - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-omloop-het-nieuwsblad-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "omloop-het-nieuwsblad",
+      "titre": "Omloop Het Nieuwsblad - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-paris-nice-podiums-1933-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "paris-nice",
+      "titre": "Paris-Nice - Podiums 1933-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-nice-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "paris-nice",
+      "titre": "Paris-Nice - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-nice-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "paris-nice",
+      "titre": "Paris-Nice - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-paris-nice-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "paris-nice",
+      "titre": "Paris-Nice - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-paris-nice-vainqueurs-1933-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "paris-nice",
+      "titre": "Paris-Nice - Vainqueurs 1933-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-paris-nice-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "paris-nice",
+      "titre": "Paris-Nice - Vainqueurs 1960-1999",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-paris-nice-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "paris-nice",
+      "titre": "Paris-Nice - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-paris-roubaix-podiums-1896-1919",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -3797,6 +4568,69 @@
       "duree_secondes": 300
     },
     {
+      "id": "velo-renewi-tour-podiums-2005-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "renewi-tour",
+      "titre": "Renewi Tour - Podiums 2005-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-renewi-tour-vainqueurs-2005-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "renewi-tour",
+      "titre": "Renewi Tour - Vainqueurs 2005-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-san-sebastian-podiums-1981-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "san-sebastian",
+      "titre": "Classique de Saint-Sébastien - Podiums 1981-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-san-sebastian-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "san-sebastian",
+      "titre": "Classique de Saint-Sébastien - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-san-sebastian-vainqueurs-1981-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "san-sebastian",
+      "titre": "Classique de Saint-Sébastien - Vainqueurs 1981-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-strade-bianche-podiums-2007-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "strade-bianche",
+      "titre": "Strade Bianche - Podiums 2007-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-strade-bianche-vainqueurs-2007-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "strade-bianche",
+      "titre": "Strade Bianche - Vainqueurs 2007-2026",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-tdf-2024-etapes",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -3839,6 +4673,150 @@
       "categorie": "grands-tours",
       "sous_categorie": "tour-de-france",
       "titre": "Tour de France - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-1966-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tirreno-adriatico",
+      "titre": "Tirreno-Adriatico - Podiums 1966-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tirreno-adriatico",
+      "titre": "Tirreno-Adriatico - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tirreno-adriatico-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tirreno-adriatico",
+      "titre": "Tirreno-Adriatico - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tirreno-adriatico-vainqueurs-1966-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tirreno-adriatico",
+      "titre": "Tirreno-Adriatico - Vainqueurs 1966-1999",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tirreno-adriatico-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tirreno-adriatico",
+      "titre": "Tirreno-Adriatico - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-1946-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-burgos",
+      "titre": "Tour de Burgos - Podiums 1946-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-burgos",
+      "titre": "Tour de Burgos - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tour-de-burgos-vainqueurs-1946-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-burgos",
+      "titre": "Tour de Burgos - Vainqueurs 1946-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1911-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-catalogne",
+      "titre": "Tour de Catalogne - Podiums 1911-1939",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1940-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-catalogne",
+      "titre": "Tour de Catalogne - Podiums 1940-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-catalogne",
+      "titre": "Tour de Catalogne - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-catalogne",
+      "titre": "Tour de Catalogne - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-catalogne-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-catalogne",
+      "titre": "Tour de Catalogne - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tour-de-catalogne-vainqueurs-1911-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-catalogne",
+      "titre": "Tour de Catalogne - Vainqueurs 1911-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-catalogne-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-catalogne",
+      "titre": "Tour de Catalogne - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-catalogne-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-catalogne",
+      "titre": "Tour de Catalogne - Vainqueurs 2000-2026",
       "duree_secondes": 300
     },
     {
@@ -3923,6 +4901,195 @@
       "duree_secondes": 300
     },
     {
+      "id": "velo-tour-de-pologne-podiums-1928-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-pologne",
+      "titre": "Tour de Pologne - Podiums 1928-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-pologne",
+      "titre": "Tour de Pologne - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-pologne",
+      "titre": "Tour de Pologne - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-pologne",
+      "titre": "Tour de Pologne - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tour-de-pologne-vainqueurs-1928-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-pologne",
+      "titre": "Tour de Pologne - Vainqueurs 1928-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-de-pologne-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-pologne",
+      "titre": "Tour de Pologne - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-pologne-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-pologne",
+      "titre": "Tour de Pologne - Vainqueurs 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-romandie-podiums-1947-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-romandie",
+      "titre": "Tour de Romandie - Podiums 1947-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-de-romandie-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-romandie",
+      "titre": "Tour de Romandie - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-romandie-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-romandie",
+      "titre": "Tour de Romandie - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-romandie-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-romandie",
+      "titre": "Tour de Romandie - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tour-de-romandie-vainqueurs-1947-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-romandie",
+      "titre": "Tour de Romandie - Vainqueurs 1947-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-de-romandie-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-romandie",
+      "titre": "Tour de Romandie - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-romandie-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-romandie",
+      "titre": "Tour de Romandie - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-de-suisse-podiums-1933-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-suisse",
+      "titre": "Tour de Suisse - Podiums 1933-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-suisse-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-suisse",
+      "titre": "Tour de Suisse - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-suisse-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-suisse",
+      "titre": "Tour de Suisse - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-suisse-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-suisse",
+      "titre": "Tour de Suisse - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tour-de-suisse-vainqueurs-1933-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-suisse",
+      "titre": "Tour de Suisse - Vainqueurs 1933-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-de-suisse-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-suisse",
+      "titre": "Tour de Suisse - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-suisse-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-de-suisse",
+      "titre": "Tour de Suisse - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-tour-des-flandres-podiums-1913-1939",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -3992,6 +5159,87 @@
       "categorie": "monuments",
       "sous_categorie": "tour-des-flandres",
       "titre": "Tour des Flandres - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-down-under-podiums-1999-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-down-under",
+      "titre": "Tour Down Under - Podiums 1999-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tour-down-under-vainqueurs-1999-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-down-under",
+      "titre": "Tour Down Under - Vainqueurs 1999-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-du-pays-basque-podiums-1924-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-du-pays-basque",
+      "titre": "Tour du Pays basque - Podiums 1924-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-du-pays-basque-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-du-pays-basque",
+      "titre": "Tour du Pays basque - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-du-pays-basque-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-du-pays-basque",
+      "titre": "Tour du Pays basque - Podiums 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-du-pays-basque-vainqueurs-1924-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-du-pays-basque",
+      "titre": "Tour du Pays basque - Vainqueurs 1924-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-du-pays-basque-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "tour-du-pays-basque",
+      "titre": "Tour du Pays basque - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-uae-tour-podiums-2019-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "uae-tour",
+      "titre": "UAE Tour - Podiums 2019-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-uae-tour-vainqueurs-2019-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "courses-world-tour",
+      "sous_categorie": "uae-tour",
+      "titre": "UAE Tour - Vainqueurs 2019-2026",
       "duree_secondes": 300
     },
     {

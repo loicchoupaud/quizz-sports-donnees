@@ -1,0 +1,914 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tour-de-pologne-podiums-2000-2026",
+  "categorie": "courses-world-tour",
+  "titre": "Tour de Pologne - Podiums 2000-2026",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Tour de Pologne, édition par édition, de 2000 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (Tour de Pologne)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2000-0-piotr-przydzia",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Piotr Przydział",
+      "alias": [
+        "Przydział"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2000-1-piotr-wadecki",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Piotr Wadecki",
+      "alias": [
+        "Wadecki"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2000-2-serguei-ivanov",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sergueï Ivanov",
+      "alias": [
+        "Ivanov"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2001-0-ondrej-sosenka",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ondřej Sosenka",
+      "alias": [
+        "Sosenka"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2001-1-jens-voigt",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jens Voigt",
+      "alias": [
+        "Voigt"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2001-2-piotr-przydzia",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Piotr Przydział",
+      "alias": [
+        "Przydział"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2002-0-laurent-brochard",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Laurent Brochard",
+      "alias": [
+        "Brochard"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2002-1-tomasz-brozyna",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Tomasz Brożyna",
+      "alias": [
+        "Brożyna"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2002-2-marek-rutkiewicz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Marek Rutkiewicz",
+      "alias": [
+        "Rutkiewicz"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2003-0-cezary-zamana",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Cezary Zamana",
+      "alias": [
+        "Zamana"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2003-1-andrea-noe",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Andrea Noè",
+      "alias": [
+        "Noè"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2003-2-dave-bruylandts",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Dave Bruylandts",
+      "alias": [
+        "Bruylandts"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2004-0-ondrej-sosenka",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ondřej Sosenka",
+      "alias": [
+        "Sosenka"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2004-1-hugo-sabido",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Hugo Sabido",
+      "alias": [
+        "Sabido"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2004-2-franco-pellizotti",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Franco Pellizotti",
+      "alias": [
+        "Pellizotti"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2005-0-kim-kirchen",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Kim Kirchen",
+      "alias": [
+        "Kirchen"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2005-1-pieter-weening",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Pieter Weening",
+      "alias": [
+        "Weening"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2005-2-thomas-dekker",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Thomas Dekker",
+      "alias": [
+        "Dekker"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2006-0-stefan-schumacher",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Stefan Schumacher",
+      "alias": [
+        "Schumacher"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2006-1-cadel-evans",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2006-2-alessandro-ballan",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alessandro Ballan",
+      "alias": [
+        "Ballan"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2007-0-johan-vansummeren",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Johan Vansummeren",
+      "alias": [
+        "Vansummeren"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2007-1-robert-gesink",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Robert Gesink",
+      "alias": [
+        "Gesink"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2007-2-kim-kirchen",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Kim Kirchen",
+      "alias": [
+        "Kirchen"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2008-0-jens-voigt",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jens Voigt",
+      "alias": [
+        "Voigt"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2008-1-lars-bak",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Lars Bak",
+      "alias": [
+        "Bak"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2008-2-franco-pellizotti",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Franco Pellizotti",
+      "alias": [
+        "Pellizotti"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2009-0-alessandro-ballan",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alessandro Ballan",
+      "alias": [
+        "Ballan"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2009-1-daniel-moreno",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Daniel Moreno",
+      "alias": [
+        "Moreno"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2009-2-edvald-boasson-hagen",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Edvald Boasson Hagen",
+      "alias": [
+        "Hagen"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2010-0-dan-martin",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2010-1-grega-bole",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Grega Bole",
+      "alias": [
+        "Bole"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2010-2-bauke-mollema",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2011-0-peter-sagan",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2011-1-dan-martin",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2011-2-marco-marcato",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Marco Marcato",
+      "alias": [
+        "Marcato"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2012-0-moreno-moser",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Moreno Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2012-1-micha-kwiatkowski",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Michał Kwiatkowski",
+      "alias": [
+        "Kwiatkowski"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2012-2-sergio-henao",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sergio Henao",
+      "alias": [
+        "Henao"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2013-0-pieter-weening",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Pieter Weening",
+      "alias": [
+        "Weening"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2013-1-ion-izagirre",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Ion Izagirre",
+      "alias": [
+        "Izagirre"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2013-2-christophe-riblon",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Christophe Riblon",
+      "alias": [
+        "Riblon"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2014-0-rafa-majka",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2014-1-ion-izagirre",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Ion Izagirre",
+      "alias": [
+        "Izagirre"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2014-2-benat-intxausti",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Beñat Intxausti",
+      "alias": [
+        "Intxausti"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2015-0-ion-izagirre",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ion Izagirre",
+      "alias": [
+        "Izagirre"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2015-1-bart-de-clercq",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Bart De Clercq",
+      "alias": [
+        "Clercq",
+        "De Clercq"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2015-2-ben-hermans",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Ben Hermans",
+      "alias": [
+        "Hermans"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2016-0-tim-wellens",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tim Wellens",
+      "alias": [
+        "Wellens"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2016-1-fabio-felline",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Fabio Felline",
+      "alias": [
+        "Felline"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2016-2-alberto-bettiol",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alberto Bettiol",
+      "alias": [
+        "Bettiol"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2017-0-dylan-teuns",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Dylan Teuns",
+      "alias": [
+        "Teuns"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2017-1-rafa-majka",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Rafał Majka",
+      "alias": [
+        "Majka"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2017-2-wout-poels",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Wout Poels",
+      "alias": [
+        "Poels"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2018-0-micha-kwiatkowski",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Michał Kwiatkowski",
+      "alias": [
+        "Kwiatkowski"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2018-1-simon-yates",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2018-2-thibaut-pinot",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2019-0-pavel-sivakov",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Pavel Sivakov",
+      "alias": [
+        "Sivakov"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2019-1-jai-hindley",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2019-2-diego-ulissi",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Diego Ulissi",
+      "alias": [
+        "Ulissi"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2020-0-remco-evenepoel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2020-1-jakob-fuglsang",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jakob Fuglsang",
+      "alias": [
+        "Fuglsang"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2020-2-simon-yates",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2021-0-joao-almeida",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2021-1-matej-mohoric",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Matej Mohorič",
+      "alias": [
+        "Mohorič"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2021-2-micha-kwiatkowski",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Michał Kwiatkowski",
+      "alias": [
+        "Kwiatkowski"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2022-0-ethan-hayter",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ethan Hayter",
+      "alias": [
+        "Hayter"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2022-1-thymen-arensman",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Thymen Arensman",
+      "alias": [
+        "Arensman"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2022-2-pello-bilbao",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2023-0-matej-mohoric",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Matej Mohorič",
+      "alias": [
+        "Mohorič"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2023-1-joao-almeida",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2023-2-micha-kwiatkowski",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Michał Kwiatkowski",
+      "alias": [
+        "Kwiatkowski"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2024-0-jonas-vingegaard",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2024-1-diego-ulissi",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Diego Ulissi",
+      "alias": [
+        "Ulissi"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2024-2-wilco-kelderman",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Wilco Kelderman",
+      "alias": [
+        "Kelderman"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2025-0-brandon-mcnulty",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Brandon McNulty",
+      "alias": [
+        "McNulty"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2025-1-antonio-tiberi",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Antonio Tiberi",
+      "alias": [
+        "Tiberi"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2025-2-matteo-sobrero",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Matteo Sobrero",
+      "alias": [
+        "Sobrero"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2026-0-marco-brenner",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marco Brenner",
+      "alias": [
+        "Brenner"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2026-1-finn-fisher-black",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Finn Fisher-Black",
+      "alias": [
+        "Fisher-Black"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tour-de-pologne-podiums-2000-2026-2026-2-ivan-romeo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Iván Romeo",
+      "alias": [
+        "Romeo"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "tour-de-pologne"
+}

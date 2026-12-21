@@ -1,0 +1,686 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-eschborn-francfort-podiums-1980-1999",
+  "categorie": "courses-world-tour",
+  "titre": "Eschborn-Francfort - Podiums 1980-1999",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Eschborn-Francfort, édition par édition, de 1980 à 1999",
+  "jusqu_a_edition": "1999",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (Eschborn-Francfort)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1980-0-gianbattista-baronchelli",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Gianbattista Baronchelli",
+      "alias": [
+        "Baronchelli"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1980-1-francesco-moser",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Francesco Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1980-2-alfons-de-wolf",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alfons De Wolf",
+      "alias": [
+        "Wolf",
+        "De Wolf"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1981-0-jozef-jacobs",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jozef Jacobs",
+      "alias": [
+        "Jacobs"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1981-1-dietrich-thurau",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Dietrich Thurau",
+      "alias": [
+        "Thurau"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1981-2-daniel-willems",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Daniel Willems",
+      "alias": [
+        "Willems"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1982-0-ludo-peeters",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ludo Peeters",
+      "alias": [
+        "Peeters"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1982-1-jostein-wilmann",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jostein Wilmann",
+      "alias": [
+        "Wilmann"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1982-2-sean-kelly",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1983-0-ludo-peeters",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ludo Peeters",
+      "alias": [
+        "Peeters"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1983-1-leo-van-vliet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Leo van Vliet",
+      "alias": [
+        "Vliet",
+        "van Vliet"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1983-2-luc-colijn",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Luc Colijn",
+      "alias": [
+        "Colijn"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1984-0-phil-anderson",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Phil Anderson",
+      "alias": [
+        "Anderson"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1984-1-eric-vanderaerden",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Eric Vanderaerden",
+      "alias": [
+        "Vanderaerden"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1984-2-sean-kelly",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1985-0-phil-anderson",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Phil Anderson",
+      "alias": [
+        "Anderson"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1985-1-johan-lammerts",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Johan Lammerts",
+      "alias": [
+        "Lammerts"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1985-2-rolf-golz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Rolf Gölz",
+      "alias": [
+        "Gölz"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1986-0-jean-marie-wampers",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jean-Marie Wampers",
+      "alias": [
+        "Wampers"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1986-1-steve-bauer",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Steve Bauer",
+      "alias": [
+        "Bauer"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1986-2-michael-wilson",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Michael Wilson",
+      "alias": [
+        "Wilson"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1987-0-dag-otto-lauritzen",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Dag Otto Lauritzen",
+      "alias": [
+        "Lauritzen"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1987-1-peter-stevenhaagen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Peter Stevenhaagen",
+      "alias": [
+        "Stevenhaagen"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1987-2-henk-lubberding",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Henk Lubberding",
+      "alias": [
+        "Lubberding"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1988-0-michel-dernies",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Michel Dernies",
+      "alias": [
+        "Dernies"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1988-1-rolf-s-rensen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Rolf Sørensen",
+      "alias": [
+        "Sørensen"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1988-2-giovanni-mantovani",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Giovanni Mantovani",
+      "alias": [
+        "Mantovani"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1989-0-jean-marie-wampers",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Jean-Marie Wampers",
+      "alias": [
+        "Wampers"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1989-1-martial-gayant",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Martial Gayant",
+      "alias": [
+        "Gayant"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1989-2-claudio-chiappucci",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Claudio Chiappucci",
+      "alias": [
+        "Chiappucci"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1990-0-thomas-wegmuller",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Thomas Wegmüller",
+      "alias": [
+        "Wegmüller"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1990-1-jan-wijnants",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jan Wijnants",
+      "alias": [
+        "Wijnants"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1990-2-peter-winnen",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Peter Winnen",
+      "alias": [
+        "Winnen"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1991-0-johan-bruyneel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Johan Bruyneel",
+      "alias": [
+        "Bruyneel"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1991-1-johan-museeuw",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Johan Museeuw",
+      "alias": [
+        "Museeuw"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1991-2-martin-earley",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Martin Earley",
+      "alias": [
+        "Earley"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1992-0-frank-van-den-abeele",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Frank Van Den Abeele",
+      "alias": [
+        "Abeele",
+        "Van Den Abeele"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1992-1-claudio-chiappucci",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Claudio Chiappucci",
+      "alias": [
+        "Chiappucci"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1992-2-frans-maassen",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Frans Maassen",
+      "alias": [
+        "Maassen"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1993-0-rolf-s-rensen",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Rolf Sørensen",
+      "alias": [
+        "Sørensen"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1993-1-maximilian-sciandri",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Maximilian Sciandri",
+      "alias": [
+        "Sciandri"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1993-2-eddy-bouwmans",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Eddy Bouwmans",
+      "alias": [
+        "Bouwmans"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1994-0-olaf-ludwig",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Olaf Ludwig",
+      "alias": [
+        "Ludwig"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1994-1-andreas-kappes",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Andreas Kappes",
+      "alias": [
+        "Kappes"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1994-2-emmanuel-magnien",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Emmanuel Magnien",
+      "alias": [
+        "Magnien"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1995-0-francesco-frattini",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Francesco Frattini",
+      "alias": [
+        "Frattini"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1995-1-jens-heppner",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jens Heppner",
+      "alias": [
+        "Heppner"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1995-2-massimo-podenzana",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Massimo Podenzana",
+      "alias": [
+        "Podenzana"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1996-0-beat-zberg",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Beat Zberg",
+      "alias": [
+        "Zberg"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1996-1-jens-heppner",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jens Heppner",
+      "alias": [
+        "Heppner"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1996-2-rolf-s-rensen",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Rolf Sørensen",
+      "alias": [
+        "Sørensen"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1997-0-michele-bartoli",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Michele Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1997-1-bjarne-riis",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Bjarne Riis",
+      "alias": [
+        "Riis"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1997-2-mauro-gianetti",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mauro Gianetti",
+      "alias": [
+        "Gianetti"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1998-0-fabio-baldato",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Fabio Baldato",
+      "alias": [
+        "Baldato"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1998-1-nicolaj-bo-larsen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Nicolaj Bo Larsen",
+      "alias": [
+        "Larsen"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1998-2-stefano-garzelli",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Stefano Garzelli",
+      "alias": [
+        "Garzelli"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1999-0-erik-zabel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1999-1-leon-van-bon",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Léon van Bon",
+      "alias": [
+        "Bon",
+        "van Bon"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-eschborn-francfort-podiums-1980-1999-1999-2-alberto-ongarato",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alberto Ongarato",
+      "alias": [
+        "Ongarato"
+      ],
+      "section": "1999"
+    }
+  ],
+  "sous_categorie": "eschborn-francfort"
+}

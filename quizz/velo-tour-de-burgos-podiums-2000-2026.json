@@ -1,0 +1,916 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tour-de-burgos-podiums-2000-2026",
+  "categorie": "courses-world-tour",
+  "titre": "Tour de Burgos - Podiums 2000-2026",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Tour de Burgos, édition par édition, de 2000 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (Tour de Burgos)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2000-0-leonardo-piepoli",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Leonardo Piepoli",
+      "alias": [
+        "Piepoli"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2000-1-oscar-sevilla",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Óscar Sevilla",
+      "alias": [
+        "Sevilla"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2000-2-pascal-herve",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Pascal Hervé",
+      "alias": [
+        "Hervé"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2001-0-juan-miguel-mercado",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Juan Miguel Mercado",
+      "alias": [
+        "Mercado"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2001-1-jose-luis-rubiera",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "José Luis Rubiera",
+      "alias": [
+        "Rubiera"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2001-2-eladio-jimenez",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Eladio Jiménez",
+      "alias": [
+        "Jiménez"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2002-0-francisco-mancebo",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Francisco Mancebo",
+      "alias": [
+        "Mancebo"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2002-1-jose-luis-rubiera",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "José Luis Rubiera",
+      "alias": [
+        "Rubiera"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2002-2-mikel-zarrabeitia",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mikel Zarrabeitia",
+      "alias": [
+        "Zarrabeitia"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2003-0-pablo-lastras",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Pablo Lastras",
+      "alias": [
+        "Lastras"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2003-1-oscar-pereiro",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Óscar Pereiro",
+      "alias": [
+        "Pereiro"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2003-2-carlos-garcia-quesada",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Carlos García Quesada",
+      "alias": [
+        "Quesada"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2004-0-alejandro-valverde",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2004-1-denis-menchov",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Denis Menchov",
+      "alias": [
+        "Menchov"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2004-2-leonardo-piepoli",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Leonardo Piepoli",
+      "alias": [
+        "Piepoli"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2005-0-juan-carlos-dominguez",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Juan Carlos Domínguez",
+      "alias": [
+        "Domínguez"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2005-1-joaquim-rodriguez",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Joaquim Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2005-2-carlos-castano-panadero",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Carlos Castaño Panadero",
+      "alias": [
+        "Panadero"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2006-0-iban-mayo",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Iban Mayo",
+      "alias": [
+        "Mayo"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2006-1-jose-antonio-pecharroman",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "José Antonio Pecharromán",
+      "alias": [
+        "Pecharromán"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2006-2-daniel-moreno",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Daniel Moreno",
+      "alias": [
+        "Moreno"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2007-0-mauricio-soler",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Mauricio Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2007-1-alejandro-valverde",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2007-2-carlos-castano-panadero",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Carlos Castaño Panadero",
+      "alias": [
+        "Panadero"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2008-0-xabier-zandio",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Xabier Zandio",
+      "alias": [
+        "Zandio"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2008-1-inigo-landaluze",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Íñigo Landaluze",
+      "alias": [
+        "Landaluze"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2008-2-walter-pedraza",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Walter Pedraza",
+      "alias": [
+        "Pedraza"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2009-0-alejandro-valverde",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2009-1-xavier-tondo",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Xavier Tondo",
+      "alias": [
+        "Tondo"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2009-2-tom-danielson",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Tom Danielson",
+      "alias": [
+        "Danielson"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2010-0-samuel-sanchez",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Samuel Sánchez",
+      "alias": [
+        "Sánchez"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2010-1-ezequiel-mosquera",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Ezequiel Mosquera",
+      "alias": [
+        "Mosquera"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2010-2-vincenzo-nibali",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2011-0-joaquim-rodriguez",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Joaquim Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2011-1-daniel-moreno",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Daniel Moreno",
+      "alias": [
+        "Moreno"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2011-2-juan-jose-cobo",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Juan José Cobo",
+      "alias": [
+        "Cobo"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2012-0-daniel-moreno",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Daniel Moreno",
+      "alias": [
+        "Moreno"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2012-1-sergio-henao",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Sergio Henao",
+      "alias": [
+        "Henao"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2012-2-esteban-chaves",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Esteban Chaves",
+      "alias": [
+        "Chaves"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2013-0-nairo-quintana",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2013-1-david-arroyo",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "David Arroyo",
+      "alias": [
+        "Arroyo"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2013-2-vincenzo-nibali",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2014-0-nairo-quintana",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2014-1-daniel-moreno",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Daniel Moreno",
+      "alias": [
+        "Moreno"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2014-2-janez-brajkovic",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Janez Brajkovič",
+      "alias": [
+        "Brajkovič"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2015-0-rein-taaramae",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Rein Taaramäe",
+      "alias": [
+        "Taaramäe"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2015-1-michele-scarponi",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Michele Scarponi",
+      "alias": [
+        "Scarponi"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2015-2-daniel-moreno",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Daniel Moreno",
+      "alias": [
+        "Moreno"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2016-0-alberto-contador",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2016-1-ben-hermans",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Ben Hermans",
+      "alias": [
+        "Hermans"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2016-2-sergio-pardilla",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sergio Pardilla",
+      "alias": [
+        "Pardilla"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2017-0-mikel-landa",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2017-1-enric-mas",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2017-2-david-de-la-cruz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "David de la Cruz",
+      "alias": [
+        "Cruz",
+        "de la Cruz"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2018-0-ivan-sosa",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Iván Sosa",
+      "alias": [
+        "Sosa"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2018-1-miguel-angel-lopez",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2018-2-david-de-la-cruz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "David de la Cruz",
+      "alias": [
+        "Cruz",
+        "de la Cruz"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2019-0-ivan-sosa",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Iván Sosa",
+      "alias": [
+        "Sosa"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2019-1-oscar-rodriguez-garaicoechea",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Óscar Rodríguez Garaicoechea",
+      "alias": [
+        "Garaicoechea"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2019-2-richard-carapaz",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2020-0-remco-evenepoel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2020-1-mikel-landa",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2020-2-joao-almeida",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2021-0-mikel-landa",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Mikel Landa",
+      "alias": [
+        "Landa"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2021-1-fabio-aru",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Fabio Aru",
+      "alias": [
+        "Aru"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2021-2-mark-padun",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mark Padun",
+      "alias": [
+        "Padun"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2022-0-pavel-sivakov",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Pavel Sivakov",
+      "alias": [
+        "Sivakov"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2022-1-joao-almeida",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "João Almeida",
+      "alias": [
+        "Almeida"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2022-2-carlos-rodriguez",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2023-0-primoz-roglic",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2023-1-aleksandr-vlasov",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Aleksandr Vlasov",
+      "alias": [
+        "Vlasov"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2023-2-adam-yates",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Adam Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2024-0-sepp-kuss",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2024-1-max-poole",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Max Poole",
+      "alias": [
+        "Poole"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2024-2-finn-fisher-black",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Finn Fisher-Black",
+      "alias": [
+        "Fisher-Black"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2025-0-isaac-del-toro",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Isaac del Toro",
+      "alias": [
+        "Toro",
+        "del Toro"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2025-1-lorenzo-fortunato",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Lorenzo Fortunato",
+      "alias": [
+        "Fortunato"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2025-2-leo-bisiaux",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Léo Bisiaux",
+      "alias": [
+        "Bisiaux"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2026-0-felix-gall",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Felix Gall",
+      "alias": [
+        "Gall"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2026-1-oscar-onley",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Oscar Onley",
+      "alias": [
+        "Onley"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tour-de-burgos-podiums-2000-2026-2026-2-giulio-ciccone",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "tour-de-burgos"
+}
