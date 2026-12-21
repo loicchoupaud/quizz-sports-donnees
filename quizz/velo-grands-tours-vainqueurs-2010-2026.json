@@ -1,0 +1,583 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-grands-tours-vainqueurs-2010-2026",
+  "categorie": "grands-tours",
+  "titre": "Grands tours - Vainqueurs 2010-2026",
+  "type_indice": "Grand tour",
+  "question": "Cite les vainqueurs du Tour de France, du Tour d’Italie et du Tour d’Espagne, année par année, de 2010 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des trois grands tours)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2010-tdf-andy-schleck",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Andy Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2010-giro-ivan-basso",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2010-vuelta-vincenzo-nibali",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2011-tdf-cadel-evans",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Cadel Evans",
+      "alias": [
+        "Evans"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2011-giro-michele-scarponi",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Michele Scarponi",
+      "alias": [
+        "Scarponi"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2011-vuelta-christopher-froome",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2012-tdf-bradley-wiggins",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2012-giro-ryder-hesjedal",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Ryder Hesjedal",
+      "alias": [
+        "Hesjedal"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2012-vuelta-alberto-contador",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2013-tdf-christopher-froome",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2013-giro-vincenzo-nibali",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2013-vuelta-christopher-horner",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Christopher Horner",
+      "alias": [
+        "Horner"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2014-tdf-vincenzo-nibali",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2014-giro-nairo-quintana",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2014-vuelta-alberto-contador",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2015-tdf-christopher-froome",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2015-giro-alberto-contador",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2015-vuelta-fabio-aru",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Fabio Aru",
+      "alias": [
+        "Aru"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2016-tdf-christopher-froome",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2016-giro-vincenzo-nibali",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2016-vuelta-nairo-quintana",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2017-tdf-christopher-froome",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2017-giro-tom-dumoulin",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Tom Dumoulin",
+      "alias": [
+        "Dumoulin"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2017-vuelta-christopher-froome",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2018-tdf-geraint-thomas",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Geraint Thomas",
+      "alias": [
+        "Thomas"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2018-giro-christopher-froome",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2018-vuelta-simon-yates",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2019-tdf-egan-bernal",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2019-giro-richard-carapaz",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2019-vuelta-primoz-roglic",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2020-tdf-tadej-pogacar",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2020-giro-tao-geoghegan-hart",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Tao Geoghegan Hart",
+      "alias": [
+        "Hart"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2020-vuelta-primoz-roglic",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2021-tdf-tadej-pogacar",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2021-giro-egan-bernal",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Egan Bernal",
+      "alias": [
+        "Bernal"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2021-vuelta-primoz-roglic",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2022-tdf-jonas-vingegaard",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2022-giro-jai-hindley",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Jai Hindley",
+      "alias": [
+        "Hindley"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2022-vuelta-remco-evenepoel",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2023-tdf-jonas-vingegaard",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2023-giro-primoz-roglic",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2023-vuelta-sepp-kuss",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2024-tdf-tadej-pogacar",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2024-giro-tadej-pogacar",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2024-vuelta-primoz-roglic",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2025-tdf-tadej-pogacar",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2025-giro-simon-yates",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2025-vuelta-jonas-vingegaard",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2026-tdf-tadej-pogacar",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2026-giro-jonas-vingegaard",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Jonas Vingegaard",
+      "alias": [
+        "Vingegaard"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026-2026-vuelta-enric-mas",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Enric Mas",
+      "alias": [
+        "Mas"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "tous-les-grands-tours"
+}

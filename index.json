@@ -436,8 +436,20 @@
           "sous_titre": "Vainqueurs, étapes, maillots",
           "sous_categories": [
             {
+              "id": "tous-les-grands-tours",
+              "nom": "Les trois grands tours"
+            },
+            {
               "id": "tour-de-france",
               "nom": "Tour de France"
+            },
+            {
+              "id": "tour-d-italie",
+              "nom": "Tour d’Italie"
+            },
+            {
+              "id": "tour-d-espagne",
+              "nom": "Tour d’Espagne"
             }
           ]
         }
@@ -3353,6 +3365,87 @@
       "duree_secondes": 300
     },
     {
+      "id": "velo-giro-maillots",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Vainqueurs des classements annexes",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-giro-vainqueurs-1909-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Vainqueurs 1909-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-giro-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-giro-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-italie",
+      "titre": "Tour d’Italie - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1903-1949",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tous-les-grands-tours",
+      "titre": "Grands tours - Vainqueurs 1903-1949",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tous-les-grands-tours",
+      "titre": "Grands tours - Vainqueurs 1950-1969",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tous-les-grands-tours",
+      "titre": "Grands tours - Vainqueurs 1970-1989",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tous-les-grands-tours",
+      "titre": "Grands tours - Vainqueurs 1990-2009",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-2010-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tous-les-grands-tours",
+      "titre": "Grands tours - Vainqueurs 2010-2026",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-liege-bastogne-liege-podiums-1892-1939",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -3713,6 +3806,15 @@
       "duree_secondes": 1200
     },
     {
+      "id": "velo-tdf-maillots",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-de-france",
+      "titre": "Tour de France - Vainqueurs des classements annexes",
+      "duree_secondes": 1200
+    },
+    {
       "id": "velo-tdf-vainqueurs-1903-1959",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -3890,6 +3992,42 @@
       "categorie": "monuments",
       "sous_categorie": "tour-des-flandres",
       "titre": "Tour des Flandres - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-vuelta-maillots",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Vainqueurs des classements annexes",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1935-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Vainqueurs 1935-1959",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "grands-tours",
+      "sous_categorie": "tour-d-espagne",
+      "titre": "Tour d’Espagne - Vainqueurs 2000-2026",
       "duree_secondes": 300
     }
   ]

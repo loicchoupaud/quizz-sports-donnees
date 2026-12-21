@@ -1,0 +1,606 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-grands-tours-vainqueurs-1990-2009",
+  "categorie": "grands-tours",
+  "titre": "Grands tours - Vainqueurs 1990-2009",
+  "type_indice": "Grand tour",
+  "question": "Cite les vainqueurs du Tour de France, du Tour d’Italie et du Tour d’Espagne, année par année, de 1990 à 2009 (une ligne par victoire ; Tour de France 1999 à 2005 non attribué)",
+  "jusqu_a_edition": "2009",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des trois grands tours)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1990-tdf-greg-lemond",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Greg LeMond",
+      "alias": [
+        "LeMond"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1990-giro-gianni-bugno",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Gianni Bugno",
+      "alias": [
+        "Bugno"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1990-vuelta-marco-giovannetti",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Marco Giovannetti",
+      "alias": [
+        "Giovannetti"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1991-tdf-miguel-indurain",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1991-giro-franco-chioccioli",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Franco Chioccioli",
+      "alias": [
+        "Chioccioli"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1991-vuelta-melchor-mauri",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Melchor Mauri",
+      "alias": [
+        "Mauri"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1992-tdf-miguel-indurain",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1992-giro-miguel-indurain",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1992-vuelta-tony-rominger",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1993-tdf-miguel-indurain",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1993-giro-miguel-indurain",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1993-vuelta-tony-rominger",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1994-tdf-miguel-indurain",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1994-giro-evgueni-berzin",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Evgueni Berzin",
+      "alias": [
+        "Berzin"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1994-vuelta-tony-rominger",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1995-tdf-miguel-indurain",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1995-giro-tony-rominger",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1995-vuelta-laurent-jalabert",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Laurent Jalabert",
+      "alias": [
+        "Jalabert"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1996-tdf-bjarne-riis",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bjarne Riis",
+      "alias": [
+        "Riis"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1996-giro-pavel-tonkov",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Pavel Tonkov",
+      "alias": [
+        "Tonkov"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1996-vuelta-alex-zulle",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1997-tdf-jan-ullrich",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1997-giro-ivan-gotti",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Ivan Gotti",
+      "alias": [
+        "Gotti"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1997-vuelta-alex-zulle",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1998-tdf-marco-pantani",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Marco Pantani",
+      "alias": [
+        "Pantani"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1998-giro-marco-pantani",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Marco Pantani",
+      "alias": [
+        "Pantani"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1998-vuelta-abraham-olano",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1999-giro-ivan-gotti",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Ivan Gotti",
+      "alias": [
+        "Gotti"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-1999-vuelta-jan-ullrich",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2000-giro-stefano-garzelli",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Stefano Garzelli",
+      "alias": [
+        "Garzelli"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2000-vuelta-roberto-heras",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2001-giro-gilberto-simoni",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2001-vuelta-angel-casero",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Ángel Casero",
+      "alias": [
+        "Casero"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2002-giro-paolo-savoldelli",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2002-vuelta-aitor-gonzalez",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Aitor González",
+      "alias": [
+        "González"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2003-giro-gilberto-simoni",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2003-vuelta-roberto-heras",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2004-giro-damiano-cunego",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Damiano Cunego",
+      "alias": [
+        "Cunego"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2004-vuelta-roberto-heras",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2005-giro-paolo-savoldelli",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Paolo Savoldelli",
+      "alias": [
+        "Savoldelli"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2005-vuelta-roberto-heras",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2006-tdf-oscar-pereiro",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Óscar Pereiro",
+      "alias": [
+        "Pereiro"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2006-giro-ivan-basso",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Ivan Basso",
+      "alias": [
+        "Basso"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2006-vuelta-alexandre-vinokourov",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2007-tdf-alberto-contador",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2007-giro-danilo-di-luca",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2007-vuelta-denis-menchov",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Denis Menchov",
+      "alias": [
+        "Menchov"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2008-tdf-carlos-sastre",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2008-giro-alberto-contador",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2008-vuelta-alberto-contador",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2009-tdf-alberto-contador",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Alberto Contador",
+      "alias": [
+        "Contador"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2009-giro-denis-menchov",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Denis Menchov",
+      "alias": [
+        "Menchov"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1990-2009-2009-vuelta-alejandro-valverde",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2009"
+    }
+  ],
+  "sous_categorie": "tous-les-grands-tours"
+}

@@ -1,0 +1,423 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-vuelta-vainqueurs-1960-1999",
+  "categorie": "grands-tours",
+  "titre": "Tour d’Espagne - Vainqueurs 1960-1999",
+  "type_indice": "Année",
+  "question": "Cite les vainqueurs du Tour d’Espagne, édition par édition, de 1960 à 1999 (une ligne par victoire)",
+  "jusqu_a_edition": "1999",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Palmarès du Tour d’Espagne)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-vuelta-vainqueurs-1960-frans-de-mulder",
+      "indices": [
+        "1960"
+      ],
+      "affichee": "Frans De Mulder",
+      "alias": [
+        "Mulder",
+        "De Mulder"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1961-angelino-soler",
+      "indices": [
+        "1961"
+      ],
+      "affichee": "Angelino Soler",
+      "alias": [
+        "Soler"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1962-rudi-altig",
+      "indices": [
+        "1962"
+      ],
+      "affichee": "Rudi Altig",
+      "alias": [
+        "Altig"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1963-jacques-anquetil",
+      "indices": [
+        "1963"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1964-raymond-poulidor",
+      "indices": [
+        "1964"
+      ],
+      "affichee": "Raymond Poulidor",
+      "alias": [
+        "Poulidor"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1965-rolf-wolfshohl",
+      "indices": [
+        "1965"
+      ],
+      "affichee": "Rolf Wolfshohl",
+      "alias": [
+        "Wolfshohl"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1966-francisco-gabica",
+      "indices": [
+        "1966"
+      ],
+      "affichee": "Francisco Gabica",
+      "alias": [
+        "Gabica"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1967-jan-janssen",
+      "indices": [
+        "1967"
+      ],
+      "affichee": "Jan Janssen",
+      "alias": [
+        "Janssen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1968-felice-gimondi",
+      "indices": [
+        "1968"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1969-roger-pingeon",
+      "indices": [
+        "1969"
+      ],
+      "affichee": "Roger Pingeon",
+      "alias": [
+        "Pingeon"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1970-luis-ocana",
+      "indices": [
+        "1970"
+      ],
+      "affichee": "Luis Ocaña",
+      "alias": [
+        "Ocaña"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1971-ferdinand-bracke",
+      "indices": [
+        "1971"
+      ],
+      "affichee": "Ferdinand Bracke",
+      "alias": [
+        "Bracke"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1972-jose-manuel-fuente",
+      "indices": [
+        "1972"
+      ],
+      "affichee": "José Manuel Fuente",
+      "alias": [
+        "Fuente"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1973-eddy-merckx",
+      "indices": [
+        "1973"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1974-jose-manuel-fuente",
+      "indices": [
+        "1974"
+      ],
+      "affichee": "José Manuel Fuente",
+      "alias": [
+        "Fuente"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1975-agustin-tamames",
+      "indices": [
+        "1975"
+      ],
+      "affichee": "Agustín Tamames",
+      "alias": [
+        "Tamames"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1976-jose-pesarrodona",
+      "indices": [
+        "1976"
+      ],
+      "affichee": "José Pesarrodona",
+      "alias": [
+        "Pesarrodona"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1977-freddy-maertens",
+      "indices": [
+        "1977"
+      ],
+      "affichee": "Freddy Maertens",
+      "alias": [
+        "Maertens"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1978-bernard-hinault",
+      "indices": [
+        "1978"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1979-joop-zoetemelk",
+      "indices": [
+        "1979"
+      ],
+      "affichee": "Joop Zoetemelk",
+      "alias": [
+        "Zoetemelk"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1980-faustino-ruperez",
+      "indices": [
+        "1980"
+      ],
+      "affichee": "Faustino Rupérez",
+      "alias": [
+        "Rupérez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1981-giovanni-battaglin",
+      "indices": [
+        "1981"
+      ],
+      "affichee": "Giovanni Battaglin",
+      "alias": [
+        "Battaglin"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1982-marino-lejarreta",
+      "indices": [
+        "1982"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1983-bernard-hinault",
+      "indices": [
+        "1983"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1984-eric-caritoux",
+      "indices": [
+        "1984"
+      ],
+      "affichee": "Éric Caritoux",
+      "alias": [
+        "Caritoux"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1985-pedro-delgado",
+      "indices": [
+        "1985"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1986-alvaro-pino",
+      "indices": [
+        "1986"
+      ],
+      "affichee": "Álvaro Pino",
+      "alias": [
+        "Pino"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1987-luis-herrera",
+      "indices": [
+        "1987"
+      ],
+      "affichee": "Luis Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1988-sean-kelly",
+      "indices": [
+        "1988"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1989-pedro-delgado",
+      "indices": [
+        "1989"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1990-marco-giovannetti",
+      "indices": [
+        "1990"
+      ],
+      "affichee": "Marco Giovannetti",
+      "alias": [
+        "Giovannetti"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1991-melchor-mauri",
+      "indices": [
+        "1991"
+      ],
+      "affichee": "Melchor Mauri",
+      "alias": [
+        "Mauri"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1992-tony-rominger",
+      "indices": [
+        "1992"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1993-tony-rominger",
+      "indices": [
+        "1993"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1994-tony-rominger",
+      "indices": [
+        "1994"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1995-laurent-jalabert",
+      "indices": [
+        "1995"
+      ],
+      "affichee": "Laurent Jalabert",
+      "alias": [
+        "Jalabert"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1996-alex-zulle",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1997-alex-zulle",
+      "indices": [
+        "1997"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1998-abraham-olano",
+      "indices": [
+        "1998"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ]
+    },
+    {
+      "id": "velo-vuelta-vainqueurs-1999-jan-ullrich",
+      "indices": [
+        "1999"
+      ],
+      "affichee": "Jan Ullrich",
+      "alias": [
+        "Ullrich"
+      ]
+    }
+  ],
+  "sous_categorie": "tour-d-espagne"
+}

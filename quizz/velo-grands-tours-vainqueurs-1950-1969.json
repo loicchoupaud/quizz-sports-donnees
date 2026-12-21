@@ -1,0 +1,639 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-grands-tours-vainqueurs-1950-1969",
+  "categorie": "grands-tours",
+  "titre": "Grands tours - Vainqueurs 1950-1969",
+  "type_indice": "Grand tour",
+  "question": "Cite les vainqueurs du Tour de France, du Tour d’Italie et du Tour d’Espagne, année par année, de 1950 à 1969 (une ligne par victoire)",
+  "jusqu_a_edition": "1969",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des trois grands tours)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1950-tdf-ferdi-kubler",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Ferdi Kübler",
+      "alias": [
+        "Kübler"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1950-giro-hugo-koblet",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Hugo Koblet",
+      "alias": [
+        "Koblet"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1950-vuelta-emilio-rodriguez",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Emilio Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1951-tdf-hugo-koblet",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Hugo Koblet",
+      "alias": [
+        "Koblet"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1951-giro-fiorenzo-magni",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Fiorenzo Magni",
+      "alias": [
+        "Magni"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1952-tdf-fausto-coppi",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1952-giro-fausto-coppi",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1953-tdf-louison-bobet",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Louison Bobet",
+      "alias": [
+        "Bobet"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1953-giro-fausto-coppi",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1954-tdf-louison-bobet",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Louison Bobet",
+      "alias": [
+        "Bobet"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1954-giro-carlo-clerici",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Carlo Clerici",
+      "alias": [
+        "Clerici"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1955-tdf-louison-bobet",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Louison Bobet",
+      "alias": [
+        "Bobet"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1955-giro-fiorenzo-magni",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Fiorenzo Magni",
+      "alias": [
+        "Magni"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1955-vuelta-jean-dotto",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Jean Dotto",
+      "alias": [
+        "Dotto"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1956-tdf-roger-walkowiak",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Roger Walkowiak",
+      "alias": [
+        "Walkowiak"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1956-giro-charly-gaul",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Charly Gaul",
+      "alias": [
+        "Gaul"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1956-vuelta-angelo-conterno",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Angelo Conterno",
+      "alias": [
+        "Conterno"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1957-tdf-jacques-anquetil",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1957-giro-gastone-nencini",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Gastone Nencini",
+      "alias": [
+        "Nencini"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1957-vuelta-jesus-lorono",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Jesús Loroño",
+      "alias": [
+        "Loroño"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1958-tdf-charly-gaul",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Charly Gaul",
+      "alias": [
+        "Gaul"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1958-giro-ercole-baldini",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Ercole Baldini",
+      "alias": [
+        "Baldini"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1958-vuelta-jean-stablinski",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Jean Stablinski",
+      "alias": [
+        "Stablinski"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1959-tdf-federico-bahamontes",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Federico Bahamontes",
+      "alias": [
+        "Bahamontes"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1959-giro-charly-gaul",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Charly Gaul",
+      "alias": [
+        "Gaul"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1959-vuelta-antonio-suarez",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Antonio Suárez",
+      "alias": [
+        "Suárez"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1960-tdf-gastone-nencini",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Gastone Nencini",
+      "alias": [
+        "Nencini"
+      ],
+      "section": "1960"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1960-giro-jacques-anquetil",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ],
+      "section": "1960"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1960-vuelta-frans-de-mulder",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Frans De Mulder",
+      "alias": [
+        "Mulder",
+        "De Mulder"
+      ],
+      "section": "1960"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1961-tdf-jacques-anquetil",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ],
+      "section": "1961"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1961-giro-arnaldo-pambianco",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Arnaldo Pambianco",
+      "alias": [
+        "Pambianco"
+      ],
+      "section": "1961"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1961-vuelta-angelino-soler",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Angelino Soler",
+      "alias": [
+        "Soler"
+      ],
+      "section": "1961"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1962-tdf-jacques-anquetil",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ],
+      "section": "1962"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1962-giro-franco-balmamion",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Franco Balmamion",
+      "alias": [
+        "Balmamion"
+      ],
+      "section": "1962"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1962-vuelta-rudi-altig",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Rudi Altig",
+      "alias": [
+        "Altig"
+      ],
+      "section": "1962"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1963-tdf-jacques-anquetil",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ],
+      "section": "1963"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1963-giro-franco-balmamion",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Franco Balmamion",
+      "alias": [
+        "Balmamion"
+      ],
+      "section": "1963"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1963-vuelta-jacques-anquetil",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ],
+      "section": "1963"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1964-tdf-jacques-anquetil",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ],
+      "section": "1964"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1964-giro-jacques-anquetil",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ],
+      "section": "1964"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1964-vuelta-raymond-poulidor",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Raymond Poulidor",
+      "alias": [
+        "Poulidor"
+      ],
+      "section": "1964"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1965-tdf-felice-gimondi",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ],
+      "section": "1965"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1965-giro-vittorio-adorni",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Vittorio Adorni",
+      "alias": [
+        "Adorni"
+      ],
+      "section": "1965"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1965-vuelta-rolf-wolfshohl",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Rolf Wolfshohl",
+      "alias": [
+        "Wolfshohl"
+      ],
+      "section": "1965"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1966-tdf-lucien-aimar",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Lucien Aimar",
+      "alias": [
+        "Aimar"
+      ],
+      "section": "1966"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1966-giro-gianni-motta",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Gianni Motta",
+      "alias": [
+        "Motta"
+      ],
+      "section": "1966"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1966-vuelta-francisco-gabica",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Francisco Gabica",
+      "alias": [
+        "Gabica"
+      ],
+      "section": "1966"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1967-tdf-roger-pingeon",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Roger Pingeon",
+      "alias": [
+        "Pingeon"
+      ],
+      "section": "1967"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1967-giro-felice-gimondi",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ],
+      "section": "1967"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1967-vuelta-jan-janssen",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Jan Janssen",
+      "alias": [
+        "Janssen"
+      ],
+      "section": "1967"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1968-tdf-jan-janssen",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Jan Janssen",
+      "alias": [
+        "Janssen"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1968-giro-eddy-merckx",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1968-vuelta-felice-gimondi",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1969-tdf-eddy-merckx",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1969-giro-felice-gimondi",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1950-1969-1969-vuelta-roger-pingeon",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Roger Pingeon",
+      "alias": [
+        "Pingeon"
+      ],
+      "section": "1969"
+    }
+  ],
+  "sous_categorie": "tous-les-grands-tours"
+}

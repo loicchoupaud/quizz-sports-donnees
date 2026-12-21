@@ -1,0 +1,684 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-grands-tours-vainqueurs-1970-1989",
+  "categorie": "grands-tours",
+  "titre": "Grands tours - Vainqueurs 1970-1989",
+  "type_indice": "Grand tour",
+  "question": "Cite les vainqueurs du Tour de France, du Tour d’Italie et du Tour d’Espagne, année par année, de 1970 à 1989 (une ligne par victoire)",
+  "jusqu_a_edition": "1989",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des trois grands tours)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1970-tdf-eddy-merckx",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1970-giro-eddy-merckx",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1970-vuelta-luis-ocana",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Luis Ocaña",
+      "alias": [
+        "Ocaña"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1971-tdf-eddy-merckx",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1971-giro-gosta-pettersson",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Gösta Pettersson",
+      "alias": [
+        "Pettersson"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1971-vuelta-ferdinand-bracke",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Ferdinand Bracke",
+      "alias": [
+        "Bracke"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1972-tdf-eddy-merckx",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1972-giro-eddy-merckx",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1972-vuelta-jose-manuel-fuente",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "José Manuel Fuente",
+      "alias": [
+        "Fuente"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1973-tdf-luis-ocana",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Luis Ocaña",
+      "alias": [
+        "Ocaña"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1973-giro-eddy-merckx",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1973-vuelta-eddy-merckx",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1974-tdf-eddy-merckx",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1974-giro-eddy-merckx",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1974-vuelta-jose-manuel-fuente",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "José Manuel Fuente",
+      "alias": [
+        "Fuente"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1975-tdf-bernard-thevenet",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bernard Thévenet",
+      "alias": [
+        "Thévenet"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1975-giro-fausto-bertoglio",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Fausto Bertoglio",
+      "alias": [
+        "Bertoglio"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1975-vuelta-agustin-tamames",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Agustín Tamames",
+      "alias": [
+        "Tamames"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1976-tdf-lucien-van-impe",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Lucien Van Impe",
+      "alias": [
+        "Impe",
+        "Van Impe"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1976-giro-felice-gimondi",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1976-vuelta-jose-pesarrodona",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "José Pesarrodona",
+      "alias": [
+        "Pesarrodona"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1977-tdf-bernard-thevenet",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bernard Thévenet",
+      "alias": [
+        "Thévenet"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1977-giro-michel-pollentier",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Michel Pollentier",
+      "alias": [
+        "Pollentier"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1977-vuelta-freddy-maertens",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Freddy Maertens",
+      "alias": [
+        "Maertens"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1978-tdf-bernard-hinault",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1978-giro-johan-de-muynck",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Johan De Muynck",
+      "alias": [
+        "Muynck",
+        "De Muynck"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1978-vuelta-bernard-hinault",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1979-tdf-bernard-hinault",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1979-giro-giuseppe-saronni",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Giuseppe Saronni",
+      "alias": [
+        "Saronni"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1979-vuelta-joop-zoetemelk",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Joop Zoetemelk",
+      "alias": [
+        "Zoetemelk"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1980-tdf-joop-zoetemelk",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Joop Zoetemelk",
+      "alias": [
+        "Zoetemelk"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1980-giro-bernard-hinault",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1980-vuelta-faustino-ruperez",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Faustino Rupérez",
+      "alias": [
+        "Rupérez"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1981-tdf-bernard-hinault",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1981-giro-giovanni-battaglin",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Giovanni Battaglin",
+      "alias": [
+        "Battaglin"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1981-vuelta-giovanni-battaglin",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Giovanni Battaglin",
+      "alias": [
+        "Battaglin"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1982-tdf-bernard-hinault",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1982-giro-bernard-hinault",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1982-vuelta-marino-lejarreta",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1983-tdf-laurent-fignon",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1983-giro-giuseppe-saronni",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Giuseppe Saronni",
+      "alias": [
+        "Saronni"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1983-vuelta-bernard-hinault",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1984-tdf-laurent-fignon",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1984-giro-francesco-moser",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Francesco Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1984-vuelta-eric-caritoux",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Éric Caritoux",
+      "alias": [
+        "Caritoux"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1985-tdf-bernard-hinault",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1985-giro-bernard-hinault",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1985-vuelta-pedro-delgado",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1986-tdf-greg-lemond",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Greg LeMond",
+      "alias": [
+        "LeMond"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1986-giro-roberto-visentini",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Roberto Visentini",
+      "alias": [
+        "Visentini"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1986-vuelta-alvaro-pino",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Álvaro Pino",
+      "alias": [
+        "Pino"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1987-tdf-stephen-roche",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Stephen Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1987-giro-stephen-roche",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Stephen Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1987-vuelta-luis-herrera",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Luis Herrera",
+      "alias": [
+        "Herrera"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1988-tdf-pedro-delgado",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1988-giro-andrew-hampsten",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Andrew Hampsten",
+      "alias": [
+        "Hampsten"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1988-vuelta-sean-kelly",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1989-tdf-greg-lemond",
+      "indices": [
+        "Tour de France"
+      ],
+      "affichee": "Greg LeMond",
+      "alias": [
+        "LeMond"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1989-giro-laurent-fignon",
+      "indices": [
+        "Tour d’Italie"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-grands-tours-vainqueurs-1970-1989-1989-vuelta-pedro-delgado",
+      "indices": [
+        "Tour d’Espagne"
+      ],
+      "affichee": "Pedro Delgado",
+      "alias": [
+        "Delgado"
+      ],
+      "section": "1989"
+    }
+  ],
+  "sous_categorie": "tous-les-grands-tours"
+}
