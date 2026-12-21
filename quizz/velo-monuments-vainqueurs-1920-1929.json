@@ -1,0 +1,575 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-1920-1929",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 1920-1929",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1920 à 1929 (une ligne par victoire)",
+  "jusqu_a_edition": "1929",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1920-milan-san-remo-gaetano-belloni",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Gaetano Belloni",
+      "alias": [
+        "Belloni"
+      ],
+      "section": "1920"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1920-tour-des-flandres-jules-van-hevel",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Jules Van Hevel",
+      "alias": [
+        "Hevel",
+        "Van Hevel"
+      ],
+      "section": "1920"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1920-paris-roubaix-paul-deman",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Paul Deman",
+      "alias": [
+        "Deman"
+      ],
+      "section": "1920"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1920-liege-bastogne-liege-leon-scieur",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Léon Scieur",
+      "alias": [
+        "Scieur"
+      ],
+      "section": "1920"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1920-tour-de-lombardie-henri-pelissier",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Henri Pélissier",
+      "alias": [
+        "Pélissier"
+      ],
+      "section": "1920"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1921-milan-san-remo-costante-girardengo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1921"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1921-tour-des-flandres-rene-vermandel",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "René Vermandel",
+      "alias": [
+        "Vermandel"
+      ],
+      "section": "1921"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1921-paris-roubaix-henri-pelissier",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Henri Pélissier",
+      "alias": [
+        "Pélissier"
+      ],
+      "section": "1921"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1921-liege-bastogne-liege-louis-mottiat",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Louis Mottiat",
+      "alias": [
+        "Mottiat"
+      ],
+      "section": "1921"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1921-tour-de-lombardie-costante-girardengo",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1921"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1922-milan-san-remo-giovanni-brunero",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Giovanni Brunero",
+      "alias": [
+        "Brunero"
+      ],
+      "section": "1922"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1922-tour-des-flandres-leon-de-vos",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Léon De Vos",
+      "alias": [
+        "Vos",
+        "De Vos"
+      ],
+      "section": "1922"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1922-paris-roubaix-albert-dejonghe",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Albert Dejonghe",
+      "alias": [
+        "Dejonghe"
+      ],
+      "section": "1922"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1922-liege-bastogne-liege-louis-mottiat",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Louis Mottiat",
+      "alias": [
+        "Mottiat"
+      ],
+      "section": "1922"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1922-tour-de-lombardie-costante-girardengo",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1922"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1923-milan-san-remo-costante-girardengo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1923"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1923-tour-des-flandres-henri-suter",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Henri Suter",
+      "alias": [
+        "Suter"
+      ],
+      "section": "1923"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1923-paris-roubaix-henri-suter",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Henri Suter",
+      "alias": [
+        "Suter"
+      ],
+      "section": "1923"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1923-liege-bastogne-liege-rene-vermandel",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "René Vermandel",
+      "alias": [
+        "Vermandel"
+      ],
+      "section": "1923"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1923-tour-de-lombardie-giovanni-brunero",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Giovanni Brunero",
+      "alias": [
+        "Brunero"
+      ],
+      "section": "1923"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1924-milan-san-remo-pietro-linari",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Pietro Linari",
+      "alias": [
+        "Linari"
+      ],
+      "section": "1924"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1924-tour-des-flandres-gerard-debaets",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Gérard Debaets",
+      "alias": [
+        "Debaets"
+      ],
+      "section": "1924"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1924-paris-roubaix-jules-van-hevel",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Jules Van Hevel",
+      "alias": [
+        "Hevel",
+        "Van Hevel"
+      ],
+      "section": "1924"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1924-liege-bastogne-liege-rene-vermandel",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "René Vermandel",
+      "alias": [
+        "Vermandel"
+      ],
+      "section": "1924"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1924-tour-de-lombardie-giovanni-brunero",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Giovanni Brunero",
+      "alias": [
+        "Brunero"
+      ],
+      "section": "1924"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1925-milan-san-remo-costante-girardengo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1925"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1925-tour-des-flandres-julien-delbecque",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Julien Delbecque",
+      "alias": [
+        "Delbecque"
+      ],
+      "section": "1925"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1925-paris-roubaix-felix-sellier",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Félix Sellier",
+      "alias": [
+        "Sellier"
+      ],
+      "section": "1925"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1925-liege-bastogne-liege-georges-ronsse",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Georges Ronsse",
+      "alias": [
+        "Ronsse"
+      ],
+      "section": "1925"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1925-tour-de-lombardie-alfredo-binda",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Alfredo Binda",
+      "alias": [
+        "Binda"
+      ],
+      "section": "1925"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1926-milan-san-remo-costante-girardengo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1926"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1926-tour-des-flandres-denis-verschueren",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Denis Verschueren",
+      "alias": [
+        "Verschueren"
+      ],
+      "section": "1926"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1926-paris-roubaix-julien-delbecque",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Julien Delbecque",
+      "alias": [
+        "Delbecque"
+      ],
+      "section": "1926"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1926-liege-bastogne-liege-dieudonne-smets",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Dieudonné Smets",
+      "alias": [
+        "Smets"
+      ],
+      "section": "1926"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1926-tour-de-lombardie-alfredo-binda",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Alfredo Binda",
+      "alias": [
+        "Binda"
+      ],
+      "section": "1926"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1927-milan-san-remo-pietro-chesi",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Pietro Chesi",
+      "alias": [
+        "Chesi"
+      ],
+      "section": "1927"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1927-tour-des-flandres-gerard-debaets",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Gérard Debaets",
+      "alias": [
+        "Debaets"
+      ],
+      "section": "1927"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1927-paris-roubaix-georges-ronsse",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Georges Ronsse",
+      "alias": [
+        "Ronsse"
+      ],
+      "section": "1927"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1927-liege-bastogne-liege-maurice-raes",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Maurice Raes",
+      "alias": [
+        "Raes"
+      ],
+      "section": "1927"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1927-tour-de-lombardie-alfredo-binda",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Alfredo Binda",
+      "alias": [
+        "Binda"
+      ],
+      "section": "1927"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1928-milan-san-remo-costante-girardengo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1928"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1928-tour-des-flandres-jan-mertens",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Jan Mertens",
+      "alias": [
+        "Mertens"
+      ],
+      "section": "1928"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1928-paris-roubaix-andre-leducq",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "André Leducq",
+      "alias": [
+        "Leducq"
+      ],
+      "section": "1928"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1928-liege-bastogne-liege-ernest-mottard",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Ernest Mottard",
+      "alias": [
+        "Mottard"
+      ],
+      "section": "1928"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1928-tour-de-lombardie-gaetano-belloni",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Gaetano Belloni",
+      "alias": [
+        "Belloni"
+      ],
+      "section": "1928"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1929-milan-san-remo-alfredo-binda",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Alfredo Binda",
+      "alias": [
+        "Binda"
+      ],
+      "section": "1929"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1929-tour-des-flandres-joseph-dervaes",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Joseph Dervaes",
+      "alias": [
+        "Dervaes"
+      ],
+      "section": "1929"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1929-paris-roubaix-charles-meunier",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Charles Meunier",
+      "alias": [
+        "Meunier"
+      ],
+      "section": "1929"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1929-liege-bastogne-liege-alfons-schepers",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alfons Schepers",
+      "alias": [
+        "Schepers"
+      ],
+      "section": "1929"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929-1929-tour-de-lombardie-pietro-fossati",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Pietro Fossati",
+      "alias": [
+        "Fossati"
+      ],
+      "section": "1929"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

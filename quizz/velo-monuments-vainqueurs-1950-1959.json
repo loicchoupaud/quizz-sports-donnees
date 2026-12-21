@@ -1,0 +1,597 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-1950-1959",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 1950-1959",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1950 à 1959 (une ligne par victoire)",
+  "jusqu_a_edition": "1959",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1950-milan-san-remo-gino-bartali",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1950-tour-des-flandres-fiorenzo-magni",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Fiorenzo Magni",
+      "alias": [
+        "Magni"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1950-paris-roubaix-fausto-coppi",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1950-liege-bastogne-liege-prosper-depredomme",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Prosper Depredomme",
+      "alias": [
+        "Depredomme"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1950-tour-de-lombardie-renzo-soldani",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Renzo Soldani",
+      "alias": [
+        "Soldani"
+      ],
+      "section": "1950"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1951-milan-san-remo-louison-bobet",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Louison Bobet",
+      "alias": [
+        "Bobet"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1951-tour-des-flandres-fiorenzo-magni",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Fiorenzo Magni",
+      "alias": [
+        "Magni"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1951-paris-roubaix-antonio-bevilacqua",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Antonio Bevilacqua",
+      "alias": [
+        "Bevilacqua"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1951-liege-bastogne-liege-ferdi-kubler",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Ferdi Kübler",
+      "alias": [
+        "Kübler"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1951-tour-de-lombardie-louison-bobet",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Louison Bobet",
+      "alias": [
+        "Bobet"
+      ],
+      "section": "1951"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1952-milan-san-remo-loretto-petrucci",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Loretto Petrucci",
+      "alias": [
+        "Petrucci"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1952-tour-des-flandres-roger-decock",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Roger Decock",
+      "alias": [
+        "Decock"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1952-paris-roubaix-rik-van-steenbergen",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Rik Van Steenbergen",
+      "alias": [
+        "Steenbergen",
+        "Van Steenbergen"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1952-liege-bastogne-liege-ferdi-kubler",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Ferdi Kübler",
+      "alias": [
+        "Kübler"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1952-tour-de-lombardie-giuseppe-minardi",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Giuseppe Minardi",
+      "alias": [
+        "Minardi"
+      ],
+      "section": "1952"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1953-milan-san-remo-loretto-petrucci",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Loretto Petrucci",
+      "alias": [
+        "Petrucci"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1953-tour-des-flandres-wim-van-est",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Wim van Est",
+      "alias": [
+        "Est",
+        "van Est"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1953-paris-roubaix-germain-derycke",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Germain Derycke",
+      "alias": [
+        "Derycke"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1953-liege-bastogne-liege-alois-de-hertog",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alois De Hertog",
+      "alias": [
+        "Hertog",
+        "De Hertog"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1953-tour-de-lombardie-bruno-landi",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Bruno Landi",
+      "alias": [
+        "Landi"
+      ],
+      "section": "1953"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1954-milan-san-remo-rik-van-steenbergen",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Rik Van Steenbergen",
+      "alias": [
+        "Steenbergen",
+        "Van Steenbergen"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1954-tour-des-flandres-raymond-impanis",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Raymond Impanis",
+      "alias": [
+        "Impanis"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1954-paris-roubaix-raymond-impanis",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Raymond Impanis",
+      "alias": [
+        "Impanis"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1954-liege-bastogne-liege-marcel-ernzer",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Marcel Ernzer",
+      "alias": [
+        "Ernzer"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1954-tour-de-lombardie-fausto-coppi",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Fausto Coppi",
+      "alias": [
+        "Coppi"
+      ],
+      "section": "1954"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1955-milan-san-remo-germain-derijcke",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Germain Derijcke",
+      "alias": [
+        "Derijcke"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1955-tour-des-flandres-louison-bobet",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Louison Bobet",
+      "alias": [
+        "Bobet"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1955-paris-roubaix-jean-forestier",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Jean Forestier",
+      "alias": [
+        "Forestier"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1955-liege-bastogne-liege-stan-ockers",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Stan Ockers",
+      "alias": [
+        "Ockers"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1955-tour-de-lombardie-cleto-maule",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Cleto Maule",
+      "alias": [
+        "Maule"
+      ],
+      "section": "1955"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1956-milan-san-remo-alfred-de-bruyne",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Alfred De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1956-tour-des-flandres-jean-forestier",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Jean Forestier",
+      "alias": [
+        "Forestier"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1956-paris-roubaix-louison-bobet",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Louison Bobet",
+      "alias": [
+        "Bobet"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1956-liege-bastogne-liege-alfred-de-bruyne",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alfred De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1956-tour-de-lombardie-andre-darrigade",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "André Darrigade",
+      "alias": [
+        "Darrigade"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1957-milan-san-remo-miguel-poblet",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Miguel Poblet",
+      "alias": [
+        "Poblet"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1957-tour-des-flandres-fred-de-bruyne",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Fred De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1957-paris-roubaix-alfred-de-bruyne",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Alfred De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1957-liege-bastogne-liege-germain-derycke",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Germain Derycke",
+      "alias": [
+        "Derycke"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1957-liege-bastogne-liege-frans-schoubben",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Frans Schoubben",
+      "alias": [
+        "Schoubben"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1957-tour-de-lombardie-diego-ronchini",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Diego Ronchini",
+      "alias": [
+        "Ronchini"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1958-milan-san-remo-rik-van-looy",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Rik Van Looy",
+      "alias": [
+        "Looy",
+        "Van Looy"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1958-tour-des-flandres-germain-derycke",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Germain Derycke",
+      "alias": [
+        "Derycke"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1958-paris-roubaix-leon-van-daele",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Leon Van Daele",
+      "alias": [
+        "Daele",
+        "Van Daele"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1958-liege-bastogne-liege-alfred-de-bruyne",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alfred De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1958-tour-de-lombardie-nino-defilippis",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Nino Defilippis",
+      "alias": [
+        "Defilippis"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1959-milan-san-remo-miguel-poblet",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Miguel Poblet",
+      "alias": [
+        "Poblet"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1959-tour-des-flandres-rik-van-looy",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Rik Van Looy",
+      "alias": [
+        "Looy",
+        "Van Looy"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1959-paris-roubaix-noel-fore",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Noël Foré",
+      "alias": [
+        "Foré"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1959-liege-bastogne-liege-alfred-de-bruyne",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alfred De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959-1959-tour-de-lombardie-rik-van-looy",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Rik Van Looy",
+      "alias": [
+        "Looy",
+        "Van Looy"
+      ],
+      "section": "1959"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

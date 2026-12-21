@@ -1,0 +1,983 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-liege-bastogne-liege-podiums-1892-1939",
+  "categorie": "monuments",
+  "titre": "Liège-Bastogne-Liège - Podiums 1892-1939",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Liège-Bastogne-Liège, édition par édition, de 1892 à 1939",
+  "jusqu_a_edition": "1939",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (Liège-Bastogne-Liège)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1892-0-leon-houa",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Léon Houa",
+      "alias": [
+        "Houa"
+      ],
+      "section": "1892"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1892-1-leon-lhoest-nl",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Léon Lhoest (nl)",
+      "alias": [
+        "(nl)"
+      ],
+      "section": "1892"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1892-2-louis-rasquinet",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Louis Rasquinet",
+      "alias": [
+        "Rasquinet"
+      ],
+      "section": "1892"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1893-0-leon-houa",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Léon Houa",
+      "alias": [
+        "Houa"
+      ],
+      "section": "1893"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1893-1-michel-borisowski",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Michel Borisowski",
+      "alias": [
+        "Borisowski"
+      ],
+      "section": "1893"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1893-2-charles-collette",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Charles Collette",
+      "alias": [
+        "Collette"
+      ],
+      "section": "1893"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1894-0-leon-houa",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Léon Houa",
+      "alias": [
+        "Houa"
+      ],
+      "section": "1894"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1894-1-louis-rasquinet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Louis Rasquinet",
+      "alias": [
+        "Rasquinet"
+      ],
+      "section": "1894"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1894-2-rene-nulens",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "René Nulens",
+      "alias": [
+        "Nulens"
+      ],
+      "section": "1894"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1908-0-andre-trousselier",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "André Trousselier",
+      "alias": [
+        "Trousselier"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1908-1-alphonse-lauwers",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Alphonse Lauwers",
+      "alias": [
+        "Lauwers"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1908-2-henri-dubois",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Henri Dubois",
+      "alias": [
+        "Dubois"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1909-0-victor-fastre",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Victor Fastre",
+      "alias": [
+        "Fastre"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1909-1-eugene-charlier",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Eugène Charlier",
+      "alias": [
+        "Charlier"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1909-2-paul-deman",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Paul Deman",
+      "alias": [
+        "Deman"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1911-0-joseph-van-daele",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Joseph Van Daele",
+      "alias": [
+        "Daele",
+        "Van Daele"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1911-1-armand-lenoir",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Armand Lenoir",
+      "alias": [
+        "Lenoir"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1911-2-victor-kraenen",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Victor Kraenen",
+      "alias": [
+        "Kraenen"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1912-0-omer-verschoore",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Omer Verschoore",
+      "alias": [
+        "Verschoore"
+      ],
+      "section": "1912"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1912-1-jacques-coomans",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jacques Coomans",
+      "alias": [
+        "Coomans"
+      ],
+      "section": "1912"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1912-2-andre-blaise",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "André Blaise",
+      "alias": [
+        "Blaise"
+      ],
+      "section": "1912"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1913-0-maurits-moritz",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Maurits Moritz",
+      "alias": [
+        "Moritz"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1913-1-alphonse-fonson",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Alphonse Fonson",
+      "alias": [
+        "Fonson"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1913-2-hubert-noel",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Hubert Noel",
+      "alias": [
+        "Noel"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1919-0-leon-devos",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Léon Devos",
+      "alias": [
+        "Devos"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1919-1-henri-hanlet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Henri Hanlet",
+      "alias": [
+        "Hanlet"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1919-2-arthur-claerhout",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Arthur Claerhout",
+      "alias": [
+        "Claerhout"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1920-0-leon-scieur",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Léon Scieur",
+      "alias": [
+        "Scieur"
+      ],
+      "section": "1920"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1920-1-lucien-buysse",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Lucien Buysse",
+      "alias": [
+        "Buysse"
+      ],
+      "section": "1920"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1920-2-jacques-coomans",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jacques Coomans",
+      "alias": [
+        "Coomans"
+      ],
+      "section": "1920"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1921-0-louis-mottiat",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Louis Mottiat",
+      "alias": [
+        "Mottiat"
+      ],
+      "section": "1921"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1921-1-marcel-lacour",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Marcel Lacour",
+      "alias": [
+        "Lacour"
+      ],
+      "section": "1921"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1921-2-jean-rossius",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jean Rossius",
+      "alias": [
+        "Rossius"
+      ],
+      "section": "1921"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1922-0-louis-mottiat",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Louis Mottiat",
+      "alias": [
+        "Mottiat"
+      ],
+      "section": "1922"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1922-1-alberto-jordens",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Alberto Jordens",
+      "alias": [
+        "Jordens"
+      ],
+      "section": "1922"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1922-2-laurent-seret",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Laurent Seret",
+      "alias": [
+        "Seret"
+      ],
+      "section": "1922"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1923-0-rene-vermandel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "René Vermandel",
+      "alias": [
+        "Vermandel"
+      ],
+      "section": "1923"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1923-1-jean-rossius",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jean Rossius",
+      "alias": [
+        "Rossius"
+      ],
+      "section": "1923"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1923-2-felix-sellier",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Félix Sellier",
+      "alias": [
+        "Sellier"
+      ],
+      "section": "1923"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1924-0-rene-vermandel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "René Vermandel",
+      "alias": [
+        "Vermandel"
+      ],
+      "section": "1924"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1924-1-adelin-benoit",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Adelin Benoît",
+      "alias": [
+        "Benoît"
+      ],
+      "section": "1924"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1924-2-jules-matton",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jules Matton",
+      "alias": [
+        "Matton"
+      ],
+      "section": "1924"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1925-0-georges-ronsse",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Georges Ronsse",
+      "alias": [
+        "Ronsse"
+      ],
+      "section": "1925"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1925-1-gustave-van-slembrouck",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gustave Van Slembrouck",
+      "alias": [
+        "Slembrouck",
+        "Van Slembrouck"
+      ],
+      "section": "1925"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1925-2-louis-eelen",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Louis Eelen",
+      "alias": [
+        "Eelen"
+      ],
+      "section": "1925"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1926-0-dieudonne-smets",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Dieudonné Smets",
+      "alias": [
+        "Smets"
+      ],
+      "section": "1926"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1926-1-joseph-siquet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Joseph Siquet",
+      "alias": [
+        "Siquet"
+      ],
+      "section": "1926"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1926-2-alexis-macar",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alexis Macar",
+      "alias": [
+        "Macar"
+      ],
+      "section": "1926"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1927-0-maurice-raes",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Maurice Raes",
+      "alias": [
+        "Raes"
+      ],
+      "section": "1927"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1927-1-jean-hans",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Jean Hans",
+      "alias": [
+        "Hans"
+      ],
+      "section": "1927"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1927-2-joseph-siquet",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Joseph Siquet",
+      "alias": [
+        "Siquet"
+      ],
+      "section": "1927"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1928-0-ernest-mottard",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Ernest Mottard",
+      "alias": [
+        "Mottard"
+      ],
+      "section": "1928"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1928-1-maurice-raes",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Maurice Raes",
+      "alias": [
+        "Raes"
+      ],
+      "section": "1928"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1928-2-emile-van-belle",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Emile Van Belle",
+      "alias": [
+        "Belle",
+        "Van Belle"
+      ],
+      "section": "1928"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1929-0-alfons-schepers",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alfons Schepers",
+      "alias": [
+        "Schepers"
+      ],
+      "section": "1929"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1929-1-gustave-hembroeckx",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gustave Hembroeckx",
+      "alias": [
+        "Hembroeckx"
+      ],
+      "section": "1929"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1929-2-maurice-raes",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Maurice Raes",
+      "alias": [
+        "Raes"
+      ],
+      "section": "1929"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1930-0-hermann-buse",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Hermann Buse",
+      "alias": [
+        "Buse"
+      ],
+      "section": "1930"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1930-1-georges-laloup",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Georges Laloup",
+      "alias": [
+        "Laloup"
+      ],
+      "section": "1930"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1930-2-francois-gardier",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "François Gardier",
+      "alias": [
+        "Gardier"
+      ],
+      "section": "1930"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1931-0-alfons-schepers",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alfons Schepers",
+      "alias": [
+        "Schepers"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1931-1-marcel-houyoux",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Marcel Houyoux",
+      "alias": [
+        "Houyoux"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1931-2-jules-deschepper",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jules Deschepper",
+      "alias": [
+        "Deschepper"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1932-0-marcel-houyoux",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Marcel Houyoux",
+      "alias": [
+        "Houyoux"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1932-1-leopol-roosemont",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Léopol Roosemont",
+      "alias": [
+        "Roosemont"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1932-2-gerard-lambrechts",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Gérard Lambrechts",
+      "alias": [
+        "Lambrechts"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1933-0-francois-gardier",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "François Gardier",
+      "alias": [
+        "Gardier"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1933-1-roger-dewolf",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Roger Dewolf",
+      "alias": [
+        "Dewolf"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1933-2-albert-bolly",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Albert Bolly",
+      "alias": [
+        "Bolly"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1934-0-theo-herckenrath",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Théo Herckenrath",
+      "alias": [
+        "Herckenrath"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1934-1-mathieu-cardynaels",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mathieu Cardynaels",
+      "alias": [
+        "Cardynaels"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1934-2-joseph-moerenhout",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Joseph Moerenhout",
+      "alias": [
+        "Moerenhout"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1935-0-alfons-schepers",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alfons Schepers",
+      "alias": [
+        "Schepers"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1935-1-frans-bonduel",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Frans Bonduel",
+      "alias": [
+        "Bonduel"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1935-2-louis-hardiquest",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Louis Hardiquest",
+      "alias": [
+        "Hardiquest"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1936-0-albert-beckaert",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Albert Beckaert",
+      "alias": [
+        "Beckaert"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1936-1-gilbert-levae",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gilbert Levae",
+      "alias": [
+        "Levae"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1936-2-joseph-horemans",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Joseph Horemans",
+      "alias": [
+        "Horemans"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1937-0-eloi-meulenberg",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Éloi Meulenberg",
+      "alias": [
+        "Meulenberg"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1937-1-gustaaf-deloor",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Gustaaf Deloor",
+      "alias": [
+        "Deloor"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1937-2-julien-heernaert",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Julien Heernaert",
+      "alias": [
+        "Heernaert"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1938-0-alfons-deloor",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alfons Deloor",
+      "alias": [
+        "Deloor"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1938-1-marcel-kint",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Marcel Kint",
+      "alias": [
+        "Kint"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1938-2-felicien-vervaecke",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Félicien Vervaecke",
+      "alias": [
+        "Vervaecke"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1939-0-albert-ritserveldt",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Albert Ritserveldt",
+      "alias": [
+        "Ritserveldt"
+      ],
+      "section": "1939"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1939-1-cyriel-van-overberghe",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Cyriel Van Overberghe",
+      "alias": [
+        "Overberghe",
+        "Van Overberghe"
+      ],
+      "section": "1939"
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939-1939-2-edward-vissers",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Edward Vissers",
+      "alias": [
+        "Vissers"
+      ],
+      "section": "1939"
+    }
+  ],
+  "sous_categorie": "liege-bastogne-liege"
+}

@@ -1,0 +1,244 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-1900-1909",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 1900-1909",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1900 à 1909 (une ligne par victoire)",
+  "jusqu_a_edition": "1909",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1900-paris-roubaix-emile-bouhours",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Émile Bouhours",
+      "alias": [
+        "Bouhours"
+      ],
+      "section": "1900"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1901-paris-roubaix-lucien-lesna",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Lucien Lesna",
+      "alias": [
+        "Lesna"
+      ],
+      "section": "1901"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1902-paris-roubaix-lucien-lesna",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Lucien Lesna",
+      "alias": [
+        "Lesna"
+      ],
+      "section": "1902"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1903-paris-roubaix-hippolyte-aucouturier",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Hippolyte Aucouturier",
+      "alias": [
+        "Aucouturier"
+      ],
+      "section": "1903"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1904-paris-roubaix-hippolyte-aucouturier",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Hippolyte Aucouturier",
+      "alias": [
+        "Aucouturier"
+      ],
+      "section": "1904"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1905-paris-roubaix-louis-trousselier",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Louis Trousselier",
+      "alias": [
+        "Trousselier"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1905-tour-de-lombardie-giovanni-gerbi",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Giovanni Gerbi",
+      "alias": [
+        "Gerbi"
+      ],
+      "section": "1905"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1906-paris-roubaix-henri-cornet",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Henri Cornet",
+      "alias": [
+        "Cornet"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1906-tour-de-lombardie-cesare-brambilla",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Cesare Brambilla",
+      "alias": [
+        "Brambilla"
+      ],
+      "section": "1906"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1907-milan-san-remo-lucien-petit-breton",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Lucien Petit-Breton",
+      "alias": [
+        "Petit-Breton"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1907-paris-roubaix-georges-passerieu",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Georges Passerieu",
+      "alias": [
+        "Passerieu"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1907-tour-de-lombardie-gustave-garrigou",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Gustave Garrigou",
+      "alias": [
+        "Garrigou"
+      ],
+      "section": "1907"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1908-milan-san-remo-cyrille-van-hauwaert",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Cyrille Van Hauwaert",
+      "alias": [
+        "Hauwaert",
+        "Van Hauwaert"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1908-paris-roubaix-cyrille-van-hauwaert",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Cyrille Van Hauwaert",
+      "alias": [
+        "Hauwaert",
+        "Van Hauwaert"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1908-liege-bastogne-liege-andre-trousselier",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "André Trousselier",
+      "alias": [
+        "Trousselier"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1908-tour-de-lombardie-francois-faber",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "François Faber",
+      "alias": [
+        "Faber"
+      ],
+      "section": "1908"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1909-milan-san-remo-luigi-ganna",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Luigi Ganna",
+      "alias": [
+        "Ganna"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1909-paris-roubaix-octave-lapize",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Octave Lapize",
+      "alias": [
+        "Lapize"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1909-liege-bastogne-liege-victor-fastre",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Victor Fastre",
+      "alias": [
+        "Fastre"
+      ],
+      "section": "1909"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909-1909-tour-de-lombardie-giovanni-cuniolo",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Giovanni Cuniolo",
+      "alias": [
+        "Cuniolo"
+      ],
+      "section": "1909"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

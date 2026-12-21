@@ -1,0 +1,376 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-1910-1919",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 1910-1919",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1910 à 1919 (une ligne par victoire)",
+  "jusqu_a_edition": "1919",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1910-milan-san-remo-eugene-christophe",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Eugène Christophe",
+      "alias": [
+        "Christophe"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1910-paris-roubaix-octave-lapize",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Octave Lapize",
+      "alias": [
+        "Lapize"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1910-tour-de-lombardie-giovanni-micheletto",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Giovanni Micheletto",
+      "alias": [
+        "Micheletto"
+      ],
+      "section": "1910"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1911-milan-san-remo-gustave-garrigou",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Gustave Garrigou",
+      "alias": [
+        "Garrigou"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1911-paris-roubaix-octave-lapize",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Octave Lapize",
+      "alias": [
+        "Lapize"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1911-liege-bastogne-liege-joseph-van-daele",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Joseph Van Daele",
+      "alias": [
+        "Daele",
+        "Van Daele"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1911-tour-de-lombardie-henri-pelissier",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Henri Pélissier",
+      "alias": [
+        "Pélissier"
+      ],
+      "section": "1911"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1912-milan-san-remo-henri-pelissier",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Henri Pélissier",
+      "alias": [
+        "Pélissier"
+      ],
+      "section": "1912"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1912-paris-roubaix-charles-crupelandt",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Charles Crupelandt",
+      "alias": [
+        "Crupelandt"
+      ],
+      "section": "1912"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1912-liege-bastogne-liege-omer-verschoore",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Omer Verschoore",
+      "alias": [
+        "Verschoore"
+      ],
+      "section": "1912"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1912-tour-de-lombardie-carlo-oriani",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Carlo Oriani",
+      "alias": [
+        "Oriani"
+      ],
+      "section": "1912"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1913-milan-san-remo-odile-defraye",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Odile Defraye",
+      "alias": [
+        "Defraye"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1913-tour-des-flandres-paul-deman",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Paul Deman",
+      "alias": [
+        "Deman"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1913-paris-roubaix-francois-faber",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "François Faber",
+      "alias": [
+        "Faber"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1913-liege-bastogne-liege-maurits-moritz",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Maurits Moritz",
+      "alias": [
+        "Moritz"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1913-tour-de-lombardie-henri-pelissier",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Henri Pélissier",
+      "alias": [
+        "Pélissier"
+      ],
+      "section": "1913"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1914-milan-san-remo-ugo-agostoni",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Ugo Agostoni",
+      "alias": [
+        "Agostoni"
+      ],
+      "section": "1914"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1914-tour-des-flandres-marcel-buysse",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Marcel Buysse",
+      "alias": [
+        "Buysse"
+      ],
+      "section": "1914"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1914-paris-roubaix-charles-crupelandt",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Charles Crupelandt",
+      "alias": [
+        "Crupelandt"
+      ],
+      "section": "1914"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1914-tour-de-lombardie-lauro-bordin",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Lauro Bordin",
+      "alias": [
+        "Bordin"
+      ],
+      "section": "1914"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1915-milan-san-remo-ezio-corlaita",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Ezio Corlaita",
+      "alias": [
+        "Corlaita"
+      ],
+      "section": "1915"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1915-tour-de-lombardie-gaetano-belloni",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Gaetano Belloni",
+      "alias": [
+        "Belloni"
+      ],
+      "section": "1915"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1916-tour-de-lombardie-leopoldo-torricelli",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Leopoldo Torricelli",
+      "alias": [
+        "Torricelli"
+      ],
+      "section": "1916"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1917-milan-san-remo-gaetano-belloni",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Gaetano Belloni",
+      "alias": [
+        "Belloni"
+      ],
+      "section": "1917"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1917-tour-de-lombardie-philippe-thys",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Philippe Thys",
+      "alias": [
+        "Thys"
+      ],
+      "section": "1917"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1918-milan-san-remo-costante-girardengo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1918"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1918-tour-de-lombardie-gaetano-belloni",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Gaetano Belloni",
+      "alias": [
+        "Belloni"
+      ],
+      "section": "1918"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1919-milan-san-remo-angelo-gremo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Angelo Gremo",
+      "alias": [
+        "Gremo"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1919-tour-des-flandres-henri-van-lerberghe",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Henri Van Lerberghe",
+      "alias": [
+        "Lerberghe",
+        "Van Lerberghe"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1919-paris-roubaix-henri-pelissier",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Henri Pélissier",
+      "alias": [
+        "Pélissier"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1919-liege-bastogne-liege-leon-devos",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Léon Devos",
+      "alias": [
+        "Devos"
+      ],
+      "section": "1919"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919-1919-tour-de-lombardie-costante-girardengo",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Costante Girardengo",
+      "alias": [
+        "Girardengo"
+      ],
+      "section": "1919"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

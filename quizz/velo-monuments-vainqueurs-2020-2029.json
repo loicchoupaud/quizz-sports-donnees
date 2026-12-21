@@ -1,0 +1,407 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-2020-2029",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 2020-2029",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 2020 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2020-milan-san-remo-wout-van-aert",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2020-tour-des-flandres-mathieu-van-der-poel",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2020-liege-bastogne-liege-primoz-roglic",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2020-tour-de-lombardie-jakob-fuglsang",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Jakob Fuglsang",
+      "alias": [
+        "Fuglsang"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2021-milan-san-remo-jasper-stuyven",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2021-tour-des-flandres-kasper-asgreen",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Kasper Asgreen",
+      "alias": [
+        "Asgreen"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2021-paris-roubaix-sonny-colbrelli",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Sonny Colbrelli",
+      "alias": [
+        "Colbrelli"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2021-liege-bastogne-liege-tadej-pogacar",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2021-tour-de-lombardie-tadej-pogacar",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2022-milan-san-remo-matej-mohoric",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Matej Mohorič",
+      "alias": [
+        "Mohorič"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2022-tour-des-flandres-mathieu-van-der-poel",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2022-paris-roubaix-dylan-van-baarle",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Dylan van Baarle",
+      "alias": [
+        "Baarle",
+        "van Baarle"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2022-liege-bastogne-liege-remco-evenepoel",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2022-tour-de-lombardie-tadej-pogacar",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2023-milan-san-remo-mathieu-van-der-poel",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2023-tour-des-flandres-tadej-pogacar",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2023-paris-roubaix-mathieu-van-der-poel",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2023-liege-bastogne-liege-remco-evenepoel",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2023-tour-de-lombardie-tadej-pogacar",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2024-milan-san-remo-jasper-philipsen",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Jasper Philipsen",
+      "alias": [
+        "Philipsen"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2024-tour-des-flandres-mathieu-van-der-poel",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2024-paris-roubaix-mathieu-van-der-poel",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2024-liege-bastogne-liege-tadej-pogacar",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2024-tour-de-lombardie-tadej-pogacar",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2025-milan-san-remo-mathieu-van-der-poel",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2025-tour-des-flandres-tadej-pogacar",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2025-paris-roubaix-mathieu-van-der-poel",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2025-liege-bastogne-liege-tadej-pogacar",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2025-tour-de-lombardie-tadej-pogacar",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2026-milan-san-remo-tadej-pogacar",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2026-tour-des-flandres-tadej-pogacar",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2026-paris-roubaix-wout-van-aert",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2026-liege-bastogne-liege-tadej-pogacar",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029-2026-tour-de-lombardie-paul-seixas",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Paul Seixas",
+      "alias": [
+        "Seixas"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

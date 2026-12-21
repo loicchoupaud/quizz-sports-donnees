@@ -1,0 +1,918 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-tour-des-flandres-podiums-2000-2026",
+  "categorie": "monuments",
+  "titre": "Tour des Flandres - Podiums 2000-2026",
+  "type_indice": "Rang",
+  "question": "Cite les trois premiers de Tour des Flandres, édition par édition, de 2000 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Tour des Flandres)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2000-0-andrei-tchmil",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Andreï Tchmil",
+      "alias": [
+        "Tchmil"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2000-1-dario-pieri",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Dario Pieri",
+      "alias": [
+        "Pieri"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2000-2-romans-vainsteins",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Romāns Vainšteins",
+      "alias": [
+        "Vainšteins"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2001-0-gianluca-bortolami",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Gianluca Bortolami",
+      "alias": [
+        "Bortolami"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2001-1-erik-dekker",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Erik Dekker",
+      "alias": [
+        "Dekker"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2001-2-denis-zanette",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Denis Zanette",
+      "alias": [
+        "Zanette"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2002-0-andrea-tafi",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Andrea Tafi",
+      "alias": [
+        "Tafi"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2002-1-johan-museeuw",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Johan Museeuw",
+      "alias": [
+        "Museeuw"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2002-2-peter-van-petegem",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Peter Van Petegem",
+      "alias": [
+        "Petegem",
+        "Van Petegem"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2003-0-peter-van-petegem",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Peter Van Petegem",
+      "alias": [
+        "Petegem",
+        "Van Petegem"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2003-1-frank-vandenbroucke",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Frank Vandenbroucke",
+      "alias": [
+        "Vandenbroucke"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2003-2-stuart-o-grady",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2004-0-steffen-wesemann",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Steffen Wesemann",
+      "alias": [
+        "Wesemann"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2004-1-leif-hoste",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Leif Hoste",
+      "alias": [
+        "Hoste"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2004-2-dave-bruylandts",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Dave Bruylandts",
+      "alias": [
+        "Bruylandts"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2005-0-tom-boonen",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2005-1-andreas-klier",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Andreas Klier",
+      "alias": [
+        "Klier"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2005-2-peter-van-petegem",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Peter Van Petegem",
+      "alias": [
+        "Petegem",
+        "Van Petegem"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2006-0-tom-boonen",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2006-1-leif-hoste",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Leif Hoste",
+      "alias": [
+        "Hoste"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2007-0-alessandro-ballan",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alessandro Ballan",
+      "alias": [
+        "Ballan"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2007-1-leif-hoste",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Leif Hoste",
+      "alias": [
+        "Hoste"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2007-2-luca-paolini",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Luca Paolini",
+      "alias": [
+        "Paolini"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2008-0-stijn-devolder",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Stijn Devolder",
+      "alias": [
+        "Devolder"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2008-1-nick-nuyens",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Nick Nuyens",
+      "alias": [
+        "Nuyens"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2008-2-juan-antonio-flecha",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Juan Antonio Flecha",
+      "alias": [
+        "Flecha"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2009-0-stijn-devolder",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Stijn Devolder",
+      "alias": [
+        "Devolder"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2009-1-heinrich-haussler",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Heinrich Haussler",
+      "alias": [
+        "Haussler"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2009-2-philippe-gilbert",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2010-0-fabian-cancellara",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2010-1-tom-boonen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2010-2-philippe-gilbert",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2011-0-nick-nuyens",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Nick Nuyens",
+      "alias": [
+        "Nuyens"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2011-1-sylvain-chavanel",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Sylvain Chavanel",
+      "alias": [
+        "Chavanel"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2011-2-fabian-cancellara",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2012-0-tom-boonen",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2012-1-filippo-pozzato",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Filippo Pozzato",
+      "alias": [
+        "Pozzato"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2012-2-alessandro-ballan",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alessandro Ballan",
+      "alias": [
+        "Ballan"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2013-0-fabian-cancellara",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2013-1-peter-sagan",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2013-2-jurgen-roelandts",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Jürgen Roelandts",
+      "alias": [
+        "Roelandts"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2014-0-fabian-cancellara",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2014-1-greg-van-avermaet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2014-2-sep-vanmarcke",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sep Vanmarcke",
+      "alias": [
+        "Vanmarcke"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2015-0-alexander-kristoff",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2015-1-niki-terpstra",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Niki Terpstra",
+      "alias": [
+        "Terpstra"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2015-2-greg-van-avermaet",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2016-0-peter-sagan",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2016-1-fabian-cancellara",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2016-2-sep-vanmarcke",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Sep Vanmarcke",
+      "alias": [
+        "Vanmarcke"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2017-0-philippe-gilbert",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2017-1-greg-van-avermaet",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2017-2-niki-terpstra",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Niki Terpstra",
+      "alias": [
+        "Terpstra"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2018-0-niki-terpstra",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Niki Terpstra",
+      "alias": [
+        "Terpstra"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2018-1-mads-pedersen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2018-2-philippe-gilbert",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2019-0-alberto-bettiol",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Alberto Bettiol",
+      "alias": [
+        "Bettiol"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2019-1-kasper-asgreen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Kasper Asgreen",
+      "alias": [
+        "Asgreen"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2019-2-alexander-kristoff",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2020-0-mathieu-van-der-poel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2020-1-wout-van-aert",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2020-2-alexander-kristoff",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2021-0-kasper-asgreen",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Kasper Asgreen",
+      "alias": [
+        "Asgreen"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2021-1-mathieu-van-der-poel",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2021-2-greg-van-avermaet",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2022-0-mathieu-van-der-poel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2022-1-dylan-van-baarle",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Dylan van Baarle",
+      "alias": [
+        "Baarle",
+        "van Baarle"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2022-2-valentin-madouas",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Valentin Madouas",
+      "alias": [
+        "Madouas"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2023-0-tadej-pogacar",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2023-1-mathieu-van-der-poel",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2023-2-mads-pedersen",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2024-0-mathieu-van-der-poel",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2024-1-luca-mozzato",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Luca Mozzato",
+      "alias": [
+        "Mozzato"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2024-2-nils-politt",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Nils Politt",
+      "alias": [
+        "Politt"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2025-0-tadej-pogacar",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2025-1-mads-pedersen",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2025-2-mathieu-van-der-poel",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2026-0-tadej-pogacar",
+      "indices": [
+        "1er"
+      ],
+      "affichee": "Tadej Pogačar",
+      "alias": [
+        "Pogačar"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2026-1-mathieu-van-der-poel",
+      "indices": [
+        "2e"
+      ],
+      "affichee": "Mathieu van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026-2026-2-remco-evenepoel",
+      "indices": [
+        "3e"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "tour-des-flandres"
+}

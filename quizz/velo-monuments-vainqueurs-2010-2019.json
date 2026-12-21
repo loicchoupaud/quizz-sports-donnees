@@ -1,0 +1,573 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-2010-2019",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 2010-2019",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 2010 à 2019 (une ligne par victoire)",
+  "jusqu_a_edition": "2019",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2010-milan-san-remo-oscar-freire",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2010-tour-des-flandres-fabian-cancellara",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2010-paris-roubaix-fabian-cancellara",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2010-liege-bastogne-liege-alexandre-vinokourov",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2010-tour-de-lombardie-philippe-gilbert",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2011-milan-san-remo-matthew-goss",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Matthew Goss",
+      "alias": [
+        "Goss"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2011-tour-des-flandres-nick-nuyens",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Nick Nuyens",
+      "alias": [
+        "Nuyens"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2011-paris-roubaix-johan-vansummeren",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Johan Vansummeren",
+      "alias": [
+        "Vansummeren"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2011-liege-bastogne-liege-philippe-gilbert",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2011-tour-de-lombardie-oliver-zaugg",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Oliver Zaugg",
+      "alias": [
+        "Zaugg"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2012-milan-san-remo-simon-gerrans",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Simon Gerrans",
+      "alias": [
+        "Gerrans"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2012-tour-des-flandres-tom-boonen",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2012-paris-roubaix-tom-boonen",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2012-liege-bastogne-liege-maxim-iglinskiy",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Maxim Iglinskiy",
+      "alias": [
+        "Iglinskiy"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2012-tour-de-lombardie-joaquim-rodriguez",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Joaquim Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2013-milan-san-remo-gerald-ciolek",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Gerald Ciolek",
+      "alias": [
+        "Ciolek"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2013-tour-des-flandres-fabian-cancellara",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2013-paris-roubaix-fabian-cancellara",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2013-liege-bastogne-liege-dan-martin",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2013-tour-de-lombardie-joaquim-rodriguez",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Joaquim Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2014-milan-san-remo-alexander-kristoff",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2014-tour-des-flandres-fabian-cancellara",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2014-paris-roubaix-niki-terpstra",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Niki Terpstra",
+      "alias": [
+        "Terpstra"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2014-liege-bastogne-liege-simon-gerrans",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Simon Gerrans",
+      "alias": [
+        "Gerrans"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2014-tour-de-lombardie-dan-martin",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2015-milan-san-remo-john-degenkolb",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "John Degenkolb",
+      "alias": [
+        "Degenkolb"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2015-tour-des-flandres-alexander-kristoff",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2015-paris-roubaix-john-degenkolb",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "John Degenkolb",
+      "alias": [
+        "Degenkolb"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2015-liege-bastogne-liege-alejandro-valverde",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2015-tour-de-lombardie-vincenzo-nibali",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2016-milan-san-remo-arnaud-demare",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2016-tour-des-flandres-peter-sagan",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2016-paris-roubaix-mathew-hayman",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Mathew Hayman",
+      "alias": [
+        "Hayman"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2016-liege-bastogne-liege-wout-poels",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Wout Poels",
+      "alias": [
+        "Poels"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2016-tour-de-lombardie-esteban-chaves",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Esteban Chaves",
+      "alias": [
+        "Chaves"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2017-milan-san-remo-micha-kwiatkowski",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Michał Kwiatkowski",
+      "alias": [
+        "Kwiatkowski"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2017-tour-des-flandres-philippe-gilbert",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2017-paris-roubaix-greg-van-avermaet",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Greg Van Avermaet",
+      "alias": [
+        "Avermaet",
+        "Van Avermaet"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2017-liege-bastogne-liege-alejandro-valverde",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2017-tour-de-lombardie-vincenzo-nibali",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2018-milan-san-remo-vincenzo-nibali",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2018-tour-des-flandres-niki-terpstra",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Niki Terpstra",
+      "alias": [
+        "Terpstra"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2018-paris-roubaix-peter-sagan",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Peter Sagan",
+      "alias": [
+        "Sagan"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2018-liege-bastogne-liege-bob-jungels",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Bob Jungels",
+      "alias": [
+        "Jungels"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2018-tour-de-lombardie-thibaut-pinot",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2019-milan-san-remo-julian-alaphilippe",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2019-tour-des-flandres-alberto-bettiol",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Alberto Bettiol",
+      "alias": [
+        "Bettiol"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2019-paris-roubaix-philippe-gilbert",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2019-liege-bastogne-liege-jakob-fuglsang",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Jakob Fuglsang",
+      "alias": [
+        "Fuglsang"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019-2019-tour-de-lombardie-bauke-mollema",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ],
+      "section": "2019"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

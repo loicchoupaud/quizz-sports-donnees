@@ -1,0 +1,574 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-1930-1939",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 1930-1939",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1930 à 1939 (une ligne par victoire)",
+  "jusqu_a_edition": "1939",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1930-milan-san-remo-michele-mara",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Michele Mara",
+      "alias": [
+        "Mara"
+      ],
+      "section": "1930"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1930-tour-des-flandres-frans-bonduel",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Frans Bonduel",
+      "alias": [
+        "Bonduel"
+      ],
+      "section": "1930"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1930-paris-roubaix-julien-vervaecke",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Julien Vervaecke",
+      "alias": [
+        "Vervaecke"
+      ],
+      "section": "1930"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1930-liege-bastogne-liege-hermann-buse",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Hermann Buse",
+      "alias": [
+        "Buse"
+      ],
+      "section": "1930"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1930-tour-de-lombardie-michele-mara",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Michele Mara",
+      "alias": [
+        "Mara"
+      ],
+      "section": "1930"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1931-milan-san-remo-alfredo-binda",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Alfredo Binda",
+      "alias": [
+        "Binda"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1931-tour-des-flandres-romain-gijssels",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Romain Gijssels",
+      "alias": [
+        "Gijssels"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1931-paris-roubaix-gaston-rebry",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Gaston Rebry",
+      "alias": [
+        "Rebry"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1931-liege-bastogne-liege-alfons-schepers",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alfons Schepers",
+      "alias": [
+        "Schepers"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1931-tour-de-lombardie-alfredo-binda",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Alfredo Binda",
+      "alias": [
+        "Binda"
+      ],
+      "section": "1931"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1932-milan-san-remo-alfredo-bovet",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Alfredo Bovet",
+      "alias": [
+        "Bovet"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1932-tour-des-flandres-romain-gijssels",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Romain Gijssels",
+      "alias": [
+        "Gijssels"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1932-paris-roubaix-romain-gijssels",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Romain Gijssels",
+      "alias": [
+        "Gijssels"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1932-liege-bastogne-liege-marcel-houyoux",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Marcel Houyoux",
+      "alias": [
+        "Houyoux"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1932-tour-de-lombardie-antonio-negrini",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Antonio Negrini",
+      "alias": [
+        "Negrini"
+      ],
+      "section": "1932"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1933-milan-san-remo-learco-guerra",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Learco Guerra",
+      "alias": [
+        "Guerra"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1933-tour-des-flandres-alfons-schepers",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Alfons Schepers",
+      "alias": [
+        "Schepers"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1933-paris-roubaix-sylvere-maes",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Sylvère Maes",
+      "alias": [
+        "Maes"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1933-liege-bastogne-liege-francois-gardier",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "François Gardier",
+      "alias": [
+        "Gardier"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1933-tour-de-lombardie-domenico-piemontesi",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Domenico Piemontesi",
+      "alias": [
+        "Piemontesi"
+      ],
+      "section": "1933"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1934-milan-san-remo-jef-demuysere",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Jef Demuysere",
+      "alias": [
+        "Demuysere"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1934-tour-des-flandres-gaston-rebry",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Gaston Rebry",
+      "alias": [
+        "Rebry"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1934-paris-roubaix-gaston-rebry",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Gaston Rebry",
+      "alias": [
+        "Rebry"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1934-liege-bastogne-liege-theo-herckenrath",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Théo Herckenrath",
+      "alias": [
+        "Herckenrath"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1934-tour-de-lombardie-learco-guerra",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Learco Guerra",
+      "alias": [
+        "Guerra"
+      ],
+      "section": "1934"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1935-milan-san-remo-giuseppe-olmo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Giuseppe Olmo",
+      "alias": [
+        "Olmo"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1935-tour-des-flandres-louis-duerloo",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Louis Duerloo",
+      "alias": [
+        "Duerloo"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1935-paris-roubaix-gaston-rebry",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Gaston Rebry",
+      "alias": [
+        "Rebry"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1935-liege-bastogne-liege-alfons-schepers",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alfons Schepers",
+      "alias": [
+        "Schepers"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1935-tour-de-lombardie-enrico-mollo",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Enrico Mollo",
+      "alias": [
+        "Mollo"
+      ],
+      "section": "1935"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1936-milan-san-remo-angelo-varetto",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Angelo Varetto",
+      "alias": [
+        "Varetto"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1936-tour-des-flandres-louis-hardiquest",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Louis Hardiquest",
+      "alias": [
+        "Hardiquest"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1936-paris-roubaix-georges-speicher",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Georges Speicher",
+      "alias": [
+        "Speicher"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1936-liege-bastogne-liege-albert-beckaert",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Albert Beckaert",
+      "alias": [
+        "Beckaert"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1936-tour-de-lombardie-gino-bartali",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1936"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1937-milan-san-remo-cesare-del-cancia",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Cesare Del Cancia",
+      "alias": [
+        "Cancia",
+        "Del Cancia"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1937-tour-des-flandres-michel-d-hooghe",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Michel D'Hooghe",
+      "alias": [
+        "D'Hooghe"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1937-paris-roubaix-jules-rossi",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Jules Rossi",
+      "alias": [
+        "Rossi"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1937-liege-bastogne-liege-eloi-meulenberg",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Éloi Meulenberg",
+      "alias": [
+        "Meulenberg"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1937-tour-de-lombardie-aldo-bini",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Aldo Bini",
+      "alias": [
+        "Bini"
+      ],
+      "section": "1937"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1938-milan-san-remo-giuseppe-olmo",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Giuseppe Olmo",
+      "alias": [
+        "Olmo"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1938-tour-des-flandres-edgard-de-caluwe",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Edgard De Caluwé",
+      "alias": [
+        "Caluwé",
+        "De Caluwé"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1938-paris-roubaix-lucien-storme",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Lucien Storme",
+      "alias": [
+        "Storme"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1938-liege-bastogne-liege-alfons-deloor",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alfons Deloor",
+      "alias": [
+        "Deloor"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1938-tour-de-lombardie-cino-cinelli",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Cino Cinelli",
+      "alias": [
+        "Cinelli"
+      ],
+      "section": "1938"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1939-milan-san-remo-gino-bartali",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1939"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1939-tour-des-flandres-karel-kaers",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Karel Kaers",
+      "alias": [
+        "Kaers"
+      ],
+      "section": "1939"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1939-paris-roubaix-emile-masson",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Émile Masson",
+      "alias": [
+        "Masson"
+      ],
+      "section": "1939"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1939-liege-bastogne-liege-albert-ritserveldt",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Albert Ritserveldt",
+      "alias": [
+        "Ritserveldt"
+      ],
+      "section": "1939"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939-1939-tour-de-lombardie-gino-bartali",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Gino Bartali",
+      "alias": [
+        "Bartali"
+      ],
+      "section": "1939"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

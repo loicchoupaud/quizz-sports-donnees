@@ -1,0 +1,577 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-1980-1989",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 1980-1989",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1980 à 1989 (une ligne par victoire)",
+  "jusqu_a_edition": "1989",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1980-milan-san-remo-pierino-gavazzi",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Pierino Gavazzi",
+      "alias": [
+        "Gavazzi"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1980-tour-des-flandres-michel-pollentier",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Michel Pollentier",
+      "alias": [
+        "Pollentier"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1980-paris-roubaix-francesco-moser",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Francesco Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1980-liege-bastogne-liege-bernard-hinault",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1980-tour-de-lombardie-fons-de-wolf",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Fons De Wolf",
+      "alias": [
+        "Wolf",
+        "De Wolf"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1981-milan-san-remo-alfons-de-wolf",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Alfons De Wolf",
+      "alias": [
+        "Wolf",
+        "De Wolf"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1981-tour-des-flandres-hennie-kuiper",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Hennie Kuiper",
+      "alias": [
+        "Kuiper"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1981-paris-roubaix-bernard-hinault",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1981-liege-bastogne-liege-josef-fuchs",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Josef Fuchs",
+      "alias": [
+        "Fuchs"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1981-tour-de-lombardie-hennie-kuiper",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Hennie Kuiper",
+      "alias": [
+        "Kuiper"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1982-milan-san-remo-marc-gomez",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Marc Gomez",
+      "alias": [
+        "Gomez"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1982-tour-des-flandres-rene-martens",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "René Martens",
+      "alias": [
+        "Martens"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1982-paris-roubaix-jan-raas",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Jan Raas",
+      "alias": [
+        "Raas"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1982-liege-bastogne-liege-silvano-contini",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Silvano Contini",
+      "alias": [
+        "Contini"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1982-tour-de-lombardie-giuseppe-saronni",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Giuseppe Saronni",
+      "alias": [
+        "Saronni"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1983-milan-san-remo-giuseppe-saronni",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Giuseppe Saronni",
+      "alias": [
+        "Saronni"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1983-tour-des-flandres-jan-raas",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Jan Raas",
+      "alias": [
+        "Raas"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1983-paris-roubaix-hennie-kuiper",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Hennie Kuiper",
+      "alias": [
+        "Kuiper"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1983-liege-bastogne-liege-steven-rooks",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Steven Rooks",
+      "alias": [
+        "Rooks"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1983-tour-de-lombardie-sean-kelly",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1984-milan-san-remo-francesco-moser",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Francesco Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1984-tour-des-flandres-johan-lammerts",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Johan Lammerts",
+      "alias": [
+        "Lammerts"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1984-paris-roubaix-sean-kelly",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1984-liege-bastogne-liege-sean-kelly",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1984-tour-de-lombardie-bernard-hinault",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1985-milan-san-remo-hennie-kuiper",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Hennie Kuiper",
+      "alias": [
+        "Kuiper"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1985-tour-des-flandres-eric-vanderaerden",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Eric Vanderaerden",
+      "alias": [
+        "Vanderaerden"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1985-paris-roubaix-marc-madiot",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Marc Madiot",
+      "alias": [
+        "Madiot"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1985-liege-bastogne-liege-moreno-argentin",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Moreno Argentin",
+      "alias": [
+        "Argentin"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1985-tour-de-lombardie-sean-kelly",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1986-milan-san-remo-sean-kelly",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1986-tour-des-flandres-adrie-van-der-poel",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Adrie van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1986-paris-roubaix-sean-kelly",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1986-liege-bastogne-liege-moreno-argentin",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Moreno Argentin",
+      "alias": [
+        "Argentin"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1986-tour-de-lombardie-gianbattista-baronchelli",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Gianbattista Baronchelli",
+      "alias": [
+        "Baronchelli"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1987-milan-san-remo-erich-maechler",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Erich Maechler",
+      "alias": [
+        "Maechler"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1987-tour-des-flandres-claude-criquielion",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Claude Criquielion",
+      "alias": [
+        "Criquielion"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1987-paris-roubaix-eric-vanderaerden",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Eric Vanderaerden",
+      "alias": [
+        "Vanderaerden"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1987-liege-bastogne-liege-moreno-argentin",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Moreno Argentin",
+      "alias": [
+        "Argentin"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1987-tour-de-lombardie-moreno-argentin",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Moreno Argentin",
+      "alias": [
+        "Argentin"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1988-milan-san-remo-laurent-fignon",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1988-tour-des-flandres-eddy-planckaert",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Eddy Planckaert",
+      "alias": [
+        "Planckaert"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1988-paris-roubaix-dirk-demol",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Dirk Demol",
+      "alias": [
+        "Demol"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1988-liege-bastogne-liege-adrie-van-der-poel",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Adrie van der Poel",
+      "alias": [
+        "Poel",
+        "van der Poel"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1988-tour-de-lombardie-charly-mottet",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Charly Mottet",
+      "alias": [
+        "Mottet"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1989-milan-san-remo-laurent-fignon",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1989-tour-des-flandres-edwig-van-hooydonck",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Edwig Van Hooydonck",
+      "alias": [
+        "Hooydonck",
+        "Van Hooydonck"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1989-paris-roubaix-jean-marie-wampers",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Jean-Marie Wampers",
+      "alias": [
+        "Wampers"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1989-liege-bastogne-liege-sean-kelly",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989-1989-tour-de-lombardie-tony-rominger",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Tony Rominger",
+      "alias": [
+        "Rominger"
+      ],
+      "section": "1989"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

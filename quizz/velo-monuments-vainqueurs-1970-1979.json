@@ -1,0 +1,583 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-1970-1979",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 1970-1979",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 1970 à 1979 (une ligne par victoire)",
+  "jusqu_a_edition": "1979",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1970-milan-san-remo-michele-dancelli",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Michele Dancelli",
+      "alias": [
+        "Dancelli"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1970-tour-des-flandres-eric-leman",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Eric Leman",
+      "alias": [
+        "Leman"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1970-paris-roubaix-eddy-merckx",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1970-liege-bastogne-liege-roger-de-vlaeminck",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1970-tour-de-lombardie-franco-bitossi",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Franco Bitossi",
+      "alias": [
+        "Bitossi"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1971-milan-san-remo-eddy-merckx",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1971-tour-des-flandres-evert-dolman",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Evert Dolman",
+      "alias": [
+        "Dolman"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1971-paris-roubaix-roger-rosiers",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Roger Rosiers",
+      "alias": [
+        "Rosiers"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1971-liege-bastogne-liege-eddy-merckx",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1971-tour-de-lombardie-eddy-merckx",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1972-milan-san-remo-eddy-merckx",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1972-tour-des-flandres-eric-leman",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Eric Leman",
+      "alias": [
+        "Leman"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1972-paris-roubaix-roger-de-vlaeminck",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1972-liege-bastogne-liege-eddy-merckx",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1972-tour-de-lombardie-eddy-merckx",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1973-milan-san-remo-roger-de-vlaeminck",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1973-tour-des-flandres-eric-leman",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Eric Leman",
+      "alias": [
+        "Leman"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1973-paris-roubaix-eddy-merckx",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1973-liege-bastogne-liege-eddy-merckx",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1973-tour-de-lombardie-felice-gimondi",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1974-milan-san-remo-felice-gimondi",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1974-tour-des-flandres-cees-bal",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Cees Bal",
+      "alias": [
+        "Bal"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1974-paris-roubaix-roger-de-vlaeminck",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1974-liege-bastogne-liege-georges-pintens",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Georges Pintens",
+      "alias": [
+        "Pintens"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1974-tour-de-lombardie-roger-de-vlaeminck",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1975-milan-san-remo-eddy-merckx",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1975-tour-des-flandres-eddy-merckx",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1975-paris-roubaix-roger-de-vlaeminck",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1975-liege-bastogne-liege-eddy-merckx",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1975-tour-de-lombardie-francesco-moser",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Francesco Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1976-milan-san-remo-eddy-merckx",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Eddy Merckx",
+      "alias": [
+        "Merckx"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1976-tour-des-flandres-walter-planckaert",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Walter Planckaert",
+      "alias": [
+        "Planckaert"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1976-paris-roubaix-marc-demeyer",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Marc Demeyer",
+      "alias": [
+        "Demeyer"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1976-liege-bastogne-liege-joseph-bruyere",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Joseph Bruyère",
+      "alias": [
+        "Bruyère"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1976-tour-de-lombardie-roger-de-vlaeminck",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1977-milan-san-remo-jan-raas",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Jan Raas",
+      "alias": [
+        "Raas"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1977-tour-des-flandres-roger-de-vlaeminck",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1977-paris-roubaix-roger-de-vlaeminck",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1977-liege-bastogne-liege-bernard-hinault",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1977-tour-de-lombardie-gianbattista-baronchelli",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Gianbattista Baronchelli",
+      "alias": [
+        "Baronchelli"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1978-milan-san-remo-roger-de-vlaeminck",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1978-tour-des-flandres-walter-godefroot",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Walter Godefroot",
+      "alias": [
+        "Godefroot"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1978-paris-roubaix-francesco-moser",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Francesco Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1978-liege-bastogne-liege-joseph-bruyere",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Joseph Bruyère",
+      "alias": [
+        "Bruyère"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1978-tour-de-lombardie-francesco-moser",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Francesco Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1979-milan-san-remo-roger-de-vlaeminck",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1979-tour-des-flandres-jan-raas",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Jan Raas",
+      "alias": [
+        "Raas"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1979-paris-roubaix-francesco-moser",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Francesco Moser",
+      "alias": [
+        "Moser"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1979-liege-bastogne-liege-dietrich-thurau",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Dietrich Thurau",
+      "alias": [
+        "Thurau"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979-1979-tour-de-lombardie-bernard-hinault",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Bernard Hinault",
+      "alias": [
+        "Hinault"
+      ],
+      "section": "1979"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

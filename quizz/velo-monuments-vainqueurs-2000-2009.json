@@ -1,0 +1,576 @@
+{
+  "version": "2026-12-08",
+  "sport": "cyclisme",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "velo-monuments-vainqueurs-2000-2009",
+  "categorie": "monuments",
+  "titre": "Monuments - Vainqueurs 2000-2009",
+  "type_indice": "Monument",
+  "question": "Cite les vainqueurs des cinq monuments (Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège, Tour de Lombardie), année par année, de 2000 à 2009 (une ligne par victoire)",
+  "jusqu_a_edition": "2009",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages des cinq monuments)",
+    "repli": null,
+    "date_import": "2026-12-08"
+  },
+  "reponses": [
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2000-milan-san-remo-erik-zabel",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2000-tour-des-flandres-andrei-tchmil",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Andreï Tchmil",
+      "alias": [
+        "Tchmil"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2000-paris-roubaix-johan-museeuw",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Johan Museeuw",
+      "alias": [
+        "Museeuw"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2000-liege-bastogne-liege-paolo-bettini",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2000-tour-de-lombardie-raimondas-rumsas",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Raimondas Rumšas",
+      "alias": [
+        "Rumšas"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2001-milan-san-remo-erik-zabel",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Erik Zabel",
+      "alias": [
+        "Zabel"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2001-tour-des-flandres-gianluca-bortolami",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Gianluca Bortolami",
+      "alias": [
+        "Bortolami"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2001-paris-roubaix-servais-knaven",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Servais Knaven",
+      "alias": [
+        "Knaven"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2001-liege-bastogne-liege-oscar-camenzind",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Oscar Camenzind",
+      "alias": [
+        "Camenzind"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2001-tour-de-lombardie-danilo-di-luca",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2002-milan-san-remo-mario-cipollini",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Mario Cipollini",
+      "alias": [
+        "Cipollini"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2002-tour-des-flandres-andrea-tafi",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Andrea Tafi",
+      "alias": [
+        "Tafi"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2002-paris-roubaix-johan-museeuw",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Johan Museeuw",
+      "alias": [
+        "Museeuw"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2002-liege-bastogne-liege-paolo-bettini",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2002-tour-de-lombardie-michele-bartoli",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Michele Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2003-milan-san-remo-paolo-bettini",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2003-tour-des-flandres-peter-van-petegem",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Peter Van Petegem",
+      "alias": [
+        "Petegem",
+        "Van Petegem"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2003-paris-roubaix-peter-van-petegem",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Peter Van Petegem",
+      "alias": [
+        "Petegem",
+        "Van Petegem"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2003-liege-bastogne-liege-tyler-hamilton",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Tyler Hamilton",
+      "alias": [
+        "Hamilton"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2003-tour-de-lombardie-michele-bartoli",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Michele Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2004-milan-san-remo-oscar-freire",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2004-tour-des-flandres-steffen-wesemann",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Steffen Wesemann",
+      "alias": [
+        "Wesemann"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2004-paris-roubaix-magnus-backstedt",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Magnus Bäckstedt",
+      "alias": [
+        "Bäckstedt"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2004-liege-bastogne-liege-davide-rebellin",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Davide Rebellin",
+      "alias": [
+        "Rebellin"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2004-tour-de-lombardie-damiano-cunego",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Damiano Cunego",
+      "alias": [
+        "Cunego"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2005-milan-san-remo-alessandro-petacchi",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2005-tour-des-flandres-tom-boonen",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2005-paris-roubaix-tom-boonen",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2005-liege-bastogne-liege-alexandre-vinokourov",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2005-tour-de-lombardie-paolo-bettini",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2006-milan-san-remo-filippo-pozzato",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Filippo Pozzato",
+      "alias": [
+        "Pozzato"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2006-tour-des-flandres-tom-boonen",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2006-paris-roubaix-fabian-cancellara",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2006-liege-bastogne-liege-alejandro-valverde",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2006-tour-de-lombardie-paolo-bettini",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Paolo Bettini",
+      "alias": [
+        "Bettini"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2007-milan-san-remo-oscar-freire",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Óscar Freire",
+      "alias": [
+        "Freire"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2007-tour-des-flandres-alessandro-ballan",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Alessandro Ballan",
+      "alias": [
+        "Ballan"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2007-paris-roubaix-stuart-o-grady",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2007-liege-bastogne-liege-danilo-di-luca",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Danilo Di Luca",
+      "alias": [
+        "Luca",
+        "Di Luca"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2007-tour-de-lombardie-damiano-cunego",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Damiano Cunego",
+      "alias": [
+        "Cunego"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2008-milan-san-remo-fabian-cancellara",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Fabian Cancellara",
+      "alias": [
+        "Cancellara"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2008-tour-des-flandres-stijn-devolder",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Stijn Devolder",
+      "alias": [
+        "Devolder"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2008-paris-roubaix-tom-boonen",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2008-liege-bastogne-liege-alejandro-valverde",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2008-tour-de-lombardie-damiano-cunego",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Damiano Cunego",
+      "alias": [
+        "Cunego"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2009-milan-san-remo-mark-cavendish",
+      "indices": [
+        "Milan-San Remo"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2009-tour-des-flandres-stijn-devolder",
+      "indices": [
+        "Tour des Flandres"
+      ],
+      "affichee": "Stijn Devolder",
+      "alias": [
+        "Devolder"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2009-paris-roubaix-tom-boonen",
+      "indices": [
+        "Paris-Roubaix"
+      ],
+      "affichee": "Tom Boonen",
+      "alias": [
+        "Boonen"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2009-liege-bastogne-liege-andy-schleck",
+      "indices": [
+        "Liège-Bastogne-Liège"
+      ],
+      "affichee": "Andy Schleck",
+      "alias": [
+        "Schleck"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009-2009-tour-de-lombardie-philippe-gilbert",
+      "indices": [
+        "Tour de Lombardie"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ],
+      "section": "2009"
+    }
+  ],
+  "sous_categorie": "tous-les-monuments"
+}

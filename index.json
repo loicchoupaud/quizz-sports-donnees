@@ -405,8 +405,28 @@
           "sous_titre": "Vainqueurs et podiums des cinq grandes classiques",
           "sous_categories": [
             {
+              "id": "tous-les-monuments",
+              "nom": "Tous les monuments"
+            },
+            {
+              "id": "milan-san-remo",
+              "nom": "Milan-San Remo"
+            },
+            {
+              "id": "tour-des-flandres",
+              "nom": "Tour des Flandres"
+            },
+            {
               "id": "paris-roubaix",
               "nom": "Paris-Roubaix"
+            },
+            {
+              "id": "liege-bastogne-liege",
+              "nom": "Liège-Bastogne-Liège"
+            },
+            {
+              "id": "tour-de-lombardie",
+              "nom": "Tour de Lombardie"
             }
           ]
         },
@@ -3333,6 +3353,276 @@
       "duree_secondes": 300
     },
     {
+      "id": "velo-liege-bastogne-liege-podiums-1892-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "liege-bastogne-liege",
+      "titre": "Liège-Bastogne-Liège - Podiums 1892-1939",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1940-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "liege-bastogne-liege",
+      "titre": "Liège-Bastogne-Liège - Podiums 1940-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "liege-bastogne-liege",
+      "titre": "Liège-Bastogne-Liège - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "liege-bastogne-liege",
+      "titre": "Liège-Bastogne-Liège - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-liege-bastogne-liege-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "liege-bastogne-liege",
+      "titre": "Liège-Bastogne-Liège - Podiums 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-liege-bastogne-liege-vainqueurs-1892-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "liege-bastogne-liege",
+      "titre": "Liège-Bastogne-Liège - Vainqueurs 1892-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-liege-bastogne-liege-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "liege-bastogne-liege",
+      "titre": "Liège-Bastogne-Liège - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-liege-bastogne-liege-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "liege-bastogne-liege",
+      "titre": "Liège-Bastogne-Liège - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-milan-san-remo-podiums-1907-1919",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Podiums 1907-1919",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-milan-san-remo-podiums-1920-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Podiums 1920-1939",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-milan-san-remo-podiums-1940-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Podiums 1940-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-milan-san-remo-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-milan-san-remo-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-milan-san-remo-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Podiums 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-milan-san-remo-vainqueurs-1907-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Vainqueurs 1907-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-milan-san-remo-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-milan-san-remo-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "milan-san-remo",
+      "titre": "Milan-San Remo - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1900-1909",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1900-1909",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1910-1919",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1910-1919",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1920-1929",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1920-1929",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1930-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1930-1939",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1940-1949",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1940-1949",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1950-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1950-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1960-1969",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1960-1969",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1970-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1970-1979",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1980-1989",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1980-1989",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monuments-vainqueurs-1990-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 1990-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2000-2009",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 2000-2009",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2010-2019",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 2010-2019",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-monuments-vainqueurs-2020-2029",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tous-les-monuments",
+      "titre": "Monuments - Vainqueurs 2020-2029",
+      "duree_secondes": 300
+    },
+    {
       "id": "velo-paris-roubaix-podiums-1896-1919",
       "version": "2026-12-08",
       "sport": "cyclisme",
@@ -3447,6 +3737,159 @@
       "categorie": "grands-tours",
       "sous_categorie": "tour-de-france",
       "titre": "Tour de France - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-de-lombardie-podiums-1905-1919",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Podiums 1905-1919",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-lombardie-podiums-1920-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Podiums 1920-1939",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-lombardie-podiums-1940-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Podiums 1940-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-lombardie-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-lombardie-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-lombardie-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Podiums 2000-2026",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tour-de-lombardie-vainqueurs-1905-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Vainqueurs 1905-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-lombardie-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-de-lombardie-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-de-lombardie",
+      "titre": "Tour de Lombardie - Vainqueurs 2000-2026",
+      "duree_secondes": 300
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-1913-1939",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-des-flandres",
+      "titre": "Tour des Flandres - Podiums 1913-1939",
+      "duree_secondes": 900
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-1940-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-des-flandres",
+      "titre": "Tour des Flandres - Podiums 1940-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-1960-1979",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-des-flandres",
+      "titre": "Tour des Flandres - Podiums 1960-1979",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-1980-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-des-flandres",
+      "titre": "Tour des Flandres - Podiums 1980-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-des-flandres-podiums-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-des-flandres",
+      "titre": "Tour des Flandres - Podiums 2000-2026",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-des-flandres-vainqueurs-1913-1959",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-des-flandres",
+      "titre": "Tour des Flandres - Vainqueurs 1913-1959",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-des-flandres-vainqueurs-1960-1999",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-des-flandres",
+      "titre": "Tour des Flandres - Vainqueurs 1960-1999",
+      "duree_secondes": 600
+    },
+    {
+      "id": "velo-tour-des-flandres-vainqueurs-2000-2026",
+      "version": "2026-12-08",
+      "sport": "cyclisme",
+      "categorie": "monuments",
+      "sous_categorie": "tour-des-flandres",
+      "titre": "Tour des Flandres - Vainqueurs 2000-2026",
       "duree_secondes": 300
     }
   ]
