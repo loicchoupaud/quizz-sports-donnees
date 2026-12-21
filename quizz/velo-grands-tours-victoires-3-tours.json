@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -149,16 +149,17 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-laurent-jalabert",
+      "id": "velo-grands-tours-victoires-3-tours-rik-van-steenbergen",
       "indices": [
-        "FRA",
+        "BEL",
         "25 victoires",
-        "1992",
-        "2001"
+        "1949",
+        "1957"
       ],
-      "affichee": "Laurent Jalabert",
+      "affichee": "Rik Van Steenbergen",
       "alias": [
-        "Jalabert"
+        "Steenbergen",
+        "Van Steenbergen"
       ]
     },
     {
@@ -175,17 +176,16 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-rik-van-steenbergen",
+      "id": "velo-grands-tours-victoires-3-tours-laurent-jalabert",
       "indices": [
-        "BEL",
+        "FRA",
         "25 victoires",
-        "1949",
-        "1957"
+        "1992",
+        "2001"
       ],
-      "affichee": "Rik Van Steenbergen",
+      "affichee": "Laurent Jalabert",
       "alias": [
-        "Steenbergen",
-        "Van Steenbergen"
+        "Jalabert"
       ]
     },
     {
@@ -294,6 +294,19 @@
       ]
     },
     {
+      "id": "velo-grands-tours-victoires-3-tours-rudi-altig",
+      "indices": [
+        "GER",
+        "18 victoires",
+        "1962",
+        "1969"
+      ],
+      "affichee": "Rudi Altig",
+      "alias": [
+        "Altig"
+      ]
+    },
+    {
       "id": "velo-grands-tours-victoires-3-tours-nino-defilippis",
       "indices": [
         "ITA",
@@ -320,19 +333,6 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-rudi-altig",
-      "indices": [
-        "GER",
-        "18 victoires",
-        "1962",
-        "1969"
-      ],
-      "affichee": "Rudi Altig",
-      "alias": [
-        "Altig"
-      ]
-    },
-    {
       "id": "velo-grands-tours-victoires-3-tours-alejandro-valverde",
       "indices": [
         "ESP",
@@ -343,6 +343,20 @@
       "affichee": "Alejandro Valverde",
       "alias": [
         "Valverde"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-wout-van-aert",
+      "indices": [
+        "BEL",
+        "16 victoires",
+        "2019",
+        "2026"
+      ],
+      "affichee": "Wout van Aert",
+      "alias": [
+        "Aert",
+        "van Aert"
       ]
     },
     {
@@ -373,17 +387,17 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-wout-van-aert",
+      "id": "velo-grands-tours-victoires-3-tours-rik-van-linden",
       "indices": [
         "BEL",
-        "16 victoires",
-        "2019",
-        "2026"
+        "15 victoires",
+        "1972",
+        "1978"
       ],
-      "affichee": "Wout van Aert",
+      "affichee": "Rik Van Linden",
       "alias": [
-        "Aert",
-        "van Aert"
+        "Linden",
+        "Van Linden"
       ]
     },
     {
@@ -400,69 +414,16 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-rik-van-linden",
+      "id": "velo-grands-tours-victoires-3-tours-marcel-wust",
       "indices": [
-        "BEL",
-        "15 victoires",
-        "1972",
-        "1978"
-      ],
-      "affichee": "Rik Van Linden",
-      "alias": [
-        "Linden",
-        "Van Linden"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-alex-zulle",
-      "indices": [
-        "SUI",
+        "GER",
         "14 victoires",
-        "1993",
+        "1995",
         "2000"
       ],
-      "affichee": "Alex Zülle",
+      "affichee": "Marcel Wüst",
       "alias": [
-        "Zülle"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-christopher-froome",
-      "indices": [
-        "GBR",
-        "14 victoires",
-        "2011",
-        "2018"
-      ],
-      "affichee": "Christopher Froome",
-      "alias": [
-        "Froome"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-felice-gimondi",
-      "indices": [
-        "ITA",
-        "14 victoires",
-        "1965",
-        "1976"
-      ],
-      "affichee": "Felice Gimondi",
-      "alias": [
-        "Gimondi"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-joaquim-rodriguez",
-      "indices": [
-        "ESP",
-        "14 victoires",
-        "2003",
-        "2015"
-      ],
-      "affichee": "Joaquim Rodríguez",
-      "alias": [
-        "Rodríguez"
+        "Wüst"
       ]
     },
     {
@@ -479,6 +440,19 @@
       ]
     },
     {
+      "id": "velo-grands-tours-victoires-3-tours-joaquim-rodriguez",
+      "indices": [
+        "ESP",
+        "14 victoires",
+        "2003",
+        "2015"
+      ],
+      "affichee": "Joaquim Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
       "id": "velo-grands-tours-victoires-3-tours-jose-manuel-fuente",
       "indices": [
         "ESP",
@@ -492,16 +466,29 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-marcel-wust",
+      "id": "velo-grands-tours-victoires-3-tours-felice-gimondi",
       "indices": [
-        "GER",
+        "ITA",
         "14 victoires",
-        "1995",
-        "2000"
+        "1965",
+        "1976"
       ],
-      "affichee": "Marcel Wüst",
+      "affichee": "Felice Gimondi",
       "alias": [
-        "Wüst"
+        "Gimondi"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-vincenzo-nibali",
+      "indices": [
+        "ITA",
+        "14 victoires",
+        "2010",
+        "2019"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
       ]
     },
     {
@@ -518,16 +505,29 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-vincenzo-nibali",
+      "id": "velo-grands-tours-victoires-3-tours-christopher-froome",
       "indices": [
-        "ITA",
+        "GBR",
         "14 victoires",
-        "2010",
-        "2019"
+        "2011",
+        "2018"
       ],
-      "affichee": "Vincenzo Nibali",
+      "affichee": "Christopher Froome",
       "alias": [
-        "Nibali"
+        "Froome"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-alex-zulle",
+      "indices": [
+        "SUI",
+        "14 victoires",
+        "1993",
+        "2000"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
       ]
     },
     {
@@ -557,16 +557,16 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-hugo-koblet",
+      "id": "velo-grands-tours-victoires-3-tours-walter-godefroot",
       "indices": [
-        "SUI",
+        "BEL",
         "13 victoires",
-        "1950",
-        "1956"
+        "1967",
+        "1975"
       ],
-      "affichee": "Hugo Koblet",
+      "affichee": "Walter Godefroot",
       "alias": [
-        "Koblet"
+        "Godefroot"
       ]
     },
     {
@@ -583,16 +583,16 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-walter-godefroot",
+      "id": "velo-grands-tours-victoires-3-tours-hugo-koblet",
       "indices": [
-        "BEL",
+        "SUI",
         "13 victoires",
-        "1967",
-        "1975"
+        "1950",
+        "1956"
       ],
-      "affichee": "Walter Godefroot",
+      "affichee": "Hugo Koblet",
       "alias": [
-        "Godefroot"
+        "Koblet"
       ]
     },
     {
@@ -606,6 +606,19 @@
       "affichee": "John Degenkolb",
       "alias": [
         "Degenkolb"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-mads-pedersen",
+      "indices": [
+        "DEN",
+        "12 victoires",
+        "2022",
+        "2026"
+      ],
+      "affichee": "Mads Pedersen",
+      "alias": [
+        "Pedersen"
       ]
     },
     {
@@ -635,19 +648,6 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-mads-pedersen",
-      "indices": [
-        "DEN",
-        "12 victoires",
-        "2022",
-        "2026"
-      ],
-      "affichee": "Mads Pedersen",
-      "alias": [
-        "Pedersen"
-      ]
-    },
-    {
       "id": "velo-grands-tours-victoires-3-tours-nicola-minali",
       "indices": [
         "ITA",
@@ -674,32 +674,6 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-daniele-bennati",
-      "indices": [
-        "ITA",
-        "11 victoires",
-        "2007",
-        "2012"
-      ],
-      "affichee": "Daniele Bennati",
-      "alias": [
-        "Bennati"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-djamolidine-abdoujaparov",
-      "indices": [
-        "UZB",
-        "11 victoires",
-        "1993",
-        "1996"
-      ],
-      "affichee": "Djamolidine Abdoujaparov",
-      "alias": [
-        "Abdoujaparov"
-      ]
-    },
-    {
       "id": "velo-grands-tours-victoires-3-tours-eddy-planckaert",
       "indices": [
         "BEL",
@@ -710,45 +684,6 @@
       "affichee": "Eddy Planckaert",
       "alias": [
         "Planckaert"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-federico-bahamontes",
-      "indices": [
-        "ESP",
-        "11 victoires",
-        "1957",
-        "1964"
-      ],
-      "affichee": "Federico Bahamontes",
-      "alias": [
-        "Bahamontes"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-gilberto-simoni",
-      "indices": [
-        "ITA",
-        "11 victoires",
-        "2000",
-        "2007"
-      ],
-      "affichee": "Gilberto Simoni",
-      "alias": [
-        "Simoni"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-jeroen-blijlevens",
-      "indices": [
-        "NED",
-        "11 victoires",
-        "1995",
-        "1999"
-      ],
-      "affichee": "Jeroen Blijlevens",
-      "alias": [
-        "Blijlevens"
       ]
     },
     {
@@ -763,19 +698,6 @@
       "alias": [
         "Impe",
         "Van Impe"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-miguel-maria-lasa",
-      "indices": [
-        "ESP",
-        "11 victoires",
-        "1970",
-        "1981"
-      ],
-      "affichee": "Miguel María Lasa",
-      "alias": [
-        "Lasa"
       ]
     },
     {
@@ -805,6 +727,84 @@
       ]
     },
     {
+      "id": "velo-grands-tours-victoires-3-tours-federico-bahamontes",
+      "indices": [
+        "ESP",
+        "11 victoires",
+        "1957",
+        "1964"
+      ],
+      "affichee": "Federico Bahamontes",
+      "alias": [
+        "Bahamontes"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-miguel-maria-lasa",
+      "indices": [
+        "ESP",
+        "11 victoires",
+        "1970",
+        "1981"
+      ],
+      "affichee": "Miguel María Lasa",
+      "alias": [
+        "Lasa"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-daniele-bennati",
+      "indices": [
+        "ITA",
+        "11 victoires",
+        "2007",
+        "2012"
+      ],
+      "affichee": "Daniele Bennati",
+      "alias": [
+        "Bennati"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-gilberto-simoni",
+      "indices": [
+        "ITA",
+        "11 victoires",
+        "2000",
+        "2007"
+      ],
+      "affichee": "Gilberto Simoni",
+      "alias": [
+        "Simoni"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-djamolidine-abdoujaparov",
+      "indices": [
+        "UZB",
+        "11 victoires",
+        "1993",
+        "1996"
+      ],
+      "affichee": "Djamolidine Abdoujaparov",
+      "alias": [
+        "Abdoujaparov"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-jeroen-blijlevens",
+      "indices": [
+        "NED",
+        "11 victoires",
+        "1995",
+        "1999"
+      ],
+      "affichee": "Jeroen Blijlevens",
+      "alias": [
+        "Blijlevens"
+      ]
+    },
+    {
       "id": "velo-grands-tours-victoires-3-tours-simon-yates",
       "indices": [
         "GBR",
@@ -815,45 +815,6 @@
       "affichee": "Simon Yates",
       "alias": [
         "Yates"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-david-millar",
-      "indices": [
-        "GBR",
-        "10 victoires",
-        "2000",
-        "2012"
-      ],
-      "affichee": "David Millar",
-      "alias": [
-        "Millar"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-edward-sels",
-      "indices": [
-        "BEL",
-        "10 victoires",
-        "1964",
-        "1969"
-      ],
-      "affichee": "Edward Sels",
-      "alias": [
-        "Sels"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-jean-stablinski",
-      "indices": [
-        "FRA",
-        "10 victoires",
-        "1957",
-        "1967"
-      ],
-      "affichee": "Jean Stablinski",
-      "alias": [
-        "Stablinski"
       ]
     },
     {
@@ -883,6 +844,19 @@
       ]
     },
     {
+      "id": "velo-grands-tours-victoires-3-tours-edward-sels",
+      "indices": [
+        "BEL",
+        "10 victoires",
+        "1964",
+        "1969"
+      ],
+      "affichee": "Edward Sels",
+      "alias": [
+        "Sels"
+      ]
+    },
+    {
       "id": "velo-grands-tours-victoires-3-tours-richard-carapaz",
       "indices": [
         "ECU",
@@ -893,6 +867,19 @@
       "affichee": "Richard Carapaz",
       "alias": [
         "Carapaz"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-jean-stablinski",
+      "indices": [
+        "FRA",
+        "10 victoires",
+        "1957",
+        "1967"
+      ],
+      "affichee": "Jean Stablinski",
+      "alias": [
+        "Stablinski"
       ]
     },
     {
@@ -909,29 +896,16 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-denis-menchov",
+      "id": "velo-grands-tours-victoires-3-tours-david-millar",
       "indices": [
-        "RUS",
-        "9 victoires",
-        "2004",
+        "GBR",
+        "10 victoires",
+        "2000",
         "2012"
       ],
-      "affichee": "Denis Menchov",
+      "affichee": "David Millar",
       "alias": [
-        "Menchov"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-elia-viviani",
-      "indices": [
-        "ITA",
-        "9 victoires",
-        "2015",
-        "2019"
-      ],
-      "affichee": "Elia Viviani",
-      "alias": [
-        "Viviani"
+        "Millar"
       ]
     },
     {
@@ -948,6 +922,19 @@
       ]
     },
     {
+      "id": "velo-grands-tours-victoires-3-tours-elia-viviani",
+      "indices": [
+        "ITA",
+        "9 victoires",
+        "2015",
+        "2019"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ]
+    },
+    {
       "id": "velo-grands-tours-victoires-3-tours-tom-dumoulin",
       "indices": [
         "NED",
@@ -961,16 +948,42 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-fabio-baldato",
+      "id": "velo-grands-tours-victoires-3-tours-denis-menchov",
       "indices": [
-        "ITA",
-        "8 victoires",
-        "1993",
-        "2003"
+        "RUS",
+        "9 victoires",
+        "2004",
+        "2012"
       ],
-      "affichee": "Fabio Baldato",
+      "affichee": "Denis Menchov",
       "alias": [
-        "Baldato"
+        "Menchov"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-nairo-quintana",
+      "indices": [
+        "COL",
+        "8 victoires",
+        "2013",
+        "2019"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-marino-lejarreta",
+      "indices": [
+        "ESP",
+        "8 victoires",
+        "1982",
+        "1991"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
       ]
     },
     {
@@ -1000,16 +1013,29 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-marino-lejarreta",
+      "id": "velo-grands-tours-victoires-3-tours-thierry-marie",
       "indices": [
-        "ESP",
+        "FRA",
         "8 victoires",
-        "1982",
-        "1991"
+        "1986",
+        "1992"
       ],
-      "affichee": "Marino Lejarreta",
+      "affichee": "Thierry Marie",
       "alias": [
-        "Lejarreta"
+        "Marie"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-fabio-baldato",
+      "indices": [
+        "ITA",
+        "8 victoires",
+        "1993",
+        "2003"
+      ],
+      "affichee": "Fabio Baldato",
+      "alias": [
+        "Baldato"
       ]
     },
     {
@@ -1026,19 +1052,6 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-nairo-quintana",
-      "indices": [
-        "COL",
-        "8 victoires",
-        "2013",
-        "2019"
-      ],
-      "affichee": "Nairo Quintana",
-      "alias": [
-        "Quintana"
-      ]
-    },
-    {
       "id": "velo-grands-tours-victoires-3-tours-paolo-bettini",
       "indices": [
         "ITA",
@@ -1049,19 +1062,6 @@
       "affichee": "Paolo Bettini",
       "alias": [
         "Bettini"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-thierry-marie",
-      "indices": [
-        "FRA",
-        "8 victoires",
-        "1986",
-        "1992"
-      ],
-      "affichee": "Thierry Marie",
-      "alias": [
-        "Marie"
       ]
     },
     {
@@ -1091,6 +1091,19 @@
       ]
     },
     {
+      "id": "velo-grands-tours-victoires-3-tours-michel-pollentier",
+      "indices": [
+        "BEL",
+        "6 victoires",
+        "1974",
+        "1984"
+      ],
+      "affichee": "Michel Pollentier",
+      "alias": [
+        "Pollentier"
+      ]
+    },
+    {
       "id": "velo-grands-tours-victoires-3-tours-bernardo-ruiz",
       "indices": [
         "ESP",
@@ -1101,6 +1114,19 @@
       "affichee": "Bernardo Ruiz",
       "alias": [
         "Ruiz"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-tyler-farrar",
+      "indices": [
+        "USA",
+        "6 victoires",
+        "2009",
+        "2011"
+      ],
+      "affichee": "Tyler Farrar",
+      "alias": [
+        "Farrar"
       ]
     },
     {
@@ -1117,16 +1143,16 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-dimitri-konyshev",
+      "id": "velo-grands-tours-victoires-3-tours-thibaut-pinot",
       "indices": [
-        "RUS",
+        "FRA",
         "6 victoires",
-        "1993",
-        "2000"
+        "2012",
+        "2019"
       ],
-      "affichee": "Dimitri Konyshev",
+      "affichee": "Thibaut Pinot",
       "alias": [
-        "Konyshev"
+        "Pinot"
       ]
     },
     {
@@ -1156,19 +1182,6 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-jan-svorada",
-      "indices": [
-        "CZE",
-        "6 victoires",
-        "1997",
-        "2001"
-      ],
-      "affichee": "Ján Svorada",
-      "alias": [
-        "Svorada"
-      ]
-    },
-    {
       "id": "velo-grands-tours-victoires-3-tours-massimo-ghirotto",
       "indices": [
         "ITA",
@@ -1179,19 +1192,6 @@
       "affichee": "Massimo Ghirotto",
       "alias": [
         "Ghirotto"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-michel-pollentier",
-      "indices": [
-        "BEL",
-        "6 victoires",
-        "1974",
-        "1984"
-      ],
-      "affichee": "Michel Pollentier",
-      "alias": [
-        "Pollentier"
       ]
     },
     {
@@ -1208,94 +1208,29 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-thibaut-pinot",
+      "id": "velo-grands-tours-victoires-3-tours-dimitri-konyshev",
       "indices": [
-        "FRA",
+        "RUS",
         "6 victoires",
-        "2012",
-        "2019"
-      ],
-      "affichee": "Thibaut Pinot",
-      "alias": [
-        "Pinot"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-tyler-farrar",
-      "indices": [
-        "USA",
-        "6 victoires",
-        "2009",
-        "2011"
-      ],
-      "affichee": "Tyler Farrar",
-      "alias": [
-        "Farrar"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-dan-martin",
-      "indices": [
-        "IRL",
-        "5 victoires",
-        "2011",
-        "2021"
-      ],
-      "affichee": "Dan Martin",
-      "alias": [
-        "Martin"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-matej-mohoric",
-      "indices": [
-        "SVN",
-        "5 victoires",
-        "2017",
-        "2023"
-      ],
-      "affichee": "Matej Mohorič",
-      "alias": [
-        "Mohorič"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-pablo-lastras",
-      "indices": [
-        "ESP",
-        "5 victoires",
-        "2001",
-        "2011"
-      ],
-      "affichee": "Pablo Lastras",
-      "alias": [
-        "Lastras"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-robert-millar",
-      "indices": [
-        "GBR",
-        "5 victoires",
-        "1983",
-        "1989"
-      ],
-      "affichee": "Robert Millar",
-      "alias": [
-        "Millar"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-serguei-outschakov",
-      "indices": [
-        "UKR",
-        "5 victoires",
         "1993",
-        "1999"
+        "2000"
       ],
-      "affichee": "Sergueï Outschakov",
+      "affichee": "Dimitri Konyshev",
       "alias": [
-        "Outschakov"
+        "Konyshev"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-jan-svorada",
+      "indices": [
+        "CZE",
+        "6 victoires",
+        "1997",
+        "2001"
+      ],
+      "affichee": "Ján Svorada",
+      "alias": [
+        "Svorada"
       ]
     },
     {
@@ -1326,6 +1261,19 @@
       ]
     },
     {
+      "id": "velo-grands-tours-victoires-3-tours-pablo-lastras",
+      "indices": [
+        "ESP",
+        "5 victoires",
+        "2001",
+        "2011"
+      ],
+      "affichee": "Pablo Lastras",
+      "alias": [
+        "Lastras"
+      ]
+    },
+    {
       "id": "velo-grands-tours-victoires-3-tours-vicente-lopez-carril",
       "indices": [
         "ESP",
@@ -1336,6 +1284,58 @@
       "affichee": "Vicente López Carril",
       "alias": [
         "Carril"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-dan-martin",
+      "indices": [
+        "IRL",
+        "5 victoires",
+        "2011",
+        "2021"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-robert-millar",
+      "indices": [
+        "GBR",
+        "5 victoires",
+        "1983",
+        "1989"
+      ],
+      "affichee": "Robert Millar",
+      "alias": [
+        "Millar"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-matej-mohoric",
+      "indices": [
+        "SVN",
+        "5 victoires",
+        "2017",
+        "2023"
+      ],
+      "affichee": "Matej Mohorič",
+      "alias": [
+        "Mohorič"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-serguei-outschakov",
+      "indices": [
+        "UKR",
+        "5 victoires",
+        "1993",
+        "1999"
+      ],
+      "affichee": "Sergueï Outschakov",
+      "alias": [
+        "Outschakov"
       ]
     },
     {
@@ -1352,16 +1352,29 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-ion-izagirre",
+      "id": "velo-grands-tours-victoires-3-tours-rohan-dennis",
       "indices": [
-        "ESP",
+        "AUS",
         "4 victoires",
-        "2012",
-        "2023"
+        "2015",
+        "2018"
       ],
-      "affichee": "Ion Izagirre",
+      "affichee": "Rohan Dennis",
       "alias": [
-        "Izagirre"
+        "Dennis"
+      ]
+    },
+    {
+      "id": "velo-grands-tours-victoires-3-tours-simon-gerrans",
+      "indices": [
+        "AUS",
+        "4 victoires",
+        "2008",
+        "2013"
+      ],
+      "affichee": "Simon Gerrans",
+      "alias": [
+        "Gerrans"
       ]
     },
     {
@@ -1391,29 +1404,16 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-rohan-dennis",
+      "id": "velo-grands-tours-victoires-3-tours-ion-izagirre",
       "indices": [
-        "AUS",
+        "ESP",
         "4 victoires",
-        "2015",
-        "2018"
+        "2012",
+        "2023"
       ],
-      "affichee": "Rohan Dennis",
+      "affichee": "Ion Izagirre",
       "alias": [
-        "Dennis"
-      ]
-    },
-    {
-      "id": "velo-grands-tours-victoires-3-tours-seamus-elliott",
-      "indices": [
-        "IRL",
-        "4 victoires",
-        "1960",
-        "1963"
-      ],
-      "affichee": "Seamus Elliott",
-      "alias": [
-        "Elliott"
+        "Izagirre"
       ]
     },
     {
@@ -1430,29 +1430,29 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-simon-gerrans",
+      "id": "velo-grands-tours-victoires-3-tours-seamus-elliott",
       "indices": [
-        "AUS",
+        "IRL",
         "4 victoires",
-        "2008",
-        "2013"
+        "1960",
+        "1963"
       ],
-      "affichee": "Simon Gerrans",
+      "affichee": "Seamus Elliott",
       "alias": [
-        "Gerrans"
+        "Elliott"
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-david-zabriskie",
+      "id": "velo-grands-tours-victoires-3-tours-lennard-kamna",
       "indices": [
-        "USA",
+        "GER",
         "3 victoires",
-        "2004",
-        "2005"
+        "2020",
+        "2023"
       ],
-      "affichee": "David Zabriskie",
+      "affichee": "Lennard Kämna",
       "alias": [
-        "Zabriskie"
+        "Kämna"
       ]
     },
     {
@@ -1482,16 +1482,16 @@
       ]
     },
     {
-      "id": "velo-grands-tours-victoires-3-tours-lennard-kamna",
+      "id": "velo-grands-tours-victoires-3-tours-david-zabriskie",
       "indices": [
-        "GER",
+        "USA",
         "3 victoires",
-        "2020",
-        "2023"
+        "2004",
+        "2005"
       ],
-      "affichee": "Lennard Kämna",
+      "affichee": "David Zabriskie",
       "alias": [
-        "Kämna"
+        "Zabriskie"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -62,17 +62,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-felix-goethals-fra",
-      "indices": [
-        "FRA",
-        "7 victoires"
-      ],
-      "affichee": "Félix Goethals",
-      "alias": [
-        "Goethals"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1920-1929-louis-mottiat-bel",
       "indices": [
         "BEL",
@@ -81,6 +70,17 @@
       "affichee": "Louis Mottiat",
       "alias": [
         "Mottiat"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-felix-goethals-fra",
+      "indices": [
+        "FRA",
+        "7 victoires"
+      ],
+      "affichee": "Félix Goethals",
+      "alias": [
+        "Goethals"
       ]
     },
     {
@@ -117,17 +117,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-henri-pelissier-fra",
-      "indices": [
-        "FRA",
-        "5 victoires"
-      ],
-      "affichee": "Henri Pélissier",
-      "alias": [
-        "Pélissier"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1920-1929-lucien-buysse-bel",
       "indices": [
         "BEL",
@@ -148,6 +137,17 @@
       "alias": [
         "Waele",
         "De Waele"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-henri-pelissier-fra",
+      "indices": [
+        "FRA",
+        "5 victoires"
+      ],
+      "affichee": "Henri Pélissier",
+      "alias": [
+        "Pélissier"
       ]
     },
     {
@@ -193,17 +193,6 @@
       "affichee": "Aimé Dossche",
       "alias": [
         "Dossche"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-antonin-magne-fra",
-      "indices": [
-        "FRA",
-        "3 victoires"
-      ],
-      "affichee": "Antonin Magne",
-      "alias": [
-        "Magne"
       ]
     },
     {
@@ -263,14 +252,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-bartolomeo-aimo-ita",
+      "id": "velo-tdf-victoires-1920-1929-antonin-magne-fra",
       "indices": [
-        "ITA",
-        "2 victoires"
+        "FRA",
+        "3 victoires"
       ],
-      "affichee": "Bartolomeo Aimo",
+      "affichee": "Antonin Magne",
       "alias": [
-        "Aimo"
+        "Magne"
       ]
     },
     {
@@ -330,17 +319,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-julien-moineau-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Julien Moineau",
-      "alias": [
-        "Moineau"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1920-1929-julien-vervaecke-bel",
       "indices": [
         "BEL",
@@ -349,17 +327,6 @@
       "affichee": "Julien Vervaecke",
       "alias": [
         "Vervaecke"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-marcel-bidot-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Marcel Bidot",
-      "alias": [
-        "Bidot"
       ]
     },
     {
@@ -374,6 +341,28 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1920-1929-julien-moineau-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Julien Moineau",
+      "alias": [
+        "Moineau"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-marcel-bidot-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Marcel Bidot",
+      "alias": [
+        "Bidot"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1920-1929-victor-fontan-fra",
       "indices": [
         "FRA",
@@ -385,6 +374,17 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1920-1929-bartolomeo-aimo-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Bartolomeo Aimo",
+      "alias": [
+        "Aimo"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1920-1929-albert-dejonghe-bel",
       "indices": [
         "BEL",
@@ -393,28 +393,6 @@
       "affichee": "Albert Dejonghe",
       "alias": [
         "Dejonghe"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-arsene-alancourt-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Arsène Alancourt",
-      "alias": [
-        "Alancourt"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-benoit-faure-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Benoît Faure",
-      "alias": [
-        "Faure"
       ]
     },
     {
@@ -430,73 +408,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-charles-pelissier-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Charles Pélissier",
-      "alias": [
-        "Pélissier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-federico-gay-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Federico Gay",
-      "alias": [
-        "Gay"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-ferdinand-le-drogo-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Ferdinand Le Drogo",
-      "alias": [
-        "Drogo",
-        "Le Drogo"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-francis-pelissier-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Francis Pélissier",
-      "alias": [
-        "Pélissier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-giovanni-brunero-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Giovanni Brunero",
-      "alias": [
-        "Brunero"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-honore-barthelemy-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Honoré Barthélémy",
-      "alias": [
-        "Barthélémy"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1920-1929-jef-demuysere-bel",
       "indices": [
         "BEL",
@@ -505,28 +416,6 @@
       "affichee": "Jef Demuysere",
       "alias": [
         "Demuysere"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-joseph-mauclair-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Joseph Mauclair",
-      "alias": [
-        "Mauclair"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-joseph-muller-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Joseph Muller",
-      "alias": [
-        "Muller"
       ]
     },
     {
@@ -563,28 +452,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-luigi-lucotti-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Luigi Lucotti",
-      "alias": [
-        "Lucotti"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1920-1929-marcel-huot-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Marcel Huot",
-      "alias": [
-        "Huot"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1920-1929-maurice-geldhof-bel",
       "indices": [
         "BEL",
@@ -618,6 +485,139 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1920-1929-theophile-beeckman-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Théophile Beeckman",
+      "alias": [
+        "Beeckman"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-theophile-beeckman-philippe-thys-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Théophile Beeckman Philippe Thys",
+      "alias": [
+        "Thys"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-salvador-cardona-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Salvador Cardona",
+      "alias": [
+        "Cardona"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-arsene-alancourt-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Arsène Alancourt",
+      "alias": [
+        "Alancourt"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-benoit-faure-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Benoît Faure",
+      "alias": [
+        "Faure"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-charles-pelissier-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Charles Pélissier",
+      "alias": [
+        "Pélissier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-ferdinand-le-drogo-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Ferdinand Le Drogo",
+      "alias": [
+        "Drogo",
+        "Le Drogo"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-francis-pelissier-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Francis Pélissier",
+      "alias": [
+        "Pélissier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-honore-barthelemy-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Honoré Barthélémy",
+      "alias": [
+        "Barthélémy"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-joseph-mauclair-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Joseph Mauclair",
+      "alias": [
+        "Mauclair"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-joseph-muller-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Joseph Muller",
+      "alias": [
+        "Muller"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1920-1929-marcel-huot-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Marcel Huot",
+      "alias": [
+        "Huot"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1920-1929-paul-le-drogo-fra",
       "indices": [
         "FRA",
@@ -641,36 +641,36 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-salvador-cardona-esp",
+      "id": "velo-tdf-victoires-1920-1929-federico-gay-ita",
       "indices": [
-        "ESP",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Salvador Cardona",
+      "affichee": "Federico Gay",
       "alias": [
-        "Cardona"
+        "Gay"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-theophile-beeckman-bel",
+      "id": "velo-tdf-victoires-1920-1929-giovanni-brunero-ita",
       "indices": [
-        "BEL",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Théophile Beeckman",
+      "affichee": "Giovanni Brunero",
       "alias": [
-        "Beeckman"
+        "Brunero"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1920-1929-theophile-beeckman-philippe-thys-bel",
+      "id": "velo-tdf-victoires-1920-1929-luigi-lucotti-ita",
       "indices": [
-        "BEL",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Théophile Beeckman Philippe Thys",
+      "affichee": "Luigi Lucotti",
       "alias": [
-        "Thys"
+        "Lucotti"
       ]
     }
   ],

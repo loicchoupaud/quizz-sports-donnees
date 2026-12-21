@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -95,17 +95,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-dylan-groenewegen-ned",
-      "indices": [
-        "NED",
-        "4 victoires"
-      ],
-      "affichee": "Dylan Groenewegen",
-      "alias": [
-        "Groenewegen"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-2010-2019-julian-alaphilippe-fra",
       "indices": [
         "FRA",
@@ -117,25 +106,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-alexander-kristoff-nor",
+      "id": "velo-tdf-victoires-2010-2019-dylan-groenewegen-ned",
       "indices": [
-        "NOR",
-        "3 victoires"
+        "NED",
+        "4 victoires"
       ],
-      "affichee": "Alexander Kristoff",
+      "affichee": "Dylan Groenewegen",
       "alias": [
-        "Kristoff"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-andy-schleck-lux",
-      "indices": [
-        "LUX",
-        "3 victoires"
-      ],
-      "affichee": "Andy Schleck",
-      "alias": [
-        "Schleck"
+        "Groenewegen"
       ]
     },
     {
@@ -147,61 +125,6 @@
       "affichee": "Caleb Ewan",
       "alias": [
         "Ewan"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-edvald-boasson-hagen-nor",
-      "indices": [
-        "NOR",
-        "3 victoires"
-      ],
-      "affichee": "Edvald Boasson Hagen",
-      "alias": [
-        "Hagen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-fabian-cancellara-sui",
-      "indices": [
-        "SUI",
-        "3 victoires"
-      ],
-      "affichee": "Fabian Cancellara",
-      "alias": [
-        "Cancellara"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-geraint-thomas-gbr",
-      "indices": [
-        "GBR",
-        "3 victoires"
-      ],
-      "affichee": "Geraint Thomas",
-      "alias": [
-        "Thomas"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-joaquim-rodriguez-esp",
-      "indices": [
-        "ESP",
-        "3 victoires"
-      ],
-      "affichee": "Joaquim Rodríguez",
-      "alias": [
-        "Rodríguez"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-matteo-trentin-ita",
-      "indices": [
-        "ITA",
-        "3 victoires"
-      ],
-      "affichee": "Matteo Trentin",
-      "alias": [
-        "Trentin"
       ]
     },
     {
@@ -227,14 +150,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-rafa-majka-pol",
+      "id": "velo-tdf-victoires-2010-2019-joaquim-rodriguez-esp",
       "indices": [
-        "POL",
+        "ESP",
         "3 victoires"
       ],
-      "affichee": "Rafał Majka",
+      "affichee": "Joaquim Rodríguez",
       "alias": [
-        "Majka"
+        "Rodríguez"
       ]
     },
     {
@@ -246,17 +169,6 @@
       "affichee": "Romain Bardet",
       "alias": [
         "Bardet"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-rui-costa-por",
-      "indices": [
-        "POR",
-        "3 victoires"
-      ],
-      "affichee": "Rui Costa",
-      "alias": [
-        "Costa"
       ]
     },
     {
@@ -282,6 +194,50 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-2010-2019-matteo-trentin-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Matteo Trentin",
+      "alias": [
+        "Trentin"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-andy-schleck-lux",
+      "indices": [
+        "LUX",
+        "3 victoires"
+      ],
+      "affichee": "Andy Schleck",
+      "alias": [
+        "Schleck"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-alexander-kristoff-nor",
+      "indices": [
+        "NOR",
+        "3 victoires"
+      ],
+      "affichee": "Alexander Kristoff",
+      "alias": [
+        "Kristoff"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-edvald-boasson-hagen-nor",
+      "indices": [
+        "NOR",
+        "3 victoires"
+      ],
+      "affichee": "Edvald Boasson Hagen",
+      "alias": [
+        "Hagen"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-2010-2019-thor-hushovd-nor",
       "indices": [
         "NOR",
@@ -304,80 +260,47 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-alessandro-petacchi-ita",
+      "id": "velo-tdf-victoires-2010-2019-rafa-majka-pol",
       "indices": [
-        "ITA",
-        "2 victoires"
+        "POL",
+        "3 victoires"
       ],
-      "affichee": "Alessandro Petacchi",
+      "affichee": "Rafał Majka",
       "alias": [
-        "Petacchi"
+        "Majka"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-arnaud-demare-fra",
+      "id": "velo-tdf-victoires-2010-2019-rui-costa-por",
       "indices": [
-        "FRA",
-        "2 victoires"
+        "POR",
+        "3 victoires"
       ],
-      "affichee": "Arnaud Démare",
+      "affichee": "Rui Costa",
       "alias": [
-        "Démare"
+        "Costa"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-bmc-racing-usa",
-      "indices": [
-        "USA",
-        "2 victoires"
-      ],
-      "affichee": "BMC Racing",
-      "alias": [
-        "Racing"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-bradley-wiggins-gbr",
+      "id": "velo-tdf-victoires-2010-2019-geraint-thomas-gbr",
       "indices": [
         "GBR",
-        "2 victoires"
+        "3 victoires"
       ],
-      "affichee": "Bradley Wiggins",
+      "affichee": "Geraint Thomas",
       "alias": [
-        "Wiggins"
+        "Thomas"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-christophe-riblon-fra",
+      "id": "velo-tdf-victoires-2010-2019-fabian-cancellara-sui",
       "indices": [
-        "FRA",
-        "2 victoires"
+        "SUI",
+        "3 victoires"
       ],
-      "affichee": "Christophe Riblon",
+      "affichee": "Fabian Cancellara",
       "alias": [
-        "Riblon"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-dan-martin-irl",
-      "indices": [
-        "IRL",
-        "2 victoires"
-      ],
-      "affichee": "Dan Martin",
-      "alias": [
-        "Martin"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-fernando-gaviria-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Fernando Gaviria",
-      "alias": [
-        "Gaviria"
+        "Cancellara"
       ]
     },
     {
@@ -393,6 +316,29 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-2010-2019-thomas-de-gendt-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Thomas De Gendt",
+      "alias": [
+        "Gendt",
+        "De Gendt"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-fernando-gaviria-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Fernando Gaviria",
+      "alias": [
+        "Gaviria"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-2010-2019-luis-leon-sanchez-esp",
       "indices": [
         "ESP",
@@ -401,6 +347,39 @@
       "affichee": "Luis León Sánchez",
       "alias": [
         "Sánchez"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-bmc-racing-usa",
+      "indices": [
+        "USA",
+        "2 victoires"
+      ],
+      "affichee": "BMC Racing",
+      "alias": [
+        "Racing"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-arnaud-demare-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-christophe-riblon-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Christophe Riblon",
+      "alias": [
+        "Riblon"
       ]
     },
     {
@@ -426,14 +405,58 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-primoz-roglic-svn",
+      "id": "velo-tdf-victoires-2010-2019-sylvain-chavanel-fra",
       "indices": [
-        "SVN",
+        "FRA",
         "2 victoires"
       ],
-      "affichee": "Primož Roglič",
+      "affichee": "Sylvain Chavanel",
       "alias": [
-        "Roglič"
+        "Chavanel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-warren-barguil-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Warren Barguil",
+      "alias": [
+        "Barguil"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-dan-martin-irl",
+      "indices": [
+        "IRL",
+        "2 victoires"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-alessandro-petacchi-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-bradley-wiggins-gbr",
+      "indices": [
+        "GBR",
+        "2 victoires"
+      ],
+      "affichee": "Bradley Wiggins",
+      "alias": [
+        "Wiggins"
       ]
     },
     {
@@ -459,103 +482,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-sylvain-chavanel-fra",
+      "id": "velo-tdf-victoires-2010-2019-primoz-roglic-svn",
       "indices": [
-        "FRA",
+        "SVN",
         "2 victoires"
       ],
-      "affichee": "Sylvain Chavanel",
+      "affichee": "Primož Roglič",
       "alias": [
-        "Chavanel"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-thomas-de-gendt-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Thomas De Gendt",
-      "alias": [
-        "Gendt",
-        "De Gendt"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-warren-barguil-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Warren Barguil",
-      "alias": [
-        "Barguil"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-alejandro-valverde-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Alejandro Valverde",
-      "alias": [
-        "Valverde"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-alexandre-vinokourov-kaz",
-      "indices": [
-        "KAZ",
-        "1 victoire"
-      ],
-      "affichee": "Alexandre Vinokourov",
-      "alias": [
-        "Vinokourov"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-alexis-vuillermoz-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Alexis Vuillermoz",
-      "alias": [
-        "Vuillermoz"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-bauke-mollema-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Bauke Mollema",
-      "alias": [
-        "Mollema"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-blel-kadri-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Blel Kadri",
-      "alias": [
-        "Kadri"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-cadel-evans-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Cadel Evans",
-      "alias": [
-        "Evans"
+        "Roglič"
       ]
     },
     {
@@ -570,114 +504,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-david-millar-gbr",
-      "indices": [
-        "GBR",
-        "1 victoire"
-      ],
-      "affichee": "David Millar",
-      "alias": [
-        "Millar"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-dylan-teuns-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Dylan Teuns",
-      "alias": [
-        "Teuns"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-elia-viviani-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Elia Viviani",
-      "alias": [
-        "Viviani"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-fabio-aru-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Fabio Aru",
-      "alias": [
-        "Aru"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-garmin-cervelo-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Garmin-Cervélo",
-      "alias": []
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-ilnur-zakarin-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Ilnur Zakarin",
-      "alias": [
-        "Zakarin"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-ion-izagirre-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Ion Izagirre",
-      "alias": [
-        "Izagirre"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-jan-bakelants-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jan Bakelants",
-      "alias": [
-        "Bakelants"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-jarlinson-pantano-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Jarlinson Pantano",
-      "alias": [
-        "Pantano"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-jelle-vanendert-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jelle Vanendert",
-      "alias": [
-        "Vanendert"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-2010-2019-john-degenkolb-ger",
       "indices": [
         "GER",
@@ -689,56 +515,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-jumbo-visma-ned",
+      "id": "velo-tdf-victoires-2010-2019-simon-geschke-ger",
       "indices": [
-        "NED",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Jumbo-Visma",
-      "alias": []
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-lars-boom-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Lars Boom",
+      "affichee": "Simon Geschke",
       "alias": [
-        "Boom"
+        "Geschke"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-lilian-calmejane-fra",
+      "id": "velo-tdf-victoires-2010-2019-cadel-evans-aus",
       "indices": [
-        "FRA",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Lilian Calmejane",
+      "affichee": "Cadel Evans",
       "alias": [
-        "Calmejane"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-maciej-bodnar-pol",
-      "indices": [
-        "POL",
-        "1 victoire"
-      ],
-      "affichee": "Maciej Bodnar",
-      "alias": [
-        "Bodnar"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-magnus-cort-nielsen-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Magnus Cort Nielsen",
-      "alias": [
-        "Nielsen"
+        "Evans"
       ]
     },
     {
@@ -753,28 +548,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-mike-teunissen-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Mike Teunissen",
-      "alias": [
-        "Teunissen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-omar-fraile-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Omar Fraile",
-      "alias": [
-        "Fraile"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-2010-2019-orica-greenedge-aus",
       "indices": [
         "AUS",
@@ -782,6 +555,61 @@
       ],
       "affichee": "Orica-GreenEDGE",
       "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-rohan-dennis-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Rohan Dennis",
+      "alias": [
+        "Dennis"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-simon-gerrans-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Simon Gerrans",
+      "alias": [
+        "Gerrans"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-dylan-teuns-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Dylan Teuns",
+      "alias": [
+        "Teuns"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-jan-bakelants-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jan Bakelants",
+      "alias": [
+        "Bakelants"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-jelle-vanendert-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jelle Vanendert",
+      "alias": [
+        "Vanendert"
+      ]
     },
     {
       "id": "velo-tdf-victoires-2010-2019-philippe-gilbert-bel",
@@ -795,14 +623,26 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-ramunas-navardauskas-ltu",
+      "id": "velo-tdf-victoires-2010-2019-wout-van-aert-bel",
       "indices": [
-        "LTU",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Ramūnas Navardauskas",
+      "affichee": "Wout van Aert",
       "alias": [
-        "Navardauskas"
+        "Aert",
+        "van Aert"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-jarlinson-pantano-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Jarlinson Pantano",
+      "alias": [
+        "Pantano"
       ]
     },
     {
@@ -817,14 +657,47 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-rohan-dennis-aus",
+      "id": "velo-tdf-victoires-2010-2019-magnus-cort-nielsen-den",
       "indices": [
-        "AUS",
+        "DEN",
         "1 victoire"
       ],
-      "affichee": "Rohan Dennis",
+      "affichee": "Magnus Cort Nielsen",
       "alias": [
-        "Dennis"
+        "Nielsen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-alejandro-valverde-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-ion-izagirre-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Ion Izagirre",
+      "alias": [
+        "Izagirre"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-omar-fraile-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Omar Fraile",
+      "alias": [
+        "Fraile"
       ]
     },
     {
@@ -850,6 +723,59 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-2010-2019-garmin-cervelo-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Garmin-Cervélo",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-tyler-farrar-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Tyler Farrar",
+      "alias": [
+        "Farrar"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-alexis-vuillermoz-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Alexis Vuillermoz",
+      "alias": [
+        "Vuillermoz"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-blel-kadri-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Blel Kadri",
+      "alias": [
+        "Kadri"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-lilian-calmejane-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Lilian Calmejane",
+      "alias": [
+        "Calmejane"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-2010-2019-sandy-casar-fra",
       "indices": [
         "FRA",
@@ -858,39 +784,6 @@
       "affichee": "Sandy Casar",
       "alias": [
         "Casar"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-sergio-paulinho-por",
-      "indices": [
-        "POR",
-        "1 victoire"
-      ],
-      "affichee": "Sérgio Paulinho",
-      "alias": [
-        "Paulinho"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-simon-gerrans-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Simon Gerrans",
-      "alias": [
-        "Gerrans"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2010-2019-simon-geschke-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Simon Geschke",
-      "alias": [
-        "Geschke"
       ]
     },
     {
@@ -905,26 +798,133 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-tyler-farrar-usa",
+      "id": "velo-tdf-victoires-2010-2019-elia-viviani-ita",
       "indices": [
-        "USA",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Tyler Farrar",
+      "affichee": "Elia Viviani",
       "alias": [
-        "Farrar"
+        "Viviani"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2010-2019-wout-van-aert-bel",
+      "id": "velo-tdf-victoires-2010-2019-fabio-aru-ita",
       "indices": [
-        "BEL",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Wout van Aert",
+      "affichee": "Fabio Aru",
       "alias": [
-        "Aert",
-        "van Aert"
+        "Aru"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-alexandre-vinokourov-kaz",
+      "indices": [
+        "KAZ",
+        "1 victoire"
+      ],
+      "affichee": "Alexandre Vinokourov",
+      "alias": [
+        "Vinokourov"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-ramunas-navardauskas-ltu",
+      "indices": [
+        "LTU",
+        "1 victoire"
+      ],
+      "affichee": "Ramūnas Navardauskas",
+      "alias": [
+        "Navardauskas"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-bauke-mollema-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-jumbo-visma-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jumbo-Visma",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-lars-boom-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Lars Boom",
+      "alias": [
+        "Boom"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-mike-teunissen-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Mike Teunissen",
+      "alias": [
+        "Teunissen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-maciej-bodnar-pol",
+      "indices": [
+        "POL",
+        "1 victoire"
+      ],
+      "affichee": "Maciej Bodnar",
+      "alias": [
+        "Bodnar"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-sergio-paulinho-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "Sérgio Paulinho",
+      "alias": [
+        "Paulinho"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-david-millar-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "David Millar",
+      "alias": [
+        "Millar"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2010-2019-ilnur-zakarin-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Ilnur Zakarin",
+      "alias": [
+        "Zakarin"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -74,6 +74,17 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-2020-2026-remco-evenepoel-bel",
+      "indices": [
+        "BEL",
+        "4 victoires"
+      ],
+      "affichee": "Remco Evenepoel",
+      "alias": [
+        "Evenepoel"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-2020-2026-jonas-vingegaard-den",
       "indices": [
         "DEN",
@@ -97,14 +108,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-remco-evenepoel-bel",
+      "id": "velo-tdf-victoires-2020-2026-mads-pedersen-den",
       "indices": [
-        "BEL",
-        "4 victoires"
+        "DEN",
+        "3 victoires"
       ],
-      "affichee": "Remco Evenepoel",
+      "affichee": "Mads Pedersen",
       "alias": [
-        "Evenepoel"
+        "Pedersen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-richard-carapaz-ecu",
+      "indices": [
+        "ECU",
+        "3 victoires"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
       ]
     },
     {
@@ -119,17 +141,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-mads-pedersen-den",
-      "indices": [
-        "DEN",
-        "3 victoires"
-      ],
-      "affichee": "Mads Pedersen",
-      "alias": [
-        "Pedersen"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-2020-2026-matej-mohoric-svn",
       "indices": [
         "SVN",
@@ -138,17 +149,6 @@
       "affichee": "Matej Mohorič",
       "alias": [
         "Mohorič"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-richard-carapaz-ecu",
-      "indices": [
-        "ECU",
-        "3 victoires"
-      ],
-      "affichee": "Richard Carapaz",
-      "alias": [
-        "Carapaz"
       ]
     },
     {
@@ -174,25 +174,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-dylan-groenewegen-ned",
+      "id": "velo-tdf-victoires-2020-2026-s-ren-kragh-andersen-den",
       "indices": [
-        "NED",
+        "DEN",
         "2 victoires"
       ],
-      "affichee": "Dylan Groenewegen",
+      "affichee": "Søren Kragh Andersen",
       "alias": [
-        "Groenewegen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-jonathan-milan-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Jonathan Milan",
-      "alias": [
-        "Milan"
+        "Andersen"
       ]
     },
     {
@@ -207,17 +196,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-micha-kwiatkowski-pol",
-      "indices": [
-        "POL",
-        "2 victoires"
-      ],
-      "affichee": "Michał Kwiatkowski",
-      "alias": [
-        "Kwiatkowski"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-2020-2026-sam-bennett-irl",
       "indices": [
         "IRL",
@@ -229,14 +207,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-s-ren-kragh-andersen-den",
+      "id": "velo-tdf-victoires-2020-2026-jonathan-milan-ita",
       "indices": [
-        "DEN",
+        "ITA",
         "2 victoires"
       ],
-      "affichee": "Søren Kragh Andersen",
+      "affichee": "Jonathan Milan",
       "alias": [
-        "Andersen"
+        "Milan"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-dylan-groenewegen-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Dylan Groenewegen",
+      "alias": [
+        "Groenewegen"
       ]
     },
     {
@@ -251,135 +240,80 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-adam-yates-gbr",
+      "id": "velo-tdf-victoires-2020-2026-micha-kwiatkowski-pol",
       "indices": [
-        "GBR",
-        "1 victoire"
+        "POL",
+        "2 victoires"
       ],
-      "affichee": "Adam Yates",
+      "affichee": "Michał Kwiatkowski",
       "alias": [
-        "Yates"
+        "Kwiatkowski"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-alexander-kristoff-nor",
+      "id": "velo-tdf-victoires-2020-2026-lennard-kamna-ger",
       "indices": [
-        "NOR",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Alexander Kristoff",
+      "affichee": "Lennard Kämna",
       "alias": [
-        "Kristoff"
+        "Kämna"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-alexey-lutsenko-kaz",
+      "id": "velo-tdf-victoires-2020-2026-nils-politt-ger",
       "indices": [
-        "KAZ",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Alexey Lutsenko",
+      "affichee": "Nils Politt",
       "alias": [
-        "Lutsenko"
+        "Politt"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-anthony-turgis-fra",
+      "id": "velo-tdf-victoires-2020-2026-jai-hindley-aus",
       "indices": [
-        "FRA",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Anthony Turgis",
+      "affichee": "Jai Hindley",
       "alias": [
-        "Turgis"
+        "Hindley"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-bauke-mollema-ned",
+      "id": "velo-tdf-victoires-2020-2026-kaden-groves-aus",
       "indices": [
-        "NED",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Bauke Mollema",
+      "affichee": "Kaden Groves",
       "alias": [
-        "Mollema"
+        "Groves"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-ben-healy-irl",
+      "id": "velo-tdf-victoires-2020-2026-michael-matthews-aus",
       "indices": [
-        "IRL",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Ben Healy",
+      "affichee": "Michael Matthews",
       "alias": [
-        "Healy"
+        "Matthews"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-bob-jungels-lux",
+      "id": "velo-tdf-victoires-2020-2026-simon-clarke-aus",
       "indices": [
-        "LUX",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Bob Jungels",
+      "affichee": "Simon Clarke",
       "alias": [
-        "Jungels"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-carlos-rodriguez-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Carlos Rodríguez",
-      "alias": [
-        "Rodríguez"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-christophe-laporte-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Christophe Laporte",
-      "alias": [
-        "Laporte"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-daniel-martinez-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Daniel Martínez",
-      "alias": [
-        "Martínez"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-dylan-teuns-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Dylan Teuns",
-      "alias": [
-        "Teuns"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-fabio-jakobsen-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Fabio Jakobsen",
-      "alias": [
-        "Jakobsen"
+        "Clarke"
       ]
     },
     {
@@ -394,6 +328,72 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-2020-2026-patrick-konrad-aut",
+      "indices": [
+        "AUT",
+        "1 victoire"
+      ],
+      "affichee": "Patrick Konrad",
+      "alias": [
+        "Konrad"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-dylan-teuns-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Dylan Teuns",
+      "alias": [
+        "Teuns"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-jordi-meeus-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jordi Meeus",
+      "alias": [
+        "Meeus"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-tim-wellens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Tim Wellens",
+      "alias": [
+        "Wellens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-victor-campenaerts-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Victor Campenaerts",
+      "alias": [
+        "Campenaerts"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-yves-lampaert-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Yves Lampaert",
+      "alias": [
+        "Lampaert"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-2020-2026-hugo-houle-can",
       "indices": [
         "CAN",
@@ -405,6 +405,72 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-2020-2026-michael-woods-can",
+      "indices": [
+        "CAN",
+        "1 victoire"
+      ],
+      "affichee": "Michael Woods",
+      "alias": [
+        "Woods"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-daniel-martinez-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Daniel Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-miguel-angel-lopez-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-kasper-asgreen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Kasper Asgreen",
+      "alias": [
+        "Asgreen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-magnus-cort-nielsen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Magnus Cort Nielsen",
+      "alias": [
+        "Nielsen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-carlos-rodriguez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Carlos Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-2020-2026-ion-izagirre-esp",
       "indices": [
         "ESP",
@@ -413,6 +479,138 @@
       "affichee": "Ion Izagirre",
       "alias": [
         "Izagirre"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-pello-bilbao-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-sepp-kuss-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-anthony-turgis-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Anthony Turgis",
+      "alias": [
+        "Turgis"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-christophe-laporte-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Christophe Laporte",
+      "alias": [
+        "Laporte"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-kevin-vauquelin-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Kévin Vauquelin",
+      "alias": [
+        "Vauquelin"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-nans-peters-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Nans Peters",
+      "alias": [
+        "Peters"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-romain-bardet-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Romain Bardet",
+      "alias": [
+        "Bardet"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-valentin-paret-peintre-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Valentin Paret-Peintre",
+      "alias": [
+        "Paret-Peintre"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-victor-lafay-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Victor Lafay",
+      "alias": [
+        "Lafay"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-ben-healy-irl",
+      "indices": [
+        "IRL",
+        "1 victoire"
+      ],
+      "affichee": "Ben Healy",
+      "alias": [
+        "Healy"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-alexey-lutsenko-kaz",
+      "indices": [
+        "KAZ",
+        "1 victoire"
+      ],
+      "affichee": "Alexey Lutsenko",
+      "alias": [
+        "Lutsenko"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-bob-jungels-lux",
+      "indices": [
+        "LUX",
+        "1 victoire"
+      ],
+      "affichee": "Bob Jungels",
+      "alias": [
+        "Jungels"
       ]
     },
     {
@@ -428,14 +626,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-jai-hindley-aus",
+      "id": "velo-tdf-victoires-2020-2026-alexander-kristoff-nor",
       "indices": [
-        "AUS",
+        "NOR",
         "1 victoire"
       ],
-      "affichee": "Jai Hindley",
+      "affichee": "Alexander Kristoff",
       "alias": [
-        "Hindley"
+        "Kristoff"
       ]
     },
     {
@@ -450,237 +648,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-jordi-meeus-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jordi Meeus",
-      "alias": [
-        "Meeus"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-kaden-groves-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Kaden Groves",
-      "alias": [
-        "Groves"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-kasper-asgreen-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Kasper Asgreen",
-      "alias": [
-        "Asgreen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-kevin-vauquelin-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Kévin Vauquelin",
-      "alias": [
-        "Vauquelin"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-lennard-kamna-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Lennard Kämna",
-      "alias": [
-        "Kämna"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-magnus-cort-nielsen-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Magnus Cort Nielsen",
-      "alias": [
-        "Nielsen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-marc-hirschi-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Marc Hirschi",
-      "alias": [
-        "Hirschi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-mauro-schmid-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Mauro Schmid",
-      "alias": [
-        "Schmid"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-michael-matthews-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Michael Matthews",
-      "alias": [
-        "Matthews"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-michael-woods-can",
-      "indices": [
-        "CAN",
-        "1 victoire"
-      ],
-      "affichee": "Michael Woods",
-      "alias": [
-        "Woods"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-miguel-angel-lopez-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Miguel Ángel López",
-      "alias": [
-        "López"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-nans-peters-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Nans Peters",
-      "alias": [
-        "Peters"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-nils-politt-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Nils Politt",
-      "alias": [
-        "Politt"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-olav-kooij-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Olav Kooij",
-      "alias": [
-        "Kooij"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-patrick-konrad-aut",
-      "indices": [
-        "AUT",
-        "1 victoire"
-      ],
-      "affichee": "Patrick Konrad",
-      "alias": [
-        "Konrad"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-pello-bilbao-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Pello Bilbao",
-      "alias": [
-        "Bilbao"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-primoz-roglic-svn",
-      "indices": [
-        "SVN",
-        "1 victoire"
-      ],
-      "affichee": "Primož Roglič",
-      "alias": [
-        "Roglič"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-romain-bardet-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Romain Bardet",
-      "alias": [
-        "Bardet"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-sepp-kuss-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Sepp Kuss",
-      "alias": [
-        "Kuss"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-simon-clarke-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Simon Clarke",
-      "alias": [
-        "Clarke"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-simon-yates-gbr",
-      "indices": [
-        "GBR",
-        "1 victoire"
-      ],
-      "affichee": "Simon Yates",
-      "alias": [
-        "Yates"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-2020-2026-s-ren-w-renskjold-nor",
       "indices": [
         "NOR",
@@ -692,58 +659,36 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-tim-wellens-bel",
+      "id": "velo-tdf-victoires-2020-2026-bauke-mollema-ned",
       "indices": [
-        "BEL",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Tim Wellens",
+      "affichee": "Bauke Mollema",
       "alias": [
-        "Wellens"
+        "Mollema"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-tom-pidcock-gbr",
+      "id": "velo-tdf-victoires-2020-2026-fabio-jakobsen-ned",
       "indices": [
-        "GBR",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Tom Pidcock",
+      "affichee": "Fabio Jakobsen",
       "alias": [
-        "Pidcock"
+        "Jakobsen"
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-valentin-paret-peintre-fra",
+      "id": "velo-tdf-victoires-2020-2026-olav-kooij-ned",
       "indices": [
-        "FRA",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Valentin Paret-Peintre",
+      "affichee": "Olav Kooij",
       "alias": [
-        "Paret-Peintre"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-victor-campenaerts-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Victor Campenaerts",
-      "alias": [
-        "Campenaerts"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-2020-2026-victor-lafay-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Victor Lafay",
-      "alias": [
-        "Lafay"
+        "Kooij"
       ]
     },
     {
@@ -769,14 +714,69 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-2020-2026-yves-lampaert-bel",
+      "id": "velo-tdf-victoires-2020-2026-adam-yates-gbr",
       "indices": [
-        "BEL",
+        "GBR",
         "1 victoire"
       ],
-      "affichee": "Yves Lampaert",
+      "affichee": "Adam Yates",
       "alias": [
-        "Lampaert"
+        "Yates"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-simon-yates-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-tom-pidcock-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Tom Pidcock",
+      "alias": [
+        "Pidcock"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-primoz-roglic-svn",
+      "indices": [
+        "SVN",
+        "1 victoire"
+      ],
+      "affichee": "Primož Roglič",
+      "alias": [
+        "Roglič"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-marc-hirschi-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Marc Hirschi",
+      "alias": [
+        "Hirschi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-2020-2026-mauro-schmid-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Mauro Schmid",
+      "alias": [
+        "Schmid"
       ]
     }
   ],

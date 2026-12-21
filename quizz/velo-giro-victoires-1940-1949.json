@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -194,6 +194,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1940-1949-desire-keteleer-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Désiré Keteleer",
+      "alias": [
+        "Keteleer"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1940-1949-aldo-baito-ita",
       "indices": [
         "ITA",
@@ -235,17 +246,6 @@
       "affichee": "Bruno Pasquini",
       "alias": [
         "Pasquini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1940-1949-desire-keteleer-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Désiré Keteleer",
-      "alias": [
-        "Keteleer"
       ]
     },
     {

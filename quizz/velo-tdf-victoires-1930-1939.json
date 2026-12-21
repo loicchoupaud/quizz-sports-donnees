@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -41,17 +41,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-andre-leducq-fra",
-      "indices": [
-        "FRA",
-        "12 victoires"
-      ],
-      "affichee": "André Leducq",
-      "alias": [
-        "Leducq"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-jean-aerts-bel",
       "indices": [
         "BEL",
@@ -60,6 +49,17 @@
       "affichee": "Jean Aerts",
       "alias": [
         "Aerts"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-andre-leducq-fra",
+      "indices": [
+        "FRA",
+        "12 victoires"
+      ],
+      "affichee": "André Leducq",
+      "alias": [
+        "Leducq"
       ]
     },
     {
@@ -97,17 +97,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-roger-lapebie-fra",
-      "indices": [
-        "FRA",
-        "9 victoires"
-      ],
-      "affichee": "Roger Lapébie",
-      "alias": [
-        "Lapébie"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-sylvere-maes-bel",
       "indices": [
         "BEL",
@@ -116,6 +105,17 @@
       "affichee": "Sylvère Maes",
       "alias": [
         "Maes"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-roger-lapebie-fra",
+      "indices": [
+        "FRA",
+        "9 victoires"
+      ],
+      "affichee": "Roger Lapébie",
+      "alias": [
+        "Lapébie"
       ]
     },
     {
@@ -141,17 +141,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-antonin-magne-fra",
-      "indices": [
-        "FRA",
-        "6 victoires"
-      ],
-      "affichee": "Antonin Magne",
-      "alias": [
-        "Magne"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-felicien-vervaecke-bel",
       "indices": [
         "BEL",
@@ -171,6 +160,17 @@
       "affichee": "Marcel Kint",
       "alias": [
         "Kint"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-antonin-magne-fra",
+      "indices": [
+        "FRA",
+        "6 victoires"
+      ],
+      "affichee": "Antonin Magne",
+      "alias": [
+        "Magne"
       ]
     },
     {
@@ -196,14 +196,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-francesco-camusso-ita",
+      "id": "velo-tdf-victoires-1930-1939-max-bulla-aut",
       "indices": [
-        "ITA",
+        "AUT",
         "3 victoires"
       ],
-      "affichee": "Francesco Camusso",
+      "affichee": "Max Bulla",
       "alias": [
-        "Camusso"
+        "Bulla"
       ]
     },
     {
@@ -218,17 +218,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-gino-bartali-ita",
-      "indices": [
-        "ITA",
-        "3 victoires"
-      ],
-      "affichee": "Gino Bartali",
-      "alias": [
-        "Bartali"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-jean-frechaut-fra",
       "indices": [
         "FRA",
@@ -240,81 +229,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-max-bulla-aut",
+      "id": "velo-tdf-victoires-1930-1939-francesco-camusso-ita",
       "indices": [
-        "AUT",
+        "ITA",
         "3 victoires"
       ],
-      "affichee": "Max Bulla",
+      "affichee": "Francesco Camusso",
       "alias": [
-        "Bulla"
+        "Camusso"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-alfred-hamerlinck-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Alfred Hamerlinck",
-      "alias": [
-        "Hamerlinck"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-alfredo-binda-ita",
+      "id": "velo-tdf-victoires-1930-1939-gino-bartali-ita",
       "indices": [
         "ITA",
-        "2 victoires"
+        "3 victoires"
       ],
-      "affichee": "Alfredo Binda",
+      "affichee": "Gino Bartali",
       "alias": [
-        "Binda"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-ambrogio-morelli-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Ambrogio Morelli",
-      "alias": [
-        "Morelli"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-amedee-fournier-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Amédée Fournier",
-      "alias": [
-        "Fournier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-antoon-van-schendel-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Antoon van Schendel",
-      "alias": [
-        "Schendel",
-        "van Schendel"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-edward-vissers-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Edward Vissers",
-      "alias": [
-        "Vissers"
+        "Bartali"
       ]
     },
     {
@@ -329,25 +262,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-fabien-galateau-fra",
+      "id": "velo-tdf-victoires-1930-1939-alfred-hamerlinck-bel",
       "indices": [
-        "FRA",
+        "BEL",
         "2 victoires"
       ],
-      "affichee": "Fabien Galateau",
+      "affichee": "Alfred Hamerlinck",
       "alias": [
-        "Galateau"
+        "Hamerlinck"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-francois-neuens-lux",
+      "id": "velo-tdf-victoires-1930-1939-edward-vissers-bel",
       "indices": [
-        "LUX",
+        "BEL",
         "2 victoires"
       ],
-      "affichee": "François Neuens",
+      "affichee": "Edward Vissers",
       "alias": [
-        "Neuens"
+        "Vissers"
       ]
     },
     {
@@ -373,28 +306,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-glauco-servadei-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Glauco Servadei",
-      "alias": [
-        "Servadei"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-jean-majerus-lux",
-      "indices": [
-        "LUX",
-        "2 victoires"
-      ],
-      "affichee": "Jean Majerus",
-      "alias": [
-        "Majerus"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-jef-demuysere-bel",
       "indices": [
         "BEL",
@@ -406,17 +317,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-leo-amberg-sui",
-      "indices": [
-        "SUI",
-        "2 victoires"
-      ],
-      "affichee": "Léo Amberg",
-      "alias": [
-        "Amberg"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-leon-louyet-bel",
       "indices": [
         "BEL",
@@ -425,6 +325,28 @@
       "affichee": "Léon Louyet",
       "alias": [
         "Louyet"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-amedee-fournier-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Amédée Fournier",
+      "alias": [
+        "Fournier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-fabien-galateau-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Fabien Galateau",
+      "alias": [
+        "Galateau"
       ]
     },
     {
@@ -494,6 +416,73 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1930-1939-alfredo-binda-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Alfredo Binda",
+      "alias": [
+        "Binda"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-ambrogio-morelli-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Ambrogio Morelli",
+      "alias": [
+        "Morelli"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-glauco-servadei-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Glauco Servadei",
+      "alias": [
+        "Servadei"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-francois-neuens-lux",
+      "indices": [
+        "LUX",
+        "2 victoires"
+      ],
+      "affichee": "François Neuens",
+      "alias": [
+        "Neuens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-jean-majerus-lux",
+      "indices": [
+        "LUX",
+        "2 victoires"
+      ],
+      "affichee": "Jean Majerus",
+      "alias": [
+        "Majerus"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-antoon-van-schendel-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Antoon van Schendel",
+      "alias": [
+        "Schendel",
+        "van Schendel"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1930-1939-theofiel-middelkamp-ned",
       "indices": [
         "NED",
@@ -502,6 +491,50 @@
       "affichee": "Theofiel Middelkamp",
       "alias": [
         "Middelkamp"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-leo-amberg-sui",
+      "indices": [
+        "SUI",
+        "2 victoires"
+      ],
+      "affichee": "Léo Amberg",
+      "alias": [
+        "Amberg"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-kurt-stopel-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Kurt Stöpel",
+      "alias": [
+        "Stöpel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-otto-weckerling-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Otto Weckerling",
+      "alias": [
+        "Weckerling"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-willi-oberbeck-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Willi Oberbeck",
+      "alias": [
+        "Oberbeck"
       ]
     },
     {
@@ -516,17 +549,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-adriano-vignoli-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Adriano Vignoli",
-      "alias": [
-        "Vignoli"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-alfons-schepers-bel",
       "indices": [
         "BEL",
@@ -535,6 +557,127 @@
       "affichee": "Alfons Schepers",
       "alias": [
         "Schepers"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-emile-masson-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Émile Masson",
+      "alias": [
+        "Masson"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-francois-neuville-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "François Neuville",
+      "alias": [
+        "Neuville"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-georges-ronsse-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Georges Ronsse",
+      "alias": [
+        "Ronsse"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-gustaaf-deloor-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Gustaaf Deloor",
+      "alias": [
+        "Deloor"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-gustave-danneels-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Gustave Danneels",
+      "alias": [
+        "Danneels"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-lucien-storme-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Lucien Storme",
+      "alias": [
+        "Storme"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-omer-taverne-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Omer Taverne",
+      "alias": [
+        "Taverne"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-robert-wierinckx-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Robert Wierinckx",
+      "alias": [
+        "Wierinckx"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-federico-ezquerra-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Federico Ezquerra",
+      "alias": [
+        "Ezquerra"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-julian-berrendero-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Julián Berrendero",
+      "alias": [
+        "Berrendero"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-mariano-canardo-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Mariano Cañardo",
+      "alias": [
+        "Cañardo"
       ]
     },
     {
@@ -571,28 +714,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-antonio-pesenti-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Antonio Pesenti",
-      "alias": [
-        "Pesenti"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-arsene-mersch-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Arsène Mersch",
-      "alias": [
-        "Mersch"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-dante-gianello-fra",
       "indices": [
         "FRA",
@@ -626,61 +747,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-emile-masson-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Émile Masson",
-      "alias": [
-        "Masson"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-ettore-meini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Ettore Meini",
-      "alias": [
-        "Meini"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-eugenio-gestri-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Eugenio Gestri",
-      "alias": [
-        "Gestri"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-fabio-battesini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Fabio Battesini",
-      "alias": [
-        "Battesini"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-federico-ezquerra-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Federico Ezquerra",
-      "alias": [
-        "Ezquerra"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-fernand-cornez-fra",
       "indices": [
         "FRA",
@@ -689,72 +755,6 @@
       "affichee": "Fernand Cornez",
       "alias": [
         "Cornez"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-francois-neuville-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "François Neuville",
-      "alias": [
-        "Neuville"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-georges-ronsse-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Georges Ronsse",
-      "alias": [
-        "Ronsse"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-gerrit-schulte-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Gerrit Schulte",
-      "alias": [
-        "Schulte"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-giuseppe-martano-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Giuseppe Martano",
-      "alias": [
-        "Martano"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-gustaaf-deloor-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Gustaaf Deloor",
-      "alias": [
-        "Deloor"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-gustave-danneels-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Gustave Danneels",
-      "alias": [
-        "Danneels"
       ]
     },
     {
@@ -791,28 +791,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-jules-rossi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Jules Rossi",
-      "alias": [
-        "Rossi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-julian-berrendero-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Julián Berrendero",
-      "alias": [
-        "Berrendero"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-julien-moineau-fra",
       "indices": [
         "FRA",
@@ -821,28 +799,6 @@
       "affichee": "Julien Moineau",
       "alias": [
         "Moineau"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-karl-litschi-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Karl Litschi",
-      "alias": [
-        "Litschi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-kurt-stopel-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Kurt Stöpel",
-      "alias": [
-        "Stöpel"
       ]
     },
     {
@@ -868,83 +824,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-lucien-storme-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Lucien Storme",
-      "alias": [
-        "Storme"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-mariano-canardo-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Mariano Cañardo",
-      "alias": [
-        "Cañardo"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-mathias-clemens-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Mathias Clemens",
-      "alias": [
-        "Clemens"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-michele-orecchia-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Michele Orecchia",
-      "alias": [
-        "Orecchia"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-omer-taverne-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Omer Taverne",
-      "alias": [
-        "Taverne"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-otto-weckerling-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Otto Weckerling",
-      "alias": [
-        "Weckerling"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-paul-egli-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Paul Egli",
-      "alias": [
-        "Egli"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-pierre-gallien-fra",
       "indices": [
         "FRA",
@@ -967,28 +846,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-rene-pedroli-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "René Pedroli",
-      "alias": [
-        "Pedroli"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1930-1939-robert-wierinckx-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Robert Wierinckx",
-      "alias": [
-        "Wierinckx"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1930-1939-sauveur-ducazeaux-fra",
       "indices": [
         "FRA",
@@ -997,6 +854,94 @@
       "affichee": "Sauveur Ducazeaux",
       "alias": [
         "Ducazeaux"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-adriano-vignoli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Adriano Vignoli",
+      "alias": [
+        "Vignoli"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-antonio-pesenti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Pesenti",
+      "alias": [
+        "Pesenti"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-ettore-meini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ettore Meini",
+      "alias": [
+        "Meini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-eugenio-gestri-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Eugenio Gestri",
+      "alias": [
+        "Gestri"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-fabio-battesini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Fabio Battesini",
+      "alias": [
+        "Battesini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-giuseppe-martano-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giuseppe Martano",
+      "alias": [
+        "Martano"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-jules-rossi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Jules Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-michele-orecchia-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Michele Orecchia",
+      "alias": [
+        "Orecchia"
       ]
     },
     {
@@ -1022,14 +967,69 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1930-1939-willi-oberbeck-ger",
+      "id": "velo-tdf-victoires-1930-1939-arsene-mersch-lux",
       "indices": [
-        "GER",
+        "LUX",
         "1 victoire"
       ],
-      "affichee": "Willi Oberbeck",
+      "affichee": "Arsène Mersch",
       "alias": [
-        "Oberbeck"
+        "Mersch"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-mathias-clemens-lux",
+      "indices": [
+        "LUX",
+        "1 victoire"
+      ],
+      "affichee": "Mathias Clemens",
+      "alias": [
+        "Clemens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-gerrit-schulte-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Gerrit Schulte",
+      "alias": [
+        "Schulte"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-karl-litschi-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Karl Litschi",
+      "alias": [
+        "Litschi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-paul-egli-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Paul Egli",
+      "alias": [
+        "Egli"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1930-1939-rene-pedroli-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "René Pedroli",
+      "alias": [
+        "Pedroli"
       ]
     }
   ],

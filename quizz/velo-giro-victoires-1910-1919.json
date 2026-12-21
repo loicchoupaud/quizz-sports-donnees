@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -139,6 +139,28 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1910-1919-jean-baptiste-dortignacq-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-Baptiste Dortignacq",
+      "alias": [
+        "Dortignacq"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1910-1919-lucien-petit-breton-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Lucien Petit-Breton",
+      "alias": [
+        "Petit-Breton"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1910-1919-alfonso-calzolari-ita",
       "indices": [
         "ITA",
@@ -249,17 +271,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1910-1919-jean-baptiste-dortignacq-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-Baptiste Dortignacq",
-      "alias": [
-        "Dortignacq"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1910-1919-lauro-bordin-gerbi-ita",
       "indices": [
         "ITA",
@@ -268,17 +279,6 @@
       "affichee": "Lauro Bordin (Gerbi)",
       "alias": [
         "(Gerbi)"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1910-1919-lucien-petit-breton-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Lucien Petit-Breton",
-      "alias": [
-        "Petit-Breton"
       ]
     },
     {
@@ -293,17 +293,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1910-1919-oscar-egg-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Oscar Egg",
-      "alias": [
-        "Egg"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1910-1919-vincenzo-borgarello-ita",
       "indices": [
         "ITA",
@@ -312,6 +301,17 @@
       "affichee": "Vincenzo Borgarello",
       "alias": [
         "Borgarello"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1910-1919-oscar-egg-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Oscar Egg",
+      "alias": [
+        "Egg"
       ]
     }
   ],

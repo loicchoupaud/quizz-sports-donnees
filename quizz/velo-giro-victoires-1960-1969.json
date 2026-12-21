@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -129,6 +129,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1960-1969-rudi-altig-ger",
+      "indices": [
+        "GER",
+        "4 victoires"
+      ],
+      "affichee": "Rudi Altig",
+      "alias": [
+        "Altig"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1960-1969-angelino-soler-esp",
       "indices": [
         "ESP",
@@ -137,17 +148,6 @@
       "affichee": "Angelino Soler",
       "alias": [
         "Soler"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-dino-zandegu-ita",
-      "indices": [
-        "ITA",
-        "4 victoires"
-      ],
-      "affichee": "Dino Zandegù",
-      "alias": [
-        "Zandegù"
       ]
     },
     {
@@ -162,6 +162,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1960-1969-dino-zandegu-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Dino Zandegù",
+      "alias": [
+        "Zandegù"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1960-1969-raffaele-marcoli-ita",
       "indices": [
         "ITA",
@@ -173,14 +184,47 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-rudi-altig-ger",
+      "id": "velo-giro-victoires-1960-1969-guido-reybrouck-bel",
       "indices": [
-        "GER",
-        "4 victoires"
+        "BEL",
+        "3 victoires"
       ],
-      "affichee": "Rudi Altig",
+      "affichee": "Guido Reybrouck",
       "alias": [
-        "Altig"
+        "Reybrouck"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-willy-planckaert-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Willy Planckaert",
+      "alias": [
+        "Planckaert"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-willy-schroeders-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Willy Schroeders",
+      "alias": [
+        "Schroeders"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-jacques-anquetil-fra",
+      "indices": [
+        "FRA",
+        "3 victoires"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
       ]
     },
     {
@@ -228,17 +272,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-guido-reybrouck-bel",
-      "indices": [
-        "BEL",
-        "3 victoires"
-      ],
-      "affichee": "Guido Reybrouck",
-      "alias": [
-        "Reybrouck"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-italo-zilioli-ita",
       "indices": [
         "ITA",
@@ -250,17 +283,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-jacques-anquetil-fra",
-      "indices": [
-        "FRA",
-        "3 victoires"
-      ],
-      "affichee": "Jacques Anquetil",
-      "alias": [
-        "Anquetil"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-nino-defilippis-ita",
       "indices": [
         "ITA",
@@ -269,28 +291,6 @@
       "affichee": "Nino Defilippis",
       "alias": [
         "Defilippis"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-willy-planckaert-bel",
-      "indices": [
-        "BEL",
-        "3 victoires"
-      ],
-      "affichee": "Willy Planckaert",
-      "alias": [
-        "Planckaert"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-willy-schroeders-bel",
-      "indices": [
-        "BEL",
-        "3 victoires"
-      ],
-      "affichee": "Willy Schroeders",
-      "alias": [
-        "Schroeders"
       ]
     },
     {
@@ -306,6 +306,39 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1960-1969-emile-daems-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Emile Daems",
+      "alias": [
+        "Daems"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-ole-ritter-den",
+      "indices": [
+        "DEN",
+        "2 victoires"
+      ],
+      "affichee": "Ole Ritter",
+      "alias": [
+        "Ritter"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-jean-stablinski-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Jean Stablinski",
+      "alias": [
+        "Stablinski"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1960-1969-antonio-bailetti-ita",
       "indices": [
         "ITA",
@@ -317,17 +350,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-charly-gaul-lux",
-      "indices": [
-        "LUX",
-        "2 victoires"
-      ],
-      "affichee": "Charly Gaul",
-      "alias": [
-        "Gaul"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-dino-bruni-ita",
       "indices": [
         "ITA",
@@ -336,17 +358,6 @@
       "affichee": "Dino Bruni",
       "alias": [
         "Bruni"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-emile-daems-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Emile Daems",
-      "alias": [
-        "Daems"
       ]
     },
     {
@@ -383,17 +394,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-jean-stablinski-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Jean Stablinski",
-      "alias": [
-        "Stablinski"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-marcello-mugnaini-ita",
       "indices": [
         "ITA",
@@ -402,17 +402,6 @@
       "affichee": "Marcello Mugnaini",
       "alias": [
         "Mugnaini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-ole-ritter-den",
-      "indices": [
-        "DEN",
-        "2 victoires"
-      ],
-      "affichee": "Ole Ritter",
-      "alias": [
-        "Ritter"
       ]
     },
     {
@@ -435,6 +424,238 @@
       "affichee": "Renato Giusti",
       "alias": [
         "Giusti"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-charly-gaul-lux",
+      "indices": [
+        "LUX",
+        "2 victoires"
+      ],
+      "affichee": "Charly Gaul",
+      "alias": [
+        "Gaul"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-willi-altig-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Willi Altig",
+      "alias": [
+        "Altig"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-armand-desmet-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Armand Desmet",
+      "alias": [
+        "Desmet"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-edward-sels-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Edward Sels",
+      "alias": [
+        "Sels"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-frans-brands-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Frans Brands",
+      "alias": [
+        "Brands"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-georges-vandenberghe-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Georges Vandenberghe",
+      "alias": [
+        "Vandenberghe"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-louis-proost-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Louis Proost",
+      "alias": [
+        "Proost"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-walter-boucquet-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Walter Boucquet",
+      "alias": [
+        "Boucquet"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-antonio-gomez-del-moral-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Gómez del Moral",
+      "alias": [
+        "Moral",
+        "del Moral"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-antonio-suarez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-aurelio-gonzalez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Aurelio González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-francisco-gabica-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Francisco Gabica",
+      "alias": [
+        "Gabica"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-jaime-alomar-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Jaime Alomar",
+      "alias": [
+        "Alomar"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-jose-antonio-momene-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Antonio Momeñe",
+      "alias": [
+        "Momeñe"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-luis-pedro-santamarina-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Luis Pedro Santamarina",
+      "alias": [
+        "Santamarina"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-salvador-botella-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Salvador Botella",
+      "alias": [
+        "Botella"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-andre-darrigade-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "André Darrigade",
+      "alias": [
+        "Darrigade"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-charly-grosskost-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Charly Grosskost",
+      "alias": [
+        "Grosskost"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-jacques-anquetil-miguel-poblet-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jacques Anquetil / Miguel Poblet",
+      "alias": [
+        "Poblet"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-joseph-carrara-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Joseph Carrara",
+      "alias": [
+        "Carrara"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-seamus-elliott-irl",
+      "indices": [
+        "IRL",
+        "1 victoire"
+      ],
+      "affichee": "Seamus Elliott",
+      "alias": [
+        "Elliott"
       ]
     },
     {
@@ -482,51 +703,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-andre-darrigade-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "André Darrigade",
-      "alias": [
-        "Darrigade"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-antonio-gomez-del-moral-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Antonio Gómez del Moral",
-      "alias": [
-        "Moral",
-        "del Moral"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-antonio-suarez-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Antonio Suárez",
-      "alias": [
-        "Suárez"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-armand-desmet-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Armand Desmet",
-      "alias": [
-        "Desmet"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-armando-pellegrini-ita",
       "indices": [
         "ITA",
@@ -571,17 +747,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-aurelio-gonzalez-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Aurelio González",
-      "alias": [
-        "González"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-carlo-chiappano-ita",
       "indices": [
         "ITA",
@@ -590,28 +755,6 @@
       "affichee": "Carlo Chiappano",
       "alias": [
         "Chiappano"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-cees-lute-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Cees Lute",
-      "alias": [
-        "Lute"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-charly-grosskost-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Charly Grosskost",
-      "alias": [
-        "Grosskost"
       ]
     },
     {
@@ -670,17 +813,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-edward-sels-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Edward Sels",
-      "alias": [
-        "Sels"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-emilio-casalini-ita",
       "indices": [
         "ITA",
@@ -689,17 +821,6 @@
       "affichee": "Emilio Casalini",
       "alias": [
         "Casalini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-francisco-gabica-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Francisco Gabica",
-      "alias": [
-        "Gabica"
       ]
     },
     {
@@ -722,28 +843,6 @@
       "affichee": "Franco Magnani",
       "alias": [
         "Magnani"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-frans-brands-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Frans Brands",
-      "alias": [
-        "Brands"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-georges-vandenberghe-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Georges Vandenberghe",
-      "alias": [
-        "Vandenberghe"
       ]
     },
     {
@@ -802,61 +901,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-huub-zilverberg-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Huub Zilverberg",
-      "alias": [
-        "Zilverberg"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-jacques-anquetil-miguel-poblet-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jacques Anquetil / Miguel Poblet",
-      "alias": [
-        "Poblet"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-jaime-alomar-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Jaime Alomar",
-      "alias": [
-        "Alomar"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-jose-antonio-momene-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "José Antonio Momeñe",
-      "alias": [
-        "Momeñe"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-joseph-carrara-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Joseph Carrara",
-      "alias": [
-        "Carrara"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-lino-farisato-ita",
       "indices": [
         "ITA",
@@ -865,17 +909,6 @@
       "affichee": "Lino Farisato",
       "alias": [
         "Farisato"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-louis-proost-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Louis Proost",
-      "alias": [
-        "Proost"
       ]
     },
     {
@@ -923,17 +956,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-luis-pedro-santamarina-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Luis Pedro Santamarina",
-      "alias": [
-        "Santamarina"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-marino-vigna-ita",
       "indices": [
         "ITA",
@@ -953,18 +975,6 @@
       "affichee": "Oreste Magni",
       "alias": [
         "Magni"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-piet-van-est-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Piet van Est",
-      "alias": [
-        "Est",
-        "van Est"
       ]
     },
     {
@@ -1001,17 +1011,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-rene-binggeli-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "René Binggeli",
-      "alias": [
-        "Binggeli"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-roberto-ballini-ita",
       "indices": [
         "ITA",
@@ -1034,17 +1033,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-rolf-maurer-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Rolf Maurer",
-      "alias": [
-        "Maurer"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-romeo-venturelli-ita",
       "indices": [
         "ITA",
@@ -1053,28 +1041,6 @@
       "affichee": "Romeo Venturelli",
       "alias": [
         "Venturelli"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-salvador-botella-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Salvador Botella",
-      "alias": [
-        "Botella"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1960-1969-seamus-elliott-irl",
-      "indices": [
-        "IRL",
-        "1 victoire"
-      ],
-      "affichee": "Seamus Elliott",
-      "alias": [
-        "Elliott"
       ]
     },
     {
@@ -1111,17 +1077,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-vincent-denson-gbr",
-      "indices": [
-        "GBR",
-        "1 victoire"
-      ],
-      "affichee": "Vincent Denson",
-      "alias": [
-        "Denson"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1960-1969-vincenzo-meco-ita",
       "indices": [
         "ITA",
@@ -1133,25 +1088,70 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-walter-boucquet-bel",
+      "id": "velo-giro-victoires-1960-1969-cees-lute-ned",
       "indices": [
-        "BEL",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Walter Boucquet",
+      "affichee": "Cees Lute",
       "alias": [
-        "Boucquet"
+        "Lute"
       ]
     },
     {
-      "id": "velo-giro-victoires-1960-1969-willi-altig-ger",
+      "id": "velo-giro-victoires-1960-1969-huub-zilverberg-ned",
       "indices": [
-        "GER",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Willi Altig",
+      "affichee": "Huub Zilverberg",
       "alias": [
-        "Altig"
+        "Zilverberg"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-piet-van-est-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Piet van Est",
+      "alias": [
+        "Est",
+        "van Est"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-vincent-denson-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Vincent Denson",
+      "alias": [
+        "Denson"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-rene-binggeli-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "René Binggeli",
+      "alias": [
+        "Binggeli"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1960-1969-rolf-maurer-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Rolf Maurer",
+      "alias": [
+        "Maurer"
       ]
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -63,14 +63,15 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-franco-bitossi-ita",
+      "id": "velo-giro-victoires-1970-1979-rik-van-linden-bel",
       "indices": [
-        "ITA",
+        "BEL",
         "9 victoires"
       ],
-      "affichee": "Franco Bitossi",
+      "affichee": "Rik Van Linden",
       "alias": [
-        "Bitossi"
+        "Linden",
+        "Van Linden"
       ]
     },
     {
@@ -85,6 +86,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1970-1979-franco-bitossi-ita",
+      "indices": [
+        "ITA",
+        "9 victoires"
+      ],
+      "affichee": "Franco Bitossi",
+      "alias": [
+        "Bitossi"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1970-1979-marino-basso-ita",
       "indices": [
         "ITA",
@@ -96,15 +108,14 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-rik-van-linden-bel",
+      "id": "velo-giro-victoires-1970-1979-freddy-maertens-bel",
       "indices": [
         "BEL",
-        "9 victoires"
+        "7 victoires"
       ],
-      "affichee": "Rik Van Linden",
+      "affichee": "Freddy Maertens",
       "alias": [
-        "Linden",
-        "Van Linden"
+        "Maertens"
       ]
     },
     {
@@ -116,17 +127,6 @@
       "affichee": "Enrico Paolini",
       "alias": [
         "Paolini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-freddy-maertens-bel",
-      "indices": [
-        "BEL",
-        "7 victoires"
-      ],
-      "affichee": "Freddy Maertens",
-      "alias": [
-        "Maertens"
       ]
     },
     {
@@ -218,14 +218,70 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-bernt-johansson-swe",
+      "id": "velo-giro-victoires-1970-1979-dietrich-thurau-ger",
       "indices": [
-        "SWE",
+        "GER",
         "2 victoires"
       ],
-      "affichee": "Bernt Johansson",
+      "affichee": "Dietrich Thurau",
       "alias": [
-        "Johansson"
+        "Thurau"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-johan-de-muynck-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Johan De Muynck",
+      "alias": [
+        "Muynck",
+        "De Muynck"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-marc-demeyer-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Marc Demeyer",
+      "alias": [
+        "Demeyer"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-martin-emilio-rodriguez-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Martín Emilio Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-domingo-perurena-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Domingo Perurena",
+      "alias": [
+        "Perurena"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-miguel-maria-lasa-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Miguel María Lasa",
+      "alias": [
+        "Lasa"
       ]
     },
     {
@@ -240,17 +296,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-dietrich-thurau-ger",
-      "indices": [
-        "GER",
-        "2 victoires"
-      ],
-      "affichee": "Dietrich Thurau",
-      "alias": [
-        "Thurau"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-dino-zandegu-ita",
       "indices": [
         "ITA",
@@ -259,17 +304,6 @@
       "affichee": "Dino Zandegù",
       "alias": [
         "Zandegù"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-domingo-perurena-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Domingo Perurena",
-      "alias": [
-        "Perurena"
       ]
     },
     {
@@ -339,18 +373,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-johan-de-muynck-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Johan De Muynck",
-      "alias": [
-        "Muynck",
-        "De Muynck"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-luciano-borgognoni-ita",
       "indices": [
         "ITA",
@@ -362,17 +384,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-marc-demeyer-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Marc Demeyer",
-      "alias": [
-        "Demeyer"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-mario-beccia-ita",
       "indices": [
         "ITA",
@@ -381,28 +392,6 @@
       "affichee": "Mario Beccia",
       "alias": [
         "Beccia"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-martin-emilio-rodriguez-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Martín Emilio Rodríguez",
-      "alias": [
-        "Rodríguez"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-miguel-maria-lasa-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Miguel María Lasa",
-      "alias": [
-        "Lasa"
       ]
     },
     {
@@ -450,6 +439,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1970-1979-bernt-johansson-swe",
+      "indices": [
+        "SWE",
+        "2 victoires"
+      ],
+      "affichee": "Bernt Johansson",
+      "alias": [
+        "Johansson"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1970-1979-alan-van-heerden-rsa",
       "indices": [
         "RSA",
@@ -474,14 +474,104 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-amilcare-sgalbazzi-ita",
+      "id": "velo-giro-victoires-1970-1979-eddy-merckx-roger-swerts-bel",
       "indices": [
-        "ITA",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Amilcare Sgalbazzi",
+      "affichee": "Eddy Merckx / Roger Swerts",
       "alias": [
-        "Sgalbazzi"
+        "Swerts"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-gustave-van-roosbroeck-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Gustave Van Roosbroeck",
+      "alias": [
+        "Roosbroeck",
+        "Van Roosbroeck"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-joseph-bruyere-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Joseph Bruyère",
+      "alias": [
+        "Bruyère"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-michel-pollentier-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Michel Pollentier",
+      "alias": [
+        "Pollentier"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-roger-swerts-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Roger Swerts",
+      "alias": [
+        "Swerts"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-ronny-de-witte-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Ronny De Witte",
+      "alias": [
+        "Witte",
+        "De Witte"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-walter-godefroot-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Walter Godefroot",
+      "alias": [
+        "Godefroot"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-wilfried-reybrouck-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Wilfried Reybrouck",
+      "alias": [
+        "Reybrouck"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-ole-ritter-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Ole Ritter",
+      "alias": [
+        "Ritter"
       ]
     },
     {
@@ -507,6 +597,50 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1970-1979-francisco-galdos-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Francisco Galdós",
+      "alias": [
+        "Galdós"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-santiago-lazcano-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Santiago Lazcano",
+      "alias": [
+        "Lazcano"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-vicente-lopez-carril-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Vicente López Carril",
+      "alias": [
+        "Carril"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-amilcare-sgalbazzi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Amilcare Sgalbazzi",
+      "alias": [
+        "Sgalbazzi"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1970-1979-attilio-benfatto-ita",
       "indices": [
         "ITA",
@@ -515,17 +649,6 @@
       "affichee": "Attilio Benfatto",
       "alias": [
         "Benfatto"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-bruno-wolfer-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Bruno Wolfer",
-      "alias": [
-        "Wolfer"
       ]
     },
     {
@@ -573,17 +696,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-eddy-merckx-roger-swerts-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Eddy Merckx / Roger Swerts",
-      "alias": [
-        "Swerts"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-fausto-bertoglio-ita",
       "indices": [
         "ITA",
@@ -592,28 +704,6 @@
       "affichee": "Fausto Bertoglio",
       "alias": [
         "Bertoglio"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-francisco-galdos-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Francisco Galdós",
-      "alias": [
-        "Galdós"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-gerben-karstens-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Gerben Karstens",
-      "alias": [
-        "Karstens"
       ]
     },
     {
@@ -639,17 +729,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-gosta-pettersson-swe",
-      "indices": [
-        "SWE",
-        "1 victoire"
-      ],
-      "affichee": "Gösta Pettersson",
-      "alias": [
-        "Pettersson"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-guerrino-tosello-ita",
       "indices": [
         "ITA",
@@ -658,29 +737,6 @@
       "affichee": "Guerrino Tosello",
       "alias": [
         "Tosello"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-gustave-van-roosbroeck-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Gustave Van Roosbroeck",
-      "alias": [
-        "Roosbroeck",
-        "Van Roosbroeck"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-joseph-bruyere-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Joseph Bruyère",
-      "alias": [
-        "Bruyère"
       ]
     },
     {
@@ -728,28 +784,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-michel-pollentier-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Michel Pollentier",
-      "alias": [
-        "Pollentier"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-ole-ritter-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Ole Ritter",
-      "alias": [
-        "Ritter"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-paolo-rosola-ita",
       "indices": [
         "ITA",
@@ -794,17 +828,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-roger-swerts-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Roger Swerts",
-      "alias": [
-        "Swerts"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-romano-tumellero-ita",
       "indices": [
         "ITA",
@@ -816,18 +839,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-ronny-de-witte-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Ronny De Witte",
-      "alias": [
-        "Witte",
-        "De Witte"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-salvarani-ita",
       "indices": [
         "ITA",
@@ -835,17 +846,6 @@
       ],
       "affichee": "Salvarani",
       "alias": []
-    },
-    {
-      "id": "velo-giro-victoires-1970-1979-santiago-lazcano-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Santiago Lazcano",
-      "alias": [
-        "Lazcano"
-      ]
     },
     {
       "id": "velo-giro-victoires-1970-1979-sigfrido-fontanelli-ita",
@@ -870,17 +870,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-vicente-lopez-carril-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Vicente López Carril",
-      "alias": [
-        "Carril"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1970-1979-vittorio-algeri-ita",
       "indices": [
         "ITA",
@@ -892,25 +881,36 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-walter-godefroot-bel",
+      "id": "velo-giro-victoires-1970-1979-gerben-karstens-ned",
       "indices": [
-        "BEL",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Walter Godefroot",
+      "affichee": "Gerben Karstens",
       "alias": [
-        "Godefroot"
+        "Karstens"
       ]
     },
     {
-      "id": "velo-giro-victoires-1970-1979-wilfried-reybrouck-bel",
+      "id": "velo-giro-victoires-1970-1979-gosta-pettersson-swe",
       "indices": [
-        "BEL",
+        "SWE",
         "1 victoire"
       ],
-      "affichee": "Wilfried Reybrouck",
+      "affichee": "Gösta Pettersson",
       "alias": [
-        "Reybrouck"
+        "Pettersson"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1970-1979-bruno-wolfer-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Bruno Wolfer",
+      "alias": [
+        "Wolfer"
       ]
     }
   ],

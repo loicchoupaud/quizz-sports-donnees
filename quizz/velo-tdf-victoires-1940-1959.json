@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -40,17 +40,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-charly-gaul-lux",
-      "indices": [
-        "LUX",
-        "9 victoires"
-      ],
-      "affichee": "Charly Gaul",
-      "alias": [
-        "Gaul"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-fausto-coppi-ita",
       "indices": [
         "ITA",
@@ -73,14 +62,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-ferdi-kubler-sui",
+      "id": "velo-tdf-victoires-1940-1959-charly-gaul-lux",
       "indices": [
-        "SUI",
-        "8 victoires"
+        "LUX",
+        "9 victoires"
       ],
-      "affichee": "Ferdi Kübler",
+      "affichee": "Charly Gaul",
       "alias": [
-        "Kübler"
+        "Gaul"
       ]
     },
     {
@@ -95,14 +84,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-fiorenzo-magni-ita",
+      "id": "velo-tdf-victoires-1940-1959-ferdi-kubler-sui",
       "indices": [
-        "ITA",
-        "7 victoires"
+        "SUI",
+        "8 victoires"
       ],
-      "affichee": "Fiorenzo Magni",
+      "affichee": "Ferdi Kübler",
       "alias": [
-        "Magni"
+        "Kübler"
       ]
     },
     {
@@ -114,6 +103,17 @@
       "affichee": "Raphaël Géminiani",
       "alias": [
         "Géminiani"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-fiorenzo-magni-ita",
+      "indices": [
+        "ITA",
+        "7 victoires"
+      ],
+      "affichee": "Fiorenzo Magni",
+      "alias": [
+        "Magni"
       ]
     },
     {
@@ -140,17 +140,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-hugo-koblet-sui",
-      "indices": [
-        "SUI",
-        "5 victoires"
-      ],
-      "affichee": "Hugo Koblet",
-      "alias": [
-        "Koblet"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-nino-defilippis-ita",
       "indices": [
         "ITA",
@@ -173,6 +162,17 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1940-1959-hugo-koblet-sui",
+      "indices": [
+        "SUI",
+        "5 victoires"
+      ],
+      "affichee": "Hugo Koblet",
+      "alias": [
+        "Koblet"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1940-1959-andre-rosseel-bel",
       "indices": [
         "BEL",
@@ -184,14 +184,15 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-gastone-nencini-ita",
+      "id": "velo-tdf-victoires-1940-1959-rik-van-steenbergen-bel",
       "indices": [
-        "ITA",
+        "BEL",
         "4 victoires"
       ],
-      "affichee": "Gastone Nencini",
+      "affichee": "Rik Van Steenbergen",
       "alias": [
-        "Nencini"
+        "Steenbergen",
+        "Van Steenbergen"
       ]
     },
     {
@@ -228,15 +229,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-rik-van-steenbergen-bel",
+      "id": "velo-tdf-victoires-1940-1959-gastone-nencini-ita",
       "indices": [
-        "BEL",
+        "ITA",
         "4 victoires"
       ],
-      "affichee": "Rik Van Steenbergen",
+      "affichee": "Gastone Nencini",
       "alias": [
-        "Steenbergen",
-        "Van Steenbergen"
+        "Nencini"
       ]
     },
     {
@@ -251,6 +251,40 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1940-1959-martin-van-geneugden-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Martin Van Geneugden",
+      "alias": [
+        "Geneugden",
+        "Van Geneugden"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-raymond-impanis-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Raymond Impanis",
+      "alias": [
+        "Impanis"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-stan-ockers-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Stan Ockers",
+      "alias": [
+        "Ockers"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1940-1959-federico-bahamontes-esp",
       "indices": [
         "ESP",
@@ -262,25 +296,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-giovanni-corrieri-ita",
+      "id": "velo-tdf-victoires-1940-1959-miguel-poblet-esp",
       "indices": [
-        "ITA",
+        "ESP",
         "3 victoires"
       ],
-      "affichee": "Giovanni Corrieri",
+      "affichee": "Miguel Poblet",
       "alias": [
-        "Corrieri"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-jean-diederich-lux",
-      "indices": [
-        "LUX",
-        "3 victoires"
-      ],
-      "affichee": "Jean Diederich",
-      "alias": [
-        "Diederich"
+        "Poblet"
       ]
     },
     {
@@ -306,29 +329,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-martin-van-geneugden-bel",
-      "indices": [
-        "BEL",
-        "3 victoires"
-      ],
-      "affichee": "Martin Van Geneugden",
-      "alias": [
-        "Geneugden",
-        "Van Geneugden"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-miguel-poblet-esp",
-      "indices": [
-        "ESP",
-        "3 victoires"
-      ],
-      "affichee": "Miguel Poblet",
-      "alias": [
-        "Poblet"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-nello-lauredi-fra",
       "indices": [
         "FRA",
@@ -337,17 +337,6 @@
       "affichee": "Nello Lauredi",
       "alias": [
         "Lauredi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-raymond-impanis-bel",
-      "indices": [
-        "BEL",
-        "3 victoires"
-      ],
-      "affichee": "Raymond Impanis",
-      "alias": [
-        "Impanis"
       ]
     },
     {
@@ -362,14 +351,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-stan-ockers-bel",
+      "id": "velo-tdf-victoires-1940-1959-giovanni-corrieri-ita",
       "indices": [
-        "BEL",
+        "ITA",
         "3 victoires"
       ],
-      "affichee": "Stan Ockers",
+      "affichee": "Giovanni Corrieri",
       "alias": [
-        "Ockers"
+        "Corrieri"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-jean-diederich-lux",
+      "indices": [
+        "LUX",
+        "3 victoires"
+      ],
+      "affichee": "Jean Diederich",
+      "alias": [
+        "Diederich"
       ]
     },
     {
@@ -385,58 +385,36 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-adolphe-deledda-fra",
+      "id": "velo-tdf-victoires-1940-1959-jean-brankart-bel",
       "indices": [
-        "FRA",
+        "BEL",
         "2 victoires"
       ],
-      "affichee": "Adolphe Deledda",
+      "affichee": "Jean Brankart",
       "alias": [
-        "Deledda"
+        "Brankart"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-alessandro-fantini-ita",
+      "id": "velo-tdf-victoires-1940-1959-marcel-janssens-bel",
       "indices": [
-        "ITA",
+        "BEL",
         "2 victoires"
       ],
-      "affichee": "Alessandro Fantini",
+      "affichee": "Marcel Janssens",
       "alias": [
-        "Fantini"
+        "Janssens"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-alfredo-pasotti-ita",
+      "id": "velo-tdf-victoires-1940-1959-roger-lambrecht-bel",
       "indices": [
-        "ITA",
+        "BEL",
         "2 victoires"
       ],
-      "affichee": "Alfredo Pasotti",
+      "affichee": "Roger Lambrecht",
       "alias": [
-        "Pasotti"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-antonin-rolland-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Antonin Rolland",
-      "alias": [
-        "Rolland"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-arrigo-padovan-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Arrigo Padovan",
-      "alias": [
-        "Padovan"
+        "Lambrecht"
       ]
     },
     {
@@ -451,25 +429,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-brian-robinson-gbr",
+      "id": "velo-tdf-victoires-1940-1959-adolphe-deledda-fra",
       "indices": [
-        "GBR",
+        "FRA",
         "2 victoires"
       ],
-      "affichee": "Brian Robinson",
+      "affichee": "Adolphe Deledda",
       "alias": [
-        "Robinson"
+        "Deledda"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-dino-bruni-ita",
+      "id": "velo-tdf-victoires-1940-1959-antonin-rolland-fra",
       "indices": [
-        "ITA",
+        "FRA",
         "2 victoires"
       ],
-      "affichee": "Dino Bruni",
+      "affichee": "Antonin Rolland",
       "alias": [
-        "Bruni"
+        "Rolland"
       ]
     },
     {
@@ -484,28 +462,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-fermo-camellini-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Fermo Camellini",
-      "alias": [
-        "Camellini"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-fritz-schar-sui",
-      "indices": [
-        "SUI",
-        "2 victoires"
-      ],
-      "affichee": "Fritz Schär",
-      "alias": [
-        "Schär"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-georges-meunier-fra",
       "indices": [
         "FRA",
@@ -514,17 +470,6 @@
       "affichee": "Georges Meunier",
       "alias": [
         "Meunier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-gerrit-voorting-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Gerrit Voorting",
-      "alias": [
-        "Voorting"
       ]
     },
     {
@@ -550,39 +495,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-jan-nolten-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Jan Nolten",
-      "alias": [
-        "Nolten"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-jean-brankart-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Jean Brankart",
-      "alias": [
-        "Brankart"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-jean-goldschmit-lux",
-      "indices": [
-        "LUX",
-        "2 victoires"
-      ],
-      "affichee": "Jean Goldschmit",
-      "alias": [
-        "Goldschmit"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-louis-caput-fra",
       "indices": [
         "FRA",
@@ -602,17 +514,6 @@
       "affichee": "Lucien Lazaridès",
       "alias": [
         "Lazaridès"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-marcel-janssens-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Marcel Janssens",
-      "alias": [
-        "Janssens"
       ]
     },
     {
@@ -638,17 +539,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-roger-lambrecht-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Roger Lambrecht",
-      "alias": [
-        "Lambrecht"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-roger-riviere-fra",
       "indices": [
         "FRA",
@@ -660,14 +550,58 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-rolf-graf-sui",
+      "id": "velo-tdf-victoires-1940-1959-alessandro-fantini-ita",
       "indices": [
-        "SUI",
+        "ITA",
         "2 victoires"
       ],
-      "affichee": "Rolf Graf",
+      "affichee": "Alessandro Fantini",
       "alias": [
-        "Graf"
+        "Fantini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-alfredo-pasotti-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Alfredo Pasotti",
+      "alias": [
+        "Pasotti"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-arrigo-padovan-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Arrigo Padovan",
+      "alias": [
+        "Padovan"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-dino-bruni-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Dino Bruni",
+      "alias": [
+        "Bruni"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-fermo-camellini-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Fermo Camellini",
+      "alias": [
+        "Camellini"
       ]
     },
     {
@@ -693,14 +627,69 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-adolfo-leoni-ita",
+      "id": "velo-tdf-victoires-1940-1959-jean-goldschmit-lux",
       "indices": [
-        "ITA",
-        "1 victoire"
+        "LUX",
+        "2 victoires"
       ],
-      "affichee": "Adolfo Leoni",
+      "affichee": "Jean Goldschmit",
       "alias": [
-        "Leoni"
+        "Goldschmit"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-gerrit-voorting-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Gerrit Voorting",
+      "alias": [
+        "Voorting"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-jan-nolten-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Jan Nolten",
+      "alias": [
+        "Nolten"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-brian-robinson-gbr",
+      "indices": [
+        "GBR",
+        "2 victoires"
+      ],
+      "affichee": "Brian Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-fritz-schar-sui",
+      "indices": [
+        "SUI",
+        "2 victoires"
+      ],
+      "affichee": "Fritz Schär",
+      "alias": [
+        "Schär"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-rolf-graf-sui",
+      "indices": [
+        "SUI",
+        "2 victoires"
+      ],
+      "affichee": "Rolf Graf",
+      "alias": [
+        "Graf"
       ]
     },
     {
@@ -715,6 +704,95 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1940-1959-armand-baeyens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Armand Baeyens",
+      "alias": [
+        "Baeyens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-desire-keteleer-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Désiré Keteleer",
+      "alias": [
+        "Keteleer"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-edward-van-dyck-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Edward Van Dyck",
+      "alias": [
+        "Dyck",
+        "Van Dyck"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-germain-derijcke-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Germain Derijcke",
+      "alias": [
+        "Derijcke"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-maurice-blomme-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Maurice Blomme",
+      "alias": [
+        "Blomme"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-norbert-callens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Norbert Callens",
+      "alias": [
+        "Callens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-jesus-lorono-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Jesús Loroño",
+      "alias": [
+        "Loroño"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-miguel-bover-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Miguel Bover",
+      "alias": [
+        "Bover"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1940-1959-albert-bourlon-fra",
       "indices": [
         "FRA",
@@ -723,17 +801,6 @@
       "affichee": "Albert Bourlon",
       "alias": [
         "Bourlon"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-aldo-ronconi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Aldo Ronconi",
-      "alias": [
-        "Ronconi"
       ]
     },
     {
@@ -757,17 +824,6 @@
       "affichee": "André Trochut",
       "alias": [
         "Trochut"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-armand-baeyens-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Armand Baeyens",
-      "alias": [
-        "Baeyens"
       ]
     },
     {
@@ -805,29 +861,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-daan-de-groot-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Daan de Groot",
-      "alias": [
-        "Groot",
-        "de Groot"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-desire-keteleer-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Désiré Keteleer",
-      "alias": [
-        "Keteleer"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-edouard-fachleitner-fra",
       "indices": [
         "FRA",
@@ -847,18 +880,6 @@
       "affichee": "Édouard Muller",
       "alias": [
         "Muller"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-edward-van-dyck-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Edward Van Dyck",
-      "alias": [
-        "Dyck",
-        "Van Dyck"
       ]
     },
     {
@@ -895,17 +916,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-ercole-baldini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Ercole Baldini",
-      "alias": [
-        "Baldini"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-france-fra",
       "indices": [
         "FRA",
@@ -937,28 +947,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-germain-derijcke-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Germain Derijcke",
-      "alias": [
-        "Derijcke"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-gino-sciardis-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Gino Sciardis",
-      "alias": [
-        "Sciardis"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-gino-sciardis-fra",
       "indices": [
         "FRA",
@@ -967,50 +955,6 @@
       "affichee": "Gino Sciardis",
       "alias": [
         "Sciardis"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-giovanni-rossi-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Giovanni Rossi",
-      "alias": [
-        "Rossi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-giuseppe-tacca-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Giuseppe Tacca",
-      "alias": [
-        "Tacca"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-hans-dekkers-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Hans Dekkers",
-      "alias": [
-        "Dekkers"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-henk-faanhof-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Henk Faanhof",
-      "alias": [
-        "Faanhof"
       ]
     },
     {
@@ -1113,39 +1057,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-jean-pierre-schmitz-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Jean-Pierre Schmitz",
-      "alias": [
-        "Schmitz"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-jesus-lorono-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Jesús Loroño",
-      "alias": [
-        "Loroño"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-jos-hinsen-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jos Hinsen",
-      "alias": [
-        "Hinsen"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-joseph-groussard-fra",
       "indices": [
         "FRA",
@@ -1179,17 +1090,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-livio-isotti-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Livio Isotti",
-      "alias": [
-        "Isotti"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-louis-bergaud-fra",
       "indices": [
         "FRA",
@@ -1198,17 +1098,6 @@
       "affichee": "Louis Bergaud",
       "alias": [
         "Bergaud"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-luciano-pezzi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Luciano Pezzi",
-      "alias": [
-        "Pezzi"
       ]
     },
     {
@@ -1231,17 +1120,6 @@
       "affichee": "Marcel Queheille",
       "alias": [
         "Queheille"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-maurice-blomme-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Maurice Blomme",
-      "alias": [
-        "Blomme"
       ]
     },
     {
@@ -1278,37 +1156,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-miguel-bover-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Miguel Bover",
-      "alias": [
-        "Bover"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-norbert-callens-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Norbert Callens",
-      "alias": [
-        "Callens"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-pays-bas-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Pays-Bas",
-      "alias": []
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-pierre-molineris-fra",
       "indices": [
         "FRA",
@@ -1317,17 +1164,6 @@
       "affichee": "Pierre Molinéris",
       "alias": [
         "Molinéris"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1940-1959-pietro-tarchini-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Pietro Tarchini",
-      "alias": [
-        "Tarchini"
       ]
     },
     {
@@ -1375,15 +1211,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-suisse-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Suisse",
-      "alias": []
-    },
-    {
       "id": "velo-tdf-victoires-1940-1959-tino-sabbadini-fra",
       "indices": [
         "FRA",
@@ -1392,6 +1219,83 @@
       "affichee": "Tino Sabbadini",
       "alias": [
         "Sabbadini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-adolfo-leoni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Adolfo Leoni",
+      "alias": [
+        "Leoni"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-aldo-ronconi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Aldo Ronconi",
+      "alias": [
+        "Ronconi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-ercole-baldini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ercole Baldini",
+      "alias": [
+        "Baldini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-gino-sciardis-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Gino Sciardis",
+      "alias": [
+        "Sciardis"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-giuseppe-tacca-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giuseppe Tacca",
+      "alias": [
+        "Tacca"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-livio-isotti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Livio Isotti",
+      "alias": [
+        "Isotti"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-luciano-pezzi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Luciano Pezzi",
+      "alias": [
+        "Pezzi"
       ]
     },
     {
@@ -1406,14 +1310,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1940-1959-walter-diggelmann-sui",
+      "id": "velo-tdf-victoires-1940-1959-jean-pierre-schmitz-lux",
       "indices": [
-        "SUI",
+        "LUX",
         "1 victoire"
       ],
-      "affichee": "Walter Diggelmann",
+      "affichee": "Jean-Pierre Schmitz",
       "alias": [
-        "Diggelmann"
+        "Schmitz"
       ]
     },
     {
@@ -1425,6 +1329,102 @@
       "affichee": "Willy Kemp",
       "alias": [
         "Kemp"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-daan-de-groot-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Daan de Groot",
+      "alias": [
+        "Groot",
+        "de Groot"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-hans-dekkers-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Hans Dekkers",
+      "alias": [
+        "Dekkers"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-henk-faanhof-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Henk Faanhof",
+      "alias": [
+        "Faanhof"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-jos-hinsen-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jos Hinsen",
+      "alias": [
+        "Hinsen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-pays-bas-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-giovanni-rossi-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Giovanni Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-pietro-tarchini-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Pietro Tarchini",
+      "alias": [
+        "Tarchini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-suisse-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1940-1959-walter-diggelmann-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Walter Diggelmann",
+      "alias": [
+        "Diggelmann"
       ]
     }
   ],

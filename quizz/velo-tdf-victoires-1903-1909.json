@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -95,14 +95,15 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1903-1909-charles-laeser-8-h-46-min-00-s-sui",
+      "id": "velo-tdf-victoires-1903-1909-cyrille-van-hauwaert-bel",
       "indices": [
-        "SUI",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Charles Laeser (8 h 46 min 00 s)",
+      "affichee": "Cyrille Van Hauwaert",
       "alias": [
-        "s)"
+        "Hauwaert",
+        "Van Hauwaert"
       ]
     },
     {
@@ -114,18 +115,6 @@
       "affichee": "Constant Ménager",
       "alias": [
         "Ménager"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1903-1909-cyrille-van-hauwaert-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Cyrille Van Hauwaert",
-      "alias": [
-        "Hauwaert",
-        "Van Hauwaert"
       ]
     },
     {
@@ -577,6 +566,17 @@
       "affichee": "René Pottier (en 8 h 4 min 52 s )",
       "alias": [
         ")"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1903-1909-charles-laeser-8-h-46-min-00-s-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Charles Laeser (8 h 46 min 00 s)",
+      "alias": [
+        "s)"
       ]
     }
   ],

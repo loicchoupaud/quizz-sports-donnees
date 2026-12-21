@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -95,15 +95,14 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-acacio-da-silva-por",
+      "id": "velo-giro-victoires-1980-1989-roberto-visentini-ita",
       "indices": [
-        "POR",
+        "ITA",
         "5 victoires"
       ],
-      "affichee": "Acácio da Silva",
+      "affichee": "Roberto Visentini",
       "alias": [
-        "Silva",
-        "da Silva"
+        "Visentini"
       ]
     },
     {
@@ -118,14 +117,15 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-roberto-visentini-ita",
+      "id": "velo-giro-victoires-1980-1989-acacio-da-silva-por",
       "indices": [
-        "ITA",
+        "POR",
         "5 victoires"
       ],
-      "affichee": "Roberto Visentini",
+      "affichee": "Acácio da Silva",
       "alias": [
-        "Visentini"
+        "Silva",
+        "da Silva"
       ]
     },
     {
@@ -137,6 +137,17 @@
       "affichee": "Jean-François Bernard",
       "alias": [
         "Bernard"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-silvano-contini-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Silvano Contini",
+      "alias": [
+        "Contini"
       ]
     },
     {
@@ -152,17 +163,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-silvano-contini-ita",
-      "indices": [
-        "ITA",
-        "4 victoires"
-      ],
-      "affichee": "Silvano Contini",
-      "alias": [
-        "Contini"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1980-1989-andrew-hampsten-usa",
       "indices": [
         "USA",
@@ -171,17 +171,6 @@
       "affichee": "Andrew Hampsten",
       "alias": [
         "Hampsten"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-dag-erik-pedersen-nor",
-      "indices": [
-        "NOR",
-        "3 victoires"
-      ],
-      "affichee": "Dag Erik Pedersen",
-      "alias": [
-        "Pedersen"
       ]
     },
     {
@@ -207,15 +196,14 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-johan-van-der-velde-ned",
+      "id": "velo-giro-victoires-1980-1989-dag-erik-pedersen-nor",
       "indices": [
-        "NED",
+        "NOR",
         "3 victoires"
       ],
-      "affichee": "Johan van der Velde",
+      "affichee": "Dag Erik Pedersen",
       "alias": [
-        "Velde",
-        "van der Velde"
+        "Pedersen"
       ]
     },
     {
@@ -230,36 +218,15 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-alberto-fernandez-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Alberto Fernández",
-      "alias": [
-        "Fernández"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-daniel-gisiger-sui",
-      "indices": [
-        "SUI",
-        "2 victoires"
-      ],
-      "affichee": "Daniel Gisiger",
-      "alias": [
-        "Gisiger"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-erik-breukink-ned",
+      "id": "velo-giro-victoires-1980-1989-johan-van-der-velde-ned",
       "indices": [
         "NED",
-        "2 victoires"
+        "3 victoires"
       ],
-      "affichee": "Erik Breukink",
+      "affichee": "Johan van der Velde",
       "alias": [
-        "Breukink"
+        "Velde",
+        "van der Velde"
       ]
     },
     {
@@ -271,6 +238,50 @@
       "affichee": "Frank Hoste",
       "alias": [
         "Hoste"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-luis-herrera-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Luis Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-alberto-fernandez-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Alberto Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-laurent-fignon-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-stephen-roche-irl",
+      "indices": [
+        "IRL",
+        "2 victoires"
+      ],
+      "affichee": "Stephen Roche",
+      "alias": [
+        "Roche"
       ]
     },
     {
@@ -293,28 +304,6 @@
       "affichee": "Giovanni Mantovani",
       "alias": [
         "Mantovani"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-laurent-fignon-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Laurent Fignon",
-      "alias": [
-        "Fignon"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-luis-herrera-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Luis Herrera",
-      "alias": [
-        "Herrera"
       ]
     },
     {
@@ -384,6 +373,28 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1980-1989-erik-breukink-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Erik Breukink",
+      "alias": [
+        "Breukink"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-daniel-gisiger-sui",
+      "indices": [
+        "SUI",
+        "2 victoires"
+      ],
+      "affichee": "Daniel Gisiger",
+      "alias": [
+        "Gisiger"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1980-1989-stephan-joho-sui",
       "indices": [
         "SUI",
@@ -395,14 +406,300 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-stephen-roche-irl",
+      "id": "velo-giro-victoires-1980-1989-andreas-kappes-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Andreas Kappes",
+      "alias": [
+        "Kappes"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-gregor-braun-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Gregor Braun",
+      "alias": [
+        "Braun"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-michael-wilson-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Michael Wilson",
+      "alias": [
+        "Wilson"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-phil-anderson-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Phil Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-eddy-planckaert-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Eddy Planckaert",
+      "alias": [
+        "Planckaert"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-eric-van-lancker-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Eric Van Lancker",
+      "alias": [
+        "Lancker",
+        "Van Lancker"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-lucien-van-impe-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Lucien Van Impe",
+      "alias": [
+        "Impe",
+        "Van Impe"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-bjarne-riis-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Bjarne Riis",
+      "alias": [
+        "Riis"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-jesper-skibby-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Jesper Skibby",
+      "alias": [
+        "Skibby"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-john-carlsen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "John Carlsen",
+      "alias": [
+        "Carlsen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-j-rgen-marcussen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Jørgen Marcussen",
+      "alias": [
+        "Marcussen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-eduardo-chozas-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Eduardo Chozas",
+      "alias": [
+        "Chozas"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-juan-fernandez-martin-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Fernández Martín",
+      "alias": [
+        "Martín"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-marino-lejarreta-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-miguel-maria-lasa-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Miguel María Lasa",
+      "alias": [
+        "Lasa"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-pedro-munoz-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Pedro Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-vicente-belda-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Vicente Belda",
+      "alias": [
+        "Belda"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-greg-lemond-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Greg LeMond",
+      "alias": [
+        "LeMond"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-ron-kiefel-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Ron Kiefel",
+      "alias": [
+        "Kiefel"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-bernard-becaas-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Bernard Becaas",
+      "alias": [
+        "Becaas"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-jean-claude-bagot-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-Claude Bagot",
+      "alias": [
+        "Bagot"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-jean-rene-bernaudeau-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-René Bernaudeau",
+      "alias": [
+        "Bernaudeau"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-martial-gayant-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Martial Gayant",
+      "alias": [
+        "Gayant"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-renault-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Renault",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-robert-forest-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Robert Forest",
+      "alias": [
+        "Forest"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-yvon-bertin-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Yvon Bertin",
+      "alias": [
+        "Bertin"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-martin-earley-irl",
       "indices": [
         "IRL",
-        "2 victoires"
+        "1 victoire"
       ],
-      "affichee": "Stephen Roche",
+      "affichee": "Martin Earley",
       "alias": [
-        "Roche"
+        "Earley"
       ]
     },
     {
@@ -429,39 +726,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-alf-segersall-swe",
-      "indices": [
-        "SWE",
-        "1 victoire"
-      ],
-      "affichee": "Alf Segersäll",
-      "alias": [
-        "Segersäll"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-andreas-kappes-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Andreas Kappes",
-      "alias": [
-        "Kappes"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-beat-breu-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Beat Breu",
-      "alias": [
-        "Breu"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1980-1989-benedetto-patellaro-ita",
       "indices": [
         "ITA",
@@ -473,17 +737,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-bernard-becaas-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Bernard Becaas",
-      "alias": [
-        "Becaas"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1980-1989-bianchi-piaggio-ita",
       "indices": [
         "ITA",
@@ -491,17 +744,6 @@
       ],
       "affichee": "Bianchi-Piaggio",
       "alias": []
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-bjarne-riis-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Bjarne Riis",
-      "alias": [
-        "Riis"
-      ]
     },
     {
       "id": "velo-giro-victoires-1980-1989-bruno-leali-ita",
@@ -559,28 +801,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-eddy-planckaert-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Eddy Planckaert",
-      "alias": [
-        "Planckaert"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-eduardo-chozas-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Eduardo Chozas",
-      "alias": [
-        "Chozas"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1980-1989-emanuele-bombini-ita",
       "indices": [
         "ITA",
@@ -589,18 +809,6 @@
       "affichee": "Emanuele Bombini",
       "alias": [
         "Bombini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-eric-van-lancker-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Eric Van Lancker",
-      "alias": [
-        "Lancker",
-        "Van Lancker"
       ]
     },
     {
@@ -670,28 +878,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-greg-lemond-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Greg LeMond",
-      "alias": [
-        "LeMond"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-gregor-braun-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Gregor Braun",
-      "alias": [
-        "Braun"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1980-1989-hoonved-bottecchia-ita",
       "indices": [
         "ITA",
@@ -699,106 +885,6 @@
       ],
       "affichee": "Hoonved-Bottecchia",
       "alias": []
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-hubert-seiz-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Hubert Seiz",
-      "alias": [
-        "Seiz"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-jean-claude-bagot-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-Claude Bagot",
-      "alias": [
-        "Bagot"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-jean-rene-bernaudeau-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-René Bernaudeau",
-      "alias": [
-        "Bernaudeau"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-jesper-skibby-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Jesper Skibby",
-      "alias": [
-        "Skibby"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-john-carlsen-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "John Carlsen",
-      "alias": [
-        "Carlsen"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-j-rgen-marcussen-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Jørgen Marcussen",
-      "alias": [
-        "Marcussen"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-juan-fernandez-martin-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Juan Fernández Martín",
-      "alias": [
-        "Martín"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-jurg-bruggmann-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Jürg Bruggmann",
-      "alias": [
-        "Bruggmann"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-lucien-van-impe-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Lucien Van Impe",
-      "alias": [
-        "Impe",
-        "Van Impe"
-      ]
     },
     {
       "id": "velo-giro-victoires-1980-1989-marco-vitali-ita",
@@ -809,17 +895,6 @@
       "affichee": "Marco Vitali",
       "alias": [
         "Vitali"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-marino-lejarreta-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Marino Lejarreta",
-      "alias": [
-        "Lejarreta"
       ]
     },
     {
@@ -834,28 +909,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-martial-gayant-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Martial Gayant",
-      "alias": [
-        "Gayant"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-martin-earley-irl",
-      "indices": [
-        "IRL",
-        "1 victoire"
-      ],
-      "affichee": "Martin Earley",
-      "alias": [
-        "Earley"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1980-1989-massimo-podenzana-ita",
       "indices": [
         "ITA",
@@ -864,28 +917,6 @@
       "affichee": "Massimo Podenzana",
       "alias": [
         "Podenzana"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-michael-wilson-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Michael Wilson",
-      "alias": [
-        "Wilson"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-miguel-maria-lasa-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Miguel María Lasa",
-      "alias": [
-        "Lasa"
       ]
     },
     {
@@ -922,37 +953,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-pedro-munoz-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Pedro Muñoz",
-      "alias": [
-        "Muñoz"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-phil-anderson-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Phil Anderson",
-      "alias": [
-        "Anderson"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-renault-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Renault",
-      "alias": []
-    },
-    {
       "id": "velo-giro-victoires-1980-1989-riccardo-magrini-ita",
       "indices": [
         "ITA",
@@ -961,61 +961,6 @@
       "affichee": "Riccardo Magrini",
       "alias": [
         "Magrini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-robert-dill-bundi-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Robert Dill-Bundi",
-      "alias": [
-        "Dill-Bundi"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-robert-forest-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Robert Forest",
-      "alias": [
-        "Forest"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-robert-millar-gbr",
-      "indices": [
-        "GBR",
-        "1 victoire"
-      ],
-      "affichee": "Robert Millar",
-      "alias": [
-        "Millar"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-rolf-jaermann-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Rolf Jaermann",
-      "alias": [
-        "Jaermann"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-ron-kiefel-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Ron Kiefel",
-      "alias": [
-        "Kiefel"
       ]
     },
     {
@@ -1041,14 +986,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1980-1989-stefan-mutter-sui",
+      "id": "velo-giro-victoires-1980-1989-robert-millar-gbr",
       "indices": [
-        "SUI",
+        "GBR",
         "1 victoire"
       ],
-      "affichee": "Stefan Mutter",
+      "affichee": "Robert Millar",
       "alias": [
-        "Mutter"
+        "Millar"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-alf-segersall-swe",
+      "indices": [
+        "SWE",
+        "1 victoire"
+      ],
+      "affichee": "Alf Segersäll",
+      "alias": [
+        "Segersäll"
       ]
     },
     {
@@ -1063,6 +1019,72 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1980-1989-beat-breu-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Beat Breu",
+      "alias": [
+        "Breu"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-hubert-seiz-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Hubert Seiz",
+      "alias": [
+        "Seiz"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-jurg-bruggmann-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Jürg Bruggmann",
+      "alias": [
+        "Bruggmann"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-robert-dill-bundi-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Robert Dill-Bundi",
+      "alias": [
+        "Dill-Bundi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-rolf-jaermann-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Rolf Jaermann",
+      "alias": [
+        "Jaermann"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1980-1989-stefan-mutter-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Stefan Mutter",
+      "alias": [
+        "Mutter"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1980-1989-tony-rominger-sui",
       "indices": [
         "SUI",
@@ -1071,28 +1093,6 @@
       "affichee": "Tony Rominger",
       "alias": [
         "Rominger"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-vicente-belda-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Vicente Belda",
-      "alias": [
-        "Belda"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1980-1989-yvon-bertin-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Yvon Bertin",
-      "alias": [
-        "Bertin"
       ]
     }
   ],

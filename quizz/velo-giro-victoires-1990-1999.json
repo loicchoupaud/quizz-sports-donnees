@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -84,6 +84,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1990-1999-miguel-indurain-esp",
+      "indices": [
+        "ESP",
+        "4 victoires"
+      ],
+      "affichee": "Miguel Indurain",
+      "alias": [
+        "Indurain"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1990-1999-endrio-leoni-ita",
       "indices": [
         "ITA",
@@ -128,17 +139,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-miguel-indurain-esp",
-      "indices": [
-        "ESP",
-        "4 victoires"
-      ],
-      "affichee": "Miguel Indurain",
-      "alias": [
-        "Indurain"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1990-1999-pascal-richard-sui",
       "indices": [
         "SUI",
@@ -161,25 +161,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-alex-zulle-sui",
+      "id": "velo-giro-victoires-1990-1999-eric-boyer-fra",
       "indices": [
-        "SUI",
+        "FRA",
         "3 victoires"
       ],
-      "affichee": "Alex Zülle",
+      "affichee": "Éric Boyer",
       "alias": [
-        "Zülle"
+        "Boyer"
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-dimitri-konyshev-rus",
+      "id": "velo-giro-victoires-1990-1999-laurent-jalabert-fra",
       "indices": [
-        "RUS",
+        "FRA",
         "3 victoires"
       ],
-      "affichee": "Dimitri Konyshev",
+      "affichee": "Laurent Jalabert",
       "alias": [
-        "Konyshev"
+        "Jalabert"
       ]
     },
     {
@@ -194,17 +194,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-eric-boyer-fra",
-      "indices": [
-        "FRA",
-        "3 victoires"
-      ],
-      "affichee": "Éric Boyer",
-      "alias": [
-        "Boyer"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1990-1999-fabio-baldato-ita",
       "indices": [
         "ITA",
@@ -216,17 +205,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-glenn-magnusson-swe",
-      "indices": [
-        "SWE",
-        "3 victoires"
-      ],
-      "affichee": "Glenn Magnusson",
-      "alias": [
-        "Magnusson"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1990-1999-guido-bontempi-ita",
       "indices": [
         "ITA",
@@ -235,17 +213,6 @@
       "affichee": "Guido Bontempi",
       "alias": [
         "Bontempi"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-laurent-jalabert-fra",
-      "indices": [
-        "FRA",
-        "3 victoires"
-      ],
-      "affichee": "Laurent Jalabert",
-      "alias": [
-        "Jalabert"
       ]
     },
     {
@@ -293,6 +260,39 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1990-1999-dimitri-konyshev-rus",
+      "indices": [
+        "RUS",
+        "3 victoires"
+      ],
+      "affichee": "Dimitri Konyshev",
+      "alias": [
+        "Konyshev"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-glenn-magnusson-swe",
+      "indices": [
+        "SWE",
+        "3 victoires"
+      ],
+      "affichee": "Glenn Magnusson",
+      "alias": [
+        "Magnusson"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-alex-zulle-sui",
+      "indices": [
+        "SUI",
+        "3 victoires"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1990-1999-serhiy-honchar-ukr",
       "indices": [
         "UKR",
@@ -301,6 +301,17 @@
       "affichee": "Serhiy Honchar",
       "alias": [
         "Honchar"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-jose-jaime-gonzalez-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "José Jaime González",
+      "alias": [
+        "González"
       ]
     },
     {
@@ -315,17 +326,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-davide-cassani-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Davide Cassani",
-      "alias": [
-        "Cassani"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1990-1999-eduardo-chozas-esp",
       "indices": [
         "ESP",
@@ -334,6 +334,28 @@
       "affichee": "Eduardo Chozas",
       "alias": [
         "Chozas"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-laudelino-cubino-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Laudelino Cubino",
+      "alias": [
+        "Cubino"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-davide-cassani-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Davide Cassani",
+      "alias": [
+        "Cassani"
       ]
     },
     {
@@ -403,39 +425,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-jeroen-blijlevens-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Jeroen Blijlevens",
-      "alias": [
-        "Blijlevens"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-jose-jaime-gonzalez-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "José Jaime González",
-      "alias": [
-        "González"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-laudelino-cubino-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Laudelino Cubino",
-      "alias": [
-        "Cubino"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1990-1999-luca-gelfi-ita",
       "indices": [
         "ITA",
@@ -502,17 +491,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-serguei-outschakov-ukr",
-      "indices": [
-        "UKR",
-        "2 victoires"
-      ],
-      "affichee": "Sergueï Outschakov",
-      "alias": [
-        "Outschakov"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1990-1999-silvio-martinello-ita",
       "indices": [
         "ITA",
@@ -535,6 +513,28 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1990-1999-jeroen-blijlevens-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Jeroen Blijlevens",
+      "alias": [
+        "Blijlevens"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-serguei-outschakov-ukr",
+      "indices": [
+        "UKR",
+        "2 victoires"
+      ],
+      "affichee": "Sergueï Outschakov",
+      "alias": [
+        "Outschakov"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1990-1999-vladimir-poulnikov-urs",
       "indices": [
         "URS",
@@ -546,25 +546,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-alessandro-baronti-ita",
+      "id": "velo-giro-victoires-1990-1999-marcel-wust-ger",
       "indices": [
-        "ITA",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Alessandro Baronti",
+      "affichee": "Marcel Wüst",
       "alias": [
-        "Baronti"
+        "Wüst"
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-alexander-gontchenkov-ukr",
+      "id": "velo-giro-victoires-1990-1999-udo-bolts-ger",
       "indices": [
-        "UKR",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Alexander Gontchenkov",
+      "affichee": "Udo Bölts",
       "alias": [
-        "Gontchenkov"
+        "Bölts"
       ]
     },
     {
@@ -576,6 +576,204 @@
       "affichee": "Allan Peiper",
       "alias": [
         "Peiper"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-phil-anderson-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Phil Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-luis-herrera-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Luis Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-oliverio-rincon-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Oliverio Rincón",
+      "alias": [
+        "Rincón"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-bjarne-riis-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Bjarne Riis",
+      "alias": [
+        "Riis"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-nicolaj-bo-larsen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Nicolaj Bo Larsen",
+      "alias": [
+        "Larsen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-rolf-s-rensen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Rolf Sørensen",
+      "alias": [
+        "Sørensen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-jose-luis-rubiera-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Luis Rubiera",
+      "alias": [
+        "Rubiera"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-marino-lejarreta-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-roberto-heras-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-armand-de-las-cuevas-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Armand de Las Cuevas",
+      "alias": [
+        "Cuevas"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-charly-mottet-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Charly Mottet",
+      "alias": [
+        "Mottet"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-francois-simon-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "François Simon",
+      "alias": [
+        "Simon"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-laurent-roux-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Laurent Roux",
+      "alias": [
+        "Roux"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-pascal-herve-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pascal Hervé",
+      "alias": [
+        "Hervé"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-philippe-casado-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Philippe Casado",
+      "alias": [
+        "Casado"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-richard-virenque-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-thierry-marie-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Thierry Marie",
+      "alias": [
+        "Marie"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-alessandro-baronti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alessandro Baronti",
+      "alias": [
+        "Baronti"
       ]
     },
     {
@@ -598,39 +796,6 @@
       "affichee": "Andrea Noè",
       "alias": [
         "Noè"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-armand-de-las-cuevas-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Armand de Las Cuevas",
-      "alias": [
-        "Cuevas"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-bjarne-riis-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Bjarne Riis",
-      "alias": [
-        "Riis"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-charly-mottet-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Charly Mottet",
-      "alias": [
-        "Mottet"
       ]
     },
     {
@@ -664,17 +829,6 @@
       "affichee": "Denis Zanette",
       "alias": [
         "Zanette"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-djamolidine-abdoujaparov-uzb",
-      "indices": [
-        "UZB",
-        "1 victoire"
-      ],
-      "affichee": "Djamolidine Abdoujaparov",
-      "alias": [
-        "Abdoujaparov"
       ]
     },
     {
@@ -719,17 +873,6 @@
       "affichee": "Franco Ballerini",
       "alias": [
         "Ballerini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-francois-simon-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "François Simon",
-      "alias": [
-        "Simon"
       ]
     },
     {
@@ -800,61 +943,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-jose-luis-rubiera-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "José Luis Rubiera",
-      "alias": [
-        "Rubiera"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-laurent-roux-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Laurent Roux",
-      "alias": [
-        "Roux"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-leonardo-sierra-ven",
-      "indices": [
-        "VEN",
-        "1 victoire"
-      ],
-      "affichee": "Leonardo Sierra",
-      "alias": [
-        "Sierra"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-luis-herrera-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Luis Herrera",
-      "alias": [
-        "Herrera"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-marcel-wust-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Marcel Wüst",
-      "alias": [
-        "Wüst"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1990-1999-marco-giovannetti-ita",
       "indices": [
         "ITA",
@@ -863,17 +951,6 @@
       "affichee": "Marco Giovannetti",
       "alias": [
         "Giovannetti"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-marino-lejarreta-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Marino Lejarreta",
-      "alias": [
-        "Lejarreta"
       ]
     },
     {
@@ -910,28 +987,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-nicolaj-bo-larsen-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Nicolaj Bo Larsen",
-      "alias": [
-        "Larsen"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-oliverio-rincon-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Oliverio Rincón",
-      "alias": [
-        "Rincón"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1990-1999-paolo-savoldelli-ita",
       "indices": [
         "ITA",
@@ -940,72 +995,6 @@
       "affichee": "Paolo Savoldelli",
       "alias": [
         "Savoldelli"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-pascal-herve-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Pascal Hervé",
-      "alias": [
-        "Hervé"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-phil-anderson-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Phil Anderson",
-      "alias": [
-        "Anderson"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-philippe-casado-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Philippe Casado",
-      "alias": [
-        "Casado"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-piotr-ugrumov-lva",
-      "indices": [
-        "LVA",
-        "1 victoire"
-      ],
-      "affichee": "Piotr Ugrumov",
-      "alias": [
-        "Ugrumov"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-richard-virenque-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Richard Virenque",
-      "alias": [
-        "Virenque"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-roberto-heras-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Roberto Heras",
-      "alias": [
-        "Heras"
       ]
     },
     {
@@ -1042,14 +1031,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-rolf-s-rensen-den",
+      "id": "velo-giro-victoires-1990-1999-stefano-zanini-ita",
       "indices": [
-        "DEN",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Rolf Sørensen",
+      "affichee": "Stefano Zanini",
       "alias": [
-        "Sørensen"
+        "Zanini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-piotr-ugrumov-lva",
+      "indices": [
+        "LVA",
+        "1 victoire"
+      ],
+      "affichee": "Piotr Ugrumov",
+      "alias": [
+        "Ugrumov"
       ]
     },
     {
@@ -1064,36 +1064,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-stefano-zanini-ita",
+      "id": "velo-giro-victoires-1990-1999-djamolidine-abdoujaparov-uzb",
       "indices": [
-        "ITA",
+        "UZB",
         "1 victoire"
       ],
-      "affichee": "Stefano Zanini",
+      "affichee": "Djamolidine Abdoujaparov",
       "alias": [
-        "Zanini"
+        "Abdoujaparov"
       ]
     },
     {
-      "id": "velo-giro-victoires-1990-1999-thierry-marie-fra",
+      "id": "velo-giro-victoires-1990-1999-alexander-gontchenkov-ukr",
       "indices": [
-        "FRA",
+        "UKR",
         "1 victoire"
       ],
-      "affichee": "Thierry Marie",
+      "affichee": "Alexander Gontchenkov",
       "alias": [
-        "Marie"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1990-1999-udo-bolts-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Udo Bölts",
-      "alias": [
-        "Bölts"
+        "Gontchenkov"
       ]
     },
     {
@@ -1105,6 +1094,17 @@
       "affichee": "Vladimir Poulnikov",
       "alias": [
         "Poulnikov"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1990-1999-leonardo-sierra-ven",
+      "indices": [
+        "VEN",
+        "1 victoire"
+      ],
+      "affichee": "Leonardo Sierra",
+      "alias": [
+        "Sierra"
       ]
     }
   ],

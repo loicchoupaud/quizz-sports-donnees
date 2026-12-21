@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -196,6 +196,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1930-1939-gerard-loncke-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Gerard Loncke",
+      "alias": [
+        "Loncke"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1930-1939-adolfo-leoni-ita",
       "indices": [
         "ITA",
@@ -262,17 +273,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1930-1939-gerard-loncke-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Gerard Loncke",
-      "alias": [
-        "Loncke"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1930-1939-giordano-cottur-ita",
       "indices": [
         "ITA",
@@ -314,6 +314,61 @@
       "affichee": "Walter Generati",
       "alias": [
         "Generati"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1930-1939-hermann-buse-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Hermann Buse",
+      "alias": [
+        "Buse"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1930-1939-felicien-vervaecke-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Félicien Vervaecke",
+      "alias": [
+        "Vervaecke"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1930-1939-fernand-cornez-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Fernand Cornez",
+      "alias": [
+        "Cornez"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1930-1939-maurice-archambaud-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Maurice Archambaud",
+      "alias": [
+        "Archambaud"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1930-1939-rene-debenne-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "René Debenne",
+      "alias": [
+        "Debenne"
       ]
     },
     {
@@ -361,28 +416,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1930-1939-felicien-vervaecke-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Félicien Vervaecke",
-      "alias": [
-        "Vervaecke"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1930-1939-fernand-cornez-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Fernand Cornez",
-      "alias": [
-        "Cornez"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1930-1939-giovanni-gotti-ita",
       "indices": [
         "ITA",
@@ -394,17 +427,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1930-1939-hermann-buse-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Hermann Buse",
-      "alias": [
-        "Buse"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1930-1939-legnano-ita",
       "indices": [
         "ITA",
@@ -412,17 +434,6 @@
       ],
       "affichee": "Legnano",
       "alias": []
-    },
-    {
-      "id": "velo-giro-victoires-1930-1939-leo-amberg-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Leo Amberg",
-      "alias": [
-        "Amberg"
-      ]
     },
     {
       "id": "velo-giro-victoires-1930-1939-luigi-giacobbe-ita",
@@ -455,17 +466,6 @@
       "affichee": "Mario Vicini",
       "alias": [
         "Vicini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1930-1939-maurice-archambaud-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Maurice Archambaud",
-      "alias": [
-        "Archambaud"
       ]
     },
     {
@@ -513,17 +513,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1930-1939-rene-debenne-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "René Debenne",
-      "alias": [
-        "Debenne"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1930-1939-salvatore-crippa-ita",
       "indices": [
         "ITA",
@@ -543,6 +532,17 @@
       "affichee": "Secondo Magni",
       "alias": [
         "Magni"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1930-1939-leo-amberg-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Leo Amberg",
+      "alias": [
+        "Amberg"
       ]
     }
   ],

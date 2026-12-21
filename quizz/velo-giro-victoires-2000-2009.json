@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -140,6 +140,28 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-2000-2009-robert-forster-ger",
+      "indices": [
+        "GER",
+        "3 victoires"
+      ],
+      "affichee": "Robert Förster",
+      "alias": [
+        "Förster"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-rik-verbrugghe-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Rik Verbrugghe",
+      "alias": [
+        "Verbrugghe"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-2000-2009-aitor-gonzalez-esp",
       "indices": [
         "ESP",
@@ -159,28 +181,6 @@
       "affichee": "Daniele Bennati",
       "alias": [
         "Bennati"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-denis-menchov-rus",
-      "indices": [
-        "RUS",
-        "3 victoires"
-      ],
-      "affichee": "Denis Menchov",
-      "alias": [
-        "Menchov"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-julio-alberto-perez-cuapio-mex",
-      "indices": [
-        "MEX",
-        "3 victoires"
-      ],
-      "affichee": "Julio Alberto Pérez Cuapio",
-      "alias": [
-        "Cuapio"
       ]
     },
     {
@@ -217,36 +217,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-rik-verbrugghe-bel",
+      "id": "velo-giro-victoires-2000-2009-julio-alberto-perez-cuapio-mex",
       "indices": [
-        "BEL",
+        "MEX",
         "3 victoires"
       ],
-      "affichee": "Rik Verbrugghe",
+      "affichee": "Julio Alberto Pérez Cuapio",
       "alias": [
-        "Verbrugghe"
+        "Cuapio"
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-robert-forster-ger",
+      "id": "velo-giro-victoires-2000-2009-denis-menchov-rus",
       "indices": [
-        "GER",
+        "RUS",
         "3 victoires"
       ],
-      "affichee": "Robert Förster",
+      "affichee": "Denis Menchov",
       "alias": [
-        "Förster"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-carlos-sastre-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Carlos Sastre",
-      "alias": [
-        "Sastre"
+        "Menchov"
       ]
     },
     {
@@ -258,6 +247,61 @@
       "affichee": "Danilo Hondo",
       "alias": [
         "Hondo"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-stefan-schumacher-ger",
+      "indices": [
+        "GER",
+        "2 victoires"
+      ],
+      "affichee": "Stefan Schumacher",
+      "alias": [
+        "Schumacher"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-maximiliano-richeze-arg",
+      "indices": [
+        "ARG",
+        "2 victoires"
+      ],
+      "affichee": "Maximiliano Richeze",
+      "alias": [
+        "Richeze"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-ivan-parra-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Iván Parra",
+      "alias": [
+        "Parra"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-luis-felipe-laverde-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Luis Felipe Laverde",
+      "alias": [
+        "Laverde"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-carlos-sastre-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Carlos Sastre",
+      "alias": [
+        "Sastre"
       ]
     },
     {
@@ -294,50 +338,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-ivan-parra-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Iván Parra",
-      "alias": [
-        "Parra"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-jan-hruska-cze",
-      "indices": [
-        "CZE",
-        "2 victoires"
-      ],
-      "affichee": "Jan Hruška",
-      "alias": [
-        "Hruška"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-kurt-asle-arvesen-nor",
-      "indices": [
-        "NOR",
-        "2 victoires"
-      ],
-      "affichee": "Kurt Asle Arvesen",
-      "alias": [
-        "Arvesen"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-luis-felipe-laverde-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Luis Felipe Laverde",
-      "alias": [
-        "Laverde"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2000-2009-marzio-bruseghin-ita",
       "indices": [
         "ITA",
@@ -346,17 +346,6 @@
       "affichee": "Marzio Bruseghin",
       "alias": [
         "Bruseghin"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-maximiliano-richeze-arg",
-      "indices": [
-        "ARG",
-        "2 victoires"
-      ],
-      "affichee": "Maximiliano Richeze",
-      "alias": [
-        "Richeze"
       ]
     },
     {
@@ -382,6 +371,28 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-2000-2009-pietro-caucchioli-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Pietro Caucchioli",
+      "alias": [
+        "Caucchioli"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-kurt-asle-arvesen-nor",
+      "indices": [
+        "NOR",
+        "2 victoires"
+      ],
+      "affichee": "Kurt Asle Arvesen",
+      "alias": [
+        "Arvesen"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-2000-2009-pavel-tonkov-rus",
       "indices": [
         "RUS",
@@ -393,14 +404,14 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-pietro-caucchioli-ita",
+      "id": "velo-giro-victoires-2000-2009-jan-hruska-cze",
       "indices": [
-        "ITA",
+        "CZE",
         "2 victoires"
       ],
-      "affichee": "Pietro Caucchioli",
+      "affichee": "Jan Hruška",
       "alias": [
-        "Caucchioli"
+        "Hruška"
       ]
     },
     {
@@ -415,40 +426,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-stefan-schumacher-ger",
-      "indices": [
-        "GER",
-        "2 victoires"
-      ],
-      "affichee": "Stefan Schumacher",
-      "alias": [
-        "Schumacher"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-alessandro-bertolini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Alessandro Bertolini",
-      "alias": [
-        "Bertolini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-alvaro-gonzalez-de-galdeano-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Álvaro González de Galdeano",
-      "alias": [
-        "Galdeano",
-        "de Galdeano"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2000-2009-andre-greipel-ger",
       "indices": [
         "GER",
@@ -460,25 +437,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-axel-merckx-bel",
+      "id": "velo-giro-victoires-2000-2009-jan-ullrich-ivan-basso-ger",
       "indices": [
-        "BEL",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Axel Merckx",
+      "affichee": "Jan Ullrich Ivan Basso",
       "alias": [
-        "Merckx"
+        "Basso"
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-biagio-conte-ita",
+      "id": "velo-giro-victoires-2000-2009-jens-voigt-ger",
       "indices": [
-        "ITA",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Biagio Conte",
+      "affichee": "Jens Voigt",
       "alias": [
-        "Conte"
+        "Voigt"
       ]
     },
     {
@@ -504,6 +481,72 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-2000-2009-david-mckenzie-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "David McKenzie",
+      "alias": [
+        "McKenzie"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-simon-gerrans-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Simon Gerrans",
+      "alias": [
+        "Gerrans"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-axel-merckx-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Axel Merckx",
+      "alias": [
+        "Merckx"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-philippe-gilbert-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Philippe Gilbert",
+      "alias": [
+        "Gilbert"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-kanstantsin-siutsou-blr",
+      "indices": [
+        "BLR",
+        "1 victoire"
+      ],
+      "affichee": "Kanstantsin Siutsou",
+      "alias": [
+        "Siutsou"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-vasil-kiryienka-blr",
+      "indices": [
+        "BLR",
+        "1 victoire"
+      ],
+      "affichee": "Vasil Kiryienka",
+      "alias": [
+        "Kiryienka"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-2000-2009-carlos-alberto-contreras-col",
       "indices": [
         "COL",
@@ -512,6 +555,170 @@
       "affichee": "Carlos Alberto Contreras",
       "alias": [
         "Contreras"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-victor-hugo-pena-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Víctor Hugo Peña",
+      "alias": [
+        "Peña"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-csc-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "CSC",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-alvaro-gonzalez-de-galdeano-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Álvaro González de Galdeano",
+      "alias": [
+        "Galdeano",
+        "de Galdeano"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-iban-mayo-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Iban Mayo",
+      "alias": [
+        "Mayo"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-joan-horrach-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Joan Horrach",
+      "alias": [
+        "Horrach"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-jose-luis-rubiera-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Luis Rubiera",
+      "alias": [
+        "Rubiera"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-juan-carlos-dominguez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Carlos Domínguez",
+      "alias": [
+        "Domínguez"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-juan-manuel-garate-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Manuel Gárate",
+      "alias": [
+        "Gárate"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-koldo-gil-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Koldo Gil",
+      "alias": [
+        "Gil"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-pablo-lastras-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Pablo Lastras",
+      "alias": [
+        "Lastras"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-columbia-high-road-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Columbia-High Road",
+      "alias": [
+        "Road"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-david-zabriskie-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "David Zabriskie",
+      "alias": [
+        "Zabriskie"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-fred-rodriguez-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Fred Rodriguez",
+      "alias": [
+        "Rodriguez"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-slipstream-chipotle-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Slipstream Chipotle",
+      "alias": [
+        "Chipotle"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-tyler-hamilton-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Tyler Hamilton",
+      "alias": [
+        "Hamilton"
       ]
     },
     {
@@ -527,14 +734,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-columbia-high-road-usa",
+      "id": "velo-giro-victoires-2000-2009-alessandro-bertolini-ita",
       "indices": [
-        "USA",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Columbia-High Road",
+      "affichee": "Alessandro Bertolini",
       "alias": [
-        "Road"
+        "Bertolini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-biagio-conte-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Biagio Conte",
+      "alias": [
+        "Conte"
       ]
     },
     {
@@ -549,15 +767,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-csc-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "CSC",
-      "alias": []
-    },
-    {
       "id": "velo-giro-victoires-2000-2009-danilo-napolitano-ita",
       "indices": [
         "ITA",
@@ -566,28 +775,6 @@
       "affichee": "Danilo Napolitano",
       "alias": [
         "Napolitano"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-david-mckenzie-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "David McKenzie",
-      "alias": [
-        "McKenzie"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-david-zabriskie-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "David Zabriskie",
-      "alias": [
-        "Zabriskie"
       ]
     },
     {
@@ -610,28 +797,6 @@
       "affichee": "Denis Zanette",
       "alias": [
         "Zanette"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-dimitri-konyshev-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Dimitri Konyshev",
-      "alias": [
-        "Konyshev"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-edvald-boasson-hagen-nor",
-      "indices": [
-        "NOR",
-        "1 victoire"
-      ],
-      "affichee": "Edvald Boasson Hagen",
-      "alias": [
-        "Hagen"
       ]
     },
     {
@@ -690,17 +855,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-fred-rodriguez-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Fred Rodriguez",
-      "alias": [
-        "Rodriguez"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2000-2009-gabriele-balducci-ita",
       "indices": [
         "ITA",
@@ -720,138 +874,6 @@
       "affichee": "Gabriele Bosisio",
       "alias": [
         "Bosisio"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-iban-mayo-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Iban Mayo",
-      "alias": [
-        "Mayo"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-ignatas-konovalovas-ltu",
-      "indices": [
-        "LTU",
-        "1 victoire"
-      ],
-      "affichee": "Ignatas Konovalovas",
-      "alias": [
-        "Konovalovas"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-jan-svorada-cze",
-      "indices": [
-        "CZE",
-        "1 victoire"
-      ],
-      "affichee": "Ján Svorada",
-      "alias": [
-        "Svorada"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-jan-ullrich-ivan-basso-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Jan Ullrich Ivan Basso",
-      "alias": [
-        "Basso"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-jens-voigt-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Jens Voigt",
-      "alias": [
-        "Voigt"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-joan-horrach-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Joan Horrach",
-      "alias": [
-        "Horrach"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-jose-luis-rubiera-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "José Luis Rubiera",
-      "alias": [
-        "Rubiera"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-jose-rujano-ven",
-      "indices": [
-        "VEN",
-        "1 victoire"
-      ],
-      "affichee": "José Rujano",
-      "alias": [
-        "Rujano"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-juan-carlos-dominguez-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Juan Carlos Domínguez",
-      "alias": [
-        "Domínguez"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-juan-manuel-garate-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Juan Manuel Gárate",
-      "alias": [
-        "Gárate"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-kanstantsin-siutsou-blr",
-      "indices": [
-        "BLR",
-        "1 victoire"
-      ],
-      "affichee": "Kanstantsin Siutsou",
-      "alias": [
-        "Siutsou"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-koldo-gil-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Koldo Gil",
-      "alias": [
-        "Gil"
       ]
     },
     {
@@ -919,17 +941,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-pablo-lastras-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Pablo Lastras",
-      "alias": [
-        "Lastras"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2000-2009-paolo-lanfranchi-ita",
       "indices": [
         "ITA",
@@ -938,50 +949,6 @@
       "affichee": "Paolo Lanfranchi",
       "alias": [
         "Lanfranchi"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-pavel-brutt-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Pavel Brutt",
-      "alias": [
-        "Brutt"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-philippe-gilbert-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Philippe Gilbert",
-      "alias": [
-        "Gilbert"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-simon-gerrans-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Simon Gerrans",
-      "alias": [
-        "Gerrans"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2000-2009-slipstream-chipotle-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Slipstream Chipotle",
-      "alias": [
-        "Chipotle"
       ]
     },
     {
@@ -996,14 +963,14 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-thor-hushovd-nor",
+      "id": "velo-giro-victoires-2000-2009-ignatas-konovalovas-ltu",
       "indices": [
-        "NOR",
+        "LTU",
         "1 victoire"
       ],
-      "affichee": "Thor Hushovd",
+      "affichee": "Ignatas Konovalovas",
       "alias": [
-        "Hushovd"
+        "Konovalovas"
       ]
     },
     {
@@ -1018,36 +985,69 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-tyler-hamilton-usa",
+      "id": "velo-giro-victoires-2000-2009-edvald-boasson-hagen-nor",
       "indices": [
-        "USA",
+        "NOR",
         "1 victoire"
       ],
-      "affichee": "Tyler Hamilton",
+      "affichee": "Edvald Boasson Hagen",
       "alias": [
-        "Hamilton"
+        "Hagen"
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-vasil-kiryienka-blr",
+      "id": "velo-giro-victoires-2000-2009-thor-hushovd-nor",
       "indices": [
-        "BLR",
+        "NOR",
         "1 victoire"
       ],
-      "affichee": "Vasil Kiryienka",
+      "affichee": "Thor Hushovd",
       "alias": [
-        "Kiryienka"
+        "Hushovd"
       ]
     },
     {
-      "id": "velo-giro-victoires-2000-2009-victor-hugo-pena-col",
+      "id": "velo-giro-victoires-2000-2009-dimitri-konyshev-rus",
       "indices": [
-        "COL",
+        "RUS",
         "1 victoire"
       ],
-      "affichee": "Víctor Hugo Peña",
+      "affichee": "Dimitri Konyshev",
       "alias": [
-        "Peña"
+        "Konyshev"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-pavel-brutt-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Pavel Brutt",
+      "alias": [
+        "Brutt"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-jan-svorada-cze",
+      "indices": [
+        "CZE",
+        "1 victoire"
+      ],
+      "affichee": "Ján Svorada",
+      "alias": [
+        "Svorada"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2000-2009-jose-rujano-ven",
+      "indices": [
+        "VEN",
+        "1 victoire"
+      ],
+      "affichee": "José Rujano",
+      "alias": [
+        "Rujano"
       ]
     }
   ],

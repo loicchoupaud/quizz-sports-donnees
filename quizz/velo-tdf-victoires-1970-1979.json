@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -29,17 +29,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-bernard-hinault-fra",
-      "indices": [
-        "FRA",
-        "10 victoires"
-      ],
-      "affichee": "Bernard Hinault",
-      "alias": [
-        "Hinault"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1970-1979-freddy-maertens-bel",
       "indices": [
         "BEL",
@@ -51,14 +40,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-bernard-thevenet-fra",
+      "id": "velo-tdf-victoires-1970-1979-bernard-hinault-fra",
       "indices": [
         "FRA",
-        "9 victoires"
+        "10 victoires"
       ],
-      "affichee": "Bernard Thévenet",
+      "affichee": "Bernard Hinault",
       "alias": [
-        "Thévenet"
+        "Hinault"
       ]
     },
     {
@@ -73,6 +62,17 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1970-1979-bernard-thevenet-fra",
+      "indices": [
+        "FRA",
+        "9 victoires"
+      ],
+      "affichee": "Bernard Thévenet",
+      "alias": [
+        "Thévenet"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1970-1979-joop-zoetemelk-ned",
       "indices": [
         "NED",
@@ -81,39 +81,6 @@
       "affichee": "Joop Zoetemelk",
       "alias": [
         "Zoetemelk"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-cyrille-guimard-fra",
-      "indices": [
-        "FRA",
-        "7 victoires"
-      ],
-      "affichee": "Cyrille Guimard",
-      "alias": [
-        "Guimard"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-gerrie-knetemann-ned",
-      "indices": [
-        "NED",
-        "7 victoires"
-      ],
-      "affichee": "Gerrie Knetemann",
-      "alias": [
-        "Knetemann"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-jean-pierre-danguillaume-fra",
-      "indices": [
-        "FRA",
-        "7 victoires"
-      ],
-      "affichee": "Jean-Pierre Danguillaume",
-      "alias": [
-        "Danguillaume"
       ]
     },
     {
@@ -140,6 +107,39 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1970-1979-cyrille-guimard-fra",
+      "indices": [
+        "FRA",
+        "7 victoires"
+      ],
+      "affichee": "Cyrille Guimard",
+      "alias": [
+        "Guimard"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-jean-pierre-danguillaume-fra",
+      "indices": [
+        "FRA",
+        "7 victoires"
+      ],
+      "affichee": "Jean-Pierre Danguillaume",
+      "alias": [
+        "Danguillaume"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-gerrie-knetemann-ned",
+      "indices": [
+        "NED",
+        "7 victoires"
+      ],
+      "affichee": "Gerrie Knetemann",
+      "alias": [
+        "Knetemann"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1970-1979-dietrich-thurau-ger",
       "indices": [
         "GER",
@@ -159,6 +159,17 @@
       "affichee": "Patrick Sercu",
       "alias": [
         "Sercu"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-willy-teirlinck-bel",
+      "indices": [
+        "BEL",
+        "5 victoires"
+      ],
+      "affichee": "Willy Teirlinck",
+      "alias": [
+        "Teirlinck"
       ]
     },
     {
@@ -184,14 +195,15 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-willy-teirlinck-bel",
+      "id": "velo-tdf-victoires-1970-1979-rik-van-linden-bel",
       "indices": [
         "BEL",
-        "5 victoires"
+        "4 victoires"
       ],
-      "affichee": "Willy Teirlinck",
+      "affichee": "Rik Van Linden",
       "alias": [
-        "Teirlinck"
+        "Linden",
+        "Van Linden"
       ]
     },
     {
@@ -206,18 +218,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-rik-van-linden-bel",
-      "indices": [
-        "BEL",
-        "4 victoires"
-      ],
-      "affichee": "Rik Van Linden",
-      "alias": [
-        "Linden",
-        "Van Linden"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1970-1979-eric-leman-bel",
       "indices": [
         "BEL",
@@ -226,6 +226,48 @@
       "affichee": "Eric Leman",
       "alias": [
         "Leman"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-michel-pollentier-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Michel Pollentier",
+      "alias": [
+        "Pollentier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-molteni-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Molteni",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-vicente-lopez-carril-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Vicente López Carril",
+      "alias": [
+        "Carril"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-marino-basso-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Marino Basso",
+      "alias": [
+        "Basso"
       ]
     },
     {
@@ -251,17 +293,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-marino-basso-ita",
-      "indices": [
-        "ITA",
-        "3 victoires"
-      ],
-      "affichee": "Marino Basso",
-      "alias": [
-        "Basso"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1970-1979-marinus-wagtmans-ned",
       "indices": [
         "NED",
@@ -273,26 +304,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-michel-pollentier-bel",
-      "indices": [
-        "BEL",
-        "3 victoires"
-      ],
-      "affichee": "Michel Pollentier",
-      "alias": [
-        "Pollentier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-molteni-bel",
-      "indices": [
-        "BEL",
-        "3 victoires"
-      ],
-      "affichee": "Molteni",
-      "alias": []
-    },
-    {
       "id": "velo-tdf-victoires-1970-1979-ti-raleigh-mcgregor-ned",
       "indices": [
         "NED",
@@ -302,14 +313,14 @@
       "alias": []
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-vicente-lopez-carril-esp",
+      "id": "velo-tdf-victoires-1970-1979-klaus-peter-thaler-ger",
       "indices": [
-        "ESP",
-        "3 victoires"
+        "GER",
+        "2 victoires"
       ],
-      "affichee": "Vicente López Carril",
+      "affichee": "Klaus-Peter Thaler",
       "alias": [
-        "Carril"
+        "Thaler"
       ]
     },
     {
@@ -325,6 +336,73 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1970-1979-joseph-spruyt-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Joseph Spruyt",
+      "alias": [
+        "Spruyt"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-marc-demeyer-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Marc Demeyer",
+      "alias": [
+        "Demeyer"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-paul-wellens-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Paul Wellens",
+      "alias": [
+        "Wellens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-ronald-de-witte-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Ronald De Witte",
+      "alias": [
+        "Witte",
+        "De Witte"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-jose-manuel-fuente-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "José Manuel Fuente",
+      "alias": [
+        "Fuente"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-miguel-maria-lasa-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Miguel María Lasa",
+      "alias": [
+        "Lasa"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1970-1979-christian-seznec-fra",
       "indices": [
         "FRA",
@@ -333,6 +411,28 @@
       "affichee": "Christian Seznec",
       "alias": [
         "Seznec"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-jean-pierre-genet-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Jean-Pierre Genet",
+      "alias": [
+        "Genet"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-pierre-raymond-villemiane-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Pierre-Raymond Villemiane",
+      "alias": [
+        "Villemiane"
       ]
     },
     {
@@ -369,14 +469,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-jean-pierre-genet-fra",
+      "id": "velo-tdf-victoires-1970-1979-theo-smit-ned",
       "indices": [
-        "FRA",
+        "NED",
         "2 victoires"
       ],
-      "affichee": "Jean-Pierre Genet",
+      "affichee": "Theo Smit",
       "alias": [
-        "Genet"
+        "Smit"
       ]
     },
     {
@@ -391,191 +491,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-jose-manuel-fuente-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "José Manuel Fuente",
-      "alias": [
-        "Fuente"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-joseph-spruyt-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Joseph Spruyt",
-      "alias": [
-        "Spruyt"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-klaus-peter-thaler-ger",
+      "id": "velo-tdf-victoires-1970-1979-rolf-wolfshohl-ger",
       "indices": [
         "GER",
-        "2 victoires"
-      ],
-      "affichee": "Klaus-Peter Thaler",
-      "alias": [
-        "Thaler"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-marc-demeyer-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Marc Demeyer",
-      "alias": [
-        "Demeyer"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-miguel-maria-lasa-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Miguel María Lasa",
-      "alias": [
-        "Lasa"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-paul-wellens-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Paul Wellens",
-      "alias": [
-        "Wellens"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-pierre-raymond-villemiane-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Pierre-Raymond Villemiane",
-      "alias": [
-        "Villemiane"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-ronald-de-witte-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Ronald De Witte",
-      "alias": [
-        "Witte",
-        "De Witte"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-theo-smit-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Theo Smit",
-      "alias": [
-        "Smit"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-alain-meslet-fra",
-      "indices": [
-        "FRA",
         "1 victoire"
       ],
-      "affichee": "Alain Meslet",
+      "affichee": "Rolf Wolfshohl",
       "alias": [
-        "Meslet"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-alain-vasseur-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Alain Vasseur",
-      "alias": [
-        "Vasseur"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-aldo-parecchini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Aldo Parecchini",
-      "alias": [
-        "Parecchini"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-bernard-labourdette-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Bernard Labourdette",
-      "alias": [
-        "Labourdette"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-bernard-quilfen-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Bernard Quilfen",
-      "alias": [
-        "Quilfen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-cees-priem-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Cees Priem",
-      "alias": [
-        "Priem"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-christian-raymond-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Christian Raymond",
-      "alias": [
-        "Raymond"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-claude-tollet-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Claude Tollet",
-      "alias": [
-        "Tollet"
+        "Wolfshohl"
       ]
     },
     {
@@ -597,29 +520,6 @@
       ],
       "affichee": "Faema-Faemino",
       "alias": []
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-fedor-den-hertog-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Fedor den Hertog",
-      "alias": [
-        "Hertog",
-        "den Hertog"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-felice-gimondi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Felice Gimondi",
-      "alias": [
-        "Gimondi"
-      ]
     },
     {
       "id": "velo-tdf-victoires-1970-1979-ferdinand-bracke-bel",
@@ -644,61 +544,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-francis-campaner-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Francis Campaner",
-      "alias": [
-        "Campaner"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-gerard-vianen-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Gerard Vianen",
-      "alias": [
-        "Vianen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-giovanni-battaglin-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Giovanni Battaglin",
-      "alias": [
-        "Battaglin"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-henk-lubberding-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Henk Lubberding",
-      "alias": [
-        "Lubberding"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-henk-poppe-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Henk Poppe",
-      "alias": [
-        "Poppe"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1970-1979-herman-van-springel-bel",
       "indices": [
         "BEL",
@@ -708,61 +553,6 @@
       "alias": [
         "Springel",
         "Van Springel"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-hubert-mathis-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Hubert Mathis",
-      "alias": [
-        "Mathis"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-italo-zilioli-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Italo Zilioli",
-      "alias": [
-        "Zilioli"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-jan-krekels-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jan Krekels",
-      "alias": [
-        "Krekels"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-jean-luc-molineris-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-Luc Molinéris",
-      "alias": [
-        "Molinéris"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-jo-maas-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jo Maas",
-      "alias": [
-        "Maas"
       ]
     },
     {
@@ -788,6 +578,95 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1970-1979-joseph-bruyere-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Joseph Bruyère",
+      "alias": [
+        "Bruyère"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-karel-rottiers-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Karel Rottiers",
+      "alias": [
+        "Rottiers"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-ludo-delcroix-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Ludo Delcroix",
+      "alias": [
+        "Delcroix"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-roger-de-vlaeminck-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Roger De Vlaeminck",
+      "alias": [
+        "Vlaeminck",
+        "De Vlaeminck"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-walter-planckaert-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Walter Planckaert",
+      "alias": [
+        "Planckaert"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-watney-maes-pils-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Watney-Maes Pils",
+      "alias": [
+        "Pils"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-wilfried-david-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Wilfried David",
+      "alias": [
+        "David"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-mogens-frey-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Mogens Frey",
+      "alias": [
+        "Frey"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1970-1979-jose-antonio-gonzalez-linares-esp",
       "indices": [
         "ESP",
@@ -796,17 +675,6 @@
       "affichee": "José Antonio González Linares",
       "alias": [
         "Linares"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-jose-catieau-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "José Catieau",
-      "alias": [
-        "Catieau"
       ]
     },
     {
@@ -832,117 +700,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-joseph-bruyere-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Joseph Bruyère",
-      "alias": [
-        "Bruyère"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-karel-rottiers-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Karel Rottiers",
-      "alias": [
-        "Rottiers"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-leo-duyndam-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Leo Duyndam",
-      "alias": [
-        "Duyndam"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-leo-van-vliet-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Leo van Vliet",
-      "alias": [
-        "Vliet",
-        "van Vliet"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-luciano-armani-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Luciano Armani",
-      "alias": [
-        "Armani"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-ludo-delcroix-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Ludo Delcroix",
-      "alias": [
-        "Delcroix"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-mariano-martinez-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Mariano Martinez",
-      "alias": [
-        "Martinez"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-mauro-simonetti-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Mauro Simonetti",
-      "alias": [
-        "Simonetti"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-michael-wright-gbr",
-      "indices": [
-        "GBR",
-        "1 victoire"
-      ],
-      "affichee": "Michael Wright",
-      "alias": [
-        "Wright"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-mogens-frey-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Mogens Frey",
-      "alias": [
-        "Frey"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1970-1979-pedro-torres-esp",
       "indices": [
         "ESP",
@@ -954,25 +711,124 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-pietro-guerra-ita",
+      "id": "velo-tdf-victoires-1970-1979-alain-meslet-fra",
       "indices": [
-        "ITA",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Pietro Guerra",
+      "affichee": "Alain Meslet",
       "alias": [
-        "Guerra"
+        "Meslet"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-primo-mori-ita",
+      "id": "velo-tdf-victoires-1970-1979-alain-vasseur-fra",
       "indices": [
-        "ITA",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Primo Mori",
+      "affichee": "Alain Vasseur",
       "alias": [
-        "Mori"
+        "Vasseur"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-bernard-labourdette-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Bernard Labourdette",
+      "alias": [
+        "Labourdette"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-bernard-quilfen-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Bernard Quilfen",
+      "alias": [
+        "Quilfen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-christian-raymond-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Christian Raymond",
+      "alias": [
+        "Raymond"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-claude-tollet-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Claude Tollet",
+      "alias": [
+        "Tollet"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-francis-campaner-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Francis Campaner",
+      "alias": [
+        "Campaner"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-hubert-mathis-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Hubert Mathis",
+      "alias": [
+        "Mathis"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-jean-luc-molineris-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-Luc Molinéris",
+      "alias": [
+        "Molinéris"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-jose-catieau-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "José Catieau",
+      "alias": [
+        "Catieau"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-mariano-martinez-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Mariano Martinez",
+      "alias": [
+        "Martinez"
       ]
     },
     {
@@ -1020,26 +876,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-roger-de-vlaeminck-bel",
+      "id": "velo-tdf-victoires-1970-1979-yves-hezard-fra",
       "indices": [
-        "BEL",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Roger De Vlaeminck",
+      "affichee": "Yves Hézard",
       "alias": [
-        "Vlaeminck",
-        "De Vlaeminck"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-rolf-wolfshohl-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Rolf Wolfshohl",
-      "alias": [
-        "Wolfshohl"
+        "Hézard"
       ]
     },
     {
@@ -1054,6 +898,94 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1970-1979-aldo-parecchini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Aldo Parecchini",
+      "alias": [
+        "Parecchini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-felice-gimondi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-giovanni-battaglin-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giovanni Battaglin",
+      "alias": [
+        "Battaglin"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-italo-zilioli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Italo Zilioli",
+      "alias": [
+        "Zilioli"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-luciano-armani-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Luciano Armani",
+      "alias": [
+        "Armani"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-mauro-simonetti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Mauro Simonetti",
+      "alias": [
+        "Simonetti"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-pietro-guerra-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Pietro Guerra",
+      "alias": [
+        "Guerra"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-primo-mori-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Primo Mori",
+      "alias": [
+        "Mori"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1970-1979-sergio-parsani-ita",
       "indices": [
         "ITA",
@@ -1062,48 +994,6 @@
       "affichee": "Sergio Parsani",
       "alias": [
         "Parsani"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-ti-raleigh-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "TI-Raleigh",
-      "alias": []
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-walter-planckaert-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Walter Planckaert",
-      "alias": [
-        "Planckaert"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-watney-maes-pils-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Watney-Maes Pils",
-      "alias": [
-        "Pils"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1970-1979-wilfried-david-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Wilfried David",
-      "alias": [
-        "David"
       ]
     },
     {
@@ -1118,14 +1008,124 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1970-1979-yves-hezard-fra",
+      "id": "velo-tdf-victoires-1970-1979-cees-priem-ned",
       "indices": [
-        "FRA",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Yves Hézard",
+      "affichee": "Cees Priem",
       "alias": [
-        "Hézard"
+        "Priem"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-fedor-den-hertog-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Fedor den Hertog",
+      "alias": [
+        "Hertog",
+        "den Hertog"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-gerard-vianen-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Gerard Vianen",
+      "alias": [
+        "Vianen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-henk-lubberding-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Henk Lubberding",
+      "alias": [
+        "Lubberding"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-henk-poppe-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Henk Poppe",
+      "alias": [
+        "Poppe"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-jan-krekels-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jan Krekels",
+      "alias": [
+        "Krekels"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-jo-maas-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jo Maas",
+      "alias": [
+        "Maas"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-leo-duyndam-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Leo Duyndam",
+      "alias": [
+        "Duyndam"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-leo-van-vliet-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Leo van Vliet",
+      "alias": [
+        "Vliet",
+        "van Vliet"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-ti-raleigh-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "TI-Raleigh",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1970-1979-michael-wright-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Michael Wright",
+      "alias": [
+        "Wright"
       ]
     }
   ],

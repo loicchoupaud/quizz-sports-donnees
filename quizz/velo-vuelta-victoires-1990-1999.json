@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -73,17 +73,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-jean-paul-van-poppel-pays-bas-ned",
-      "indices": [
-        "NED",
-        "6 victoires"
-      ],
-      "affichee": "Jean-Paul van Poppel Pays-Bas",
-      "alias": [
-        "Pays-Bas"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1990-1999-jose-maria-jimenez-esp",
       "indices": [
         "ESP",
@@ -92,6 +81,17 @@
       "affichee": "José María Jiménez",
       "alias": [
         "Jiménez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jean-paul-van-poppel-pays-bas-ned",
+      "indices": [
+        "NED",
+        "6 victoires"
+      ],
+      "affichee": "Jean-Paul van Poppel Pays-Bas",
+      "alias": [
+        "Pays-Bas"
       ]
     },
     {
@@ -128,25 +128,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-andrei-zintchenko-rus",
+      "id": "velo-vuelta-victoires-1990-1999-melchor-mauri-espagne-esp",
       "indices": [
-        "RUS",
+        "ESP",
         "3 victoires"
       ],
-      "affichee": "Andrei Zintchenko",
+      "affichee": "Melchor Mauri Espagne",
       "alias": [
-        "Zintchenko"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-djamolidine-abdoujaparov-uzb",
-      "indices": [
-        "UZB",
-        "3 victoires"
-      ],
-      "affichee": "Djamolidine Abdoujaparov",
-      "alias": [
-        "Abdoujaparov"
+        "Espagne"
       ]
     },
     {
@@ -161,14 +150,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-jan-svorada-cze",
+      "id": "velo-vuelta-victoires-1990-1999-djamolidine-abdoujaparov-uzb",
       "indices": [
-        "CZE",
+        "UZB",
         "3 victoires"
       ],
-      "affichee": "Ján Svorada",
+      "affichee": "Djamolidine Abdoujaparov",
       "alias": [
-        "Svorada"
+        "Abdoujaparov"
       ]
     },
     {
@@ -184,17 +173,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-melchor-mauri-espagne-esp",
-      "indices": [
-        "ESP",
-        "3 victoires"
-      ],
-      "affichee": "Melchor Mauri Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1990-1999-uwe-raab-gdr",
       "indices": [
         "GER",
@@ -206,14 +184,147 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-bart-voskamp-ned",
+      "id": "velo-vuelta-victoires-1990-1999-andrei-zintchenko-rus",
       "indices": [
-        "NED",
+        "RUS",
+        "3 victoires"
+      ],
+      "affichee": "Andrei Zintchenko",
+      "alias": [
+        "Zintchenko"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jan-svorada-cze",
+      "indices": [
+        "CZE",
+        "3 victoires"
+      ],
+      "affichee": "Ján Svorada",
+      "alias": [
+        "Svorada"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jan-ullrich-ger",
+      "indices": [
+        "GER",
         "2 victoires"
       ],
-      "affichee": "Bart Voskamp",
+      "affichee": "Jan Ullrich",
       "alias": [
-        "Voskamp"
+        "Ullrich"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-frank-vandenbroucke-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Frank Vandenbroucke",
+      "alias": [
+        "Vandenbroucke"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-tom-steels-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Tom Steels",
+      "alias": [
+        "Steels"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-oliverio-rincon-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Oliverio Rincón",
+      "alias": [
+        "Rincón"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jesper-skibby-danemark-den",
+      "indices": [
+        "DEN",
+        "2 victoires"
+      ],
+      "affichee": "Jesper Skibby Danemark",
+      "alias": [
+        "Danemark"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-igor-g-de-galdeano-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Igor G. de Galdeano",
+      "alias": [
+        "Galdeano",
+        "de Galdeano"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-laudelino-cubino-espagne-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Laudelino Cubino Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-marino-alonso-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Marino Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-melchor-mauri-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Melchor Mauri",
+      "alias": [
+        "Mauri"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-pello-ruiz-cabestany-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Pello Ruiz Cabestany",
+      "alias": [
+        "Cabestany"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-roberto-heras-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Roberto Heras",
+      "alias": [
+        "Heras"
       ]
     },
     {
@@ -250,17 +361,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-frank-vandenbroucke-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Frank Vandenbroucke",
-      "alias": [
-        "Vandenbroucke"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1990-1999-gianni-bugno-ita",
       "indices": [
         "ITA",
@@ -283,92 +383,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-igor-g-de-galdeano-esp",
+      "id": "velo-vuelta-victoires-1990-1999-bart-voskamp-ned",
       "indices": [
-        "ESP",
+        "NED",
         "2 victoires"
       ],
-      "affichee": "Igor G. de Galdeano",
+      "affichee": "Bart Voskamp",
       "alias": [
-        "Galdeano",
-        "de Galdeano"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jan-ullrich-ger",
-      "indices": [
-        "GER",
-        "2 victoires"
-      ],
-      "affichee": "Jan Ullrich",
-      "alias": [
-        "Ullrich"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jesper-skibby-danemark-den",
-      "indices": [
-        "DEN",
-        "2 victoires"
-      ],
-      "affichee": "Jesper Skibby Danemark",
-      "alias": [
-        "Danemark"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-laudelino-cubino-espagne-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Laudelino Cubino Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-marino-alonso-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Marino Alonso",
-      "alias": [
-        "Alonso"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-markus-zberg-sui",
-      "indices": [
-        "SUI",
-        "2 victoires"
-      ],
-      "affichee": "Markus Zberg",
-      "alias": [
-        "Zberg"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-melchor-mauri-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Melchor Mauri",
-      "alias": [
-        "Mauri"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-oliverio-rincon-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Oliverio Rincón",
-      "alias": [
-        "Rincón"
+        "Voskamp"
       ]
     },
     {
@@ -383,47 +405,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-pello-ruiz-cabestany-esp",
+      "id": "velo-vuelta-victoires-1990-1999-markus-zberg-sui",
       "indices": [
-        "ESP",
+        "SUI",
         "2 victoires"
       ],
-      "affichee": "Pello Ruiz Cabestany",
+      "affichee": "Markus Zberg",
       "alias": [
-        "Cabestany"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-roberto-heras-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Roberto Heras",
-      "alias": [
-        "Heras"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-serguei-outschakov-ukr",
-      "indices": [
-        "UKR",
-        "2 victoires"
-      ],
-      "affichee": "Sergueï Outschakov",
-      "alias": [
-        "Outschakov"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-tom-steels-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Tom Steels",
-      "alias": [
-        "Steels"
+        "Zberg"
       ]
     },
     {
@@ -438,115 +427,25 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-adriano-baffi-ita",
+      "id": "velo-vuelta-victoires-1990-1999-serguei-outschakov-ukr",
       "indices": [
-        "ITA",
-        "1 victoire"
+        "UKR",
+        "2 victoires"
       ],
-      "affichee": "Adriano Baffi",
+      "affichee": "Sergueï Outschakov",
       "alias": [
-        "Baffi"
+        "Outschakov"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-alberto-camargo-col",
+      "id": "velo-vuelta-victoires-1990-1999-robert-hunter-rsa",
       "indices": [
-        "COL",
+        "RSA",
         "1 victoire"
       ],
-      "affichee": "Alberto Camargo",
+      "affichee": "Robert Hunter",
       "alias": [
-        "Camargo"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-alessio-di-basco-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Alessio Di Basco",
-      "alias": [
-        "Basco",
-        "Di Basco"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-alfonso-gutierrez-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Alfonso Gutiérrez",
-      "alias": [
-        "Gutiérrez"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-angel-yesid-camargo-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Ángel Yesid Camargo",
-      "alias": [
-        "Camargo"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-antonio-miguel-diaz-espagne-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Antonio Miguel Díaz Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-assiat-saitov-urs",
-      "indices": [
-        "URS",
-        "1 victoire"
-      ],
-      "affichee": "Assiat Saitov",
-      "alias": [
-        "Saitov"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-assiat-saitov-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Assiat Saitov",
-      "alias": [
-        "Saitov"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-atle-pedersen-nor",
-      "indices": [
-        "NOR",
-        "1 victoire"
-      ],
-      "affichee": "Atle Pedersen",
-      "alias": [
-        "Pedersen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-benny-van-brabant-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Benny Van Brabant",
-      "alias": [
-        "Brabant",
-        "Van Brabant"
+        "Hunter"
       ]
     },
     {
@@ -572,17 +471,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-carlos-hernandez-bailo-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Carlos Hernández Bailo",
-      "alias": [
-        "Bailo"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1990-1999-christian-henn-ger",
       "indices": [
         "GER",
@@ -594,47 +482,26 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-cristian-moreni-ita",
+      "id": "velo-vuelta-victoires-1990-1999-uwe-raab-allemagne-ger",
       "indices": [
-        "ITA",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Cristian Moreni",
+      "affichee": "Uwe Raab Allemagne",
       "alias": [
-        "Moreni"
+        "Allemagne"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-dag-otto-lauritzen-nor",
+      "id": "velo-vuelta-victoires-1990-1999-benny-van-brabant-bel",
       "indices": [
-        "NOR",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Dag Otto Lauritzen",
+      "affichee": "Benny Van Brabant",
       "alias": [
-        "Lauritzen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-denis-roux-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Denis Roux",
-      "alias": [
-        "Roux"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-dimitri-konyshev-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Dimitri Konyshev",
-      "alias": [
-        "Konyshev"
+        "Brabant",
+        "Van Brabant"
       ]
     },
     {
@@ -646,6 +513,182 @@
       "affichee": "Edwig Van Hooydonck Belgique",
       "alias": [
         "Belgique"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-eric-vanderaerden-belgique-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Eric Vanderaerden Belgique",
+      "alias": [
+        "Belgique"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-johan-bruyneel-belgique-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Johan Bruyneel Belgique",
+      "alias": [
+        "Belgique"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-nico-emonds-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Nico Emonds",
+      "alias": [
+        "Emonds"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-alberto-camargo-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Alberto Camargo",
+      "alias": [
+        "Camargo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-angel-yesid-camargo-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Ángel Yesid Camargo",
+      "alias": [
+        "Camargo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-fabio-parra-colombie-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Fabio Parra Colombie",
+      "alias": [
+        "Colombie"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-julio-cesar-cadena-colombie-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Julio César Cadena Colombie",
+      "alias": [
+        "Colombie"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-luis-herrera-colombie-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Luis Herrera Colombie",
+      "alias": [
+        "Colombie"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-martin-farfan-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Martín Farfán",
+      "alias": [
+        "Farfán"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-nestor-mora-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Néstor Mora",
+      "alias": [
+        "Mora"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jesper-skibby-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Jesper Skibby",
+      "alias": [
+        "Skibby"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jesper-worre-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Jesper Worre",
+      "alias": [
+        "Worre"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-lars-michaelsen-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Lars Michaelsen",
+      "alias": [
+        "Michaelsen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-alfonso-gutierrez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Alfonso Gutiérrez",
+      "alias": [
+        "Gutiérrez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-antonio-miguel-diaz-espagne-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Miguel Díaz Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-carlos-hernandez-bailo-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Carlos Hernández Bailo",
+      "alias": [
+        "Bailo"
       ]
     },
     {
@@ -671,6 +714,247 @@
       ]
     },
     {
+      "id": "velo-vuelta-victoires-1990-1999-federico-echave-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Federico Echave",
+      "alias": [
+        "Echave"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-francisco-javier-mauleon-espagne-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Francisco Javier Mauleón Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jesus-cruz-martin-espagne-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Jesús Cruz Martín Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jesus-montoya-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Jesús Montoya",
+      "alias": [
+        "Montoya"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jesus-montoya-espagne-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Jesús Montoya Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jon-unzaga-espagne-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Jon Unzaga Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jose-vicente-garcia-acosta-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Vicente García Acosta",
+      "alias": [
+        "Acosta"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-juan-carlos-gonzalez-salvador-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Juan Carlos González Salvador",
+      "alias": [
+        "Salvador"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-lotus-festina-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Lotus-Festina",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-once-espagne-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "ONCE Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-pedro-delgado-espagne-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Pedro Delgado Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-roberto-laiseka-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Roberto Laiseka",
+      "alias": [
+        "Laiseka"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-roberto-torres-espagne-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Roberto Torres Espagne",
+      "alias": [
+        "Espagne"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jaan-kirsipuu-est",
+      "indices": [
+        "EST",
+        "1 victoire"
+      ],
+      "affichee": "Jaan Kirsipuu",
+      "alias": [
+        "Kirsipuu"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-denis-roux-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Denis Roux",
+      "alias": [
+        "Roux"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jean-francois-bernard-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-François Bernard",
+      "alias": [
+        "Bernard"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-laurent-brochard-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Laurent Brochard",
+      "alias": [
+        "Brochard"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-patrice-esnault-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Patrice Esnault",
+      "alias": [
+        "Esnault"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-yvon-ledanois-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Yvon Ledanois",
+      "alias": [
+        "Ledanois"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-adriano-baffi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Adriano Baffi",
+      "alias": [
+        "Baffi"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-alessio-di-basco-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alessio Di Basco",
+      "alias": [
+        "Basco",
+        "Di Basco"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-cristian-moreni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Cristian Moreni",
+      "alias": [
+        "Moreni"
+      ]
+    },
+    {
       "id": "velo-vuelta-victoires-1990-1999-endrio-leoni-ita",
       "indices": [
         "ITA",
@@ -693,50 +977,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-eric-vanderaerden-belgique-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Eric Vanderaerden Belgique",
-      "alias": [
-        "Belgique"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-erik-breukink-pays-bas-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Erik Breukink Pays-Bas",
-      "alias": [
-        "Pays-Bas"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-erwin-nijboer-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Erwin Nijboer",
-      "alias": [
-        "Nijboer"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-fabio-parra-colombie-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Fabio Parra Colombie",
-      "alias": [
-        "Colombie"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1990-1999-fabio-roscioli-ita",
       "indices": [
         "ITA",
@@ -745,28 +985,6 @@
       "affichee": "Fabio Roscioli",
       "alias": [
         "Roscioli"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-federico-echave-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Federico Echave",
-      "alias": [
-        "Echave"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-francisco-javier-mauleon-espagne-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Francisco Javier Mauleón Espagne",
-      "alias": [
-        "Espagne"
       ]
     },
     {
@@ -814,225 +1032,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-ivan-ivanov-union-sovietique-urs",
-      "indices": [
-        "URS",
-        "1 victoire"
-      ],
-      "affichee": "Ivan Ivanov Union soviétique",
-      "alias": [
-        "soviétique"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jaan-kirsipuu-est",
-      "indices": [
-        "EST",
-        "1 victoire"
-      ],
-      "affichee": "Jaan Kirsipuu",
-      "alias": [
-        "Kirsipuu"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jean-francois-bernard-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-François Bernard",
-      "alias": [
-        "Bernard"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jelle-nijdam-pays-bas-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jelle Nijdam Pays-Bas",
-      "alias": [
-        "Pays-Bas"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jesper-skibby-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Jesper Skibby",
-      "alias": [
-        "Skibby"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jesper-worre-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Jesper Worre",
-      "alias": [
-        "Worre"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jesus-cruz-martin-espagne-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Jesús Cruz Martín Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jesus-montoya-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Jesús Montoya",
-      "alias": [
-        "Montoya"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jesus-montoya-espagne-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Jesús Montoya Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-johan-bruyneel-belgique-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Johan Bruyneel Belgique",
-      "alias": [
-        "Belgique"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jon-unzaga-espagne-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Jon Unzaga Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-jose-vicente-garcia-acosta-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "José Vicente García Acosta",
-      "alias": [
-        "Acosta"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-juan-carlos-gonzalez-salvador-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Juan Carlos González Salvador",
-      "alias": [
-        "Salvador"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-julio-cesar-cadena-colombie-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Julio César Cadena Colombie",
-      "alias": [
-        "Colombie"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-lars-michaelsen-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Lars Michaelsen",
-      "alias": [
-        "Michaelsen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-laurent-brochard-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Laurent Brochard",
-      "alias": [
-        "Brochard"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-laurent-dufaux-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Laurent Dufaux",
-      "alias": [
-        "Dufaux"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-leon-van-bon-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Léon van Bon",
-      "alias": [
-        "Bon",
-        "van Bon"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-lotus-festina-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Lotus-Festina",
-      "alias": []
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-luis-herrera-colombie-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Luis Herrera Colombie",
-      "alias": [
-        "Colombie"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1990-1999-marco-antonio-di-renzo-ita",
       "indices": [
         "ITA",
@@ -1056,14 +1055,92 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-martin-farfan-col",
+      "id": "velo-vuelta-victoires-1990-1999-silvio-martinello-ita",
       "indices": [
-        "COL",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Martín Farfán",
+      "affichee": "Silvio Martinello",
       "alias": [
-        "Farfán"
+        "Martinello"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-simone-biasci-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Simone Biasci",
+      "alias": [
+        "Biasci"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-atle-pedersen-nor",
+      "indices": [
+        "NOR",
+        "1 victoire"
+      ],
+      "affichee": "Atle Pedersen",
+      "alias": [
+        "Pedersen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-dag-otto-lauritzen-nor",
+      "indices": [
+        "NOR",
+        "1 victoire"
+      ],
+      "affichee": "Dag Otto Lauritzen",
+      "alias": [
+        "Lauritzen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-erik-breukink-pays-bas-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Erik Breukink Pays-Bas",
+      "alias": [
+        "Pays-Bas"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-erwin-nijboer-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Erwin Nijboer",
+      "alias": [
+        "Nijboer"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-jelle-nijdam-pays-bas-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jelle Nijdam Pays-Bas",
+      "alias": [
+        "Pays-Bas"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-leon-van-bon-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Léon van Bon",
+      "alias": [
+        "Bon",
+        "van Bon"
       ]
     },
     {
@@ -1090,116 +1167,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-nestor-mora-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Néstor Mora",
-      "alias": [
-        "Mora"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-nico-emonds-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Nico Emonds",
-      "alias": [
-        "Emonds"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-once-espagne-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "ONCE Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-patrice-esnault-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Patrice Esnault",
-      "alias": [
-        "Esnault"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-pedro-delgado-espagne-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Pedro Delgado Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-robert-hunter-rsa",
-      "indices": [
-        "RSA",
-        "1 victoire"
-      ],
-      "affichee": "Robert Hunter",
-      "alias": [
-        "Hunter"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-roberto-laiseka-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Roberto Laiseka",
-      "alias": [
-        "Laiseka"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-roberto-torres-espagne-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Roberto Torres Espagne",
-      "alias": [
-        "Espagne"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-silvio-martinello-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Silvio Martinello",
-      "alias": [
-        "Martinello"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1990-1999-simone-biasci-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Simone Biasci",
-      "alias": [
-        "Biasci"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1990-1999-tom-cordes-pays-bas-ned",
       "indices": [
         "NED",
@@ -1211,14 +1178,25 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-uwe-raab-allemagne-ger",
+      "id": "velo-vuelta-victoires-1990-1999-assiat-saitov-rus",
       "indices": [
-        "GER",
+        "RUS",
         "1 victoire"
       ],
-      "affichee": "Uwe Raab Allemagne",
+      "affichee": "Assiat Saitov",
       "alias": [
-        "Allemagne"
+        "Saitov"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-dimitri-konyshev-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Dimitri Konyshev",
+      "alias": [
+        "Konyshev"
       ]
     },
     {
@@ -1233,14 +1211,36 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1990-1999-yvon-ledanois-fra",
+      "id": "velo-vuelta-victoires-1990-1999-laurent-dufaux-sui",
       "indices": [
-        "FRA",
+        "SUI",
         "1 victoire"
       ],
-      "affichee": "Yvon Ledanois",
+      "affichee": "Laurent Dufaux",
       "alias": [
-        "Ledanois"
+        "Dufaux"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-assiat-saitov-urs",
+      "indices": [
+        "URS",
+        "1 victoire"
+      ],
+      "affichee": "Assiat Saitov",
+      "alias": [
+        "Saitov"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1990-1999-ivan-ivanov-union-sovietique-urs",
+      "indices": [
+        "URS",
+        "1 victoire"
+      ],
+      "affichee": "Ivan Ivanov Union soviétique",
+      "alias": [
+        "soviétique"
       ]
     }
   ],

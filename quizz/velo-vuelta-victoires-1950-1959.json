@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -108,6 +108,17 @@
       ]
     },
     {
+      "id": "velo-vuelta-victoires-1950-1959-miguel-poblet-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Miguel Poblet",
+      "alias": [
+        "Poblet"
+      ]
+    },
+    {
       "id": "velo-vuelta-victoires-1950-1959-fiorenzo-magni-ita",
       "indices": [
         "ITA",
@@ -119,14 +130,25 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-miguel-poblet-esp",
+      "id": "velo-vuelta-victoires-1950-1959-rik-evens-bel",
       "indices": [
-        "ESP",
-        "3 victoires"
+        "BEL",
+        "2 victoires"
       ],
-      "affichee": "Miguel Poblet",
+      "affichee": "Rik Evens",
       "alias": [
-        "Poblet"
+        "Evens"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-rik-luyten-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Rik Luyten",
+      "alias": [
+        "Luyten"
       ]
     },
     {
@@ -141,29 +163,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-claude-le-ber-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Claude Le Ber",
-      "alias": [
-        "Ber",
-        "Le Ber"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-donato-piazza-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Donato Piazza",
-      "alias": [
-        "Piazza"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1950-1959-federico-bahamontes-esp",
       "indices": [
         "ESP",
@@ -173,15 +172,6 @@
       "alias": [
         "Bahamontes"
       ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-france-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "France",
-      "alias": []
     },
     {
       "id": "velo-vuelta-victoires-1950-1959-jose-serra-gil-esp",
@@ -206,26 +196,36 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-rik-evens-bel",
+      "id": "velo-vuelta-victoires-1950-1959-vicente-iturat-esp",
       "indices": [
-        "BEL",
+        "ESP",
         "2 victoires"
       ],
-      "affichee": "Rik Evens",
+      "affichee": "Vicente Iturat",
       "alias": [
-        "Evens"
+        "Iturat"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-rik-luyten-bel",
+      "id": "velo-vuelta-victoires-1950-1959-claude-le-ber-fra",
       "indices": [
-        "BEL",
+        "FRA",
         "2 victoires"
       ],
-      "affichee": "Rik Luyten",
+      "affichee": "Claude Le Ber",
       "alias": [
-        "Luyten"
+        "Ber",
+        "Le Ber"
       ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-france-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "France",
+      "alias": []
     },
     {
       "id": "velo-vuelta-victoires-1950-1959-roger-riviere-fra",
@@ -261,14 +261,58 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-vicente-iturat-esp",
+      "id": "velo-vuelta-victoires-1950-1959-donato-piazza-ita",
       "indices": [
-        "ESP",
+        "ITA",
         "2 victoires"
       ],
-      "affichee": "Vicente Iturat",
+      "affichee": "Donato Piazza",
       "alias": [
-        "Iturat"
+        "Piazza"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-gilbert-desmet-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Gilbert Desmet",
+      "alias": [
+        "Desmet"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-jan-adriaensens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jan Adriaensens",
+      "alias": [
+        "Adriaensens"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-omer-braeckeveldt-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Omer Braeckeveldt",
+      "alias": [
+        "Braeckeveldt"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-roger-baens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Roger Baens",
+      "alias": [
+        "Baens"
       ]
     },
     {
@@ -283,17 +327,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-alighiero-ridolfi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Alighiero Ridolfi",
-      "alias": [
-        "Ridolfi"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1950-1959-andres-trobat-esp",
       "indices": [
         "ESP",
@@ -302,17 +335,6 @@
       "affichee": "Andrés Trobat",
       "alias": [
         "Trobat"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-angelo-conterno-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Angelo Conterno",
-      "alias": [
-        "Conterno"
       ]
     },
     {
@@ -371,17 +393,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-antonio-uliana-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Antonio Uliana",
-      "alias": [
-        "Uliana"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1950-1959-benigno-aspuru-esp",
       "indices": [
         "ESP",
@@ -401,17 +412,6 @@
       "affichee": "Bernardo Ruiz",
       "alias": [
         "Ruiz"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-bruno-tognaccini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Bruno Tognaccini",
-      "alias": [
-        "Tognaccini"
       ]
     },
     {
@@ -470,83 +470,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-giancarlo-astrua-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Giancarlo Astrua",
-      "alias": [
-        "Astrua"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-gilbert-desmet-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Gilbert Desmet",
-      "alias": [
-        "Desmet"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-hugo-koblet-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Hugo Koblet",
-      "alias": [
-        "Koblet"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-italie-a-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Italie A",
-      "alias": [
-        "A"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-jan-adriaensens-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jan Adriaensens",
-      "alias": [
-        "Adriaensens"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-jean-graczyk-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean Graczyk",
-      "alias": [
-        "Graczyk"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-jean-stablinski-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean Stablinski",
-      "alias": [
-        "Stablinski"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1950-1959-jesus-galdeano-esp",
       "indices": [
         "ESP",
@@ -580,17 +503,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-jose-carlos-sousa-cardoso-por",
-      "indices": [
-        "POR",
-        "1 victoire"
-      ],
-      "affichee": "José Carlos Sousa Cardoso",
-      "alias": [
-        "Cardoso"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1950-1959-julio-san-emeterio-esp",
       "indices": [
         "ESP",
@@ -599,17 +511,6 @@
       "affichee": "Julio San Emeterio",
       "alias": [
         "Emeterio"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-mario-baroni-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Mario Baroni",
-      "alias": [
-        "Baroni"
       ]
     },
     {
@@ -624,28 +525,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1950-1959-nino-defilippis-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Nino Defilippis",
-      "alias": [
-        "Defilippis"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-omer-braeckeveldt-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Omer Braeckeveldt",
-      "alias": [
-        "Braeckeveldt"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1950-1959-rene-marigil-esp",
       "indices": [
         "ESP",
@@ -654,39 +533,6 @@
       "affichee": "René Marigil",
       "alias": [
         "Marigil"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-rino-benedetti-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Rino Benedetti",
-      "alias": [
-        "Benedetti"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-roger-baens-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Roger Baens",
-      "alias": [
-        "Baens"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1950-1959-roger-hassenforder-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Roger Hassenforder",
-      "alias": [
-        "Hassenforder"
       ]
     },
     {
@@ -709,6 +555,160 @@
       "affichee": "Victorio García",
       "alias": [
         "García"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-jean-graczyk-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean Graczyk",
+      "alias": [
+        "Graczyk"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-jean-stablinski-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean Stablinski",
+      "alias": [
+        "Stablinski"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-roger-hassenforder-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Roger Hassenforder",
+      "alias": [
+        "Hassenforder"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-alighiero-ridolfi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alighiero Ridolfi",
+      "alias": [
+        "Ridolfi"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-angelo-conterno-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Angelo Conterno",
+      "alias": [
+        "Conterno"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-antonio-uliana-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Uliana",
+      "alias": [
+        "Uliana"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-bruno-tognaccini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Bruno Tognaccini",
+      "alias": [
+        "Tognaccini"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-giancarlo-astrua-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giancarlo Astrua",
+      "alias": [
+        "Astrua"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-italie-a-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Italie A",
+      "alias": [
+        "A"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-mario-baroni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Mario Baroni",
+      "alias": [
+        "Baroni"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-nino-defilippis-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Nino Defilippis",
+      "alias": [
+        "Defilippis"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-rino-benedetti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Rino Benedetti",
+      "alias": [
+        "Benedetti"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-jose-carlos-sousa-cardoso-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "José Carlos Sousa Cardoso",
+      "alias": [
+        "Cardoso"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1950-1959-hugo-koblet-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Hugo Koblet",
+      "alias": [
+        "Koblet"
       ]
     }
   ],

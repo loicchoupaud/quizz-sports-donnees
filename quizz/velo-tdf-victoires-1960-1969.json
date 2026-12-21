@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -62,17 +62,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-jan-janssen-ned",
-      "indices": [
-        "NED",
-        "7 victoires"
-      ],
-      "affichee": "Jan Janssen",
-      "alias": [
-        "Janssen"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1960-1969-rik-van-looy-bel",
       "indices": [
         "BEL",
@@ -85,6 +74,17 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1960-1969-jan-janssen-ned",
+      "indices": [
+        "NED",
+        "7 victoires"
+      ],
+      "affichee": "Jan Janssen",
+      "alias": [
+        "Janssen"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1960-1969-eddy-merckx-bel",
       "indices": [
         "BEL",
@@ -93,17 +93,6 @@
       "affichee": "Eddy Merckx",
       "alias": [
         "Merckx"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-felice-gimondi-ita",
-      "indices": [
-        "ITA",
-        "6 victoires"
-      ],
-      "affichee": "Felice Gimondi",
-      "alias": [
-        "Gimondi"
       ]
     },
     {
@@ -129,6 +118,17 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1960-1969-felice-gimondi-ita",
+      "indices": [
+        "ITA",
+        "6 victoires"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1960-1969-julio-jimenez-esp",
       "indices": [
         "ESP",
@@ -137,17 +137,6 @@
       "affichee": "Julio Jiménez",
       "alias": [
         "Jiménez"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-barry-hoban-gbr",
-      "indices": [
-        "GBR",
-        "4 victoires"
-      ],
-      "affichee": "Barry Hoban",
-      "alias": [
-        "Hoban"
       ]
     },
     {
@@ -173,28 +162,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-federico-bahamontes-esp",
-      "indices": [
-        "ESP",
-        "4 victoires"
-      ],
-      "affichee": "Federico Bahamontes",
-      "alias": [
-        "Bahamontes"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-franco-bitossi-ita",
-      "indices": [
-        "ITA",
-        "4 victoires"
-      ],
-      "affichee": "Franco Bitossi",
-      "alias": [
-        "Bitossi"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1960-1969-herman-van-springel-bel",
       "indices": [
         "BEL",
@@ -204,6 +171,17 @@
       "alias": [
         "Springel",
         "Van Springel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-federico-bahamontes-esp",
+      "indices": [
+        "ESP",
+        "4 victoires"
+      ],
+      "affichee": "Federico Bahamontes",
+      "alias": [
+        "Bahamontes"
       ]
     },
     {
@@ -240,59 +218,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-fernando-manzaneque-esp",
-      "indices": [
-        "ESP",
-        "3 victoires"
-      ],
-      "affichee": "Fernando Manzaneque",
-      "alias": [
-        "Manzaneque"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-gerben-karstens-ned",
-      "indices": [
-        "NED",
-        "3 victoires"
-      ],
-      "affichee": "Gerben Karstens",
-      "alias": [
-        "Karstens"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-guy-ignolin-fra",
-      "indices": [
-        "FRA",
-        "3 victoires"
-      ],
-      "affichee": "Guy Ignolin",
-      "alias": [
-        "Ignolin"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-jo-de-roo-ned",
-      "indices": [
-        "NED",
-        "3 victoires"
-      ],
-      "affichee": "Jo de Roo",
-      "alias": [
-        "Roo",
-        "de Roo"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-marino-basso-ita",
+      "id": "velo-tdf-victoires-1960-1969-franco-bitossi-ita",
       "indices": [
         "ITA",
-        "3 victoires"
+        "4 victoires"
       ],
-      "affichee": "Marino Basso",
+      "affichee": "Franco Bitossi",
       "alias": [
-        "Basso"
+        "Bitossi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-barry-hoban-gbr",
+      "indices": [
+        "GBR",
+        "4 victoires"
+      ],
+      "affichee": "Barry Hoban",
+      "alias": [
+        "Hoban"
       ]
     },
     {
@@ -305,6 +249,39 @@
       "alias": [
         "Geneugden",
         "Van Geneugden"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-walter-godefroot-bel",
+      "indices": [
+        "BEL",
+        "3 victoires"
+      ],
+      "affichee": "Walter Godefroot",
+      "alias": [
+        "Godefroot"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-fernando-manzaneque-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Fernando Manzaneque",
+      "alias": [
+        "Manzaneque"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-guy-ignolin-fra",
+      "indices": [
+        "FRA",
+        "3 victoires"
+      ],
+      "affichee": "Guy Ignolin",
+      "alias": [
+        "Ignolin"
       ]
     },
     {
@@ -330,25 +307,37 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-walter-godefroot-bel",
+      "id": "velo-tdf-victoires-1960-1969-marino-basso-ita",
       "indices": [
-        "BEL",
+        "ITA",
         "3 victoires"
       ],
-      "affichee": "Walter Godefroot",
+      "affichee": "Marino Basso",
       "alias": [
-        "Godefroot"
+        "Basso"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-antonio-bailetti-ita",
+      "id": "velo-tdf-victoires-1960-1969-gerben-karstens-ned",
       "indices": [
-        "ITA",
-        "2 victoires"
+        "NED",
+        "3 victoires"
       ],
-      "affichee": "Antonio Bailetti",
+      "affichee": "Gerben Karstens",
       "alias": [
-        "Bailetti"
+        "Karstens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-jo-de-roo-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Jo de Roo",
+      "alias": [
+        "Roo",
+        "de Roo"
       ]
     },
     {
@@ -361,17 +350,6 @@
       "alias": [
         "Kerckhove",
         "Van De Kerckhove"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-charly-grosskost-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Charly Grosskost",
-      "alias": [
-        "Grosskost"
       ]
     },
     {
@@ -398,61 +376,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-graziano-battistini-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Graziano Battistini",
-      "alias": [
-        "Battistini"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-guido-carlesi-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Guido Carlesi",
-      "alias": [
-        "Carlesi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-henk-nijdam-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Henk Nijdam",
-      "alias": [
-        "Nijdam"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-joaquim-agostinho-por",
-      "indices": [
-        "POR",
-        "2 victoires"
-      ],
-      "affichee": "Joaquim Agostinho",
-      "alias": [
-        "Agostinho"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-michael-wright-gbr",
-      "indices": [
-        "GBR",
-        "2 victoires"
-      ],
-      "affichee": "Michael Wright",
-      "alias": [
-        "Wright"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1960-1969-michel-van-aerde-bel",
       "indices": [
         "BEL",
@@ -462,28 +385,6 @@
       "alias": [
         "Aerde",
         "Van Aerde"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-nino-defilippis-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Nino Defilippis",
-      "alias": [
-        "Defilippis"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-pierre-beuffeuil-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Pierre Beuffeuil",
-      "alias": [
-        "Beuffeuil"
       ]
     },
     {
@@ -521,14 +422,113 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-adriano-durante-ita",
+      "id": "velo-tdf-victoires-1960-1969-charly-grosskost-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Charly Grosskost",
+      "alias": [
+        "Grosskost"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-pierre-beuffeuil-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Pierre Beuffeuil",
+      "alias": [
+        "Beuffeuil"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-antonio-bailetti-ita",
       "indices": [
         "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Antonio Bailetti",
+      "alias": [
+        "Bailetti"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-graziano-battistini-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Graziano Battistini",
+      "alias": [
+        "Battistini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-guido-carlesi-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Guido Carlesi",
+      "alias": [
+        "Carlesi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-nino-defilippis-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Nino Defilippis",
+      "alias": [
+        "Defilippis"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-henk-nijdam-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Henk Nijdam",
+      "alias": [
+        "Nijdam"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-joaquim-agostinho-por",
+      "indices": [
+        "POR",
+        "2 victoires"
+      ],
+      "affichee": "Joaquim Agostinho",
+      "alias": [
+        "Agostinho"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-michael-wright-gbr",
+      "indices": [
+        "GBR",
+        "2 victoires"
+      ],
+      "affichee": "Michael Wright",
+      "alias": [
+        "Wright"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-rolf-wolfshohl-ger",
+      "indices": [
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Adriano Durante",
+      "affichee": "Rolf Wolfshohl",
       "alias": [
-        "Durante"
+        "Wolfshohl"
       ]
     },
     {
@@ -541,39 +541,6 @@
       "alias": [
         "Vlierberghe",
         "Van Vlierberghe"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-anatole-novak-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Anatole Novak",
-      "alias": [
-        "Novak"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-andre-desvages-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "André Desvages",
-      "alias": [
-        "Desvages"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-aurelio-gonzalez-puente-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Aurelio González Puente",
-      "alias": [
-        "Puente"
       ]
     },
     {
@@ -608,40 +575,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-cees-van-espen-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Cees van Espen",
-      "alias": [
-        "Espen",
-        "van Espen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-charly-gaul-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Charly Gaul",
-      "alias": [
-        "Gaul"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-dino-bruni-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Dino Bruni",
-      "alias": [
-        "Bruni"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1960-1969-edgard-sorgeloos-bel",
       "indices": [
         "BEL",
@@ -650,17 +583,6 @@
       "affichee": "Edgard Sorgeloos",
       "alias": [
         "Sorgeloos"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-edy-schutz-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Edy Schütz",
-      "alias": [
-        "Schütz"
       ]
     },
     {
@@ -705,17 +627,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-ford-france-gitane-dunlop-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Ford France-Gitane-Dunlop",
-      "alias": [
-        "France-Gitane-Dunlop"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1960-1969-frans-brands-bel",
       "indices": [
         "BEL",
@@ -735,17 +646,6 @@
       "affichee": "Frans Melckenbeeck",
       "alias": [
         "Melckenbeeck"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-georges-chappe-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Georges Chappe",
-      "alias": [
-        "Chappe"
       ]
     },
     {
@@ -771,94 +671,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-gilbert-bellone-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Gilbert Bellone",
-      "alias": [
-        "Bellone"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-giuseppe-fezzardi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Giuseppe Fezzardi",
-      "alias": [
-        "Fezzardi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-huub-zilverberg-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Huub Zilverberg",
-      "alias": [
-        "Zilverberg"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-imerio-massignan-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Imerio Massignan",
-      "alias": [
-        "Massignan"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-jean-dumont-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean Dumont",
-      "alias": [
-        "Dumont"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-jean-forestier-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean Forestier",
-      "alias": [
-        "Forestier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-jean-pierre-genet-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-Pierre Genet",
-      "alias": [
-        "Genet"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-joaquim-galera-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Joaquim Galera",
-      "alias": [
-        "Galera"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1960-1969-jos-huysmans-bel",
       "indices": [
         "BEL",
@@ -867,39 +679,6 @@
       "affichee": "Jos Huysmans",
       "alias": [
         "Huysmans"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-jose-maria-errandonea-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "José María Errandonea",
-      "alias": [
-        "Errandonea"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-jose-perez-frances-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "José Pérez Francés",
-      "alias": [
-        "Francés"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-jose-samyn-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "José Samyn",
-      "alias": [
-        "Samyn"
       ]
     },
     {
@@ -947,37 +726,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-kas-kaskol-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "KAS-Kaskol",
-      "alias": []
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-kurt-gimmi-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Kurt Gimmi",
-      "alias": [
-        "Gimmi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-louis-bergaud-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Louis Bergaud",
-      "alias": [
-        "Bergaud"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1960-1969-louis-proost-bel",
       "indices": [
         "BEL",
@@ -989,15 +737,102 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-lucien-aimar-fra",
+      "id": "velo-tdf-victoires-1960-1969-pino-cerami-bel",
       "indices": [
-        "FRA",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Lucien Aimar",
+      "affichee": "Pino Cerami",
       "alias": [
-        "Aimar"
+        "Cerami"
       ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-willy-derboven-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Willy Derboven",
+      "alias": [
+        "Derboven"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-willy-van-neste-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Willy Van Neste",
+      "alias": [
+        "Neste",
+        "Van Neste"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-willy-vanden-berghen-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Willy Vanden Berghen",
+      "alias": [
+        "Berghen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-aurelio-gonzalez-puente-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Aurelio González Puente",
+      "alias": [
+        "Puente"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-joaquim-galera-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Joaquim Galera",
+      "alias": [
+        "Galera"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-jose-maria-errandonea-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José María Errandonea",
+      "alias": [
+        "Errandonea"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-jose-perez-frances-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "José Pérez Francés",
+      "alias": [
+        "Francés"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-kas-kaskol-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "KAS-Kaskol",
+      "alias": []
     },
     {
       "id": "velo-tdf-victoires-1960-1969-luis-otano-esp",
@@ -1008,17 +843,6 @@
       "affichee": "Luís Otaño",
       "alias": [
         "Otaño"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-marcello-mugnaini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Marcello Mugnaini",
-      "alias": [
-        "Mugnaini"
       ]
     },
     {
@@ -1033,14 +857,124 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-mario-minieri-ita",
+      "id": "velo-tdf-victoires-1960-1969-anatole-novak-fra",
       "indices": [
-        "ITA",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Mario Minieri",
+      "affichee": "Anatole Novak",
       "alias": [
-        "Minieri"
+        "Novak"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-andre-desvages-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "André Desvages",
+      "alias": [
+        "Desvages"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-ford-france-gitane-dunlop-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Ford France-Gitane-Dunlop",
+      "alias": [
+        "France-Gitane-Dunlop"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-georges-chappe-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Georges Chappe",
+      "alias": [
+        "Chappe"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-gilbert-bellone-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Gilbert Bellone",
+      "alias": [
+        "Bellone"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-jean-dumont-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean Dumont",
+      "alias": [
+        "Dumont"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-jean-forestier-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean Forestier",
+      "alias": [
+        "Forestier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-jean-pierre-genet-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-Pierre Genet",
+      "alias": [
+        "Genet"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-jose-samyn-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "José Samyn",
+      "alias": [
+        "Samyn"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-louis-bergaud-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Louis Bergaud",
+      "alias": [
+        "Bergaud"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-lucien-aimar-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Lucien Aimar",
+      "alias": [
+        "Aimar"
       ]
     },
     {
@@ -1052,17 +986,6 @@
       "affichee": "Maurice Izier",
       "alias": [
         "Izier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-michele-dancelli-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Michele Dancelli",
-      "alias": [
-        "Dancelli"
       ]
     },
     {
@@ -1094,17 +1017,6 @@
       "affichee": "Pierre Matignon",
       "alias": [
         "Matignon"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-pino-cerami-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Pino Cerami",
-      "alias": [
-        "Cerami"
       ]
     },
     {
@@ -1141,17 +1053,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-rene-binggeli-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "René Binggeli",
-      "alias": [
-        "Binggeli"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1960-1969-rene-privat-fra",
       "indices": [
         "FRA",
@@ -1160,39 +1061,6 @@
       "affichee": "René Privat",
       "alias": [
         "Privat"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-rino-benedetti-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Rino Benedetti",
-      "alias": [
-        "Benedetti"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-rolf-graf-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Rolf Graf",
-      "alias": [
-        "Graf"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1960-1969-rolf-wolfshohl-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Rolf Wolfshohl",
-      "alias": [
-        "Wolfshohl"
       ]
     },
     {
@@ -1207,13 +1075,92 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-televizier-batavus-ned",
+      "id": "velo-tdf-victoires-1960-1969-adriano-durante-ita",
       "indices": [
-        "NED",
+        "ITA",
         "1 victoire"
       ],
-      "affichee": "Televizier-Batavus",
-      "alias": []
+      "affichee": "Adriano Durante",
+      "alias": [
+        "Durante"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-dino-bruni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Dino Bruni",
+      "alias": [
+        "Bruni"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-giuseppe-fezzardi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giuseppe Fezzardi",
+      "alias": [
+        "Fezzardi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-imerio-massignan-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Imerio Massignan",
+      "alias": [
+        "Massignan"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-marcello-mugnaini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Marcello Mugnaini",
+      "alias": [
+        "Mugnaini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-mario-minieri-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Mario Minieri",
+      "alias": [
+        "Minieri"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-michele-dancelli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Michele Dancelli",
+      "alias": [
+        "Dancelli"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-rino-benedetti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Rino Benedetti",
+      "alias": [
+        "Benedetti"
+      ]
     },
     {
       "id": "velo-tdf-victoires-1960-1969-tommaso-de-pra-ita",
@@ -1228,37 +1175,90 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-willy-derboven-bel",
+      "id": "velo-tdf-victoires-1960-1969-charly-gaul-lux",
       "indices": [
-        "BEL",
+        "LUX",
         "1 victoire"
       ],
-      "affichee": "Willy Derboven",
+      "affichee": "Charly Gaul",
       "alias": [
-        "Derboven"
+        "Gaul"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-willy-van-neste-bel",
+      "id": "velo-tdf-victoires-1960-1969-edy-schutz-lux",
       "indices": [
-        "BEL",
+        "LUX",
         "1 victoire"
       ],
-      "affichee": "Willy Van Neste",
+      "affichee": "Edy Schütz",
       "alias": [
-        "Neste",
-        "Van Neste"
+        "Schütz"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1960-1969-willy-vanden-berghen-bel",
+      "id": "velo-tdf-victoires-1960-1969-cees-van-espen-ned",
       "indices": [
-        "BEL",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Willy Vanden Berghen",
+      "affichee": "Cees van Espen",
       "alias": [
-        "Berghen"
+        "Espen",
+        "van Espen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-huub-zilverberg-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Huub Zilverberg",
+      "alias": [
+        "Zilverberg"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-televizier-batavus-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Televizier-Batavus",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-kurt-gimmi-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Kurt Gimmi",
+      "alias": [
+        "Gimmi"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-rene-binggeli-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "René Binggeli",
+      "alias": [
+        "Binggeli"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1960-1969-rolf-graf-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Rolf Graf",
+      "alias": [
+        "Graf"
       ]
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -40,17 +40,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-alejandro-valverde-esp",
-      "indices": [
-        "ESP",
-        "7 victoires"
-      ],
-      "affichee": "Alejandro Valverde",
-      "alias": [
-        "Valverde"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-2010-2019-philippe-gilbert-bel",
       "indices": [
         "BEL",
@@ -59,6 +48,17 @@
       "affichee": "Philippe Gilbert",
       "alias": [
         "Gilbert"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-alejandro-valverde-esp",
+      "indices": [
+        "ESP",
+        "7 victoires"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
       ]
     },
     {
@@ -106,26 +106,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-alessandro-de-marchi-ita",
+      "id": "velo-vuelta-victoires-2010-2019-michael-matthews-aus",
       "indices": [
-        "ITA",
+        "AUS",
         "3 victoires"
       ],
-      "affichee": "Alessandro De Marchi",
+      "affichee": "Michael Matthews",
       "alias": [
-        "Marchi",
-        "De Marchi"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-alexandre-geniez-fra",
-      "indices": [
-        "FRA",
-        "3 victoires"
-      ],
-      "affichee": "Alexandre Geniez",
-      "alias": [
-        "Geniez"
+        "Matthews"
       ]
     },
     {
@@ -140,17 +128,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-elia-viviani-ita",
-      "indices": [
-        "ITA",
-        "3 victoires"
-      ],
-      "affichee": "Elia Viviani",
-      "alias": [
-        "Viviani"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-2010-2019-igor-anton-esp",
       "indices": [
         "ESP",
@@ -162,25 +139,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-mark-cavendish-gbr",
+      "id": "velo-vuelta-victoires-2010-2019-alexandre-geniez-fra",
       "indices": [
-        "GBR",
+        "FRA",
         "3 victoires"
       ],
-      "affichee": "Mark Cavendish",
+      "affichee": "Alexandre Geniez",
       "alias": [
-        "Cavendish"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-michael-matthews-aus",
-      "indices": [
-        "AUS",
-        "3 victoires"
-      ],
-      "affichee": "Michael Matthews",
-      "alias": [
-        "Matthews"
+        "Geniez"
       ]
     },
     {
@@ -195,6 +161,40 @@
       ]
     },
     {
+      "id": "velo-vuelta-victoires-2010-2019-alessandro-de-marchi-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Alessandro De Marchi",
+      "alias": [
+        "Marchi",
+        "De Marchi"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-elia-viviani-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-mark-cavendish-gbr",
+      "indices": [
+        "GBR",
+        "3 victoires"
+      ],
+      "affichee": "Mark Cavendish",
+      "alias": [
+        "Cavendish"
+      ]
+    },
+    {
       "id": "velo-vuelta-victoires-2010-2019-tadej-pogacar-svn",
       "indices": [
         "SVN",
@@ -206,12 +206,100 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-astana-kaz",
+      "id": "velo-vuelta-victoires-2010-2019-tony-martin-ger",
       "indices": [
-        "KAZ",
+        "GER",
         "2 victoires"
       ],
-      "affichee": "Astana",
+      "affichee": "Tony Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-rohan-dennis-aus",
+      "indices": [
+        "AUS",
+        "2 victoires"
+      ],
+      "affichee": "Rohan Dennis",
+      "alias": [
+        "Dennis"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-simon-clarke-aus",
+      "indices": [
+        "AUS",
+        "2 victoires"
+      ],
+      "affichee": "Simon Clarke",
+      "alias": [
+        "Clarke"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-gianni-meersman-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Gianni Meersman",
+      "alias": [
+        "Meersman"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-esteban-chaves-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Esteban Chaves",
+      "alias": [
+        "Chaves"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-miguel-angel-lopez-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Miguel Ángel López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-nairo-quintana-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Nairo Quintana",
+      "alias": [
+        "Quintana"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-magnus-cort-nielsen-den",
+      "indices": [
+        "DEN",
+        "2 victoires"
+      ],
+      "affichee": "Magnus Cort Nielsen",
+      "alias": [
+        "Nielsen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-movistar-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Movistar",
       "alias": []
     },
     {
@@ -237,14 +325,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-daniele-bennati-ita",
+      "id": "velo-vuelta-victoires-2010-2019-tyler-farrar-usa",
       "indices": [
-        "ITA",
+        "USA",
         "2 victoires"
       ],
-      "affichee": "Daniele Bennati",
+      "affichee": "Tyler Farrar",
       "alias": [
-        "Bennati"
+        "Farrar"
       ]
     },
     {
@@ -259,89 +347,25 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-esteban-chaves-col",
+      "id": "velo-vuelta-victoires-2010-2019-thibaut-pinot-fra",
       "indices": [
-        "COL",
+        "FRA",
         "2 victoires"
       ],
-      "affichee": "Esteban Chaves",
+      "affichee": "Thibaut Pinot",
       "alias": [
-        "Chaves"
+        "Pinot"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-fabio-aru-ita",
+      "id": "velo-vuelta-victoires-2010-2019-warren-barguil-fra",
       "indices": [
-        "ITA",
+        "FRA",
         "2 victoires"
       ],
-      "affichee": "Fabio Aru",
+      "affichee": "Warren Barguil",
       "alias": [
-        "Aru"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-fabio-jakobsen-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Fabio Jakobsen",
-      "alias": [
-        "Jakobsen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-gianni-meersman-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Gianni Meersman",
-      "alias": [
-        "Meersman"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-magnus-cort-nielsen-den",
-      "indices": [
-        "DEN",
-        "2 victoires"
-      ],
-      "affichee": "Magnus Cort Nielsen",
-      "alias": [
-        "Nielsen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-miguel-angel-lopez-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Miguel Ángel López",
-      "alias": [
-        "López"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-movistar-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Movistar",
-      "alias": []
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-nairo-quintana-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Nairo Quintana",
-      "alias": [
-        "Quintana"
+        "Barguil"
       ]
     },
     {
@@ -356,17 +380,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-rohan-dennis-aus",
-      "indices": [
-        "AUS",
-        "2 victoires"
-      ],
-      "affichee": "Rohan Dennis",
-      "alias": [
-        "Dennis"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-2010-2019-sam-bennett-irl",
       "indices": [
         "IRL",
@@ -378,36 +391,45 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-simon-clarke-aus",
+      "id": "velo-vuelta-victoires-2010-2019-daniele-bennati-ita",
       "indices": [
-        "AUS",
+        "ITA",
         "2 victoires"
       ],
-      "affichee": "Simon Clarke",
+      "affichee": "Daniele Bennati",
       "alias": [
-        "Clarke"
+        "Bennati"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-simon-yates-gbr",
+      "id": "velo-vuelta-victoires-2010-2019-fabio-aru-ita",
       "indices": [
-        "GBR",
+        "ITA",
         "2 victoires"
       ],
-      "affichee": "Simon Yates",
+      "affichee": "Fabio Aru",
       "alias": [
-        "Yates"
+        "Aru"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-thibaut-pinot-fra",
+      "id": "velo-vuelta-victoires-2010-2019-astana-kaz",
       "indices": [
-        "FRA",
+        "KAZ",
         "2 victoires"
       ],
-      "affichee": "Thibaut Pinot",
+      "affichee": "Astana",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-fabio-jakobsen-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Fabio Jakobsen",
       "alias": [
-        "Pinot"
+        "Jakobsen"
       ]
     },
     {
@@ -433,36 +455,47 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-tony-martin-ger",
+      "id": "velo-vuelta-victoires-2010-2019-simon-yates-gbr",
+      "indices": [
+        "GBR",
+        "2 victoires"
+      ],
+      "affichee": "Simon Yates",
+      "alias": [
+        "Yates"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-marcel-kittel-ger",
       "indices": [
         "GER",
-        "2 victoires"
+        "1 victoire"
       ],
-      "affichee": "Tony Martin",
+      "affichee": "Marcel Kittel",
       "alias": [
-        "Martin"
+        "Kittel"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-tyler-farrar-usa",
+      "id": "velo-vuelta-victoires-2010-2019-nikias-arndt-ger",
       "indices": [
-        "USA",
-        "2 victoires"
+        "GER",
+        "1 victoire"
       ],
-      "affichee": "Tyler Farrar",
+      "affichee": "Nikias Arndt",
       "alias": [
-        "Farrar"
+        "Arndt"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-warren-barguil-fra",
+      "id": "velo-vuelta-victoires-2010-2019-juan-jose-haedo-arg",
       "indices": [
-        "FRA",
-        "2 victoires"
+        "ARG",
+        "1 victoire"
       ],
-      "affichee": "Warren Barguil",
+      "affichee": "Juan José Haedo",
       "alias": [
-        "Barguil"
+        "Haedo"
       ]
     },
     {
@@ -474,116 +507,6 @@
       "affichee": "Adam Hansen",
       "alias": [
         "Hansen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-adriano-malori-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Adriano Malori",
-      "alias": [
-        "Malori"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-aleksei-lutsenko-kaz",
-      "indices": [
-        "KAZ",
-        "1 victoire"
-      ],
-      "affichee": "Aleksei Lutsenko",
-      "alias": [
-        "Lutsenko"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-alessandro-petacchi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Alessandro Petacchi",
-      "alias": [
-        "Petacchi"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-alexis-gougeard-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Alexis Gougeard",
-      "alias": [
-        "Gougeard"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-angel-madrazo-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Ángel Madrazo",
-      "alias": [
-        "Madrazo"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-antonio-piedra-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Antonio Piedra",
-      "alias": [
-        "Piedra"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-bauke-mollema-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Bauke Mollema",
-      "alias": [
-        "Mollema"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-bert-jan-lindeman-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Bert-Jan Lindeman",
-      "alias": [
-        "Lindeman"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-bmc-racing-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "BMC Racing",
-      "alias": [
-        "Racing"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-bmc-racing-team-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "BMC Racing Team",
-      "alias": [
-        "Team"
       ]
     },
     {
@@ -609,14 +532,203 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-dan-martin-irl",
+      "id": "velo-vuelta-victoires-2010-2019-stefan-denifl-aut",
       "indices": [
-        "IRL",
+        "AUT",
         "1 victoire"
       ],
-      "affichee": "Dan Martin",
+      "affichee": "Stefan Denifl",
       "alias": [
-        "Martin"
+        "Denifl"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-jasper-stuyven-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jasper Stuyven",
+      "alias": [
+        "Stuyven"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-jelle-wallays-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jelle Wallays",
+      "alias": [
+        "Wallays"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-jens-keukeleire-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jens Keukeleire",
+      "alias": [
+        "Keukeleire"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-jonas-van-genechten-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jonas Van Genechten",
+      "alias": [
+        "Genechten",
+        "Van Genechten"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-sander-armee-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Sander Armée",
+      "alias": [
+        "Armée"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-thomas-de-gendt-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Thomas De Gendt",
+      "alias": [
+        "Gendt",
+        "De Gendt"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-yves-lampaert-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Yves Lampaert",
+      "alias": [
+        "Lampaert"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-vasil-kiryienka-blr",
+      "indices": [
+        "BLR",
+        "1 victoire"
+      ],
+      "affichee": "Vasil Kiryienka",
+      "alias": [
+        "Kiryienka"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-yauheni-hutarovich-blr",
+      "indices": [
+        "BLR",
+        "1 victoire"
+      ],
+      "affichee": "Yauheni Hutarovich",
+      "alias": [
+        "Hutarovich"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-michael-woods-can",
+      "indices": [
+        "CAN",
+        "1 victoire"
+      ],
+      "affichee": "Michael Woods",
+      "alias": [
+        "Woods"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-ryder-hesjedal-can",
+      "indices": [
+        "CAN",
+        "1 victoire"
+      ],
+      "affichee": "Ryder Hesjedal",
+      "alias": [
+        "Hesjedal"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-sergio-higuita-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Sergio Higuita",
+      "alias": [
+        "Higuita"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-winner-anacona-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Winner Anacona",
+      "alias": [
+        "Anacona"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-jakob-fuglsang-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Jakob Fuglsang",
+      "alias": [
+        "Fuglsang"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-michael-m-rk-v-den",
+      "indices": [
+        "DEN",
+        "1 victoire"
+      ],
+      "affichee": "Michael Mørkøv",
+      "alias": [
+        "Mørkøv"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-angel-madrazo-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Ángel Madrazo",
+      "alias": [
+        "Madrazo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-antonio-piedra-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Piedra",
+      "alias": [
+        "Piedra"
       ]
     },
     {
@@ -628,40 +740,6 @@
       "affichee": "Daniel Navarro",
       "alias": [
         "Navarro"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-daniele-ratto-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Daniele Ratto",
-      "alias": [
-        "Ratto"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-danny-van-poppel-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Danny van Poppel",
-      "alias": [
-        "Poppel",
-        "van Poppel"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-dario-cataldo-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Dario Cataldo",
-      "alias": [
-        "Cataldo"
       ]
     },
     {
@@ -688,17 +766,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-denis-menchov-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Denis Menchov",
-      "alias": [
-        "Menchov"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-2010-2019-enric-mas-esp",
       "indices": [
         "ESP",
@@ -721,70 +788,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-fabian-cancellara-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Fabian Cancellara",
-      "alias": [
-        "Cancellara"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-francesco-gavazzi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Francesco Gavazzi",
-      "alias": [
-        "Gavazzi"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-frank-schleck-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Fränk Schleck",
-      "alias": [
-        "Schleck"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-fredrik-kessiakoff-swe",
-      "indices": [
-        "SWE",
-        "1 victoire"
-      ],
-      "affichee": "Fredrik Kessiakoff",
-      "alias": [
-        "Kessiakoff"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-gianluca-brambilla-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Gianluca Brambilla",
-      "alias": [
-        "Brambilla"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-htc-columbia-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "HTC-Columbia",
-      "alias": []
-    },
-    {
       "id": "velo-vuelta-victoires-2010-2019-imanol-erviti-esp",
       "indices": [
         "ESP",
@@ -793,61 +796,6 @@
       "affichee": "Imanol Erviti",
       "alias": [
         "Erviti"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-jakob-fuglsang-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Jakob Fuglsang",
-      "alias": [
-        "Fuglsang"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-jasper-stuyven-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jasper Stuyven",
-      "alias": [
-        "Stuyven"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-jelle-wallays-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jelle Wallays",
-      "alias": [
-        "Wallays"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-jempy-drucker-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Jempy Drucker",
-      "alias": [
-        "Drucker"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-jens-keukeleire-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jens Keukeleire",
-      "alias": [
-        "Keukeleire"
       ]
     },
     {
@@ -862,18 +810,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-jonas-van-genechten-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jonas Van Genechten",
-      "alias": [
-        "Genechten",
-        "Van Genechten"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-2010-2019-juan-jose-cobo-wout-poels-esp",
       "indices": [
         "ESP",
@@ -882,138 +818,6 @@
       "affichee": "Juan José Cobo Wout Poels",
       "alias": [
         "Poels"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-juan-jose-haedo-arg",
-      "indices": [
-        "ARG",
-        "1 victoire"
-      ],
-      "affichee": "Juan José Haedo",
-      "alias": [
-        "Haedo"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-julian-alaphilippe-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Julian Alaphilippe",
-      "alias": [
-        "Alaphilippe"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-kenny-elissonde-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Kenny Elissonde",
-      "alias": [
-        "Elissonde"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-kristian-sbaragli-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Kristian Sbaragli",
-      "alias": [
-        "Sbaragli"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-leopold-konig-cze",
-      "indices": [
-        "CZE",
-        "1 victoire"
-      ],
-      "affichee": "Leopold König",
-      "alias": [
-        "König"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-lilian-calmejane-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Lilian Calmejane",
-      "alias": [
-        "Calmejane"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-marcel-kittel-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Marcel Kittel",
-      "alias": [
-        "Kittel"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-matej-mohoric-svn",
-      "indices": [
-        "SVN",
-        "1 victoire"
-      ],
-      "affichee": "Matej Mohorič",
-      "alias": [
-        "Mohorič"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-mathias-frank-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Mathias Frank",
-      "alias": [
-        "Frank"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-michael-albasini-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Michael Albasini",
-      "alias": [
-        "Albasini"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-michael-m-rk-v-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Michael Mørkøv",
-      "alias": [
-        "Mørkøv"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-michael-woods-can",
-      "indices": [
-        "CAN",
-        "1 victoire"
-      ],
-      "affichee": "Michael Woods",
-      "alias": [
-        "Woods"
       ]
     },
     {
@@ -1050,28 +854,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-nelson-oliveira-por",
-      "indices": [
-        "POR",
-        "1 victoire"
-      ],
-      "affichee": "Nélson Oliveira",
-      "alias": [
-        "Oliveira"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-nikias-arndt-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Nikias Arndt",
-      "alias": [
-        "Arndt"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-2010-2019-oscar-rodriguez-esp",
       "indices": [
         "ESP",
@@ -1094,14 +876,111 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-peter-velits-svk",
+      "id": "velo-vuelta-victoires-2010-2019-ruben-plaza-esp",
       "indices": [
-        "SVK",
+        "ESP",
         "1 victoire"
       ],
-      "affichee": "Peter Velits",
+      "affichee": "Rubén Plaza",
       "alias": [
-        "Velits"
+        "Plaza"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-rein-taaramae-est",
+      "indices": [
+        "EST",
+        "1 victoire"
+      ],
+      "affichee": "Rein Taaramäe",
+      "alias": [
+        "Taaramäe"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-bmc-racing-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "BMC Racing",
+      "alias": [
+        "Racing"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-bmc-racing-team-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "BMC Racing Team",
+      "alias": [
+        "Team"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-htc-columbia-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "HTC-Columbia",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-sepp-kuss-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Sepp Kuss",
+      "alias": [
+        "Kuss"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-alexis-gougeard-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Alexis Gougeard",
+      "alias": [
+        "Gougeard"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-julian-alaphilippe-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Julian Alaphilippe",
+      "alias": [
+        "Alaphilippe"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-kenny-elissonde-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Kenny Elissonde",
+      "alias": [
+        "Elissonde"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-lilian-calmejane-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Lilian Calmejane",
+      "alias": [
+        "Calmejane"
       ]
     },
     {
@@ -1116,14 +995,235 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-primoz-roglic-svn",
+      "id": "velo-vuelta-victoires-2010-2019-remi-cavagna-fra",
       "indices": [
-        "SVN",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Primož Roglič",
+      "affichee": "Rémi Cavagna",
       "alias": [
-        "Roglič"
+        "Cavagna"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-tony-gallopin-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Tony Gallopin",
+      "alias": [
+        "Gallopin"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-dan-martin-irl",
+      "indices": [
+        "IRL",
+        "1 victoire"
+      ],
+      "affichee": "Dan Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-adriano-malori-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Adriano Malori",
+      "alias": [
+        "Malori"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-alessandro-petacchi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-daniele-ratto-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Daniele Ratto",
+      "alias": [
+        "Ratto"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-dario-cataldo-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Dario Cataldo",
+      "alias": [
+        "Cataldo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-francesco-gavazzi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Francesco Gavazzi",
+      "alias": [
+        "Gavazzi"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-gianluca-brambilla-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Gianluca Brambilla",
+      "alias": [
+        "Brambilla"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-kristian-sbaragli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Kristian Sbaragli",
+      "alias": [
+        "Sbaragli"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-valerio-conti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Valerio Conti",
+      "alias": [
+        "Conti"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-vincenzo-nibali-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Vincenzo Nibali",
+      "alias": [
+        "Nibali"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-aleksei-lutsenko-kaz",
+      "indices": [
+        "KAZ",
+        "1 victoire"
+      ],
+      "affichee": "Aleksei Lutsenko",
+      "alias": [
+        "Lutsenko"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-frank-schleck-lux",
+      "indices": [
+        "LUX",
+        "1 victoire"
+      ],
+      "affichee": "Fränk Schleck",
+      "alias": [
+        "Schleck"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-jempy-drucker-lux",
+      "indices": [
+        "LUX",
+        "1 victoire"
+      ],
+      "affichee": "Jempy Drucker",
+      "alias": [
+        "Drucker"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-team-leopard-trek-lux",
+      "indices": [
+        "LUX",
+        "1 victoire"
+      ],
+      "affichee": "Team Leopard-Trek",
+      "alias": [
+        "Leopard-Trek"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-thor-hushovd-nor",
+      "indices": [
+        "NOR",
+        "1 victoire"
+      ],
+      "affichee": "Thor Hushovd",
+      "alias": [
+        "Hushovd"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-bauke-mollema-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Bauke Mollema",
+      "alias": [
+        "Mollema"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-bert-jan-lindeman-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Bert-Jan Lindeman",
+      "alias": [
+        "Lindeman"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-danny-van-poppel-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Danny van Poppel",
+      "alias": [
+        "Poppel",
+        "van Poppel"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-robert-gesink-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Robert Gesink",
+      "alias": [
+        "Gesink"
       ]
     },
     {
@@ -1149,91 +1249,45 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-rein-taaramae-est",
+      "id": "velo-vuelta-victoires-2010-2019-nelson-oliveira-por",
       "indices": [
-        "EST",
+        "POR",
         "1 victoire"
       ],
-      "affichee": "Rein Taaramäe",
+      "affichee": "Nélson Oliveira",
       "alias": [
-        "Taaramäe"
+        "Oliveira"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-remi-cavagna-fra",
+      "id": "velo-vuelta-victoires-2010-2019-sky-gbr",
       "indices": [
-        "FRA",
+        "GBR",
         "1 victoire"
       ],
-      "affichee": "Rémi Cavagna",
+      "affichee": "Sky",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-victoires-2010-2019-steve-cummings-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Steve Cummings",
       "alias": [
-        "Cavagna"
+        "Cummings"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-robert-gesink-ned",
+      "id": "velo-vuelta-victoires-2010-2019-denis-menchov-rus",
       "indices": [
-        "NED",
+        "RUS",
         "1 victoire"
       ],
-      "affichee": "Robert Gesink",
+      "affichee": "Denis Menchov",
       "alias": [
-        "Gesink"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-ruben-plaza-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Rubén Plaza",
-      "alias": [
-        "Plaza"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-ryder-hesjedal-can",
-      "indices": [
-        "CAN",
-        "1 victoire"
-      ],
-      "affichee": "Ryder Hesjedal",
-      "alias": [
-        "Hesjedal"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-sander-armee-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Sander Armée",
-      "alias": [
-        "Armée"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-sepp-kuss-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Sepp Kuss",
-      "alias": [
-        "Kuss"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-sergio-higuita-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Sergio Higuita",
-      "alias": [
-        "Higuita"
+        "Menchov"
       ]
     },
     {
@@ -1248,145 +1302,91 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-sky-gbr",
+      "id": "velo-vuelta-victoires-2010-2019-peter-velits-svk",
       "indices": [
-        "GBR",
+        "SVK",
         "1 victoire"
       ],
-      "affichee": "Sky",
-      "alias": []
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-stefan-denifl-aut",
-      "indices": [
-        "AUT",
-        "1 victoire"
-      ],
-      "affichee": "Stefan Denifl",
+      "affichee": "Peter Velits",
       "alias": [
-        "Denifl"
+        "Velits"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-steve-cummings-gbr",
+      "id": "velo-vuelta-victoires-2010-2019-matej-mohoric-svn",
       "indices": [
-        "GBR",
+        "SVN",
         "1 victoire"
       ],
-      "affichee": "Steve Cummings",
+      "affichee": "Matej Mohorič",
       "alias": [
-        "Cummings"
+        "Mohorič"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-team-leopard-trek-lux",
+      "id": "velo-vuelta-victoires-2010-2019-primoz-roglic-svn",
       "indices": [
-        "LUX",
+        "SVN",
         "1 victoire"
       ],
-      "affichee": "Team Leopard-Trek",
+      "affichee": "Primož Roglič",
       "alias": [
-        "Leopard-Trek"
+        "Roglič"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-thomas-de-gendt-bel",
+      "id": "velo-vuelta-victoires-2010-2019-fredrik-kessiakoff-swe",
       "indices": [
-        "BEL",
+        "SWE",
         "1 victoire"
       ],
-      "affichee": "Thomas De Gendt",
+      "affichee": "Fredrik Kessiakoff",
       "alias": [
-        "Gendt",
-        "De Gendt"
+        "Kessiakoff"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-thor-hushovd-nor",
+      "id": "velo-vuelta-victoires-2010-2019-fabian-cancellara-sui",
       "indices": [
-        "NOR",
+        "SUI",
         "1 victoire"
       ],
-      "affichee": "Thor Hushovd",
+      "affichee": "Fabian Cancellara",
       "alias": [
-        "Hushovd"
+        "Cancellara"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-tony-gallopin-fra",
+      "id": "velo-vuelta-victoires-2010-2019-mathias-frank-sui",
       "indices": [
-        "FRA",
+        "SUI",
         "1 victoire"
       ],
-      "affichee": "Tony Gallopin",
+      "affichee": "Mathias Frank",
       "alias": [
-        "Gallopin"
+        "Frank"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-valerio-conti-ita",
+      "id": "velo-vuelta-victoires-2010-2019-michael-albasini-sui",
       "indices": [
-        "ITA",
+        "SUI",
         "1 victoire"
       ],
-      "affichee": "Valerio Conti",
+      "affichee": "Michael Albasini",
       "alias": [
-        "Conti"
+        "Albasini"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-2010-2019-vasil-kiryienka-blr",
+      "id": "velo-vuelta-victoires-2010-2019-leopold-konig-cze",
       "indices": [
-        "BLR",
+        "CZE",
         "1 victoire"
       ],
-      "affichee": "Vasil Kiryienka",
+      "affichee": "Leopold König",
       "alias": [
-        "Kiryienka"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-vincenzo-nibali-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Vincenzo Nibali",
-      "alias": [
-        "Nibali"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-winner-anacona-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Winner Anacona",
-      "alias": [
-        "Anacona"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-yauheni-hutarovich-blr",
-      "indices": [
-        "BLR",
-        "1 victoire"
-      ],
-      "affichee": "Yauheni Hutarovich",
-      "alias": [
-        "Hutarovich"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-2010-2019-yves-lampaert-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Yves Lampaert",
-      "alias": [
-        "Lampaert"
+        "König"
       ]
     },
     {

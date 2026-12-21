@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -40,17 +40,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-djamolidine-abdoujaparov-uzb",
-      "indices": [
-        "UZB",
-        "7 victoires"
-      ],
-      "affichee": "Djamolidine Abdoujaparov",
-      "alias": [
-        "Abdoujaparov"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-erik-zabel-ger",
       "indices": [
         "GER",
@@ -70,6 +59,17 @@
       "affichee": "Tom Steels",
       "alias": [
         "Steels"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-djamolidine-abdoujaparov-uzb",
+      "indices": [
+        "UZB",
+        "7 victoires"
+      ],
+      "affichee": "Djamolidine Abdoujaparov",
+      "alias": [
+        "Abdoujaparov"
       ]
     },
     {
@@ -106,17 +106,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-jeroen-blijlevens-ned",
-      "indices": [
-        "NED",
-        "4 victoires"
-      ],
-      "affichee": "Jeroen Blijlevens",
-      "alias": [
-        "Blijlevens"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-thierry-marie-fra",
       "indices": [
         "FRA",
@@ -125,6 +114,17 @@
       "affichee": "Thierry Marie",
       "alias": [
         "Marie"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-jeroen-blijlevens-ned",
+      "indices": [
+        "NED",
+        "4 victoires"
+      ],
+      "affichee": "Jeroen Blijlevens",
+      "alias": [
+        "Blijlevens"
       ]
     },
     {
@@ -139,14 +139,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-chris-boardman-gbr",
+      "id": "velo-tdf-victoires-1990-1999-jacky-durand-fra",
       "indices": [
-        "GBR",
+        "FRA",
         "3 victoires"
       ],
-      "affichee": "Chris Boardman",
+      "affichee": "Jacky Durand",
       "alias": [
-        "Boardman"
+        "Durand"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-richard-virenque-fra",
+      "indices": [
+        "FRA",
+        "3 victoires"
+      ],
+      "affichee": "Richard Virenque",
+      "alias": [
+        "Virenque"
       ]
     },
     {
@@ -161,17 +172,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-dimitri-konyshev-urs",
-      "indices": [
-        "URS",
-        "3 victoires"
-      ],
-      "affichee": "Dimitri Konyshev",
-      "alias": [
-        "Konyshev"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-gianni-bugno-ita",
       "indices": [
         "ITA",
@@ -183,14 +183,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-jacky-durand-fra",
+      "id": "velo-tdf-victoires-1990-1999-nicola-minali-ita",
       "indices": [
-        "FRA",
+        "ITA",
         "3 victoires"
       ],
-      "affichee": "Jacky Durand",
+      "affichee": "Nicola Minali",
       "alias": [
-        "Durand"
+        "Minali"
       ]
     },
     {
@@ -206,25 +206,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-nicola-minali-ita",
+      "id": "velo-tdf-victoires-1990-1999-chris-boardman-gbr",
       "indices": [
-        "ITA",
+        "GBR",
         "3 victoires"
       ],
-      "affichee": "Nicola Minali",
+      "affichee": "Chris Boardman",
       "alias": [
-        "Minali"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-richard-virenque-fra",
-      "indices": [
-        "FRA",
-        "3 victoires"
-      ],
-      "affichee": "Richard Virenque",
-      "alias": [
-        "Virenque"
+        "Boardman"
       ]
     },
     {
@@ -239,102 +228,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-alex-zulle-sui",
+      "id": "velo-tdf-victoires-1990-1999-dimitri-konyshev-urs",
       "indices": [
-        "SUI",
-        "2 victoires"
+        "URS",
+        "3 victoires"
       ],
-      "affichee": "Alex Zülle",
+      "affichee": "Dimitri Konyshev",
       "alias": [
-        "Zülle"
+        "Konyshev"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-david-etxebarria-esp",
+      "id": "velo-tdf-victoires-1990-1999-olaf-ludwig-ger",
       "indices": [
-        "ESP",
+        "GER",
         "2 victoires"
       ],
-      "affichee": "David Etxebarria",
+      "affichee": "Olaf Ludwig",
       "alias": [
-        "Etxebarria"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-djamolidine-abdoujaparov-urs",
-      "indices": [
-        "UZB",
-        "2 victoires"
-      ],
-      "affichee": "Djamolidine Abdoujaparov",
-      "alias": [
-        "Abdoujaparov"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-erik-breukink-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Erik Breukink",
-      "alias": [
-        "Breukink"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-fabio-baldato-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Fabio Baldato",
-      "alias": [
-        "Baldato"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-frederic-moncassin-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Frédéric Moncassin",
-      "alias": [
-        "Moncassin"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-gb-mg-maglificio-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "GB-MG Maglificio",
-      "alias": [
-        "Maglificio"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-guido-bontempi-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Guido Bontempi",
-      "alias": [
-        "Bontempi"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-jelle-nijdam-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Jelle Nijdam",
-      "alias": [
-        "Nijdam"
+        "Ludwig"
       ]
     },
     {
@@ -360,6 +272,28 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1990-1999-rolf-s-rensen-den",
+      "indices": [
+        "DEN",
+        "2 victoires"
+      ],
+      "affichee": "Rolf Sørensen",
+      "alias": [
+        "Sørensen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-david-etxebarria-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "David Etxebarria",
+      "alias": [
+        "Etxebarria"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1990-1999-lance-armstrong-usa",
       "indices": [
         "USA",
@@ -368,6 +302,17 @@
       "affichee": "Lance Armstrong",
       "alias": [
         "Armstrong"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-frederic-moncassin-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Frédéric Moncassin",
+      "alias": [
+        "Moncassin"
       ]
     },
     {
@@ -393,6 +338,50 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1990-1999-thierry-claveyrolat-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Thierry Claveyrolat",
+      "alias": [
+        "Claveyrolat"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-fabio-baldato-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Fabio Baldato",
+      "alias": [
+        "Baldato"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-gb-mg-maglificio-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "GB-MG Maglificio",
+      "alias": [
+        "Maglificio"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-guido-bontempi-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Guido Bontempi",
+      "alias": [
+        "Bontempi"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1990-1999-moreno-argentin-ita",
       "indices": [
         "ITA",
@@ -402,26 +391,6 @@
       "alias": [
         "Argentin"
       ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-olaf-ludwig-ger",
-      "indices": [
-        "GER",
-        "2 victoires"
-      ],
-      "affichee": "Olaf Ludwig",
-      "alias": [
-        "Ludwig"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-panasonic-sportlife-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Panasonic-Sportlife",
-      "alias": []
     },
     {
       "id": "velo-tdf-victoires-1990-1999-piotr-ugrumov-lva",
@@ -435,67 +404,212 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-rolf-s-rensen-den",
+      "id": "velo-tdf-victoires-1990-1999-erik-breukink-ned",
       "indices": [
-        "DEN",
+        "NED",
         "2 victoires"
       ],
-      "affichee": "Rolf Sørensen",
+      "affichee": "Erik Breukink",
       "alias": [
-        "Sørensen"
+        "Breukink"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-thierry-claveyrolat-fra",
+      "id": "velo-tdf-victoires-1990-1999-jelle-nijdam-ned",
       "indices": [
-        "FRA",
+        "NED",
         "2 victoires"
       ],
-      "affichee": "Thierry Claveyrolat",
+      "affichee": "Jelle Nijdam",
       "alias": [
-        "Claveyrolat"
+        "Nijdam"
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-abraham-olano-esp",
+      "id": "velo-tdf-victoires-1990-1999-panasonic-sportlife-ned",
       "indices": [
-        "ESP",
-        "1 victoire"
+        "NED",
+        "2 victoires"
       ],
-      "affichee": "Abraham Olano",
-      "alias": [
-        "Olano"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-andrew-hampsten-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Andrew Hampsten",
-      "alias": [
-        "Hampsten"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-ariostea-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Ariostea",
+      "affichee": "Panasonic-Sportlife",
       "alias": []
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-bart-voskamp-ned",
+      "id": "velo-tdf-victoires-1990-1999-alex-zulle-sui",
       "indices": [
-        "NED",
+        "SUI",
+        "2 victoires"
+      ],
+      "affichee": "Alex Zülle",
+      "alias": [
+        "Zülle"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-djamolidine-abdoujaparov-urs",
+      "indices": [
+        "UZB",
+        "2 victoires"
+      ],
+      "affichee": "Djamolidine Abdoujaparov",
+      "alias": [
+        "Abdoujaparov"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-jens-heppner-ger",
+      "indices": [
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Bart Voskamp",
+      "affichee": "Jens Heppner",
       "alias": [
-        "Voskamp"
+        "Heppner"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-neil-stephens-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Neil Stephens",
+      "alias": [
+        "Stephens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-phil-anderson-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Phil Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-robbie-mcewen-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Robbie McEwen",
+      "alias": [
+        "McEwen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-stuart-o-grady-aus",
+      "indices": [
+        "AUS",
+        "1 victoire"
+      ],
+      "affichee": "Stuart O'Grady",
+      "alias": [
+        "O'Grady"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-etienne-de-wilde-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Etienne De Wilde",
+      "alias": [
+        "Wilde",
+        "De Wilde"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-jan-nevens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Jan Nevens",
+      "alias": [
+        "Nevens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-ludo-dierckxsens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Ludo Dierckxsens",
+      "alias": [
+        "Dierckxsens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-peter-de-clercq-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Peter De Clercq",
+      "alias": [
+        "Clercq",
+        "De Clercq"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-wilfried-nelissen-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Wilfried Nelissen",
+      "alias": [
+        "Nelissen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-mauro-ribeiro-bra",
+      "indices": [
+        "BRA",
+        "1 victoire"
+      ],
+      "affichee": "Mauro Ribeiro",
+      "alias": [
+        "Ribeiro"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-jose-jaime-gonzalez-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "José Jaime González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-nelson-rodriguez-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Nélson Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-oliverio-rincon-col",
+      "indices": [
+        "COL",
+        "1 victoire"
+      ],
+      "affichee": "Oliverio Rincón",
+      "alias": [
+        "Rincón"
       ]
     },
     {
@@ -510,14 +624,102 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-bruno-cenghialta-ita",
+      "id": "velo-tdf-victoires-1990-1999-jesper-skibby-den",
       "indices": [
-        "ITA",
+        "DEN",
         "1 victoire"
       ],
-      "affichee": "Bruno Cenghialta",
+      "affichee": "Jesper Skibby",
       "alias": [
-        "Cenghialta"
+        "Skibby"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-abraham-olano-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Abraham Olano",
+      "alias": [
+        "Olano"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-eduardo-chozas-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Eduardo Chozas",
+      "alias": [
+        "Chozas"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-fernando-escartin-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Fernando Escartín",
+      "alias": [
+        "Escartín"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-francisco-cabello-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Francisco Cabello",
+      "alias": [
+        "Cabello"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-javier-murguialday-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Javier Murguialday",
+      "alias": [
+        "Murguialday"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-marino-lejarreta-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Marino Lejarreta",
+      "alias": [
+        "Lejarreta"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-jaan-kirsipuu-est",
+      "indices": [
+        "EST",
+        "1 victoire"
+      ],
+      "affichee": "Jaan Kirsipuu",
+      "alias": [
+        "Kirsipuu"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-andrew-hampsten-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Andrew Hampsten",
+      "alias": [
+        "Hampsten"
       ]
     },
     {
@@ -554,17 +756,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-daniele-nardello-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Daniele Nardello",
-      "alias": [
-        "Nardello"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-didier-rous-fra",
       "indices": [
         "FRA",
@@ -573,17 +764,6 @@
       "affichee": "Didier Rous",
       "alias": [
         "Rous"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-dimitri-konyshev-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Dimitri Konyshev",
-      "alias": [
-        "Konyshev"
       ]
     },
     {
@@ -609,14 +789,111 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-eduardo-chozas-esp",
+      "id": "velo-tdf-victoires-1990-1999-gilles-delion-fra",
       "indices": [
-        "ESP",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Eduardo Chozas",
+      "affichee": "Gilles Delion",
       "alias": [
-        "Chozas"
+        "Delion"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-jean-claude-colotti-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-Claude Colotti",
+      "alias": [
+        "Colotti"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-laurent-brochard-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Laurent Brochard",
+      "alias": [
+        "Brochard"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-laurent-desbiens-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Laurent Desbiens",
+      "alias": [
+        "Desbiens"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-laurent-fignon-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Laurent Fignon",
+      "alias": [
+        "Fignon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-pascal-lino-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pascal Lino",
+      "alias": [
+        "Lino"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-stephen-roche-irl",
+      "indices": [
+        "IRL",
+        "1 victoire"
+      ],
+      "affichee": "Stephen Roche",
+      "alias": [
+        "Roche"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-ariostea-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ariostea",
+      "alias": []
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-bruno-cenghialta-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Bruno Cenghialta",
+      "alias": [
+        "Cenghialta"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-daniele-nardello-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Daniele Nardello",
+      "alias": [
+        "Nardello"
       ]
     },
     {
@@ -631,29 +908,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-etienne-de-wilde-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Etienne De Wilde",
-      "alias": [
-        "Wilde",
-        "De Wilde"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-evgueni-berzin-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Evgueni Berzin",
-      "alias": [
-        "Berzin"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-fabio-roscioli-ita",
       "indices": [
         "ITA",
@@ -665,28 +919,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-fernando-escartin-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Fernando Escartín",
-      "alias": [
-        "Escartín"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-francisco-cabello-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Francisco Cabello",
-      "alias": [
-        "Cabello"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-franco-chioccioli-ita",
       "indices": [
         "ITA",
@@ -695,28 +927,6 @@
       "affichee": "Franco Chioccioli",
       "alias": [
         "Chioccioli"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-frans-maassen-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Frans Maassen",
-      "alias": [
-        "Maassen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-gerrit-solleveld-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Gerrit Solleveld",
-      "alias": [
-        "Solleveld"
       ]
     },
     {
@@ -751,17 +961,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-gilles-delion-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Gilles Delion",
-      "alias": [
-        "Delion"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-giuseppe-guerini-ita",
       "indices": [
         "ITA",
@@ -773,183 +972,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-jaan-kirsipuu-est",
-      "indices": [
-        "EST",
-        "1 victoire"
-      ],
-      "affichee": "Jaan Kirsipuu",
-      "alias": [
-        "Kirsipuu"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-jan-nevens-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Jan Nevens",
-      "alias": [
-        "Nevens"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-jan-svorada-svk",
-      "indices": [
-        "SVK",
-        "1 victoire"
-      ],
-      "affichee": "Ján Svorada",
-      "alias": [
-        "Svorada"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-jan-svorada-cze",
-      "indices": [
-        "CZE",
-        "1 victoire"
-      ],
-      "affichee": "Ján Svorada",
-      "alias": [
-        "Svorada"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-javier-murguialday-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Javier Murguialday",
-      "alias": [
-        "Murguialday"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-jean-claude-colotti-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-Claude Colotti",
-      "alias": [
-        "Colotti"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-jens-heppner-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Jens Heppner",
-      "alias": [
-        "Heppner"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-jesper-skibby-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Jesper Skibby",
-      "alias": [
-        "Skibby"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-jose-jaime-gonzalez-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "José Jaime González",
-      "alias": [
-        "González"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-laurent-brochard-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Laurent Brochard",
-      "alias": [
-        "Brochard"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-laurent-desbiens-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Laurent Desbiens",
-      "alias": [
-        "Desbiens"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-laurent-dufaux-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Laurent Dufaux",
-      "alias": [
-        "Dufaux"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-laurent-fignon-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Laurent Fignon",
-      "alias": [
-        "Fignon"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-leon-van-bon-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Léon van Bon",
-      "alias": [
-        "Bon",
-        "van Bon"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-ludo-dierckxsens-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Ludo Dierckxsens",
-      "alias": [
-        "Dierckxsens"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-magnus-backstedt-swe",
-      "indices": [
-        "SWE",
-        "1 victoire"
-      ],
-      "affichee": "Magnus Bäckstedt",
-      "alias": [
-        "Bäckstedt"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-marco-lietti-ita",
       "indices": [
         "ITA",
@@ -958,17 +980,6 @@
       "affichee": "Marco Lietti",
       "alias": [
         "Lietti"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-marino-lejarreta-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Marino Lejarreta",
-      "alias": [
-        "Lejarreta"
       ]
     },
     {
@@ -1005,161 +1016,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-mauro-ribeiro-bra",
-      "indices": [
-        "BRA",
-        "1 victoire"
-      ],
-      "affichee": "Mauro Ribeiro",
-      "alias": [
-        "Ribeiro"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-maximilian-sciandri-gbr",
-      "indices": [
-        "GBR",
-        "1 victoire"
-      ],
-      "affichee": "Maximilian Sciandri",
-      "alias": [
-        "Sciandri"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-michael-boogerd-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Michael Boogerd",
-      "alias": [
-        "Boogerd"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-neil-stephens-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Neil Stephens",
-      "alias": [
-        "Stephens"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-nelson-rodriguez-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Nélson Rodríguez",
-      "alias": [
-        "Rodríguez"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-olaf-ludwig-gdr",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Olaf Ludwig",
-      "alias": [
-        "Ludwig"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-oliverio-rincon-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Oliverio Rincón",
-      "alias": [
-        "Rincón"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-pascal-lino-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Pascal Lino",
-      "alias": [
-        "Lino"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-pascal-richard-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Pascal Richard",
-      "alias": [
-        "Richard"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-peter-de-clercq-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Peter De Clercq",
-      "alias": [
-        "Clercq",
-        "De Clercq"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-phil-anderson-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Phil Anderson",
-      "alias": [
-        "Anderson"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-raul-alcala-mex",
-      "indices": [
-        "MEX",
-        "1 victoire"
-      ],
-      "affichee": "Raúl Alcalá",
-      "alias": [
-        "Alcalá"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-rob-harmeling-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Rob Harmeling",
-      "alias": [
-        "Harmeling"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-robbie-mcewen-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Robbie McEwen",
-      "alias": [
-        "McEwen"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-roberto-conti-ita",
       "indices": [
         "ITA",
@@ -1182,6 +1038,194 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1990-1999-salvatore-commesso-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Salvatore Commesso",
+      "alias": [
+        "Commesso"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-raul-alcala-mex",
+      "indices": [
+        "MEX",
+        "1 victoire"
+      ],
+      "affichee": "Raúl Alcalá",
+      "alias": [
+        "Alcalá"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-bart-voskamp-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Bart Voskamp",
+      "alias": [
+        "Voskamp"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-frans-maassen-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Frans Maassen",
+      "alias": [
+        "Maassen"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-gerrit-solleveld-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Gerrit Solleveld",
+      "alias": [
+        "Solleveld"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-leon-van-bon-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Léon van Bon",
+      "alias": [
+        "Bon",
+        "van Bon"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-michael-boogerd-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Michael Boogerd",
+      "alias": [
+        "Boogerd"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-rob-harmeling-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Rob Harmeling",
+      "alias": [
+        "Harmeling"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-zenon-jasku-a-pol",
+      "indices": [
+        "POL",
+        "1 victoire"
+      ],
+      "affichee": "Zenon Jaskuła",
+      "alias": [
+        "Jaskuła"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-olaf-ludwig-gdr",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Olaf Ludwig",
+      "alias": [
+        "Ludwig"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-maximilian-sciandri-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Maximilian Sciandri",
+      "alias": [
+        "Sciandri"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-dimitri-konyshev-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Dimitri Konyshev",
+      "alias": [
+        "Konyshev"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-evgueni-berzin-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Evgueni Berzin",
+      "alias": [
+        "Berzin"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-jan-svorada-svk",
+      "indices": [
+        "SVK",
+        "1 victoire"
+      ],
+      "affichee": "Ján Svorada",
+      "alias": [
+        "Svorada"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-magnus-backstedt-swe",
+      "indices": [
+        "SWE",
+        "1 victoire"
+      ],
+      "affichee": "Magnus Bäckstedt",
+      "alias": [
+        "Bäckstedt"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-laurent-dufaux-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Laurent Dufaux",
+      "alias": [
+        "Dufaux"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1990-1999-pascal-richard-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Pascal Richard",
+      "alias": [
+        "Richard"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1990-1999-rolf-jaermann-sui",
       "indices": [
         "SUI",
@@ -1193,14 +1237,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-salvatore-commesso-ita",
+      "id": "velo-tdf-victoires-1990-1999-jan-svorada-cze",
       "indices": [
-        "ITA",
+        "CZE",
         "1 victoire"
       ],
-      "affichee": "Salvatore Commesso",
+      "affichee": "Ján Svorada",
       "alias": [
-        "Commesso"
+        "Svorada"
       ]
     },
     {
@@ -1215,28 +1259,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1990-1999-stephen-roche-irl",
-      "indices": [
-        "IRL",
-        "1 victoire"
-      ],
-      "affichee": "Stephen Roche",
-      "alias": [
-        "Roche"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-stuart-o-grady-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Stuart O'Grady",
-      "alias": [
-        "O'Grady"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1990-1999-viatcheslav-ekimov-urs",
       "indices": [
         "URS",
@@ -1245,28 +1267,6 @@
       "affichee": "Viatcheslav Ekimov",
       "alias": [
         "Ekimov"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-wilfried-nelissen-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Wilfried Nelissen",
-      "alias": [
-        "Nelissen"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1990-1999-zenon-jasku-a-pol",
-      "indices": [
-        "POL",
-        "1 victoire"
-      ],
-      "affichee": "Zenon Jaskuła",
-      "alias": [
-        "Jaskuła"
       ]
     }
   ],

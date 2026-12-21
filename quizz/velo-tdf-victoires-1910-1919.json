@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -18,17 +18,6 @@
   },
   "reponses": [
     {
-      "id": "velo-tdf-victoires-1910-1919-francois-faber-lux",
-      "indices": [
-        "LUX",
-        "9 victoires"
-      ],
-      "affichee": "François Faber",
-      "alias": [
-        "Faber"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1910-1919-jean-alavoine-fra",
       "indices": [
         "FRA",
@@ -37,6 +26,17 @@
       "affichee": "Jean Alavoine",
       "alias": [
         "Alavoine"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919-francois-faber-lux",
+      "indices": [
+        "LUX",
+        "9 victoires"
+      ],
+      "affichee": "François Faber",
+      "alias": [
+        "Faber"
       ]
     },
     {
@@ -117,17 +117,6 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1910-1919-eugene-christophe-fra",
-      "indices": [
-        "FRA",
-        "3 victoires"
-      ],
-      "affichee": "Eugène Christophe",
-      "alias": [
-        "Christophe"
-      ]
-    },
-    {
       "id": "velo-tdf-victoires-1910-1919-firmin-lambot-bel",
       "indices": [
         "BEL",
@@ -161,14 +150,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1910-1919-emile-georget-fra",
+      "id": "velo-tdf-victoires-1910-1919-eugene-christophe-fra",
       "indices": [
         "FRA",
-        "2 victoires"
+        "3 victoires"
       ],
-      "affichee": "Émile Georget",
+      "affichee": "Eugène Christophe",
       "alias": [
-        "Georget"
+        "Christophe"
       ]
     },
     {
@@ -183,14 +172,25 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1910-1919-luigi-lucotti-ita",
+      "id": "velo-tdf-victoires-1910-1919-philippe-thys-bel",
       "indices": [
-        "ITA",
+        "BEL",
         "2 victoires"
       ],
-      "affichee": "Luigi Lucotti",
+      "affichee": "Philippe Thys",
       "alias": [
-        "Lucotti"
+        "Thys"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919-emile-georget-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Émile Georget",
+      "alias": [
+        "Georget"
       ]
     },
     {
@@ -205,25 +205,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1910-1919-oscar-egg-sui",
+      "id": "velo-tdf-victoires-1910-1919-luigi-lucotti-ita",
       "indices": [
-        "SUI",
+        "ITA",
         "2 victoires"
       ],
-      "affichee": "Oscar Egg",
+      "affichee": "Luigi Lucotti",
       "alias": [
-        "Egg"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1910-1919-philippe-thys-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Philippe Thys",
-      "alias": [
-        "Thys"
+        "Lucotti"
       ]
     },
     {
@@ -238,69 +227,14 @@
       ]
     },
     {
-      "id": "velo-tdf-victoires-1910-1919-emile-engel-fra",
+      "id": "velo-tdf-victoires-1910-1919-oscar-egg-sui",
       "indices": [
-        "FRA",
-        "1 victoire"
+        "SUI",
+        "2 victoires"
       ],
-      "affichee": "Émile Engel",
+      "affichee": "Oscar Egg",
       "alias": [
-        "Engel"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1910-1919-ernest-paul-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Ernest Paul",
-      "alias": [
-        "Paul"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1910-1919-ernesto-azzini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Ernesto Azzini",
-      "alias": [
-        "Azzini"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1910-1919-francis-pelissier-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Francis Pélissier",
-      "alias": [
-        "Pélissier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1910-1919-georges-paulmier-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Georges Paulmier",
-      "alias": [
-        "Paulmier"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1910-1919-giovanni-micheletto-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Giovanni Micheletto",
-      "alias": [
-        "Micheletto"
+        "Egg"
       ]
     },
     {
@@ -313,17 +247,6 @@
       "alias": [
         "Lerberghe",
         "Van Lerberghe"
-      ]
-    },
-    {
-      "id": "velo-tdf-victoires-1910-1919-julien-maitron-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Julien Maitron",
-      "alias": [
-        "Maitron"
       ]
     },
     {
@@ -349,6 +272,61 @@
       ]
     },
     {
+      "id": "velo-tdf-victoires-1910-1919-emile-engel-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Émile Engel",
+      "alias": [
+        "Engel"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919-ernest-paul-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Ernest Paul",
+      "alias": [
+        "Paul"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919-francis-pelissier-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Francis Pélissier",
+      "alias": [
+        "Pélissier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919-georges-paulmier-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Georges Paulmier",
+      "alias": [
+        "Paulmier"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919-julien-maitron-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Julien Maitron",
+      "alias": [
+        "Maitron"
+      ]
+    },
+    {
       "id": "velo-tdf-victoires-1910-1919-louis-trousselier-fra",
       "indices": [
         "FRA",
@@ -368,6 +346,28 @@
       "affichee": "Maurice Brocco",
       "alias": [
         "Brocco"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919-ernesto-azzini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ernesto Azzini",
+      "alias": [
+        "Azzini"
+      ]
+    },
+    {
+      "id": "velo-tdf-victoires-1910-1919-giovanni-micheletto-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giovanni Micheletto",
+      "alias": [
+        "Micheletto"
       ]
     }
   ],

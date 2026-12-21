@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -95,6 +95,17 @@
       ]
     },
     {
+      "id": "velo-vuelta-victoires-1970-1979-dietrich-thurau-ger",
+      "indices": [
+        "GER",
+        "5 victoires"
+      ],
+      "affichee": "Dietrich Thurau",
+      "alias": [
+        "Thurau"
+      ]
+    },
+    {
       "id": "velo-vuelta-victoires-1970-1979-alfons-de-wolf-bel",
       "indices": [
         "BEL",
@@ -107,25 +118,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-bernard-hinault-fra",
+      "id": "velo-vuelta-victoires-1970-1979-roger-swerts-bel",
       "indices": [
-        "FRA",
+        "BEL",
         "5 victoires"
       ],
-      "affichee": "Bernard Hinault",
+      "affichee": "Roger Swerts",
       "alias": [
-        "Hinault"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-dietrich-thurau-ger",
-      "indices": [
-        "GER",
-        "5 victoires"
-      ],
-      "affichee": "Dietrich Thurau",
-      "alias": [
-        "Thurau"
+        "Swerts"
       ]
     },
     {
@@ -140,14 +140,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-roger-swerts-bel",
+      "id": "velo-vuelta-victoires-1970-1979-bernard-hinault-fra",
       "indices": [
-        "BEL",
+        "FRA",
         "5 victoires"
       ],
-      "affichee": "Roger Swerts",
+      "affichee": "Bernard Hinault",
       "alias": [
-        "Swerts"
+        "Hinault"
       ]
     },
     {
@@ -174,28 +174,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-gerard-vianen-ned",
-      "indices": [
-        "NED",
-        "3 victoires"
-      ],
-      "affichee": "Gerard Vianen",
-      "alias": [
-        "Vianen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-gert-harings-ned",
-      "indices": [
-        "NED",
-        "3 victoires"
-      ],
-      "affichee": "Gert Harings",
-      "alias": [
-        "Harings"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1970-1979-guido-reybrouck-bel",
       "indices": [
         "BEL",
@@ -207,25 +185,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-joaquim-agostinho-por",
+      "id": "velo-vuelta-victoires-1970-1979-pieter-nassen-bel",
       "indices": [
-        "POR",
+        "BEL",
         "3 victoires"
       ],
-      "affichee": "Joaquim Agostinho",
+      "affichee": "Pieter Nassen",
       "alias": [
-        "Agostinho"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-joop-zoetemelk-ned",
-      "indices": [
-        "NED",
-        "3 victoires"
-      ],
-      "affichee": "Joop Zoetemelk",
-      "alias": [
-        "Zoetemelk"
+        "Nassen"
       ]
     },
     {
@@ -262,14 +229,178 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-pieter-nassen-bel",
+      "id": "velo-vuelta-victoires-1970-1979-gerard-vianen-ned",
       "indices": [
-        "BEL",
+        "NED",
         "3 victoires"
       ],
-      "affichee": "Pieter Nassen",
+      "affichee": "Gerard Vianen",
       "alias": [
-        "Nassen"
+        "Vianen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-gert-harings-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Gert Harings",
+      "alias": [
+        "Harings"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-joop-zoetemelk-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Joop Zoetemelk",
+      "alias": [
+        "Zoetemelk"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-joaquim-agostinho-por",
+      "indices": [
+        "POR",
+        "3 victoires"
+      ],
+      "affichee": "Joaquim Agostinho",
+      "alias": [
+        "Agostinho"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-dirk-ongenae-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Dirk Ongenae",
+      "alias": [
+        "Ongenae"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-noel-dejonckheere-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Noël Dejonckheere",
+      "alias": [
+        "Dejonckheere"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-rik-van-linden-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Rik Van Linden",
+      "alias": [
+        "Linden",
+        "Van Linden"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-walter-godefroot-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Walter Godefroot",
+      "alias": [
+        "Godefroot"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-willy-teirlinck-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Willy Teirlinck",
+      "alias": [
+        "Teirlinck"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-enrique-cima-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Enrique Cima",
+      "alias": [
+        "Cima"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-jesus-manzaneque-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Jesús Manzaneque",
+      "alias": [
+        "Manzaneque"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-juan-manuel-santisteban-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Juan Manuel Santisteban",
+      "alias": [
+        "Santisteban"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-kas-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "KAS",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-ramon-saez-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Ramón Sáez",
+      "alias": [
+        "Sáez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-cyrille-guimard-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Cyrille Guimard",
+      "alias": [
+        "Guimard"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-sean-kelly-irl",
+      "indices": [
+        "IRL",
+        "2 victoires"
+      ],
+      "affichee": "Sean Kelly",
+      "alias": [
+        "Kelly"
       ]
     },
     {
@@ -296,39 +427,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-cyrille-guimard-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Cyrille Guimard",
-      "alias": [
-        "Guimard"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-dirk-ongenae-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Dirk Ongenae",
-      "alias": [
-        "Ongenae"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-enrique-cima-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Enrique Cima",
-      "alias": [
-        "Cima"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1970-1979-hennie-kuiper-ned",
       "indices": [
         "NED",
@@ -337,17 +435,6 @@
       "affichee": "Hennie Kuiper",
       "alias": [
         "Kuiper"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-jesus-manzaneque-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Jesús Manzaneque",
-      "alias": [
-        "Manzaneque"
       ]
     },
     {
@@ -363,26 +450,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-juan-manuel-santisteban-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Juan Manuel Santisteban",
-      "alias": [
-        "Santisteban"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-kas-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "KAS",
-      "alias": []
-    },
-    {
       "id": "velo-vuelta-victoires-1970-1979-marinus-wagtmans-ned",
       "indices": [
         "NED",
@@ -391,51 +458,6 @@
       "affichee": "Marinus Wagtmans",
       "alias": [
         "Wagtmans"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-noel-dejonckheere-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Noël Dejonckheere",
-      "alias": [
-        "Dejonckheere"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-ramon-saez-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Ramón Sáez",
-      "alias": [
-        "Sáez"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-rik-van-linden-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Rik Van Linden",
-      "alias": [
-        "Linden",
-        "Van Linden"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-sean-kelly-irl",
-      "indices": [
-        "IRL",
-        "2 victoires"
-      ],
-      "affichee": "Sean Kelly",
-      "alias": [
-        "Kelly"
       ]
     },
     {
@@ -450,93 +472,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-walter-godefroot-bel",
+      "id": "velo-vuelta-victoires-1970-1979-donald-allan-aus",
       "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Walter Godefroot",
-      "alias": [
-        "Godefroot"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-willy-teirlinck-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Willy Teirlinck",
-      "alias": [
-        "Teirlinck"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-adri-schipper-ned",
-      "indices": [
-        "NED",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Adri Schipper",
+      "affichee": "Donald Allan",
       "alias": [
-        "Schipper"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-adri-van-houwelingen-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Adri van Houwelingen",
-      "alias": [
-        "Houwelingen",
-        "van Houwelingen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-anatole-novak-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Anatole Novak",
-      "alias": [
-        "Novak"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-angel-lopez-del-alamo-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Ángel López del Álamo",
-      "alias": [
-        "Álamo",
-        "del Álamo"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-antonio-menendez-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Antonio Menéndez",
-      "alias": [
-        "Menéndez"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-antonio-vallori-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Antonio Vallori",
-      "alias": [
-        "Vallori"
+        "Allan"
       ]
     },
     {
@@ -552,83 +495,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-bernard-thevenet-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Bernard Thévenet",
-      "alias": [
-        "Thévenet"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-bernardo-alfonsel-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Bernardo Alfonsel",
-      "alias": [
-        "Alfonsel"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-carlos-melero-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Carlos Melero",
-      "alias": [
-        "Melero"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-cees-bal-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Cees Bal",
-      "alias": [
-        "Bal"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-cees-koeken-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Cees Koeken",
-      "alias": [
-        "Koeken"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-christian-levavasseur-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Christian Levavasseur",
-      "alias": [
-        "Levavasseur"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-donald-allan-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Donald Allan",
-      "alias": [
-        "Allan"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1970-1979-eric-leman-bel",
       "indices": [
         "BEL",
@@ -637,40 +503,6 @@
       "affichee": "Eric Leman",
       "alias": [
         "Leman"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-fedor-den-hertog-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Fedor den Hertog",
-      "alias": [
-        "Hertog",
-        "den Hertog"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-felipe-yanez-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Felipe Yáñez",
-      "alias": [
-        "Yáñez"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-francisco-albelda-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Francisco Albelda",
-      "alias": [
-        "Albelda"
       ]
     },
     {
@@ -697,17 +529,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-giuseppe-perletto-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Giuseppe Perletto",
-      "alias": [
-        "Perletto"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1970-1979-hubert-hutsebaut-bel",
       "indices": [
         "BEL",
@@ -716,39 +537,6 @@
       "affichee": "Hubert Hutsebaut",
       "alias": [
         "Hutsebaut"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-jacques-esclassan-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jacques Esclassan",
-      "alias": [
-        "Esclassan"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-jan-serpenti-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jan Serpenti",
-      "alias": [
-        "Serpenti"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-javier-elorriaga-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Javier Elorriaga",
-      "alias": [
-        "Elorriaga"
       ]
     },
     {
@@ -774,28 +562,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-jesus-aranzabal-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Jesús Aranzabal",
-      "alias": [
-        "Aranzabal"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-johnny-schleck-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Johnny Schleck",
-      "alias": [
-        "Schleck"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1970-1979-jose-de-cauwer-bel",
       "indices": [
         "BEL",
@@ -805,6 +571,249 @@
       "alias": [
         "Cauwer",
         "De Cauwer"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-joseph-deschoenmaecker-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Joseph Deschoenmaecker",
+      "alias": [
+        "Deschoenmaecker"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-julien-stevens-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Julien Stevens",
+      "alias": [
+        "Stevens"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-luc-leman-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Luc Leman",
+      "alias": [
+        "Leman"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-lucien-van-impe-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Lucien Van Impe",
+      "alias": [
+        "Impe",
+        "Van Impe"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-michel-pollentier-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Michel Pollentier",
+      "alias": [
+        "Pollentier"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-molteni-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Molteni",
+      "alias": []
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-patrick-lefevere-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Patrick Lefevere",
+      "alias": [
+        "Lefevere"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-roger-de-cnijf-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Roger De Cnijf",
+      "alias": [
+        "Cnijf",
+        "De Cnijf"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-roger-kindt-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Roger Kindt",
+      "alias": [
+        "Kindt"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-roger-rosiers-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Roger Rosiers",
+      "alias": [
+        "Rosiers"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-wilfried-david-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Wilfried David",
+      "alias": [
+        "David"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-wilfried-wesemael-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Wilfried Wesemael",
+      "alias": [
+        "Wesemael"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-willy-in-t-ven-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Willy In 't Ven",
+      "alias": [
+        "Ven"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-willy-scheers-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Willy Scheers",
+      "alias": [
+        "Scheers"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-angel-lopez-del-alamo-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Ángel López del Álamo",
+      "alias": [
+        "Álamo",
+        "del Álamo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-antonio-menendez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Menéndez",
+      "alias": [
+        "Menéndez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-bernardo-alfonsel-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Bernardo Alfonsel",
+      "alias": [
+        "Alfonsel"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-carlos-melero-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Carlos Melero",
+      "alias": [
+        "Melero"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-felipe-yanez-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Felipe Yáñez",
+      "alias": [
+        "Yáñez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-francisco-albelda-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Francisco Albelda",
+      "alias": [
+        "Albelda"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-javier-elorriaga-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Javier Elorriaga",
+      "alias": [
+        "Elorriaga"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-jesus-aranzabal-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Jesús Aranzabal",
+      "alias": [
+        "Aranzabal"
       ]
     },
     {
@@ -841,17 +850,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-joseph-deschoenmaecker-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Joseph Deschoenmaecker",
-      "alias": [
-        "Deschoenmaecker"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1970-1979-juan-argudo-esp",
       "indices": [
         "ESP",
@@ -882,40 +880,6 @@
       "affichee": "Julián Cuevas",
       "alias": [
         "Cuevas"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-julien-stevens-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Julien Stevens",
-      "alias": [
-        "Stevens"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-luc-leman-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Luc Leman",
-      "alias": [
-        "Leman"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-lucien-van-impe-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Lucien Van Impe",
-      "alias": [
-        "Impe",
-        "Van Impe"
       ]
     },
     {
@@ -963,48 +927,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-martin-martinez-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Martin Martinez",
-      "alias": [
-        "Martinez"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-michel-pollentier-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Michel Pollentier",
-      "alias": [
-        "Pollentier"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-molteni-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Molteni",
-      "alias": []
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-patrick-lefevere-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Patrick Lefevere",
-      "alias": [
-        "Lefevere"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1970-1979-pedro-torres-esp",
       "indices": [
         "ESP",
@@ -1013,73 +935,6 @@
       "affichee": "Pedro Torres",
       "alias": [
         "Torres"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-raymond-delisle-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Raymond Delisle",
-      "alias": [
-        "Delisle"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-roger-de-cnijf-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Roger De Cnijf",
-      "alias": [
-        "Cnijf",
-        "De Cnijf"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-roger-gilson-lux",
-      "indices": [
-        "LUX",
-        "1 victoire"
-      ],
-      "affichee": "Roger Gilson",
-      "alias": [
-        "Gilson"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-roger-kindt-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Roger Kindt",
-      "alias": [
-        "Kindt"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-roger-rosiers-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Roger Rosiers",
-      "alias": [
-        "Rosiers"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1970-1979-salvatore-maccali-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Salvatore Maccali",
-      "alias": [
-        "Maccali"
       ]
     },
     {
@@ -1105,47 +960,192 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-wilfried-david-bel",
+      "id": "velo-vuelta-victoires-1970-1979-anatole-novak-fra",
       "indices": [
-        "BEL",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Wilfried David",
+      "affichee": "Anatole Novak",
       "alias": [
-        "David"
+        "Novak"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-wilfried-wesemael-bel",
+      "id": "velo-vuelta-victoires-1970-1979-bernard-thevenet-fra",
       "indices": [
-        "BEL",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Wilfried Wesemael",
+      "affichee": "Bernard Thévenet",
       "alias": [
-        "Wesemael"
+        "Thévenet"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-willy-in-t-ven-bel",
+      "id": "velo-vuelta-victoires-1970-1979-christian-levavasseur-fra",
       "indices": [
-        "BEL",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Willy In 't Ven",
+      "affichee": "Christian Levavasseur",
       "alias": [
-        "Ven"
+        "Levavasseur"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1970-1979-willy-scheers-bel",
+      "id": "velo-vuelta-victoires-1970-1979-jacques-esclassan-fra",
       "indices": [
-        "BEL",
+        "FRA",
         "1 victoire"
       ],
-      "affichee": "Willy Scheers",
+      "affichee": "Jacques Esclassan",
       "alias": [
-        "Scheers"
+        "Esclassan"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-martin-martinez-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Martin Martinez",
+      "alias": [
+        "Martinez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-raymond-delisle-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Raymond Delisle",
+      "alias": [
+        "Delisle"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-antonio-vallori-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Antonio Vallori",
+      "alias": [
+        "Vallori"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-giuseppe-perletto-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giuseppe Perletto",
+      "alias": [
+        "Perletto"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-salvatore-maccali-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Salvatore Maccali",
+      "alias": [
+        "Maccali"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-johnny-schleck-lux",
+      "indices": [
+        "LUX",
+        "1 victoire"
+      ],
+      "affichee": "Johnny Schleck",
+      "alias": [
+        "Schleck"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-roger-gilson-lux",
+      "indices": [
+        "LUX",
+        "1 victoire"
+      ],
+      "affichee": "Roger Gilson",
+      "alias": [
+        "Gilson"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-adri-schipper-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Adri Schipper",
+      "alias": [
+        "Schipper"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-adri-van-houwelingen-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Adri van Houwelingen",
+      "alias": [
+        "Houwelingen",
+        "van Houwelingen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-cees-bal-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Cees Bal",
+      "alias": [
+        "Bal"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-cees-koeken-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Cees Koeken",
+      "alias": [
+        "Koeken"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-fedor-den-hertog-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Fedor den Hertog",
+      "alias": [
+        "Hertog",
+        "den Hertog"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1970-1979-jan-serpenti-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jan Serpenti",
+      "alias": [
+        "Serpenti"
       ]
     }
   ],

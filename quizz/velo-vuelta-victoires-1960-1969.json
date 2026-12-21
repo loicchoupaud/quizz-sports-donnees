@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -41,17 +41,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-antonio-barrutia-esp",
-      "indices": [
-        "ESP",
-        "6 victoires"
-      ],
-      "affichee": "Antonio Barrutia",
-      "alias": [
-        "Barrutia"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-rudi-altig-ger",
       "indices": [
         "GER",
@@ -60,6 +49,17 @@
       "affichee": "Rudi Altig",
       "alias": [
         "Altig"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-antonio-barrutia-esp",
+      "indices": [
+        "ESP",
+        "6 victoires"
+      ],
+      "affichee": "Antonio Barrutia",
+      "alias": [
+        "Barrutia"
       ]
     },
     {
@@ -82,17 +82,6 @@
       "affichee": "Ramón Sáez",
       "alias": [
         "Sáez"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-domingo-perurena-esp",
-      "indices": [
-        "ESP",
-        "4 victoires"
-      ],
-      "affichee": "Domingo Perurena",
-      "alias": [
-        "Perurena"
       ]
     },
     {
@@ -119,14 +108,14 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-henk-nijdam-ned",
+      "id": "velo-vuelta-victoires-1960-1969-domingo-perurena-esp",
       "indices": [
-        "NED",
+        "ESP",
         "4 victoires"
       ],
-      "affichee": "Henk Nijdam",
+      "affichee": "Domingo Perurena",
       "alias": [
-        "Nijdam"
+        "Perurena"
       ]
     },
     {
@@ -141,17 +130,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-michael-wright-gbr",
-      "indices": [
-        "GBR",
-        "4 victoires"
-      ],
-      "affichee": "Michael Wright",
-      "alias": [
-        "Wright"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-raymond-poulidor-fra",
       "indices": [
         "FRA",
@@ -163,15 +141,25 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-antonio-gomez-del-moral-esp",
+      "id": "velo-vuelta-victoires-1960-1969-henk-nijdam-ned",
       "indices": [
-        "ESP",
-        "3 victoires"
+        "NED",
+        "4 victoires"
       ],
-      "affichee": "Antonio Gómez del Moral",
+      "affichee": "Henk Nijdam",
       "alias": [
-        "Moral",
-        "del Moral"
+        "Nijdam"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-michael-wright-gbr",
+      "indices": [
+        "GBR",
+        "4 victoires"
+      ],
+      "affichee": "Michael Wright",
+      "alias": [
+        "Wright"
       ]
     },
     {
@@ -186,17 +174,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-jan-janssen-ned",
-      "indices": [
-        "NED",
-        "3 victoires"
-      ],
-      "affichee": "Jan Janssen",
-      "alias": [
-        "Janssen"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-jan-lauwers-bel",
       "indices": [
         "BEL",
@@ -205,6 +182,18 @@
       "affichee": "Jan Lauwers",
       "alias": [
         "Lauwers"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-antonio-gomez-del-moral-esp",
+      "indices": [
+        "ESP",
+        "3 victoires"
+      ],
+      "affichee": "Antonio Gómez del Moral",
+      "alias": [
+        "Moral",
+        "del Moral"
       ]
     },
     {
@@ -252,6 +241,62 @@
       ]
     },
     {
+      "id": "velo-vuelta-victoires-1960-1969-jan-janssen-ned",
+      "indices": [
+        "NED",
+        "3 victoires"
+      ],
+      "affichee": "Jan Janssen",
+      "alias": [
+        "Janssen"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-edward-sels-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Edward Sels",
+      "alias": [
+        "Sels"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-raymond-steegmans-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Raymond Steegmans",
+      "alias": [
+        "Steegmans"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-roger-baens-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Roger Baens",
+      "alias": [
+        "Baens"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-victor-van-schil-bel",
+      "indices": [
+        "BEL",
+        "2 victoires"
+      ],
+      "affichee": "Victor Van Schil",
+      "alias": [
+        "Schil",
+        "Van Schil"
+      ]
+    },
+    {
       "id": "velo-vuelta-victoires-1960-1969-antonio-karmany-esp",
       "indices": [
         "ESP",
@@ -274,17 +319,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-barry-hoban-gbr",
-      "indices": [
-        "GBR",
-        "2 victoires"
-      ],
-      "affichee": "Barry Hoban",
-      "alias": [
-        "Hoban"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-carlos-echeverria-esp",
       "indices": [
         "ESP",
@@ -293,28 +327,6 @@
       "affichee": "Carlos Echeverría",
       "alias": [
         "Echeverría"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-cees-haast-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Cees Haast",
-      "alias": [
-        "Haast"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-edward-sels-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Edward Sels",
-      "alias": [
-        "Sels"
       ]
     },
     {
@@ -327,17 +339,6 @@
       "alias": []
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-francois-mahe-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "François Mahé",
-      "alias": [
-        "Mahé"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-gregorio-san-miguel-esp",
       "indices": [
         "ESP",
@@ -346,28 +347,6 @@
       "affichee": "Gregorio San Miguel",
       "alias": [
         "Miguel"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-guy-ignolin-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Guy Ignolin",
-      "alias": [
-        "Ignolin"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-jean-stablinski-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Jean Stablinski",
-      "alias": [
-        "Stablinski"
       ]
     },
     {
@@ -415,25 +394,58 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-raymond-steegmans-bel",
+      "id": "velo-vuelta-victoires-1960-1969-valentin-uriona-esp",
       "indices": [
-        "BEL",
+        "ESP",
         "2 victoires"
       ],
-      "affichee": "Raymond Steegmans",
+      "affichee": "Valentín Uriona",
       "alias": [
-        "Steegmans"
+        "Uriona"
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-roger-baens-bel",
+      "id": "velo-vuelta-victoires-1960-1969-vicente-iturat-esp",
       "indices": [
-        "BEL",
+        "ESP",
         "2 victoires"
       ],
-      "affichee": "Roger Baens",
+      "affichee": "Vicente Iturat",
       "alias": [
-        "Baens"
+        "Iturat"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-francois-mahe-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "François Mahé",
+      "alias": [
+        "Mahé"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-guy-ignolin-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Guy Ignolin",
+      "alias": [
+        "Ignolin"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-jean-stablinski-fra",
+      "indices": [
+        "FRA",
+        "2 victoires"
+      ],
+      "affichee": "Jean Stablinski",
+      "alias": [
+        "Stablinski"
       ]
     },
     {
@@ -459,6 +471,28 @@
       ]
     },
     {
+      "id": "velo-vuelta-victoires-1960-1969-cees-haast-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Cees Haast",
+      "alias": [
+        "Haast"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-barry-hoban-gbr",
+      "indices": [
+        "GBR",
+        "2 victoires"
+      ],
+      "affichee": "Barry Hoban",
+      "alias": [
+        "Hoban"
+      ]
+    },
+    {
       "id": "velo-vuelta-victoires-1960-1969-tom-simpson-gbr",
       "indices": [
         "GBR",
@@ -470,48 +504,25 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-valentin-uriona-esp",
+      "id": "velo-vuelta-victoires-1960-1969-rolf-wolfshohl-ger",
       "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Valentín Uriona",
-      "alias": [
-        "Uriona"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-vicente-iturat-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Vicente Iturat",
-      "alias": [
-        "Iturat"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-victor-van-schil-bel",
-      "indices": [
-        "BEL",
-        "2 victoires"
-      ],
-      "affichee": "Victor Van Schil",
-      "alias": [
-        "Schil",
-        "Van Schil"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-albertus-geldermans-ned",
-      "indices": [
-        "NED",
+        "GER",
         "1 victoire"
       ],
-      "affichee": "Albertus Geldermans",
+      "affichee": "Rolf Wolfshohl",
       "alias": [
-        "Geldermans"
+        "Wolfshohl"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-wilfried-peffgen-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Wilfried Peffgen",
+      "alias": [
+        "Peffgen"
       ]
     },
     {
@@ -526,14 +537,71 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-alves-barbosa-por",
+      "id": "velo-vuelta-victoires-1960-1969-armand-desmet-bel",
       "indices": [
-        "POR",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Alves Barbosa",
+      "affichee": "Armand Desmet",
       "alias": [
-        "Barbosa"
+        "Desmet"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-frans-aerenhouts-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Frans Aerenhouts",
+      "alias": [
+        "Aerenhouts"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-guido-reybrouck-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Guido Reybrouck",
+      "alias": [
+        "Reybrouck"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-henri-de-wolf-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Henri De Wolf",
+      "alias": [
+        "Wolf",
+        "De Wolf"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-marcel-seynaeve-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "Marcel Seynaeve",
+      "alias": [
+        "Seynaeve"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-rene-van-meenen-bel",
+      "indices": [
+        "BEL",
+        "1 victoire"
+      ],
+      "affichee": "René Van Meenen",
+      "alias": [
+        "Meenen",
+        "Van Meenen"
       ]
     },
     {
@@ -559,39 +627,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-armand-desmet-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Armand Desmet",
-      "alias": [
-        "Desmet"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-bas-maliepaard-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Bas Maliepaard",
-      "alias": [
-        "Maliepaard"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-bruno-sivilotti-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Bruno Sivilotti",
-      "alias": [
-        "Sivilotti"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-eduardo-castello-esp",
       "indices": [
         "ESP",
@@ -600,39 +635,6 @@
       "affichee": "Eduardo Castelló",
       "alias": [
         "Castelló"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-enzo-pretolani-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Enzo Pretolani",
-      "alias": [
-        "Pretolani"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-ercole-gualazzini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Ercole Gualazzini",
-      "alias": [
-        "Gualazzini"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-ernesto-bono-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Ernesto Bono",
-      "alias": [
-        "Bono"
       ]
     },
     {
@@ -658,17 +660,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-evert-dolman-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Evert Dolman",
-      "alias": [
-        "Dolman"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-federico-bahamontes-esp",
       "indices": [
         "ESP",
@@ -677,28 +668,6 @@
       "affichee": "Federico Bahamontes",
       "alias": [
         "Bahamontes"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-felice-gimondi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Felice Gimondi",
-      "alias": [
-        "Gimondi"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-felice-salina-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Felice Salina",
-      "alias": [
-        "Salina"
       ]
     },
     {
@@ -746,17 +715,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-frans-aerenhouts-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Frans Aerenhouts",
-      "alias": [
-        "Aerenhouts"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-gabriel-company-esp",
       "indices": [
         "ESP",
@@ -765,108 +723,6 @@
       "affichee": "Gabriel Company",
       "alias": [
         "Company"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-gilbert-bellone-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Gilbert Bellone",
-      "alias": [
-        "Bellone"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-guido-reybrouck-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Guido Reybrouck",
-      "alias": [
-        "Reybrouck"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-henri-de-wolf-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Henri De Wolf",
-      "alias": [
-        "Wolf",
-        "De Wolf"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-jacques-anquetil-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jacques Anquetil",
-      "alias": [
-        "Anquetil"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-jan-harings-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jan Harings",
-      "alias": [
-        "Harings"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-jean-claude-annaert-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-Claude Annaert",
-      "alias": [
-        "Annaert"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-jean-claude-wuillemin-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jean-Claude Wuillemin",
-      "alias": [
-        "Wuillemin"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-jo-de-roo-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jo de Roo",
-      "alias": [
-        "Roo",
-        "de Roo"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-jos-van-der-vleuten-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jos van der Vleuten",
-      "alias": [
-        "Vleuten",
-        "van der Vleuten"
       ]
     },
     {
@@ -914,17 +770,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-luigi-sgarbozza-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Luigi Sgarbozza",
-      "alias": [
-        "Sgarbozza"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-luis-pedro-santamarina-esp",
       "indices": [
         "ESP",
@@ -933,50 +778,6 @@
       "affichee": "Luis Pedro Santamarina",
       "alias": [
         "Santamarina"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-marcel-rohrbach-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Marcel Rohrbach",
-      "alias": [
-        "Rohrbach"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-marcel-seynaeve-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Marcel Seynaeve",
-      "alias": [
-        "Seynaeve"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-mario-zanin-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Mario Zanin",
-      "alias": [
-        "Zanin"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-mies-stolker-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Mies Stolker",
-      "alias": [
-        "Stolker"
       ]
     },
     {
@@ -999,6 +800,182 @@
       "affichee": "Nemesio Jiménez",
       "alias": [
         "Jiménez"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-ramon-mendiburu-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Ramón Mendiburu",
+      "alias": [
+        "Mendiburu"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-salvador-botella-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Salvador Botella",
+      "alias": [
+        "Botella"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-gilbert-bellone-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Gilbert Bellone",
+      "alias": [
+        "Bellone"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-jacques-anquetil-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jacques Anquetil",
+      "alias": [
+        "Anquetil"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-jean-claude-annaert-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-Claude Annaert",
+      "alias": [
+        "Annaert"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-jean-claude-wuillemin-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jean-Claude Wuillemin",
+      "alias": [
+        "Wuillemin"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-marcel-rohrbach-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Marcel Rohrbach",
+      "alias": [
+        "Rohrbach"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-saint-raphael-helyett-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Saint Raphael - Helyett",
+      "alias": [
+        "Helyett"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-bruno-sivilotti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Bruno Sivilotti",
+      "alias": [
+        "Sivilotti"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-enzo-pretolani-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Enzo Pretolani",
+      "alias": [
+        "Pretolani"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-ercole-gualazzini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ercole Gualazzini",
+      "alias": [
+        "Gualazzini"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-ernesto-bono-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ernesto Bono",
+      "alias": [
+        "Bono"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-felice-gimondi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Felice Gimondi",
+      "alias": [
+        "Gimondi"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-felice-salina-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Felice Salina",
+      "alias": [
+        "Salina"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-luigi-sgarbozza-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Luigi Sgarbozza",
+      "alias": [
+        "Sgarbozza"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-mario-zanin-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Mario Zanin",
+      "alias": [
+        "Zanin"
       ]
     },
     {
@@ -1035,62 +1012,6 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-ramon-mendiburu-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Ramón Mendiburu",
-      "alias": [
-        "Mendiburu"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-rene-van-meenen-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "René Van Meenen",
-      "alias": [
-        "Meenen",
-        "Van Meenen"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-rolf-wolfshohl-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Rolf Wolfshohl",
-      "alias": [
-        "Wolfshohl"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-saint-raphael-helyett-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Saint Raphael - Helyett",
-      "alias": [
-        "Helyett"
-      ]
-    },
-    {
-      "id": "velo-vuelta-victoires-1960-1969-salvador-botella-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Salvador Botella",
-      "alias": [
-        "Botella"
-      ]
-    },
-    {
       "id": "velo-vuelta-victoires-1960-1969-tommaso-de-pra-ita",
       "indices": [
         "ITA",
@@ -1103,14 +1024,93 @@
       ]
     },
     {
-      "id": "velo-vuelta-victoires-1960-1969-wilfried-peffgen-ger",
+      "id": "velo-vuelta-victoires-1960-1969-albertus-geldermans-ned",
       "indices": [
-        "GER",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Wilfried Peffgen",
+      "affichee": "Albertus Geldermans",
       "alias": [
-        "Peffgen"
+        "Geldermans"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-bas-maliepaard-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Bas Maliepaard",
+      "alias": [
+        "Maliepaard"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-evert-dolman-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Evert Dolman",
+      "alias": [
+        "Dolman"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-jan-harings-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jan Harings",
+      "alias": [
+        "Harings"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-jo-de-roo-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jo de Roo",
+      "alias": [
+        "Roo",
+        "de Roo"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-jos-van-der-vleuten-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Jos van der Vleuten",
+      "alias": [
+        "Vleuten",
+        "van der Vleuten"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-mies-stolker-ned",
+      "indices": [
+        "NED",
+        "1 victoire"
+      ],
+      "affichee": "Mies Stolker",
+      "alias": [
+        "Stolker"
+      ]
+    },
+    {
+      "id": "velo-vuelta-victoires-1960-1969-alves-barbosa-por",
+      "indices": [
+        "POR",
+        "1 victoire"
+      ],
+      "affichee": "Alves Barbosa",
+      "alias": [
+        "Barbosa"
       ]
     }
   ],

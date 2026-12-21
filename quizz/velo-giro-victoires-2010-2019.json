@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-21",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -62,17 +62,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-elia-viviani-ita",
-      "indices": [
-        "ITA",
-        "5 victoires"
-      ],
-      "affichee": "Elia Viviani",
-      "alias": [
-        "Viviani"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-fernando-gaviria-col",
       "indices": [
         "COL",
@@ -81,6 +70,17 @@
       "affichee": "Fernando Gaviria",
       "alias": [
         "Gaviria"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-elia-viviani-ita",
+      "indices": [
+        "ITA",
+        "5 victoires"
+      ],
+      "affichee": "Elia Viviani",
+      "alias": [
+        "Viviani"
       ]
     },
     {
@@ -117,17 +117,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-enrico-battaglin-ita",
-      "indices": [
-        "ITA",
-        "3 victoires"
-      ],
-      "affichee": "Enrico Battaglin",
-      "alias": [
-        "Battaglin"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-esteban-chaves-col",
       "indices": [
         "COL",
@@ -139,14 +128,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-fabio-aru-ita",
+      "id": "velo-giro-victoires-2010-2019-nairo-quintana-col",
       "indices": [
-        "ITA",
+        "COL",
         "3 victoires"
       ],
-      "affichee": "Fabio Aru",
+      "affichee": "Nairo Quintana",
       "alias": [
-        "Aru"
+        "Quintana"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-richard-carapaz-ecu",
+      "indices": [
+        "ECU",
+        "3 victoires"
+      ],
+      "affichee": "Richard Carapaz",
+      "alias": [
+        "Carapaz"
       ]
     },
     {
@@ -183,14 +183,36 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-nairo-quintana-col",
+      "id": "velo-giro-victoires-2010-2019-sam-bennett-irl",
       "indices": [
-        "COL",
+        "IRL",
         "3 victoires"
       ],
-      "affichee": "Nairo Quintana",
+      "affichee": "Sam Bennett",
       "alias": [
-        "Quintana"
+        "Bennett"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-enrico-battaglin-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Enrico Battaglin",
+      "alias": [
+        "Battaglin"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-fabio-aru-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Fabio Aru",
+      "alias": [
+        "Aru"
       ]
     },
     {
@@ -205,39 +227,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-primoz-roglic-svn",
-      "indices": [
-        "SVN",
-        "3 victoires"
-      ],
-      "affichee": "Primož Roglič",
-      "alias": [
-        "Roglič"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-richard-carapaz-ecu",
-      "indices": [
-        "ECU",
-        "3 victoires"
-      ],
-      "affichee": "Richard Carapaz",
-      "alias": [
-        "Carapaz"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-sam-bennett-irl",
-      "indices": [
-        "IRL",
-        "3 victoires"
-      ],
-      "affichee": "Sam Bennett",
-      "alias": [
-        "Bennett"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-simon-yates-gbr",
       "indices": [
         "GBR",
@@ -249,102 +238,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-benat-intxausti-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Beñat Intxausti",
-      "alias": [
-        "Intxausti"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-christopher-froome-gbr",
-      "indices": [
-        "GBR",
-        "2 victoires"
-      ],
-      "affichee": "Christopher Froome",
-      "alias": [
-        "Froome"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-francisco-ventoso-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Francisco Ventoso",
-      "alias": [
-        "Ventoso"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-giovanni-visconti-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Giovanni Visconti",
-      "alias": [
-        "Visconti"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-giulio-ciccone-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Giulio Ciccone",
-      "alias": [
-        "Ciccone"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-ilnur-zakarin-rus",
-      "indices": [
-        "RUS",
-        "2 victoires"
-      ],
-      "affichee": "Ilnur Zakarin",
-      "alias": [
-        "Zakarin"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-jan-polanc-svn",
+      "id": "velo-giro-victoires-2010-2019-primoz-roglic-svn",
       "indices": [
         "SVN",
-        "2 victoires"
+        "3 victoires"
       ],
-      "affichee": "Jan Polanc",
+      "affichee": "Primož Roglič",
       "alias": [
-        "Polanc"
+        "Roglič"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-joaquim-rodriguez-esp",
+      "id": "velo-giro-victoires-2010-2019-pascal-ackermann-ger",
       "indices": [
-        "ESP",
+        "GER",
         "2 victoires"
       ],
-      "affichee": "Joaquim Rodríguez",
+      "affichee": "Pascal Ackermann",
       "alias": [
-        "Rodríguez"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-jose-rujano-ven",
-      "indices": [
-        "VEN",
-        "2 victoires"
-      ],
-      "affichee": "José Rujano",
-      "alias": [
-        "Rujano"
+        "Ackermann"
       ]
     },
     {
@@ -390,28 +302,6 @@
       "alias": []
     },
     {
-      "id": "velo-giro-victoires-2010-2019-pascal-ackermann-ger",
-      "indices": [
-        "GER",
-        "2 victoires"
-      ],
-      "affichee": "Pascal Ackermann",
-      "alias": [
-        "Ackermann"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-pello-bilbao-esp",
-      "indices": [
-        "ESP",
-        "2 victoires"
-      ],
-      "affichee": "Pello Bilbao",
-      "alias": [
-        "Bilbao"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-philippe-gilbert-bel",
       "indices": [
         "BEL",
@@ -420,39 +310,6 @@
       "affichee": "Philippe Gilbert",
       "alias": [
         "Gilbert"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-pieter-weening-ned",
-      "indices": [
-        "NED",
-        "2 victoires"
-      ],
-      "affichee": "Pieter Weening",
-      "alias": [
-        "Weening"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-rigoberto-uran-col",
-      "indices": [
-        "COL",
-        "2 victoires"
-      ],
-      "affichee": "Rigoberto Urán",
-      "alias": [
-        "Urán"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-sacha-modolo-ita",
-      "indices": [
-        "ITA",
-        "2 victoires"
-      ],
-      "affichee": "Sacha Modolo",
-      "alias": [
-        "Modolo"
       ]
     },
     {
@@ -467,6 +324,72 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-2010-2019-vasil-kiryienka-blr",
+      "indices": [
+        "BLR",
+        "2 victoires"
+      ],
+      "affichee": "Vasil Kiryienka",
+      "alias": [
+        "Kiryienka"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-rigoberto-uran-col",
+      "indices": [
+        "COL",
+        "2 victoires"
+      ],
+      "affichee": "Rigoberto Urán",
+      "alias": [
+        "Urán"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-benat-intxausti-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Beñat Intxausti",
+      "alias": [
+        "Intxausti"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-francisco-ventoso-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Francisco Ventoso",
+      "alias": [
+        "Ventoso"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-joaquim-rodriguez-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Joaquim Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-pello-bilbao-esp",
+      "indices": [
+        "ESP",
+        "2 victoires"
+      ],
+      "affichee": "Pello Bilbao",
+      "alias": [
+        "Bilbao"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-2010-2019-tyler-farrar-usa",
       "indices": [
         "USA",
@@ -478,14 +401,135 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-vasil-kiryienka-blr",
+      "id": "velo-giro-victoires-2010-2019-giovanni-visconti-ita",
       "indices": [
-        "BLR",
+        "ITA",
         "2 victoires"
       ],
-      "affichee": "Vasil Kiryienka",
+      "affichee": "Giovanni Visconti",
       "alias": [
-        "Kiryienka"
+        "Visconti"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-giulio-ciccone-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Giulio Ciccone",
+      "alias": [
+        "Ciccone"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-sacha-modolo-ita",
+      "indices": [
+        "ITA",
+        "2 victoires"
+      ],
+      "affichee": "Sacha Modolo",
+      "alias": [
+        "Modolo"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-pieter-weening-ned",
+      "indices": [
+        "NED",
+        "2 victoires"
+      ],
+      "affichee": "Pieter Weening",
+      "alias": [
+        "Weening"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-christopher-froome-gbr",
+      "indices": [
+        "GBR",
+        "2 victoires"
+      ],
+      "affichee": "Christopher Froome",
+      "alias": [
+        "Froome"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-ilnur-zakarin-rus",
+      "indices": [
+        "RUS",
+        "2 victoires"
+      ],
+      "affichee": "Ilnur Zakarin",
+      "alias": [
+        "Zakarin"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-jan-polanc-svn",
+      "indices": [
+        "SVN",
+        "2 victoires"
+      ],
+      "affichee": "Jan Polanc",
+      "alias": [
+        "Polanc"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-jose-rujano-ven",
+      "indices": [
+        "VEN",
+        "2 victoires"
+      ],
+      "affichee": "José Rujano",
+      "alias": [
+        "Rujano"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-john-degenkolb-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "John Degenkolb",
+      "alias": [
+        "Degenkolb"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-maximilian-schachmann-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Maximilian Schachmann",
+      "alias": [
+        "Schachmann"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-nikias-arndt-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Nikias Arndt",
+      "alias": [
+        "Arndt"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-roger-kluge-ger",
+      "indices": [
+        "GER",
+        "1 victoire"
+      ],
+      "affichee": "Roger Kluge",
+      "alias": [
+        "Kluge"
       ]
     },
     {
@@ -500,91 +544,47 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-alejandro-valverde-esp",
+      "id": "velo-giro-victoires-2010-2019-cadel-evans-aus",
       "indices": [
-        "ESP",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Alejandro Valverde",
+      "affichee": "Cadel Evans",
       "alias": [
-        "Valverde"
+        "Evans"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-alessandro-petacchi-ita",
+      "id": "velo-giro-victoires-2010-2019-matthew-lloyd-aus",
       "indices": [
-        "ITA",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Alessandro Petacchi",
+      "affichee": "Matthew Lloyd",
       "alias": [
-        "Petacchi"
+        "Lloyd"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-alex-dowsett-gbr",
+      "id": "velo-giro-victoires-2010-2019-rohan-dennis-aus",
       "indices": [
-        "GBR",
+        "AUS",
         "1 victoire"
       ],
-      "affichee": "Alex Dowsett",
+      "affichee": "Rohan Dennis",
       "alias": [
-        "Dowsett"
+        "Dennis"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-alexander-foliforov-rus",
+      "id": "velo-giro-victoires-2010-2019-lukas-postlberger-aut",
       "indices": [
-        "RUS",
+        "AUT",
         "1 victoire"
       ],
-      "affichee": "Alexander Foliforov",
+      "affichee": "Lukas Pöstlberger",
       "alias": [
-        "Foliforov"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-andrea-guardini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Andrea Guardini",
-      "alias": [
-        "Guardini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-andrey-amador-crc",
-      "indices": [
-        "CRC",
-        "1 victoire"
-      ],
-      "affichee": "Andrey Amador",
-      "alias": [
-        "Amador"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-angel-vicioso-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Ángel Vicioso",
-      "alias": [
-        "Vicioso"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-arnaud-demare-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Arnaud Démare",
-      "alias": [
-        "Démare"
+        "Pöstlberger"
       ]
     },
     {
@@ -600,58 +600,70 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-bob-jungels-lux",
+      "id": "velo-giro-victoires-2010-2019-iljo-keisse-bel",
       "indices": [
-        "LUX",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Bob Jungels",
+      "affichee": "Iljo Keisse",
       "alias": [
-        "Jungels"
+        "Keisse"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-bradley-wiggins-gbr",
+      "id": "velo-giro-victoires-2010-2019-thomas-de-gendt-bel",
       "indices": [
-        "GBR",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Bradley Wiggins",
+      "affichee": "Thomas De Gendt",
       "alias": [
-        "Wiggins"
+        "Gendt",
+        "De Gendt"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-cadel-evans-aus",
+      "id": "velo-giro-victoires-2010-2019-wouter-weylandt-bel",
       "indices": [
-        "AUS",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Cadel Evans",
+      "affichee": "Wouter Weylandt",
       "alias": [
-        "Evans"
+        "Weylandt"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-cesare-benedetti-ita",
+      "id": "velo-giro-victoires-2010-2019-julian-arredondo-col",
       "indices": [
-        "ITA",
+        "COL",
         "1 victoire"
       ],
-      "affichee": "Cesare Benedetti",
+      "affichee": "Julián Arredondo",
       "alias": [
-        "Benedetti"
+        "Arredondo"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-chad-haga-usa",
+      "id": "velo-giro-victoires-2010-2019-miguel-angel-rubiano-col",
       "indices": [
-        "USA",
+        "COL",
         "1 victoire"
       ],
-      "affichee": "Chad Haga",
+      "affichee": "Miguel Ángel Rubiano",
       "alias": [
-        "Haga"
+        "Rubiano"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-andrey-amador-crc",
+      "indices": [
+        "CRC",
+        "1 victoire"
+      ],
+      "affichee": "Andrey Amador",
+      "alias": [
+        "Amador"
       ]
     },
     {
@@ -666,14 +678,154 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-damiano-cima-ita",
+      "id": "velo-giro-victoires-2010-2019-lars-ytting-bak-den",
       "indices": [
-        "ITA",
+        "DEN",
         "1 victoire"
       ],
-      "affichee": "Damiano Cima",
+      "affichee": "Lars Ytting Bak",
       "alias": [
-        "Cima"
+        "Bak"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-alejandro-valverde-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Alejandro Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-angel-vicioso-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Ángel Vicioso",
+      "alias": [
+        "Vicioso"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-gorka-izagirre-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Gorka Izagirre",
+      "alias": [
+        "Izagirre"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-igor-anton-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Igor Antón",
+      "alias": [
+        "Antón"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-ion-izagirre-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Ion Izagirre",
+      "alias": [
+        "Izagirre"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-omar-fraile-esp",
+      "indices": [
+        "ESP",
+        "1 victoire"
+      ],
+      "affichee": "Omar Fraile",
+      "alias": [
+        "Fraile"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-rein-taaramae-est",
+      "indices": [
+        "EST",
+        "1 victoire"
+      ],
+      "affichee": "Rein Taaramäe",
+      "alias": [
+        "Taaramäe"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-chad-haga-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Chad Haga",
+      "alias": [
+        "Haga"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-garmin-barracuda-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Garmin-Barracuda",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-htc-highroad-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "HTC-Highroad",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-taylor-phinney-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Taylor Phinney",
+      "alias": [
+        "Phinney"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-tejay-van-garderen-usa",
+      "indices": [
+        "USA",
+        "1 victoire"
+      ],
+      "affichee": "Tejay van Garderen",
+      "alias": [
+        "Garderen",
+        "van Garderen"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-arnaud-demare-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Arnaud Démare",
+      "alias": [
+        "Démare"
       ]
     },
     {
@@ -688,6 +840,105 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-2010-2019-jerome-pineau-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Jérôme Pineau",
+      "alias": [
+        "Pineau"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-john-gadret-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "John Gadret",
+      "alias": [
+        "Gadret"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-nans-peters-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Nans Peters",
+      "alias": [
+        "Peters"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-pierre-rolland-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Pierre Rolland",
+      "alias": [
+        "Rolland"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-thibaut-pinot-fra",
+      "indices": [
+        "FRA",
+        "1 victoire"
+      ],
+      "affichee": "Thibaut Pinot",
+      "alias": [
+        "Pinot"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-alessandro-petacchi-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Alessandro Petacchi",
+      "alias": [
+        "Petacchi"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-andrea-guardini-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Andrea Guardini",
+      "alias": [
+        "Guardini"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-cesare-benedetti-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Cesare Benedetti",
+      "alias": [
+        "Benedetti"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-damiano-cima-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Damiano Cima",
+      "alias": [
+        "Cima"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-2010-2019-dario-cataldo-ita",
       "indices": [
         "ITA",
@@ -696,17 +947,6 @@
       "affichee": "Dario Cataldo",
       "alias": [
         "Cataldo"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-david-millar-gbr",
-      "indices": [
-        "GBR",
-        "1 victoire"
-      ],
-      "affichee": "David Millar",
-      "alias": [
-        "Millar"
       ]
     },
     {
@@ -743,17 +983,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-evgueni-petrov-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Evgueni Petrov",
-      "alias": [
-        "Petrov"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-fausto-masnada-ita",
       "indices": [
         "ITA",
@@ -776,15 +1005,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-garmin-barracuda-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "Garmin-Barracuda",
-      "alias": []
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-gianluca-brambilla-ita",
       "indices": [
         "ITA",
@@ -796,70 +1016,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-gorka-izagirre-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Gorka Izagirre",
-      "alias": [
-        "Izagirre"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-gustav-larsson-swe",
-      "indices": [
-        "SWE",
-        "1 victoire"
-      ],
-      "affichee": "Gustav Larsson",
-      "alias": [
-        "Larsson"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-htc-highroad-usa",
-      "indices": [
-        "USA",
-        "1 victoire"
-      ],
-      "affichee": "HTC-Highroad",
-      "alias": []
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-igor-anton-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Igor Antón",
-      "alias": [
-        "Antón"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-iljo-keisse-bel",
-      "indices": [
-        "BEL",
-        "1 victoire"
-      ],
-      "affichee": "Iljo Keisse",
-      "alias": [
-        "Keisse"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-ion-izagirre-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Ion Izagirre",
-      "alias": [
-        "Izagirre"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-ivan-basso-ita",
       "indices": [
         "ITA",
@@ -868,84 +1024,6 @@
       "affichee": "Ivan Basso",
       "alias": [
         "Basso"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-jerome-pineau-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Jérôme Pineau",
-      "alias": [
-        "Pineau"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-johann-tschopp-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Johann Tschopp",
-      "alias": [
-        "Tschopp"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-john-degenkolb-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "John Degenkolb",
-      "alias": [
-        "Degenkolb"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-john-gadret-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "John Gadret",
-      "alias": [
-        "Gadret"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-jos-van-emden-ned",
-      "indices": [
-        "NED",
-        "1 victoire"
-      ],
-      "affichee": "Jos van Emden",
-      "alias": [
-        "Emden",
-        "van Emden"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-julian-arredondo-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Julián Arredondo",
-      "alias": [
-        "Arredondo"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-lars-ytting-bak-den",
-      "indices": [
-        "DEN",
-        "1 victoire"
-      ],
-      "affichee": "Lars Ytting Bak",
-      "alias": [
-        "Bak"
       ]
     },
     {
@@ -966,28 +1044,6 @@
       "affichee": "Luca Paolini",
       "alias": [
         "Paolini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-luka-mezgec-svn",
-      "indices": [
-        "SVN",
-        "1 victoire"
-      ],
-      "affichee": "Luka Mezgec",
-      "alias": [
-        "Mezgec"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-lukas-postlberger-aut",
-      "indices": [
-        "AUT",
-        "1 victoire"
-      ],
-      "affichee": "Lukas Pöstlberger",
-      "alias": [
-        "Pöstlberger"
       ]
     },
     {
@@ -1024,17 +1080,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-matej-mohoric-svn",
-      "indices": [
-        "SVN",
-        "1 victoire"
-      ],
-      "affichee": "Matej Mohorič",
-      "alias": [
-        "Mohorič"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-matteo-rabottini-ita",
       "indices": [
         "ITA",
@@ -1057,39 +1102,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-matthew-lloyd-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Matthew Lloyd",
-      "alias": [
-        "Lloyd"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-maxim-belkov-rus",
-      "indices": [
-        "RUS",
-        "1 victoire"
-      ],
-      "affichee": "Maxim Belkov",
-      "alias": [
-        "Belkov"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-maximilian-schachmann-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Maximilian Schachmann",
-      "alias": [
-        "Schachmann"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-michele-scarponi-ita",
       "indices": [
         "ITA",
@@ -1098,28 +1110,6 @@
       "affichee": "Michele Scarponi",
       "alias": [
         "Scarponi"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-miguel-angel-rubiano-col",
-      "indices": [
-        "COL",
-        "1 victoire"
-      ],
-      "affichee": "Miguel Ángel Rubiano",
-      "alias": [
-        "Rubiano"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-nans-peters-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Nans Peters",
-      "alias": [
-        "Peters"
       ]
     },
     {
@@ -1134,28 +1124,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-nikias-arndt-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Nikias Arndt",
-      "alias": [
-        "Arndt"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-omar-fraile-esp",
-      "indices": [
-        "ESP",
-        "1 victoire"
-      ],
-      "affichee": "Omar Fraile",
-      "alias": [
-        "Fraile"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-2010-2019-oscar-gatto-ita",
       "indices": [
         "ITA",
@@ -1164,39 +1132,6 @@
       "affichee": "Oscar Gatto",
       "alias": [
         "Gatto"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-pierre-rolland-fra",
-      "indices": [
-        "FRA",
-        "1 victoire"
-      ],
-      "affichee": "Pierre Rolland",
-      "alias": [
-        "Rolland"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-ramunas-navardauskas-ltu",
-      "indices": [
-        "LTU",
-        "1 victoire"
-      ],
-      "affichee": "Ramūnas Navardauskas",
-      "alias": [
-        "Navardauskas"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-rein-taaramae-est",
-      "indices": [
-        "EST",
-        "1 victoire"
-      ],
-      "affichee": "Rein Taaramäe",
-      "alias": [
-        "Taaramäe"
       ]
     },
     {
@@ -1209,59 +1144,6 @@
       "alias": [
         "Ferrari"
       ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-roger-kluge-ger",
-      "indices": [
-        "GER",
-        "1 victoire"
-      ],
-      "affichee": "Roger Kluge",
-      "alias": [
-        "Kluge"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-rohan-dennis-aus",
-      "indices": [
-        "AUS",
-        "1 victoire"
-      ],
-      "affichee": "Rohan Dennis",
-      "alias": [
-        "Dennis"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-roman-kreuziger-cze",
-      "indices": [
-        "CZE",
-        "1 victoire"
-      ],
-      "affichee": "Roman Kreuziger",
-      "alias": [
-        "Kreuziger"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-silvan-dillier-sui",
-      "indices": [
-        "SUI",
-        "1 victoire"
-      ],
-      "affichee": "Silvan Dillier",
-      "alias": [
-        "Dillier"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-2010-2019-sky-gbr",
-      "indices": [
-        "GBR",
-        "1 victoire"
-      ],
-      "affichee": "Sky",
-      "alias": []
     },
     {
       "id": "velo-giro-victoires-2010-2019-stefano-garzelli-ita",
@@ -1286,60 +1168,178 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-taylor-phinney-usa",
+      "id": "velo-giro-victoires-2010-2019-ramunas-navardauskas-ltu",
       "indices": [
-        "USA",
+        "LTU",
         "1 victoire"
       ],
-      "affichee": "Taylor Phinney",
+      "affichee": "Ramūnas Navardauskas",
       "alias": [
-        "Phinney"
+        "Navardauskas"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-tejay-van-garderen-usa",
+      "id": "velo-giro-victoires-2010-2019-bob-jungels-lux",
       "indices": [
-        "USA",
+        "LUX",
         "1 victoire"
       ],
-      "affichee": "Tejay van Garderen",
+      "affichee": "Bob Jungels",
       "alias": [
-        "Garderen",
-        "van Garderen"
+        "Jungels"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-thibaut-pinot-fra",
+      "id": "velo-giro-victoires-2010-2019-jos-van-emden-ned",
       "indices": [
-        "FRA",
+        "NED",
         "1 victoire"
       ],
-      "affichee": "Thibaut Pinot",
+      "affichee": "Jos van Emden",
       "alias": [
-        "Pinot"
+        "Emden",
+        "van Emden"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-thomas-de-gendt-bel",
+      "id": "velo-giro-victoires-2010-2019-alex-dowsett-gbr",
       "indices": [
-        "BEL",
+        "GBR",
         "1 victoire"
       ],
-      "affichee": "Thomas De Gendt",
+      "affichee": "Alex Dowsett",
       "alias": [
-        "Gendt",
-        "De Gendt"
+        "Dowsett"
       ]
     },
     {
-      "id": "velo-giro-victoires-2010-2019-wouter-weylandt-bel",
+      "id": "velo-giro-victoires-2010-2019-bradley-wiggins-gbr",
       "indices": [
-        "BEL",
+        "GBR",
         "1 victoire"
       ],
-      "affichee": "Wouter Weylandt",
+      "affichee": "Bradley Wiggins",
       "alias": [
-        "Weylandt"
+        "Wiggins"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-david-millar-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "David Millar",
+      "alias": [
+        "Millar"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-sky-gbr",
+      "indices": [
+        "GBR",
+        "1 victoire"
+      ],
+      "affichee": "Sky",
+      "alias": []
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-alexander-foliforov-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Alexander Foliforov",
+      "alias": [
+        "Foliforov"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-evgueni-petrov-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Evgueni Petrov",
+      "alias": [
+        "Petrov"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-maxim-belkov-rus",
+      "indices": [
+        "RUS",
+        "1 victoire"
+      ],
+      "affichee": "Maxim Belkov",
+      "alias": [
+        "Belkov"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-luka-mezgec-svn",
+      "indices": [
+        "SVN",
+        "1 victoire"
+      ],
+      "affichee": "Luka Mezgec",
+      "alias": [
+        "Mezgec"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-matej-mohoric-svn",
+      "indices": [
+        "SVN",
+        "1 victoire"
+      ],
+      "affichee": "Matej Mohorič",
+      "alias": [
+        "Mohorič"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-gustav-larsson-swe",
+      "indices": [
+        "SWE",
+        "1 victoire"
+      ],
+      "affichee": "Gustav Larsson",
+      "alias": [
+        "Larsson"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-johann-tschopp-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Johann Tschopp",
+      "alias": [
+        "Tschopp"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-silvan-dillier-sui",
+      "indices": [
+        "SUI",
+        "1 victoire"
+      ],
+      "affichee": "Silvan Dillier",
+      "alias": [
+        "Dillier"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-2010-2019-roman-kreuziger-cze",
+      "indices": [
+        "CZE",
+        "1 victoire"
+      ],
+      "affichee": "Roman Kreuziger",
+      "alias": [
+        "Kreuziger"
       ]
     }
   ],
