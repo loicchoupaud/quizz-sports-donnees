@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-fautes-20",
+  "titre": "NBA - Fautes personnelles (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont commis le plus de fautes personnelles dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-fautes-20-76003",
+      "indices": [
+        "USA",
+        "4 657"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-252",
+      "indices": [
+        "USA",
+        "4 578"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-305",
+      "indices": [
+        "USA",
+        "4 443"
+      ],
+      "affichee": "Robert Parish",
+      "alias": [
+        "Parish"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-891",
+      "indices": [
+        "USA",
+        "4 421"
+      ],
+      "affichee": "Charles Oakley",
+      "alias": [
+        "Oakley"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-165",
+      "indices": [
+        "USA",
+        "4 383"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-433",
+      "indices": [
+        "USA",
+        "4 267"
+      ],
+      "affichee": "Buck Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-76979",
+      "indices": [
+        "USA",
+        "4 193"
+      ],
+      "affichee": "Elvin Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-361",
+      "indices": [
+        "USA",
+        "4 175"
+      ],
+      "affichee": "Clifford Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-788",
+      "indices": [
+        "USA",
+        "4 172"
+      ],
+      "affichee": "Kevin Willis",
+      "alias": [
+        "Willis"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-406",
+      "indices": [
+        "USA",
+        "4 146"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-901",
+      "indices": [
+        "USA",
+        "4 146"
+      ],
+      "affichee": "Otis Thorpe",
+      "alias": [
+        "Thorpe"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-229",
+      "indices": [
+        "USA",
+        "4 042"
+      ],
+      "affichee": "James Edwards",
+      "alias": [
+        "Edwards"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-121",
+      "indices": [
+        "USA",
+        "4 034"
+      ],
+      "affichee": "Patrick Ewing",
+      "alias": [
+        "Ewing"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-1713",
+      "indices": [
+        "USA",
+        "3 995"
+      ],
+      "affichee": "Vince Carter",
+      "alias": [
+        "Carter"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-304",
+      "indices": [
+        "USA",
+        "3 942"
+      ],
+      "affichee": "John Stockton",
+      "alias": [
+        "Stockton"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-2730",
+      "indices": [
+        "USA",
+        "3 912"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-78149",
+      "indices": [
+        "USA",
+        "3 879"
+      ],
+      "affichee": "Jack Sikma",
+      "alias": [
+        "Sikma"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-76882",
+      "indices": [
+        "USA",
+        "3 855"
+      ],
+      "affichee": "Hal Greer",
+      "alias": [
+        "Greer"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-187",
+      "indices": [
+        "USA",
+        "3 836"
+      ],
+      "affichee": "Terry Cummings",
+      "alias": [
+        "Cummings"
+      ]
+    },
+    {
+      "id": "basket-rec-fautes-20-431",
+      "indices": [
+        "USA",
+        "3 826"
+      ],
+      "affichee": "Shawn Kemp",
+      "alias": [
+        "Kemp"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

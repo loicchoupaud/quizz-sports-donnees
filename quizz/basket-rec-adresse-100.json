@@ -1,0 +1,1120 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-adresse-100",
+  "titre": "NBA - Adresse aux tirs (top 100)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, pourcentage",
+  "question": "Cite les 100 joueurs qui ont la meilleure adresse aux tirs de l’histoire de la NBA (saison régulière, minimum de la NBA ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-adresse-100-1629655",
+      "indices": [
+        "USA",
+        "70,1 %"
+      ],
+      "affichee": "Daniel Gafford",
+      "alias": [
+        "Gafford"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-201599",
+      "indices": [
+        "USA",
+        "67,4 %"
+      ],
+      "affichee": "DeAndre Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203497",
+      "indices": [
+        "FRA",
+        "65,4 %"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1631105",
+      "indices": [
+        "USA",
+        "65,1 %"
+      ],
+      "affichee": "Jalen Duren",
+      "alias": [
+        "Duren"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1628386",
+      "indices": [
+        "USA",
+        "64,1 %"
+      ],
+      "affichee": "Jarrett Allen",
+      "alias": [
+        "Allen"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1627751",
+      "indices": [
+        "AUT",
+        "63,4 %"
+      ],
+      "affichee": "Jakob Poeltl",
+      "alias": [
+        "Poeltl"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1629651",
+      "indices": [
+        "USA",
+        "62,2 %"
+      ],
+      "affichee": "Nic Claxton",
+      "alias": [
+        "Claxton"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1626149",
+      "indices": [
+        "USA",
+        "61,9 %"
+      ],
+      "affichee": "Montrezl Harrell",
+      "alias": [
+        "Harrell"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203991",
+      "indices": [
+        "SUI",
+        "61,3 %"
+      ],
+      "affichee": "Clint Capela",
+      "alias": [
+        "Capela"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1627826",
+      "indices": [
+        "CRO",
+        "61,2 %"
+      ],
+      "affichee": "Ivica Zubac",
+      "alias": [
+        "Zubac"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-201148",
+      "indices": [
+        "USA",
+        "60,7 %"
+      ],
+      "affichee": "Brandan Wright",
+      "alias": [
+        "Wright"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203939",
+      "indices": [
+        "CAN",
+        "60,6 %"
+      ],
+      "affichee": "Dwight Powell",
+      "alias": [
+        "Powell"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1629634",
+      "indices": [
+        "CAN",
+        "60,5 %"
+      ],
+      "affichee": "Brandon Clarke",
+      "alias": [
+        "Clarke"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1626158",
+      "indices": [
+        "USA",
+        "60,5 %"
+      ],
+      "affichee": "Richaun Holmes",
+      "alias": [
+        "Holmes"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1629028",
+      "indices": [
+        "BAH",
+        "59,9 %"
+      ],
+      "affichee": "Deandre Ayton",
+      "alias": [
+        "Ayton"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-600014",
+      "indices": [
+        "USA",
+        "59,9 %"
+      ],
+      "affichee": "Artis Gilmore",
+      "alias": [
+        "Gilmore"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2199",
+      "indices": [
+        "USA",
+        "59,7 %"
+      ],
+      "affichee": "Tyson Chandler",
+      "alias": [
+        "Chandler"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203486",
+      "indices": [
+        "USA",
+        "59,6 %"
+      ],
+      "affichee": "Mason Plumlee",
+      "alias": [
+        "Plumlee"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2740",
+      "indices": [
+        "LVA",
+        "59,4 %"
+      ],
+      "affichee": "Andris Biedrins",
+      "alias": [
+        "Biedrins"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1628392",
+      "indices": [
+        "GER",
+        "59,2 %"
+      ],
+      "affichee": "Isaiah Hartenstein",
+      "alias": [
+        "Hartenstein"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1629627",
+      "indices": [
+        "USA",
+        "58,9 %"
+      ],
+      "affichee": "Zion Williamson",
+      "alias": [
+        "Williamson"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2730",
+      "indices": [
+        "USA",
+        "58,7 %"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-202355",
+      "indices": [
+        "USA",
+        "58,6 %"
+      ],
+      "affichee": "Hassan Whiteside",
+      "alias": [
+        "Whiteside"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203500",
+      "indices": [
+        "NZL",
+        "58,3 %"
+      ],
+      "affichee": "Steven Adams",
+      "alias": [
+        "Adams"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-406",
+      "indices": [
+        "USA",
+        "58,2 %"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-770",
+      "indices": [
+        "USA",
+        "58,0 %"
+      ],
+      "affichee": "Mark West",
+      "alias": [
+        "West"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-201580",
+      "indices": [
+        "USA",
+        "57,8 %"
+      ],
+      "affichee": "JaVale McGee",
+      "alias": [
+        "McGee"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-49",
+      "indices": [
+        "ROU",
+        "57,3 %"
+      ],
+      "affichee": "Gheorghe Muresan",
+      "alias": [
+        "Muresan"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-77134",
+      "indices": [
+        "USA",
+        "57,2 %"
+      ],
+      "affichee": "Steve Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76539",
+      "indices": [
+        "USA",
+        "57,2 %"
+      ],
+      "affichee": "Darryl Dawkins",
+      "alias": [
+        "Dawkins"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76583",
+      "indices": [
+        "USA",
+        "57,1 %"
+      ],
+      "affichee": "James Donaldson",
+      "alias": [
+        "Donaldson"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1626172",
+      "indices": [
+        "USA",
+        "57,0 %"
+      ],
+      "affichee": "Kevon Looney",
+      "alias": [
+        "Looney"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-101161",
+      "indices": [
+        "USA",
+        "57,0 %"
+      ],
+      "affichee": "Amir Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1628418",
+      "indices": [
+        "USA",
+        "56,9 %"
+      ],
+      "affichee": "Thomas Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-448",
+      "indices": [
+        "USA",
+        "56,7 %"
+      ],
+      "affichee": "Bo Outlaw",
+      "alias": [
+        "Outlaw"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-202334",
+      "indices": [
+        "USA",
+        "56,7 %"
+      ],
+      "affichee": "Ed Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-78041",
+      "indices": [
+        "USA",
+        "56,4 %"
+      ],
+      "affichee": "Jeff Ruland",
+      "alias": [
+        "Ruland"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1630168",
+      "indices": [
+        "USA",
+        "56,3 %"
+      ],
+      "affichee": "Onyeka Okongwu",
+      "alias": [
+        "Okongwu"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1627734",
+      "indices": [
+        "LTU",
+        "56,1 %"
+      ],
+      "affichee": "Domantas Sabonis",
+      "alias": [
+        "Sabonis"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-202685",
+      "indices": [
+        "LTU",
+        "56,1 %"
+      ],
+      "affichee": "Jonas Valanciunas",
+      "alias": [
+        "Valanciunas"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203999",
+      "indices": [
+        "SRB",
+        "55,9 %"
+      ],
+      "affichee": "Nikola Jokić",
+      "alias": [
+        "Jokić"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76003",
+      "indices": [
+        "USA",
+        "55,9 %"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1627732",
+      "indices": [
+        "AUS",
+        "55,8 %"
+      ],
+      "affichee": "Ben Simmons",
+      "alias": [
+        "Simmons"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-101115",
+      "indices": [
+        "USA",
+        "55,6 %"
+      ],
+      "affichee": "Andrew Bynum",
+      "alias": [
+        "Bynum"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203507",
+      "indices": [
+        "GRE",
+        "55,5 %"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1450",
+      "indices": [
+        "USA",
+        "55,4 %"
+      ],
+      "affichee": "Kevin McHale",
+      "alias": [
+        "McHale"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-200783",
+      "indices": [
+        "USA",
+        "55,3 %"
+      ],
+      "affichee": "Craig Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-101162",
+      "indices": [
+        "POL",
+        "55,1 %"
+      ],
+      "affichee": "Marcin Gortat",
+      "alias": [
+        "Gortat"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1630",
+      "indices": [
+        "USA",
+        "55,1 %"
+      ],
+      "affichee": "Mikki Moore",
+      "alias": [
+        "Moore"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-77193",
+      "indices": [
+        "USA",
+        "55,0 %"
+      ],
+      "affichee": "Bobby Jones",
+      "alias": [
+        "Jones"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-433",
+      "indices": [
+        "USA",
+        "54,9 %"
+      ],
+      "affichee": "Buck Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-202683",
+      "indices": [
+        "TUR",
+        "54,8 %"
+      ],
+      "affichee": "Enes Freedom",
+      "alias": [
+        "Freedom"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2403",
+      "indices": [
+        "BRA",
+        "54,8 %"
+      ],
+      "affichee": "Nene",
+      "alias": []
+    },
+    {
+      "id": "basket-rec-adresse-100-1630596",
+      "indices": [
+        "USA",
+        "54,7 %"
+      ],
+      "affichee": "Evan Mobley",
+      "alias": [
+        "Mobley"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-202702",
+      "indices": [
+        "USA",
+        "54,6 %"
+      ],
+      "affichee": "Kenneth Faried",
+      "alias": [
+        "Faried"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-77685",
+      "indices": [
+        "USA",
+        "54,6 %"
+      ],
+      "affichee": "Larry Nance",
+      "alias": [
+        "Nance"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203457",
+      "indices": [
+        "USA",
+        "54,6 %"
+      ],
+      "affichee": "Nerlens Noel",
+      "alias": [
+        "Noel"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-77487",
+      "indices": [
+        "USA",
+        "54,6 %"
+      ],
+      "affichee": "Cedric Maxwell",
+      "alias": [
+        "Maxwell"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-901",
+      "indices": [
+        "USA",
+        "54,6 %"
+      ],
+      "affichee": "Otis Thorpe",
+      "alias": [
+        "Thorpe"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1641708",
+      "indices": [
+        "USA",
+        "54,6 %"
+      ],
+      "affichee": "Amen Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2201",
+      "indices": [
+        "USA",
+        "54,5 %"
+      ],
+      "affichee": "Eddy Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1626161",
+      "indices": [
+        "USA",
+        "54,4 %"
+      ],
+      "affichee": "Willie Cauley-Stein",
+      "alias": [
+        "Cauley-Stein"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1628381",
+      "indices": [
+        "USA",
+        "54,4 %"
+      ],
+      "affichee": "John Collins",
+      "alias": [
+        "Collins"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1626143",
+      "indices": [
+        "USA",
+        "54,2 %"
+      ],
+      "affichee": "Jahlil Okafor",
+      "alias": [
+        "Okafor"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76822",
+      "indices": [
+        "USA",
+        "54,2 %"
+      ],
+      "affichee": "Mike Glenn",
+      "alias": [
+        "Glenn"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-787",
+      "indices": [
+        "USA",
+        "54,1 %"
+      ],
+      "affichee": "Charles Barkley",
+      "alias": [
+        "Barkley"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2404",
+      "indices": [
+        "USA",
+        "54,1 %"
+      ],
+      "affichee": "Chris Wilcox",
+      "alias": [
+        "Wilcox"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76504",
+      "indices": [
+        "USA",
+        "54,0 %"
+      ],
+      "affichee": "Adrian Dantley",
+      "alias": [
+        "Dantley"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203089",
+      "indices": [
+        "USA",
+        "54,0 %"
+      ],
+      "affichee": "John Henson",
+      "alias": [
+        "Henson"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76375",
+      "indices": [
+        "USA",
+        "54,0 %"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76158",
+      "indices": [
+        "USA",
+        "53,9 %"
+      ],
+      "affichee": "Walter Berry",
+      "alias": [
+        "Berry"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76093",
+      "indices": [
+        "USA",
+        "53,9 %"
+      ],
+      "affichee": "Gene Banks",
+      "alias": [
+        "Banks"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-203083",
+      "indices": [
+        "USA",
+        "53,8 %"
+      ],
+      "affichee": "Andre Drummond",
+      "alias": [
+        "Drummond"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-305",
+      "indices": [
+        "USA",
+        "53,7 %"
+      ],
+      "affichee": "Robert Parish",
+      "alias": [
+        "Parish"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-202687",
+      "indices": [
+        "COD",
+        "53,7 %"
+      ],
+      "affichee": "Bismack Biyombo",
+      "alias": [
+        "Biyombo"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2405",
+      "indices": [
+        "USA",
+        "53,7 %"
+      ],
+      "affichee": "Amar'e Stoudemire",
+      "alias": [
+        "Stoudemire"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-201577",
+      "indices": [
+        "USA",
+        "53,7 %"
+      ],
+      "affichee": "Robin Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1628464",
+      "indices": [
+        "GER",
+        "53,7 %"
+      ],
+      "affichee": "Daniel Theis",
+      "alias": [
+        "Theis"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-77689",
+      "indices": [
+        "USA",
+        "53,7 %"
+      ],
+      "affichee": "Swen Nater",
+      "alias": [
+        "Nater"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-291",
+      "indices": [
+        "USA",
+        "53,5 %"
+      ],
+      "affichee": "Ed Pinckney",
+      "alias": [
+        "Pinckney"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-202389",
+      "indices": [
+        "RUS",
+        "53,5 %"
+      ],
+      "affichee": "Timofey Mozgov",
+      "alias": [
+        "Mozgov"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-101135",
+      "indices": [
+        "USA",
+        "53,5 %"
+      ],
+      "affichee": "David Lee",
+      "alias": [
+        "Lee"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-77516",
+      "indices": [
+        "USA",
+        "53,5 %"
+      ],
+      "affichee": "Tim McCormick",
+      "alias": [
+        "McCormick"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-201171",
+      "indices": [
+        "USA",
+        "53,5 %"
+      ],
+      "affichee": "Carl Landry",
+      "alias": [
+        "Landry"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-101106",
+      "indices": [
+        "AUS",
+        "53,5 %"
+      ],
+      "affichee": "Andrew Bogut",
+      "alias": [
+        "Bogut"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1626204",
+      "indices": [
+        "USA",
+        "53,4 %"
+      ],
+      "affichee": "Larry Nance Jr.",
+      "alias": [
+        "Nance"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-201585",
+      "indices": [
+        "USA",
+        "53,4 %"
+      ],
+      "affichee": "Kosta Koufos",
+      "alias": [
+        "Koufos"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2555",
+      "indices": [
+        "USA",
+        "53,4 %"
+      ],
+      "affichee": "Nick Collison",
+      "alias": [
+        "Collison"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-202324",
+      "indices": [
+        "USA",
+        "53,4 %"
+      ],
+      "affichee": "Derrick Favors",
+      "alias": [
+        "Favors"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-77905",
+      "indices": [
+        "USA",
+        "53,4 %"
+      ],
+      "affichee": "Kurt Rambis",
+      "alias": [
+        "Rambis"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-932",
+      "indices": [
+        "USA",
+        "53,4 %"
+      ],
+      "affichee": "Oliver Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-101133",
+      "indices": [
+        "FRA",
+        "53,3 %"
+      ],
+      "affichee": "Ian Mahinmi",
+      "alias": [
+        "Mahinmi"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-76213",
+      "indices": [
+        "USA",
+        "53,3 %"
+      ],
+      "affichee": "Tom Boswell",
+      "alias": [
+        "Boswell"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2365",
+      "indices": [
+        "USA",
+        "53,2 %"
+      ],
+      "affichee": "Chris Andersen",
+      "alias": [
+        "Andersen"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1628963",
+      "indices": [
+        "USA",
+        "53,2 %"
+      ],
+      "affichee": "Marvin Bagley III",
+      "alias": [
+        "Bagley"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-1631096",
+      "indices": [
+        "USA",
+        "53,2 %"
+      ],
+      "affichee": "Chet Holmgren",
+      "alias": [
+        "Holmgren"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-921",
+      "indices": [
+        "USA",
+        "53,2 %"
+      ],
+      "affichee": "Brad Daugherty",
+      "alias": [
+        "Daugherty"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-78195",
+      "indices": [
+        "USA",
+        "53,1 %"
+      ],
+      "affichee": "Larry Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-2570",
+      "indices": [
+        "USA",
+        "53,0 %"
+      ],
+      "affichee": "Kendrick Perkins",
+      "alias": [
+        "Perkins"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-100-905",
+      "indices": [
+        "USA",
+        "53,0 %"
+      ],
+      "affichee": "Dale Davis",
+      "alias": [
+        "Davis"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

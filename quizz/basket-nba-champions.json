@@ -1,0 +1,981 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "basket-nba-champions",
+  "titre": "NBA - Champions depuis 1947",
+  "question": "Cite les champions NBA, finale par finale (une ligne par titre ; nom de la franchise au moment du titre, ville comprise)",
+  "type_indice": "Année, score de la finale",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Liste des champions NBA)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-nba-champions-1947",
+      "indices": [
+        "1947",
+        "4–1"
+      ],
+      "affichee": "Philadelphia Warriors",
+      "alias": [
+        "Warriors de Philadelphie",
+        "Warriors"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1948",
+      "indices": [
+        "1948",
+        "4–2"
+      ],
+      "affichee": "Baltimore Bullets",
+      "alias": [
+        "Bullets de Baltimore",
+        "Bullets"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1949",
+      "indices": [
+        "1949",
+        "4–2"
+      ],
+      "affichee": "Minneapolis Lakers",
+      "alias": [
+        "Lakers de Minneapolis",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1950",
+      "indices": [
+        "1950",
+        "4–2"
+      ],
+      "affichee": "Minneapolis Lakers",
+      "alias": [
+        "Lakers de Minneapolis",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1951",
+      "indices": [
+        "1951",
+        "4–3"
+      ],
+      "affichee": "Rochester Royals",
+      "alias": [
+        "Royals de Rochester",
+        "Royals"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1952",
+      "indices": [
+        "1952",
+        "4–3"
+      ],
+      "affichee": "Minneapolis Lakers",
+      "alias": [
+        "Lakers de Minneapolis",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1953",
+      "indices": [
+        "1953",
+        "4–1"
+      ],
+      "affichee": "Minneapolis Lakers",
+      "alias": [
+        "Lakers de Minneapolis",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1954",
+      "indices": [
+        "1954",
+        "4–3"
+      ],
+      "affichee": "Minneapolis Lakers",
+      "alias": [
+        "Lakers de Minneapolis",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1955",
+      "indices": [
+        "1955",
+        "4–3"
+      ],
+      "affichee": "Syracuse Nationals",
+      "alias": [
+        "Nationals de Syracuse",
+        "Nationals"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1956",
+      "indices": [
+        "1956",
+        "4–1"
+      ],
+      "affichee": "Philadelphia Warriors",
+      "alias": [
+        "Warriors de Philadelphie",
+        "Warriors"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1957",
+      "indices": [
+        "1957",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1958",
+      "indices": [
+        "1958",
+        "4–2"
+      ],
+      "affichee": "St. Louis Hawks",
+      "alias": [
+        "Hawks de Saint-Louis",
+        "Hawks"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1959",
+      "indices": [
+        "1959",
+        "4–0"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1960",
+      "indices": [
+        "1960",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1961",
+      "indices": [
+        "1961",
+        "4–1"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1962",
+      "indices": [
+        "1962",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1963",
+      "indices": [
+        "1963",
+        "4–2"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1964",
+      "indices": [
+        "1964",
+        "4–1"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1965",
+      "indices": [
+        "1965",
+        "4–1"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1966",
+      "indices": [
+        "1966",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1967",
+      "indices": [
+        "1967",
+        "4–2"
+      ],
+      "affichee": "Philadelphia 76ers",
+      "alias": [
+        "76ers de Philadelphie",
+        "76ers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1968",
+      "indices": [
+        "1968",
+        "4–2"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1969",
+      "indices": [
+        "1969",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1970",
+      "indices": [
+        "1970",
+        "4–3"
+      ],
+      "affichee": "New York Knicks",
+      "alias": [
+        "Knicks de New York",
+        "Knicks"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1971",
+      "indices": [
+        "1971",
+        "4–0"
+      ],
+      "affichee": "Milwaukee Bucks",
+      "alias": [
+        "Bucks de Milwaukee",
+        "Bucks"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1972",
+      "indices": [
+        "1972",
+        "4–1"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1973",
+      "indices": [
+        "1973",
+        "4–1"
+      ],
+      "affichee": "New York Knicks",
+      "alias": [
+        "Knicks de New York",
+        "Knicks"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1974",
+      "indices": [
+        "1974",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1975",
+      "indices": [
+        "1975",
+        "4–0"
+      ],
+      "affichee": "Golden State Warriors",
+      "alias": [
+        "Warriors de Golden State",
+        "Warriors"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1976",
+      "indices": [
+        "1976",
+        "4–2"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1977",
+      "indices": [
+        "1977",
+        "4–2"
+      ],
+      "affichee": "Portland Trail Blazers",
+      "alias": [
+        "Trail Blazers de Portland",
+        "Trail Blazers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1978",
+      "indices": [
+        "1978",
+        "4–3"
+      ],
+      "affichee": "Washington Bullets",
+      "alias": [
+        "Bullets de Washington",
+        "Bullets"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1979",
+      "indices": [
+        "1979",
+        "4–1"
+      ],
+      "affichee": "Seattle SuperSonics",
+      "alias": [
+        "SuperSonics de Seattle",
+        "SuperSonics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1980",
+      "indices": [
+        "1980",
+        "4–2"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1981",
+      "indices": [
+        "1981",
+        "4–2"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1982",
+      "indices": [
+        "1982",
+        "4–2"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1983",
+      "indices": [
+        "1983",
+        "4–0"
+      ],
+      "affichee": "Philadelphia 76ers",
+      "alias": [
+        "76ers de Philadelphie",
+        "76ers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1984",
+      "indices": [
+        "1984",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1985",
+      "indices": [
+        "1985",
+        "4–2"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1986",
+      "indices": [
+        "1986",
+        "4–2"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1987",
+      "indices": [
+        "1987",
+        "4–2"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1988",
+      "indices": [
+        "1988",
+        "4–3"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1989",
+      "indices": [
+        "1989",
+        "4–0"
+      ],
+      "affichee": "Detroit Pistons",
+      "alias": [
+        "Pistons de Détroit",
+        "Pistons"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1990",
+      "indices": [
+        "1990",
+        "4–1"
+      ],
+      "affichee": "Detroit Pistons",
+      "alias": [
+        "Pistons de Détroit",
+        "Pistons"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1991",
+      "indices": [
+        "1991",
+        "4–1"
+      ],
+      "affichee": "Chicago Bulls",
+      "alias": [
+        "Bulls de Chicago",
+        "Bulls"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1992",
+      "indices": [
+        "1992",
+        "4–2"
+      ],
+      "affichee": "Chicago Bulls",
+      "alias": [
+        "Bulls de Chicago",
+        "Bulls"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1993",
+      "indices": [
+        "1993",
+        "4–2"
+      ],
+      "affichee": "Chicago Bulls",
+      "alias": [
+        "Bulls de Chicago",
+        "Bulls"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1994",
+      "indices": [
+        "1994",
+        "4–3"
+      ],
+      "affichee": "Houston Rockets",
+      "alias": [
+        "Rockets de Houston",
+        "Rockets"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1995",
+      "indices": [
+        "1995",
+        "4–0"
+      ],
+      "affichee": "Houston Rockets",
+      "alias": [
+        "Rockets de Houston",
+        "Rockets"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1996",
+      "indices": [
+        "1996",
+        "4–2"
+      ],
+      "affichee": "Chicago Bulls",
+      "alias": [
+        "Bulls de Chicago",
+        "Bulls"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1997",
+      "indices": [
+        "1997",
+        "4–2"
+      ],
+      "affichee": "Chicago Bulls",
+      "alias": [
+        "Bulls de Chicago",
+        "Bulls"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1998",
+      "indices": [
+        "1998",
+        "4–2"
+      ],
+      "affichee": "Chicago Bulls",
+      "alias": [
+        "Bulls de Chicago",
+        "Bulls"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-1999",
+      "indices": [
+        "1999",
+        "4–1"
+      ],
+      "affichee": "San Antonio Spurs",
+      "alias": [
+        "Spurs de San Antonio",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2000",
+      "indices": [
+        "2000",
+        "4–2"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2001",
+      "indices": [
+        "2001",
+        "4–1"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2002",
+      "indices": [
+        "2002",
+        "4–0"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2003",
+      "indices": [
+        "2003",
+        "4–2"
+      ],
+      "affichee": "San Antonio Spurs",
+      "alias": [
+        "Spurs de San Antonio",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2004",
+      "indices": [
+        "2004",
+        "4–1"
+      ],
+      "affichee": "Detroit Pistons",
+      "alias": [
+        "Pistons de Détroit",
+        "Pistons"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2005",
+      "indices": [
+        "2005",
+        "4–3"
+      ],
+      "affichee": "San Antonio Spurs",
+      "alias": [
+        "Spurs de San Antonio",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2006",
+      "indices": [
+        "2006",
+        "4–2"
+      ],
+      "affichee": "Miami Heat",
+      "alias": [
+        "Heat de Miami",
+        "Heat"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2007",
+      "indices": [
+        "2007",
+        "4–0"
+      ],
+      "affichee": "San Antonio Spurs",
+      "alias": [
+        "Spurs de San Antonio",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2008",
+      "indices": [
+        "2008",
+        "4–2"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2009",
+      "indices": [
+        "2009",
+        "4–1"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2010",
+      "indices": [
+        "2010",
+        "4–3"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2011",
+      "indices": [
+        "2011",
+        "4–2"
+      ],
+      "affichee": "Dallas Mavericks",
+      "alias": [
+        "Mavericks de Dallas",
+        "Mavericks"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2012",
+      "indices": [
+        "2012",
+        "4–1"
+      ],
+      "affichee": "Miami Heat",
+      "alias": [
+        "Heat de Miami",
+        "Heat"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2013",
+      "indices": [
+        "2013",
+        "4–3"
+      ],
+      "affichee": "Miami Heat",
+      "alias": [
+        "Heat de Miami",
+        "Heat"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2014",
+      "indices": [
+        "2014",
+        "4–1"
+      ],
+      "affichee": "San Antonio Spurs",
+      "alias": [
+        "Spurs de San Antonio",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2015",
+      "indices": [
+        "2015",
+        "4–2"
+      ],
+      "affichee": "Golden State Warriors",
+      "alias": [
+        "Warriors de Golden State",
+        "Warriors"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2016",
+      "indices": [
+        "2016",
+        "4–3"
+      ],
+      "affichee": "Cleveland Cavaliers",
+      "alias": [
+        "Cavaliers de Cleveland",
+        "Cavaliers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2017",
+      "indices": [
+        "2017",
+        "4–1"
+      ],
+      "affichee": "Golden State Warriors",
+      "alias": [
+        "Warriors de Golden State",
+        "Warriors"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2018",
+      "indices": [
+        "2018",
+        "4–0"
+      ],
+      "affichee": "Golden State Warriors",
+      "alias": [
+        "Warriors de Golden State",
+        "Warriors"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2019",
+      "indices": [
+        "2019",
+        "4–2"
+      ],
+      "affichee": "Toronto Raptors",
+      "alias": [
+        "Raptors de Toronto",
+        "Raptors"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2020",
+      "indices": [
+        "2020",
+        "4–2"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers de Los Angeles",
+        "Lakers"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2021",
+      "indices": [
+        "2021",
+        "4–2"
+      ],
+      "affichee": "Milwaukee Bucks",
+      "alias": [
+        "Bucks de Milwaukee",
+        "Bucks"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2022",
+      "indices": [
+        "2022",
+        "4–2"
+      ],
+      "affichee": "Golden State Warriors",
+      "alias": [
+        "Warriors de Golden State",
+        "Warriors"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2023",
+      "indices": [
+        "2023",
+        "4–1"
+      ],
+      "affichee": "Denver Nuggets",
+      "alias": [
+        "Nuggets de Denver",
+        "Nuggets"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2024",
+      "indices": [
+        "2024",
+        "4–1"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics de Boston",
+        "Celtics"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2025",
+      "indices": [
+        "2025",
+        "4–3"
+      ],
+      "affichee": "Oklahoma City Thunder",
+      "alias": [
+        "Thunder d'Oklahoma City",
+        "Thunder"
+      ]
+    },
+    {
+      "id": "basket-nba-champions-2026",
+      "indices": [
+        "2026",
+        "4–1"
+      ],
+      "affichee": "New York Knicks",
+      "alias": [
+        "Knicks de New York",
+        "Knicks"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

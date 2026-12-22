@@ -1,0 +1,1122 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-tirs-tentes-100",
+  "titre": "NBA - Tirs tentés (top 100)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 100 joueurs qui ont tenté le plus de tirs dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-tirs-tentes-100-2544",
+      "indices": [
+        "USA",
+        "31 805"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76003",
+      "indices": [
+        "USA",
+        "28 307"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-252",
+      "indices": [
+        "USA",
+        "26 210"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-977",
+      "indices": [
+        "USA",
+        "26 200"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-893",
+      "indices": [
+        "USA",
+        "24 537"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76979",
+      "indices": [
+        "USA",
+        "24 272"
+      ],
+      "affichee": "Elvin Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76970",
+      "indices": [
+        "USA",
+        "23 930"
+      ],
+      "affichee": "John Havlicek",
+      "alias": [
+        "Havlicek"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1717",
+      "indices": [
+        "GER",
+        "23 734"
+      ],
+      "affichee": "Dirk Nowitzki",
+      "alias": [
+        "Nowitzki"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76375",
+      "indices": [
+        "USA",
+        "23 497"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-201142",
+      "indices": [
+        "USA",
+        "22 776"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-2546",
+      "indices": [
+        "USA",
+        "22 643"
+      ],
+      "affichee": "Carmelo Anthony",
+      "alias": [
+        "Anthony"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-201566",
+      "indices": [
+        "USA",
+        "22 329"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1122",
+      "indices": [
+        "USA",
+        "21 589"
+      ],
+      "affichee": "Dominique Wilkins",
+      "alias": [
+        "Wilkins"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1713",
+      "indices": [
+        "USA",
+        "21 339"
+      ],
+      "affichee": "Vince Carter",
+      "alias": [
+        "Carter"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-708",
+      "indices": [
+        "USA",
+        "21 142"
+      ],
+      "affichee": "Kevin Garnett",
+      "alias": [
+        "Garnett"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76673",
+      "indices": [
+        "USA",
+        "21 036"
+      ],
+      "affichee": "Alex English",
+      "alias": [
+        "English"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-165",
+      "indices": [
+        "USA",
+        "20 991"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-201942",
+      "indices": [
+        "USA",
+        "20 512"
+      ],
+      "affichee": "DeMar DeRozan",
+      "alias": [
+        "DeRozan"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1495",
+      "indices": [
+        "USA",
+        "20 334"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76127",
+      "indices": [
+        "USA",
+        "20 171"
+      ],
+      "affichee": "Elgin Baylor",
+      "alias": [
+        "Baylor"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-201935",
+      "indices": [
+        "USA",
+        "20 096"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-947",
+      "indices": [
+        "USA",
+        "19 906"
+      ],
+      "affichee": "Allen Iverson",
+      "alias": [
+        "Iverson"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-600015",
+      "indices": [
+        "USA",
+        "19 620"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1718",
+      "indices": [
+        "USA",
+        "19 465"
+      ],
+      "affichee": "Paul Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-406",
+      "indices": [
+        "USA",
+        "19 457"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-201939",
+      "indices": [
+        "USA",
+        "19 418"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-121",
+      "indices": [
+        "USA",
+        "19 241"
+      ],
+      "affichee": "Patrick Ewing",
+      "alias": [
+        "Ewing"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-77449",
+      "indices": [
+        "USA",
+        "19 225"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-78497",
+      "indices": [
+        "USA",
+        "19 032"
+      ],
+      "affichee": "Jerry West",
+      "alias": [
+        "West"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-951",
+      "indices": [
+        "USA",
+        "18 955"
+      ],
+      "affichee": "Ray Allen",
+      "alias": [
+        "Allen"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76882",
+      "indices": [
+        "USA",
+        "18 811"
+      ],
+      "affichee": "Hal Greer",
+      "alias": [
+        "Greer"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-56",
+      "indices": [
+        "USA",
+        "18 698"
+      ],
+      "affichee": "Gary Payton",
+      "alias": [
+        "Payton"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-305",
+      "indices": [
+        "USA",
+        "17 914"
+      ],
+      "affichee": "Robert Parish",
+      "alias": [
+        "Parish"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-2207",
+      "indices": [
+        "USA",
+        "17 720"
+      ],
+      "affichee": "Joe Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-17",
+      "indices": [
+        "USA",
+        "17 673"
+      ],
+      "affichee": "Clyde Drexler",
+      "alias": [
+        "Drexler"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-2548",
+      "indices": [
+        "USA",
+        "17 617"
+      ],
+      "affichee": "Dwyane Wade",
+      "alias": [
+        "Wade"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-397",
+      "indices": [
+        "USA",
+        "17 499"
+      ],
+      "affichee": "Reggie Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-101108",
+      "indices": [
+        "USA",
+        "17 408"
+      ],
+      "affichee": "Chris Paul",
+      "alias": [
+        "Paul"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1449",
+      "indices": [
+        "USA",
+        "17 334"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1712",
+      "indices": [
+        "USA",
+        "17 024"
+      ],
+      "affichee": "Antawn Jamison",
+      "alias": [
+        "Jamison"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-361",
+      "indices": [
+        "USA",
+        "16 875"
+      ],
+      "affichee": "Clifford Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-77847",
+      "indices": [
+        "USA",
+        "16 872"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-200746",
+      "indices": [
+        "USA",
+        "16 872"
+      ],
+      "affichee": "LaMarcus Aldridge",
+      "alias": [
+        "Aldridge"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-203081",
+      "indices": [
+        "USA",
+        "16 839"
+      ],
+      "affichee": "Damian Lillard",
+      "alias": [
+        "Lillard"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-187",
+      "indices": [
+        "USA",
+        "16 628"
+      ],
+      "affichee": "Terry Cummings",
+      "alias": [
+        "Cummings"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-600003",
+      "indices": [
+        "USA",
+        "16 468"
+      ],
+      "affichee": "Bob Cousy",
+      "alias": [
+        "Cousy"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-2037",
+      "indices": [
+        "USA",
+        "16 467"
+      ],
+      "affichee": "Jamal Crawford",
+      "alias": [
+        "Crawford"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-698",
+      "indices": [
+        "USA",
+        "16 361"
+      ],
+      "affichee": "Eddie Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76832",
+      "indices": [
+        "USA",
+        "16 300"
+      ],
+      "affichee": "Gail Goodrich",
+      "alias": [
+        "Goodrich"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-600013",
+      "indices": [
+        "USA",
+        "16 163"
+      ],
+      "affichee": "Rick Barry",
+      "alias": [
+        "Barry"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-782",
+      "indices": [
+        "USA",
+        "16 038"
+      ],
+      "affichee": "Mitch Richmond",
+      "alias": [
+        "Richmond"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-78318",
+      "indices": [
+        "USA",
+        "15 904"
+      ],
+      "affichee": "Isiah Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1453",
+      "indices": [
+        "USA",
+        "15 871"
+      ],
+      "affichee": "Walter Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-2225",
+      "indices": [
+        "FRA",
+        "15 830"
+      ],
+      "affichee": "Tony Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-2216",
+      "indices": [
+        "USA",
+        "15 774"
+      ],
+      "affichee": "Zach Randolph",
+      "alias": [
+        "Randolph"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76166",
+      "indices": [
+        "USA",
+        "15 769"
+      ],
+      "affichee": "Dave Bing",
+      "alias": [
+        "Bing"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1472",
+      "indices": [
+        "USA",
+        "15 749"
+      ],
+      "affichee": "Tom Chambers",
+      "alias": [
+        "Chambers"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76804",
+      "indices": [
+        "USA",
+        "15 747"
+      ],
+      "affichee": "George Gervin",
+      "alias": [
+        "Gervin"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-2200",
+      "indices": [
+        "ESP",
+        "15 729"
+      ],
+      "affichee": "Pau Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-937",
+      "indices": [
+        "USA",
+        "15 700"
+      ],
+      "affichee": "Scottie Pippen",
+      "alias": [
+        "Pippen"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-787",
+      "indices": [
+        "USA",
+        "15 605"
+      ],
+      "affichee": "Charles Barkley",
+      "alias": [
+        "Barkley"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1891",
+      "indices": [
+        "USA",
+        "15 585"
+      ],
+      "affichee": "Jason Terry",
+      "alias": [
+        "Terry"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-467",
+      "indices": [
+        "USA",
+        "15 557"
+      ],
+      "affichee": "Jason Kidd",
+      "alias": [
+        "Kidd"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-78076",
+      "indices": [
+        "USA",
+        "15 427"
+      ],
+      "affichee": "Dolph Schayes",
+      "alias": [
+        "Schayes"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-202331",
+      "indices": [
+        "USA",
+        "15 416"
+      ],
+      "affichee": "Paul George",
+      "alias": [
+        "George"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1503",
+      "indices": [
+        "USA",
+        "15 413"
+      ],
+      "affichee": "Tracy McGrady",
+      "alias": [
+        "McGrady"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76144",
+      "indices": [
+        "USA",
+        "15 340"
+      ],
+      "affichee": "Walt Bellamy",
+      "alias": [
+        "Bellamy"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-107",
+      "indices": [
+        "USA",
+        "15 275"
+      ],
+      "affichee": "Dale Ellis",
+      "alias": [
+        "Ellis"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-202696",
+      "indices": [
+        "MNE",
+        "15 248"
+      ],
+      "affichee": "Nikola Vučević",
+      "alias": [
+        "Vučević"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-77074",
+      "indices": [
+        "USA",
+        "15 129"
+      ],
+      "affichee": "Lou Hudson",
+      "alias": [
+        "Hudson"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76504",
+      "indices": [
+        "USA",
+        "15 121"
+      ],
+      "affichee": "Adrian Dantley",
+      "alias": [
+        "Dantley"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-77264",
+      "indices": [
+        "USA",
+        "15 109"
+      ],
+      "affichee": "Bernard King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-714",
+      "indices": [
+        "USA",
+        "15 095"
+      ],
+      "affichee": "Michael Finley",
+      "alias": [
+        "Finley"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-600005",
+      "indices": [
+        "USA",
+        "15 092"
+      ],
+      "affichee": "Bob Lanier",
+      "alias": [
+        "Lanier"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-1890",
+      "indices": [
+        "USA",
+        "15 056"
+      ],
+      "affichee": "Shawn Marion",
+      "alias": [
+        "Marion"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-77669",
+      "indices": [
+        "USA",
+        "15 030"
+      ],
+      "affichee": "Calvin Murphy",
+      "alias": [
+        "Murphy"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-185",
+      "indices": [
+        "USA",
+        "15 024"
+      ],
+      "affichee": "Chris Webber",
+      "alias": [
+        "Webber"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-78310",
+      "indices": [
+        "USA",
+        "14 973"
+      ],
+      "affichee": "Reggie Theus",
+      "alias": [
+        "Theus"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-600006",
+      "indices": [
+        "USA",
+        "14 898"
+      ],
+      "affichee": "Earl Monroe",
+      "alias": [
+        "Monroe"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-201950",
+      "indices": [
+        "USA",
+        "14 895"
+      ],
+      "affichee": "Jrue Holiday",
+      "alias": [
+        "Holiday"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-779",
+      "indices": [
+        "USA",
+        "14 867"
+      ],
+      "affichee": "Glen Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76016",
+      "indices": [
+        "USA",
+        "14 865"
+      ],
+      "affichee": "Mark Aguirre",
+      "alias": [
+        "Aguirre"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-200752",
+      "indices": [
+        "USA",
+        "14 771"
+      ],
+      "affichee": "Rudy Gay",
+      "alias": [
+        "Gay"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-77498",
+      "indices": [
+        "USA",
+        "14 751"
+      ],
+      "affichee": "Bob McAdoo",
+      "alias": [
+        "McAdoo"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-203507",
+      "indices": [
+        "GRE",
+        "14 742"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-952",
+      "indices": [
+        "USA",
+        "14 710"
+      ],
+      "affichee": "Antoine Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-202691",
+      "indices": [
+        "USA",
+        "14 702"
+      ],
+      "affichee": "Klay Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-117",
+      "indices": [
+        "USA",
+        "14 674"
+      ],
+      "affichee": "Jeff Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-202681",
+      "indices": [
+        "USA",
+        "14 642"
+      ],
+      "affichee": "Kyrie Irving",
+      "alias": [
+        "Irving"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-78435",
+      "indices": [
+        "USA",
+        "14 628"
+      ],
+      "affichee": "Chet Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-788",
+      "indices": [
+        "USA",
+        "14 572"
+      ],
+      "affichee": "Kevin Willis",
+      "alias": [
+        "Willis"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-203076",
+      "indices": [
+        "USA",
+        "14 372"
+      ],
+      "affichee": "Anthony Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-78530",
+      "indices": [
+        "USA",
+        "14 327"
+      ],
+      "affichee": "Lenny Wilkens",
+      "alias": [
+        "Wilkens"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76753",
+      "indices": [
+        "USA",
+        "14 294"
+      ],
+      "affichee": "World Free",
+      "alias": [
+        "Free"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-84",
+      "indices": [
+        "USA",
+        "14 294"
+      ],
+      "affichee": "Latrell Sprewell",
+      "alias": [
+        "Sprewell"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-203468",
+      "indices": [
+        "USA",
+        "14 291"
+      ],
+      "affichee": "CJ McCollum",
+      "alias": [
+        "McCollum"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-76681",
+      "indices": [
+        "USA",
+        "14 276"
+      ],
+      "affichee": "Julius Erving",
+      "alias": [
+        "Erving"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-201572",
+      "indices": [
+        "USA",
+        "14 254"
+      ],
+      "affichee": "Brook Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-764",
+      "indices": [
+        "USA",
+        "14 221"
+      ],
+      "affichee": "David Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100-78200",
+      "indices": [
+        "USA",
+        "14 218"
+      ],
+      "affichee": "Randy Smith",
+      "alias": [
+        "Smith"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

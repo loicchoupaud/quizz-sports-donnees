@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-rebonds-20",
+  "titre": "NBA - Rebonds (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont pris le plus de rebonds dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-rebonds-20-76375",
+      "indices": [
+        "USA",
+        "23 924"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-78049",
+      "indices": [
+        "USA",
+        "21 620"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-76003",
+      "indices": [
+        "USA",
+        "17 440"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-76979",
+      "indices": [
+        "USA",
+        "16 279"
+      ],
+      "affichee": "Elvin Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-77449",
+      "indices": [
+        "USA",
+        "16 212"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-1495",
+      "indices": [
+        "USA",
+        "15 091"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-252",
+      "indices": [
+        "USA",
+        "14 968"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-305",
+      "indices": [
+        "USA",
+        "14 715"
+      ],
+      "affichee": "Robert Parish",
+      "alias": [
+        "Parish"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-708",
+      "indices": [
+        "USA",
+        "14 662"
+      ],
+      "affichee": "Kevin Garnett",
+      "alias": [
+        "Garnett"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-2730",
+      "indices": [
+        "USA",
+        "14 627"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-600001",
+      "indices": [
+        "USA",
+        "14 464"
+      ],
+      "affichee": "Nate Thurmond",
+      "alias": [
+        "Thurmond"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-76144",
+      "indices": [
+        "USA",
+        "14 241"
+      ],
+      "affichee": "Walt Bellamy",
+      "alias": [
+        "Bellamy"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-78392",
+      "indices": [
+        "USA",
+        "13 769"
+      ],
+      "affichee": "Wes Unseld",
+      "alias": [
+        "Unseld"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-165",
+      "indices": [
+        "USA",
+        "13 748"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-406",
+      "indices": [
+        "USA",
+        "13 099"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-433",
+      "indices": [
+        "USA",
+        "13 017"
+      ],
+      "affichee": "Buck Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-77418",
+      "indices": [
+        "USA",
+        "12 942"
+      ],
+      "affichee": "Jerry Lucas",
+      "alias": [
+        "Lucas"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-77847",
+      "indices": [
+        "USA",
+        "12 849"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-787",
+      "indices": [
+        "USA",
+        "12 546"
+      ],
+      "affichee": "Charles Barkley",
+      "alias": [
+        "Barkley"
+      ]
+    },
+    {
+      "id": "basket-rec-rebonds-20-87",
+      "indices": [
+        "COD",
+        "12 359"
+      ],
+      "affichee": "Dikembe Mutombo",
+      "alias": [
+        "Mutombo"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

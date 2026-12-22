@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-points-20",
+  "titre": "NBA - Points (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont marqué le plus de points dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-points-20-2544",
+      "indices": [
+        "USA",
+        "43 850"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-76003",
+      "indices": [
+        "USA",
+        "38 387"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-252",
+      "indices": [
+        "USA",
+        "36 928"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-977",
+      "indices": [
+        "USA",
+        "33 643"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-201142",
+      "indices": [
+        "USA",
+        "33 219"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-893",
+      "indices": [
+        "USA",
+        "32 292"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-1717",
+      "indices": [
+        "GER",
+        "31 560"
+      ],
+      "affichee": "Dirk Nowitzki",
+      "alias": [
+        "Nowitzki"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-76375",
+      "indices": [
+        "USA",
+        "31 419"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-201935",
+      "indices": [
+        "USA",
+        "29 871"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-406",
+      "indices": [
+        "USA",
+        "28 596"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-2546",
+      "indices": [
+        "USA",
+        "28 289"
+      ],
+      "affichee": "Carmelo Anthony",
+      "alias": [
+        "Anthony"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-77449",
+      "indices": [
+        "USA",
+        "27 409"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-76979",
+      "indices": [
+        "USA",
+        "27 313"
+      ],
+      "affichee": "Elvin Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-201566",
+      "indices": [
+        "USA",
+        "27 176"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-201939",
+      "indices": [
+        "USA",
+        "26 990"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-201942",
+      "indices": [
+        "USA",
+        "26 965"
+      ],
+      "affichee": "DeMar DeRozan",
+      "alias": [
+        "DeRozan"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-165",
+      "indices": [
+        "USA",
+        "26 946"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-600015",
+      "indices": [
+        "USA",
+        "26 710"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-1122",
+      "indices": [
+        "USA",
+        "26 668"
+      ],
+      "affichee": "Dominique Wilkins",
+      "alias": [
+        "Wilkins"
+      ]
+    },
+    {
+      "id": "basket-rec-points-20-1495",
+      "indices": [
+        "USA",
+        "26 496"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

@@ -1,0 +1,1122 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-points-100",
+  "titre": "NBA - Points (top 100)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 100 joueurs qui ont marqué le plus de points dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-points-100-2544",
+      "indices": [
+        "USA",
+        "43 850"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76003",
+      "indices": [
+        "USA",
+        "38 387"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-252",
+      "indices": [
+        "USA",
+        "36 928"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-977",
+      "indices": [
+        "USA",
+        "33 643"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-201142",
+      "indices": [
+        "USA",
+        "33 219"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-893",
+      "indices": [
+        "USA",
+        "32 292"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1717",
+      "indices": [
+        "GER",
+        "31 560"
+      ],
+      "affichee": "Dirk Nowitzki",
+      "alias": [
+        "Nowitzki"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76375",
+      "indices": [
+        "USA",
+        "31 419"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-201935",
+      "indices": [
+        "USA",
+        "29 871"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-406",
+      "indices": [
+        "USA",
+        "28 596"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-2546",
+      "indices": [
+        "USA",
+        "28 289"
+      ],
+      "affichee": "Carmelo Anthony",
+      "alias": [
+        "Anthony"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-77449",
+      "indices": [
+        "USA",
+        "27 409"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76979",
+      "indices": [
+        "USA",
+        "27 313"
+      ],
+      "affichee": "Elvin Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-201566",
+      "indices": [
+        "USA",
+        "27 176"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-201939",
+      "indices": [
+        "USA",
+        "26 990"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-201942",
+      "indices": [
+        "USA",
+        "26 965"
+      ],
+      "affichee": "DeMar DeRozan",
+      "alias": [
+        "DeRozan"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-165",
+      "indices": [
+        "USA",
+        "26 946"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-600015",
+      "indices": [
+        "USA",
+        "26 710"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1122",
+      "indices": [
+        "USA",
+        "26 668"
+      ],
+      "affichee": "Dominique Wilkins",
+      "alias": [
+        "Wilkins"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1495",
+      "indices": [
+        "USA",
+        "26 496"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1718",
+      "indices": [
+        "USA",
+        "26 397"
+      ],
+      "affichee": "Paul Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76970",
+      "indices": [
+        "USA",
+        "26 395"
+      ],
+      "affichee": "John Havlicek",
+      "alias": [
+        "Havlicek"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-708",
+      "indices": [
+        "USA",
+        "26 071"
+      ],
+      "affichee": "Kevin Garnett",
+      "alias": [
+        "Garnett"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1713",
+      "indices": [
+        "USA",
+        "25 728"
+      ],
+      "affichee": "Vince Carter",
+      "alias": [
+        "Carter"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76673",
+      "indices": [
+        "USA",
+        "25 613"
+      ],
+      "affichee": "Alex English",
+      "alias": [
+        "English"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-397",
+      "indices": [
+        "USA",
+        "25 279"
+      ],
+      "affichee": "Reggie Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-78497",
+      "indices": [
+        "USA",
+        "25 192"
+      ],
+      "affichee": "Jerry West",
+      "alias": [
+        "West"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-121",
+      "indices": [
+        "USA",
+        "24 815"
+      ],
+      "affichee": "Patrick Ewing",
+      "alias": [
+        "Ewing"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-951",
+      "indices": [
+        "USA",
+        "24 505"
+      ],
+      "affichee": "Ray Allen",
+      "alias": [
+        "Allen"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-947",
+      "indices": [
+        "USA",
+        "24 368"
+      ],
+      "affichee": "Allen Iverson",
+      "alias": [
+        "Iverson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-787",
+      "indices": [
+        "USA",
+        "23 757"
+      ],
+      "affichee": "Charles Barkley",
+      "alias": [
+        "Barkley"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-305",
+      "indices": [
+        "USA",
+        "23 334"
+      ],
+      "affichee": "Robert Parish",
+      "alias": [
+        "Parish"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76504",
+      "indices": [
+        "USA",
+        "23 177"
+      ],
+      "affichee": "Adrian Dantley",
+      "alias": [
+        "Dantley"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-2548",
+      "indices": [
+        "USA",
+        "23 165"
+      ],
+      "affichee": "Dwyane Wade",
+      "alias": [
+        "Wade"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76127",
+      "indices": [
+        "USA",
+        "23 149"
+      ],
+      "affichee": "Elgin Baylor",
+      "alias": [
+        "Baylor"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-101108",
+      "indices": [
+        "USA",
+        "23 058"
+      ],
+      "affichee": "Chris Paul",
+      "alias": [
+        "Paul"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-203081",
+      "indices": [
+        "USA",
+        "22 974"
+      ],
+      "affichee": "Damian Lillard",
+      "alias": [
+        "Lillard"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-203507",
+      "indices": [
+        "GRE",
+        "22 271"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-17",
+      "indices": [
+        "USA",
+        "22 195"
+      ],
+      "affichee": "Clyde Drexler",
+      "alias": [
+        "Drexler"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-56",
+      "indices": [
+        "USA",
+        "21 813"
+      ],
+      "affichee": "Gary Payton",
+      "alias": [
+        "Payton"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1449",
+      "indices": [
+        "USA",
+        "21 791"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76882",
+      "indices": [
+        "USA",
+        "21 586"
+      ],
+      "affichee": "Hal Greer",
+      "alias": [
+        "Greer"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76144",
+      "indices": [
+        "USA",
+        "20 941"
+      ],
+      "affichee": "Walt Bellamy",
+      "alias": [
+        "Bellamy"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-2200",
+      "indices": [
+        "ESP",
+        "20 894"
+      ],
+      "affichee": "Pau Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-77847",
+      "indices": [
+        "USA",
+        "20 880"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-764",
+      "indices": [
+        "USA",
+        "20 790"
+      ],
+      "affichee": "David Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76804",
+      "indices": [
+        "USA",
+        "20 708"
+      ],
+      "affichee": "George Gervin",
+      "alias": [
+        "Gervin"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-200746",
+      "indices": [
+        "USA",
+        "20 558"
+      ],
+      "affichee": "LaMarcus Aldridge",
+      "alias": [
+        "Aldridge"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-782",
+      "indices": [
+        "USA",
+        "20 497"
+      ],
+      "affichee": "Mitch Richmond",
+      "alias": [
+        "Richmond"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-2207",
+      "indices": [
+        "USA",
+        "20 407"
+      ],
+      "affichee": "Joe Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1472",
+      "indices": [
+        "USA",
+        "20 049"
+      ],
+      "affichee": "Tom Chambers",
+      "alias": [
+        "Chambers"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1712",
+      "indices": [
+        "USA",
+        "20 042"
+      ],
+      "affichee": "Antawn Jamison",
+      "alias": [
+        "Jamison"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-203076",
+      "indices": [
+        "USA",
+        "20 002"
+      ],
+      "affichee": "Anthony Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-202331",
+      "indices": [
+        "USA",
+        "19 773"
+      ],
+      "affichee": "Paul George",
+      "alias": [
+        "George"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-304",
+      "indices": [
+        "USA",
+        "19 711"
+      ],
+      "affichee": "John Stockton",
+      "alias": [
+        "Stockton"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-77264",
+      "indices": [
+        "USA",
+        "19 655"
+      ],
+      "affichee": "Bernard King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-361",
+      "indices": [
+        "USA",
+        "19 591"
+      ],
+      "affichee": "Clifford Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1453",
+      "indices": [
+        "USA",
+        "19 521"
+      ],
+      "affichee": "Walter Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-2730",
+      "indices": [
+        "USA",
+        "19 485"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-2225",
+      "indices": [
+        "FRA",
+        "19 473"
+      ],
+      "affichee": "Tony Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-187",
+      "indices": [
+        "USA",
+        "19 460"
+      ],
+      "affichee": "Terry Cummings",
+      "alias": [
+        "Cummings"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-2037",
+      "indices": [
+        "USA",
+        "19 419"
+      ],
+      "affichee": "Jamal Crawford",
+      "alias": [
+        "Crawford"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-600005",
+      "indices": [
+        "USA",
+        "19 248"
+      ],
+      "affichee": "Bob Lanier",
+      "alias": [
+        "Lanier"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-698",
+      "indices": [
+        "USA",
+        "19 202"
+      ],
+      "affichee": "Eddie Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76832",
+      "indices": [
+        "USA",
+        "19 181"
+      ],
+      "affichee": "Gail Goodrich",
+      "alias": [
+        "Goodrich"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-78310",
+      "indices": [
+        "USA",
+        "19 015"
+      ],
+      "affichee": "Reggie Theus",
+      "alias": [
+        "Theus"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-107",
+      "indices": [
+        "USA",
+        "19 004"
+      ],
+      "affichee": "Dale Ellis",
+      "alias": [
+        "Ellis"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-937",
+      "indices": [
+        "USA",
+        "18 940"
+      ],
+      "affichee": "Scottie Pippen",
+      "alias": [
+        "Pippen"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1626164",
+      "indices": [
+        "USA",
+        "18 889"
+      ],
+      "affichee": "Devin Booker",
+      "alias": [
+        "Booker"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1891",
+      "indices": [
+        "USA",
+        "18 881"
+      ],
+      "affichee": "Jason Terry",
+      "alias": [
+        "Terry"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-78435",
+      "indices": [
+        "USA",
+        "18 831"
+      ],
+      "affichee": "Chet Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-78318",
+      "indices": [
+        "USA",
+        "18 822"
+      ],
+      "affichee": "Isiah Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-202681",
+      "indices": [
+        "USA",
+        "18 821"
+      ],
+      "affichee": "Kyrie Irving",
+      "alias": [
+        "Irving"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-77498",
+      "indices": [
+        "USA",
+        "18 787"
+      ],
+      "affichee": "Bob McAdoo",
+      "alias": [
+        "McAdoo"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-203999",
+      "indices": [
+        "SRB",
+        "18 647"
+      ],
+      "affichee": "Nikola Jokić",
+      "alias": [
+        "Jokić"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-2216",
+      "indices": [
+        "USA",
+        "18 578"
+      ],
+      "affichee": "Zach Randolph",
+      "alias": [
+        "Randolph"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-201572",
+      "indices": [
+        "USA",
+        "18 516"
+      ],
+      "affichee": "Brook Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76016",
+      "indices": [
+        "USA",
+        "18 458"
+      ],
+      "affichee": "Mark Aguirre",
+      "alias": [
+        "Aguirre"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-78076",
+      "indices": [
+        "USA",
+        "18 438"
+      ],
+      "affichee": "Dolph Schayes",
+      "alias": [
+        "Schayes"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-600013",
+      "indices": [
+        "USA",
+        "18 395"
+      ],
+      "affichee": "Rick Barry",
+      "alias": [
+        "Barry"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1503",
+      "indices": [
+        "USA",
+        "18 381"
+      ],
+      "affichee": "Tracy McGrady",
+      "alias": [
+        "McGrady"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76681",
+      "indices": [
+        "USA",
+        "18 364"
+      ],
+      "affichee": "Julius Erving",
+      "alias": [
+        "Erving"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-779",
+      "indices": [
+        "USA",
+        "18 336"
+      ],
+      "affichee": "Glen Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76166",
+      "indices": [
+        "USA",
+        "18 327"
+      ],
+      "affichee": "Dave Bing",
+      "alias": [
+        "Bing"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76753",
+      "indices": [
+        "USA",
+        "17 955"
+      ],
+      "affichee": "World Free",
+      "alias": [
+        "Free"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-77669",
+      "indices": [
+        "USA",
+        "17 949"
+      ],
+      "affichee": "Calvin Murphy",
+      "alias": [
+        "Murphy"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-77074",
+      "indices": [
+        "USA",
+        "17 940"
+      ],
+      "affichee": "Lou Hudson",
+      "alias": [
+        "Hudson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-904",
+      "indices": [
+        "USA",
+        "17 911"
+      ],
+      "affichee": "Chris Mullin",
+      "alias": [
+        "Mullin"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-202696",
+      "indices": [
+        "MNE",
+        "17 804"
+      ],
+      "affichee": "Nikola Vučević",
+      "alias": [
+        "Vučević"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-78530",
+      "indices": [
+        "USA",
+        "17 772"
+      ],
+      "affichee": "Lenny Wilkens",
+      "alias": [
+        "Wilkens"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-77070",
+      "indices": [
+        "USA",
+        "17 770"
+      ],
+      "affichee": "Bailey Howell",
+      "alias": [
+        "Howell"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-202691",
+      "indices": [
+        "USA",
+        "17 745"
+      ],
+      "affichee": "Klay Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-77142",
+      "indices": [
+        "USA",
+        "17 707"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-1890",
+      "indices": [
+        "USA",
+        "17 700"
+      ],
+      "affichee": "Shawn Marion",
+      "alias": [
+        "Marion"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-200752",
+      "indices": [
+        "USA",
+        "17 642"
+      ],
+      "affichee": "Rudy Gay",
+      "alias": [
+        "Gay"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-76176",
+      "indices": [
+        "USA",
+        "17 623"
+      ],
+      "affichee": "Rolando Blackman",
+      "alias": [
+        "Blackman"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-201950",
+      "indices": [
+        "USA",
+        "17 614"
+      ],
+      "affichee": "Jrue Holiday",
+      "alias": [
+        "Holiday"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-901",
+      "indices": [
+        "USA",
+        "17 600"
+      ],
+      "affichee": "Otis Thorpe",
+      "alias": [
+        "Thorpe"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-467",
+      "indices": [
+        "USA",
+        "17 529"
+      ],
+      "affichee": "Jason Kidd",
+      "alias": [
+        "Kidd"
+      ]
+    },
+    {
+      "id": "basket-rec-points-100-600006",
+      "indices": [
+        "USA",
+        "17 454"
+      ],
+      "affichee": "Earl Monroe",
+      "alias": [
+        "Monroe"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

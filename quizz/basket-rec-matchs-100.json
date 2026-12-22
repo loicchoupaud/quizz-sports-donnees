@@ -1,0 +1,1122 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-matchs-100",
+  "titre": "NBA - Matchs joués (top 100)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 100 joueurs qui ont disputé le plus de matchs dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-matchs-100-2544",
+      "indices": [
+        "USA",
+        "1 645"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-305",
+      "indices": [
+        "USA",
+        "1 611"
+      ],
+      "affichee": "Robert Parish",
+      "alias": [
+        "Parish"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-76003",
+      "indices": [
+        "USA",
+        "1 560"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1713",
+      "indices": [
+        "USA",
+        "1 541"
+      ],
+      "affichee": "Vince Carter",
+      "alias": [
+        "Carter"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1717",
+      "indices": [
+        "GER",
+        "1 522"
+      ],
+      "affichee": "Dirk Nowitzki",
+      "alias": [
+        "Nowitzki"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-304",
+      "indices": [
+        "USA",
+        "1 504"
+      ],
+      "affichee": "John Stockton",
+      "alias": [
+        "Stockton"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-252",
+      "indices": [
+        "USA",
+        "1 476"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-708",
+      "indices": [
+        "USA",
+        "1 462"
+      ],
+      "affichee": "Kevin Garnett",
+      "alias": [
+        "Garnett"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-788",
+      "indices": [
+        "USA",
+        "1 424"
+      ],
+      "affichee": "Kevin Willis",
+      "alias": [
+        "Willis"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1891",
+      "indices": [
+        "USA",
+        "1 410"
+      ],
+      "affichee": "Jason Terry",
+      "alias": [
+        "Terry"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1495",
+      "indices": [
+        "USA",
+        "1 392"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-467",
+      "indices": [
+        "USA",
+        "1 391"
+      ],
+      "affichee": "Jason Kidd",
+      "alias": [
+        "Kidd"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-397",
+      "indices": [
+        "USA",
+        "1 389"
+      ],
+      "affichee": "Reggie Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-361",
+      "indices": [
+        "USA",
+        "1 380"
+      ],
+      "affichee": "Clifford Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-101108",
+      "indices": [
+        "USA",
+        "1 370"
+      ],
+      "affichee": "Chris Paul",
+      "alias": [
+        "Paul"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-977",
+      "indices": [
+        "USA",
+        "1 346"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1718",
+      "indices": [
+        "USA",
+        "1 343"
+      ],
+      "affichee": "Paul Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-56",
+      "indices": [
+        "USA",
+        "1 335"
+      ],
+      "affichee": "Gary Payton",
+      "alias": [
+        "Payton"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-77449",
+      "indices": [
+        "USA",
+        "1 329"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2037",
+      "indices": [
+        "USA",
+        "1 327"
+      ],
+      "affichee": "Jamal Crawford",
+      "alias": [
+        "Crawford"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-433",
+      "indices": [
+        "USA",
+        "1 307"
+      ],
+      "affichee": "Buck Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1889",
+      "indices": [
+        "USA",
+        "1 304"
+      ],
+      "affichee": "Andre Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-76979",
+      "indices": [
+        "USA",
+        "1 303"
+      ],
+      "affichee": "Elvin Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201566",
+      "indices": [
+        "USA",
+        "1 301"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-951",
+      "indices": [
+        "USA",
+        "1 300"
+      ],
+      "affichee": "Ray Allen",
+      "alias": [
+        "Allen"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-349",
+      "indices": [
+        "USA",
+        "1 296"
+      ],
+      "affichee": "Mark Jackson",
+      "alias": [
+        "Jackson"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201942",
+      "indices": [
+        "USA",
+        "1 289"
+      ],
+      "affichee": "DeMar DeRozan",
+      "alias": [
+        "DeRozan"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-965",
+      "indices": [
+        "USA",
+        "1 287"
+      ],
+      "affichee": "Derek Fisher",
+      "alias": [
+        "Fisher"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-64",
+      "indices": [
+        "USA",
+        "1 286"
+      ],
+      "affichee": "Sam Perkins",
+      "alias": [
+        "Perkins"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-891",
+      "indices": [
+        "USA",
+        "1 282"
+      ],
+      "affichee": "Charles Oakley",
+      "alias": [
+        "Oakley"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-920",
+      "indices": [
+        "USA",
+        "1 278"
+      ],
+      "affichee": "A.C. Green",
+      "alias": [
+        "Green"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2207",
+      "indices": [
+        "USA",
+        "1 277"
+      ],
+      "affichee": "Joe Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-345",
+      "indices": [
+        "USA",
+        "1 274"
+      ],
+      "affichee": "Terry Porter",
+      "alias": [
+        "Porter"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-76970",
+      "indices": [
+        "USA",
+        "1 270"
+      ],
+      "affichee": "John Havlicek",
+      "alias": [
+        "Havlicek"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2546",
+      "indices": [
+        "USA",
+        "1 260"
+      ],
+      "affichee": "Carmelo Anthony",
+      "alias": [
+        "Anthony"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-901",
+      "indices": [
+        "USA",
+        "1 257"
+      ],
+      "affichee": "Otis Thorpe",
+      "alias": [
+        "Thorpe"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2225",
+      "indices": [
+        "FRA",
+        "1 254"
+      ],
+      "affichee": "Tony Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-78151",
+      "indices": [
+        "USA",
+        "1 254"
+      ],
+      "affichee": "Paul Silas",
+      "alias": [
+        "Silas"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201935",
+      "indices": [
+        "USA",
+        "1 249"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201145",
+      "indices": [
+        "USA",
+        "1 247"
+      ],
+      "affichee": "Jeff Green",
+      "alias": [
+        "Green"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2730",
+      "indices": [
+        "USA",
+        "1 242"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-165",
+      "indices": [
+        "USA",
+        "1 238"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201144",
+      "indices": [
+        "USA",
+        "1 238"
+      ],
+      "affichee": "Mike Conley",
+      "alias": [
+        "Conley"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2594",
+      "indices": [
+        "USA",
+        "1 232"
+      ],
+      "affichee": "Kyle Korver",
+      "alias": [
+        "Korver"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2738",
+      "indices": [
+        "USA",
+        "1 231"
+      ],
+      "affichee": "Andre Iguodala",
+      "alias": [
+        "Iguodala"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201142",
+      "indices": [
+        "USA",
+        "1 230"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2200",
+      "indices": [
+        "ESP",
+        "1 226"
+      ],
+      "affichee": "Pau Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-959",
+      "indices": [
+        "CAN",
+        "1 217"
+      ],
+      "affichee": "Steve Nash",
+      "alias": [
+        "Nash"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-107",
+      "indices": [
+        "USA",
+        "1 209"
+      ],
+      "affichee": "Dale Ellis",
+      "alias": [
+        "Ellis"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-436",
+      "indices": [
+        "USA",
+        "1 208"
+      ],
+      "affichee": "Juwan Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201572",
+      "indices": [
+        "USA",
+        "1 208"
+      ],
+      "affichee": "Brook Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201143",
+      "indices": [
+        "DOM",
+        "1 208"
+      ],
+      "affichee": "Al Horford",
+      "alias": [
+        "Horford"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-406",
+      "indices": [
+        "USA",
+        "1 207"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201587",
+      "indices": [
+        "FRA",
+        "1 205"
+      ],
+      "affichee": "Nicolas Batum",
+      "alias": [
+        "Batum"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-698",
+      "indices": [
+        "USA",
+        "1 199"
+      ],
+      "affichee": "Eddie Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-157",
+      "indices": [
+        "USA",
+        "1 199"
+      ],
+      "affichee": "Derek Harper",
+      "alias": [
+        "Harper"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-87",
+      "indices": [
+        "COD",
+        "1 196"
+      ],
+      "affichee": "Dikembe Mutombo",
+      "alias": [
+        "Mutombo"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-76673",
+      "indices": [
+        "USA",
+        "1 193"
+      ],
+      "affichee": "Alex English",
+      "alias": [
+        "English"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-200768",
+      "indices": [
+        "USA",
+        "1 187"
+      ],
+      "affichee": "Kyle Lowry",
+      "alias": [
+        "Lowry"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-187",
+      "indices": [
+        "USA",
+        "1 183"
+      ],
+      "affichee": "Terry Cummings",
+      "alias": [
+        "Cummings"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-121",
+      "indices": [
+        "USA",
+        "1 183"
+      ],
+      "affichee": "Patrick Ewing",
+      "alias": [
+        "Ewing"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2210",
+      "indices": [
+        "USA",
+        "1 181"
+      ],
+      "affichee": "Richard Jefferson",
+      "alias": [
+        "Jefferson"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-937",
+      "indices": [
+        "USA",
+        "1 178"
+      ],
+      "affichee": "Scottie Pippen",
+      "alias": [
+        "Pippen"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201152",
+      "indices": [
+        "USA",
+        "1 172"
+      ],
+      "affichee": "Thaddeus Young",
+      "alias": [
+        "Young"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-229",
+      "indices": [
+        "USA",
+        "1 168"
+      ],
+      "affichee": "James Edwards",
+      "alias": [
+        "Edwards"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-270",
+      "indices": [
+        "USA",
+        "1 165"
+      ],
+      "affichee": "Horace Grant",
+      "alias": [
+        "Grant"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1890",
+      "indices": [
+        "USA",
+        "1 163"
+      ],
+      "affichee": "Shawn Marion",
+      "alias": [
+        "Marion"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2199",
+      "indices": [
+        "USA",
+        "1 160"
+      ],
+      "affichee": "Tyson Chandler",
+      "alias": [
+        "Chandler"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-271",
+      "indices": [
+        "USA",
+        "1 159"
+      ],
+      "affichee": "Johnny Newman",
+      "alias": [
+        "Newman"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-78014",
+      "indices": [
+        "USA",
+        "1 156"
+      ],
+      "affichee": "Tree Rollins",
+      "alias": [
+        "Rollins"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-760",
+      "indices": [
+        "USA",
+        "1 153"
+      ],
+      "affichee": "Jerome Kersey",
+      "alias": [
+        "Kersey"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-262",
+      "indices": [
+        "USA",
+        "1 140"
+      ],
+      "affichee": "Michael Cage",
+      "alias": [
+        "Cage"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-7",
+      "indices": [
+        "USA",
+        "1 138"
+      ],
+      "affichee": "Dan Schayes",
+      "alias": [
+        "Schayes"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-96",
+      "indices": [
+        "GER",
+        "1 136"
+      ],
+      "affichee": "Detlef Schrempf",
+      "alias": [
+        "Schrempf"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-124",
+      "indices": [
+        "YUG",
+        "1 134"
+      ],
+      "affichee": "Vlade Divac",
+      "alias": [
+        "Divac"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201599",
+      "indices": [
+        "USA",
+        "1 131"
+      ],
+      "affichee": "DeAndre Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-101150",
+      "indices": [
+        "USA",
+        "1 123"
+      ],
+      "affichee": "Lou Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-76882",
+      "indices": [
+        "USA",
+        "1 122"
+      ],
+      "affichee": "Hal Greer",
+      "alias": [
+        "Greer"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-200752",
+      "indices": [
+        "USA",
+        "1 120"
+      ],
+      "affichee": "Rudy Gay",
+      "alias": [
+        "Gay"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2772",
+      "indices": [
+        "USA",
+        "1 118"
+      ],
+      "affichee": "Trevor Ariza",
+      "alias": [
+        "Ariza"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-328",
+      "indices": [
+        "USA",
+        "1 117"
+      ],
+      "affichee": "Rick Mahorn",
+      "alias": [
+        "Mahorn"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2216",
+      "indices": [
+        "USA",
+        "1 116"
+      ],
+      "affichee": "Zach Randolph",
+      "alias": [
+        "Randolph"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-201950",
+      "indices": [
+        "USA",
+        "1 114"
+      ],
+      "affichee": "Jrue Holiday",
+      "alias": [
+        "Holiday"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-703",
+      "indices": [
+        "USA",
+        "1 110"
+      ],
+      "affichee": "Kurt Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-739",
+      "indices": [
+        "USA",
+        "1 109"
+      ],
+      "affichee": "Rasheed Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-78149",
+      "indices": [
+        "USA",
+        "1 107"
+      ],
+      "affichee": "Jack Sikma",
+      "alias": [
+        "Sikma"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1472",
+      "indices": [
+        "USA",
+        "1 107"
+      ],
+      "affichee": "Tom Chambers",
+      "alias": [
+        "Chambers"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-109",
+      "indices": [
+        "USA",
+        "1 107"
+      ],
+      "affichee": "Robert Horry",
+      "alias": [
+        "Horry"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-714",
+      "indices": [
+        "USA",
+        "1 103"
+      ],
+      "affichee": "Michael Finley",
+      "alias": [
+        "Finley"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1006",
+      "indices": [
+        "USA",
+        "1 102"
+      ],
+      "affichee": "Herb Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-76385",
+      "indices": [
+        "USA",
+        "1 101"
+      ],
+      "affichee": "Maurice Cheeks",
+      "alias": [
+        "Cheeks"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-77141",
+      "indices": [
+        "USA",
+        "1 100"
+      ],
+      "affichee": "Dennis Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-2585",
+      "indices": [
+        "GEO",
+        "1 098"
+      ],
+      "affichee": "Zaza Pachulia",
+      "alias": [
+        "Pachulia"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-203084",
+      "indices": [
+        "USA",
+        "1 097"
+      ],
+      "affichee": "Harrison Barnes",
+      "alias": [
+        "Barnes"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-393",
+      "indices": [
+        "USA",
+        "1 094"
+      ],
+      "affichee": "Rod Strickland",
+      "alias": [
+        "Strickland"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-905",
+      "indices": [
+        "USA",
+        "1 094"
+      ],
+      "affichee": "Dale Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-770",
+      "indices": [
+        "USA",
+        "1 090"
+      ],
+      "affichee": "Mark West",
+      "alias": [
+        "West"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-136",
+      "indices": [
+        "USA",
+        "1 089"
+      ],
+      "affichee": "P.J. Brown",
+      "alias": [
+        "Brown"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-1112",
+      "indices": [
+        "USA",
+        "1 088"
+      ],
+      "affichee": "Ben Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "basket-rec-matchs-100-17",
+      "indices": [
+        "USA",
+        "1 086"
+      ],
+      "affichee": "Clyde Drexler",
+      "alias": [
+        "Drexler"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

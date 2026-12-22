@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-trois-points-tentes-20",
+  "titre": "NBA - Tirs à 3 points tentés (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont tenté le plus de tirs à 3 points dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-trois-points-tentes-20-201939",
+      "indices": [
+        "USA",
+        "10 232"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-201935",
+      "indices": [
+        "USA",
+        "9 523"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-203081",
+      "indices": [
+        "USA",
+        "7 720"
+      ],
+      "affichee": "Damian Lillard",
+      "alias": [
+        "Lillard"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-2544",
+      "indices": [
+        "USA",
+        "7 667"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-951",
+      "indices": [
+        "USA",
+        "7 429"
+      ],
+      "affichee": "Ray Allen",
+      "alias": [
+        "Allen"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-202691",
+      "indices": [
+        "USA",
+        "7 338"
+      ],
+      "affichee": "Klay Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-202331",
+      "indices": [
+        "USA",
+        "6 560"
+      ],
+      "affichee": "Paul George",
+      "alias": [
+        "George"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-397",
+      "indices": [
+        "USA",
+        "6 486"
+      ],
+      "affichee": "Reggie Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-2037",
+      "indices": [
+        "USA",
+        "6 379"
+      ],
+      "affichee": "Jamal Crawford",
+      "alias": [
+        "Crawford"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-201142",
+      "indices": [
+        "USA",
+        "6 188"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-1713",
+      "indices": [
+        "USA",
+        "6 168"
+      ],
+      "affichee": "Vince Carter",
+      "alias": [
+        "Carter"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-200768",
+      "indices": [
+        "USA",
+        "6 022"
+      ],
+      "affichee": "Kyle Lowry",
+      "alias": [
+        "Lowry"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-1891",
+      "indices": [
+        "USA",
+        "6 010"
+      ],
+      "affichee": "Jason Terry",
+      "alias": [
+        "Terry"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-1718",
+      "indices": [
+        "USA",
+        "5 816"
+      ],
+      "affichee": "Paul Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-203501",
+      "indices": [
+        "USA",
+        "5 716"
+      ],
+      "affichee": "Tim Hardaway Jr.",
+      "alias": [
+        "Hardaway"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-2594",
+      "indices": [
+        "USA",
+        "5 715"
+      ],
+      "affichee": "Kyle Korver",
+      "alias": [
+        "Korver"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-1627741",
+      "indices": [
+        "BAH",
+        "5 712"
+      ],
+      "affichee": "Buddy Hield",
+      "alias": [
+        "Hield"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-467",
+      "indices": [
+        "USA",
+        "5 701"
+      ],
+      "affichee": "Jason Kidd",
+      "alias": [
+        "Kidd"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-201569",
+      "indices": [
+        "USA",
+        "5 616"
+      ],
+      "affichee": "Eric Gordon",
+      "alias": [
+        "Gordon"
+      ]
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20-203468",
+      "indices": [
+        "USA",
+        "5 592"
+      ],
+      "affichee": "CJ McCollum",
+      "alias": [
+        "McCollum"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

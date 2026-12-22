@@ -615,9 +615,403 @@
           ]
         }
       ]
+    },
+    {
+      "id": "basket",
+      "nom": "Basket",
+      "categories": [
+        {
+          "id": "nba",
+          "nom": "NBA",
+          "sous_titre": "Records de tous les temps, champions, trophées",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès et équipes"
+            },
+            {
+              "id": "trophees",
+              "nom": "Trophées"
+            },
+            {
+              "id": "records",
+              "nom": "Records de carrière"
+            }
+          ]
+        }
+      ]
     }
   ],
   "quizz": [
+    {
+      "id": "basket-nba-champions",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Champions depuis 1947",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-finalistes",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finalistes battus depuis 1947",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-mvp-finales",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - MVP des Finales depuis 1969",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-rec-adresse-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Adresse aux tirs (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-adresse-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Adresse aux tirs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-adresse-lancers-francs-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Adresse aux lancers francs (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-adresse-lancers-francs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Adresse aux lancers francs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-adresse-trois-points-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Adresse à 3 points (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-adresse-trois-points-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Adresse à 3 points (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-balles-perdues-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Balles perdues (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-balles-perdues-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Balles perdues (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-contres-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Contres (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-contres-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Contres (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-fautes-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Fautes personnelles (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-fautes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Fautes personnelles (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-interceptions-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Interceptions (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-interceptions-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Interceptions (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-lancers-francs-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Lancers francs réussis (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-lancers-francs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Lancers francs réussis (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-lancers-francs-tentes-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Lancers francs tentés (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-lancers-francs-tentes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Lancers francs tentés (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-matchs-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Matchs joués (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-matchs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Matchs joués (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-passes-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Passes décisives (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-passes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Passes décisives (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-points-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Points (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-points-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Points (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-rebonds-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-rebonds-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-rebonds-defensifs-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds défensifs (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-rebonds-defensifs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds défensifs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-rebonds-offensifs-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds offensifs (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-rebonds-offensifs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds offensifs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-tirs-reussis-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs réussis (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-tirs-reussis-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs réussis (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-tirs-tentes-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs tentés (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs tentés (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-trois-points-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Paniers à 3 points (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-trois-points-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Paniers à 3 points (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-100",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs à 3 points tentés (top 100)",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-rec-trois-points-tentes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs à 3 points tentés (top 20)",
+      "duree_secondes": 300
+    },
     {
       "id": "foot-ballon-dor-classes-1956-1969",
       "version": "2026-12-21",

@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-tirs-tentes-20",
+  "titre": "NBA - Tirs tentés (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont tenté le plus de tirs dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-tirs-tentes-20-2544",
+      "indices": [
+        "USA",
+        "31 805"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-76003",
+      "indices": [
+        "USA",
+        "28 307"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-252",
+      "indices": [
+        "USA",
+        "26 210"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-977",
+      "indices": [
+        "USA",
+        "26 200"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-893",
+      "indices": [
+        "USA",
+        "24 537"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-76979",
+      "indices": [
+        "USA",
+        "24 272"
+      ],
+      "affichee": "Elvin Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-76970",
+      "indices": [
+        "USA",
+        "23 930"
+      ],
+      "affichee": "John Havlicek",
+      "alias": [
+        "Havlicek"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-1717",
+      "indices": [
+        "GER",
+        "23 734"
+      ],
+      "affichee": "Dirk Nowitzki",
+      "alias": [
+        "Nowitzki"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-76375",
+      "indices": [
+        "USA",
+        "23 497"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-201142",
+      "indices": [
+        "USA",
+        "22 776"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-2546",
+      "indices": [
+        "USA",
+        "22 643"
+      ],
+      "affichee": "Carmelo Anthony",
+      "alias": [
+        "Anthony"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-201566",
+      "indices": [
+        "USA",
+        "22 329"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-1122",
+      "indices": [
+        "USA",
+        "21 589"
+      ],
+      "affichee": "Dominique Wilkins",
+      "alias": [
+        "Wilkins"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-1713",
+      "indices": [
+        "USA",
+        "21 339"
+      ],
+      "affichee": "Vince Carter",
+      "alias": [
+        "Carter"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-708",
+      "indices": [
+        "USA",
+        "21 142"
+      ],
+      "affichee": "Kevin Garnett",
+      "alias": [
+        "Garnett"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-76673",
+      "indices": [
+        "USA",
+        "21 036"
+      ],
+      "affichee": "Alex English",
+      "alias": [
+        "English"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-165",
+      "indices": [
+        "USA",
+        "20 991"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-201942",
+      "indices": [
+        "USA",
+        "20 512"
+      ],
+      "affichee": "DeMar DeRozan",
+      "alias": [
+        "DeRozan"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-1495",
+      "indices": [
+        "USA",
+        "20 334"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-rec-tirs-tentes-20-76127",
+      "indices": [
+        "USA",
+        "20 171"
+      ],
+      "affichee": "Elgin Baylor",
+      "alias": [
+        "Baylor"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

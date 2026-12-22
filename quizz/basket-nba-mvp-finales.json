@@ -1,0 +1,722 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "basket-nba-mvp-finales",
+  "titre": "NBA - MVP des Finales depuis 1969",
+  "question": "Cite les MVP des Finales NBA, année par année (une ligne par trophée)",
+  "type_indice": "Année, équipe, pays",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (NBA Finals Most Valuable Player)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "personnes": true,
+  "reponses": [
+    {
+      "id": "basket-nba-mvp-finales-1969-jerry-west",
+      "indices": [
+        "1969",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Jerry West",
+      "alias": [
+        "West"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1970-willis-reed",
+      "indices": [
+        "1970",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Willis Reed",
+      "alias": [
+        "Reed"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1971-kareem-abdul-jabbar",
+      "indices": [
+        "1971",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1972-wilt-chamberlain",
+      "indices": [
+        "1972",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1973-willis-reed",
+      "indices": [
+        "1973",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Willis Reed",
+      "alias": [
+        "Reed"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1974-john-havlicek",
+      "indices": [
+        "1974",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "John Havlicek",
+      "alias": [
+        "Havlicek"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1975-rick-barry",
+      "indices": [
+        "1975",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Rick Barry",
+      "alias": [
+        "Barry"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1976-jo-jo-white",
+      "indices": [
+        "1976",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Jo Jo White",
+      "alias": [
+        "White"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1977-bill-walton",
+      "indices": [
+        "1977",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Bill Walton",
+      "alias": [
+        "Walton"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1978-wes-unseld",
+      "indices": [
+        "1978",
+        "Washington Bullets",
+        "USA"
+      ],
+      "affichee": "Wes Unseld",
+      "alias": [
+        "Unseld"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1979-dennis-johnson",
+      "indices": [
+        "1979",
+        "Seattle SuperSonics",
+        "USA"
+      ],
+      "affichee": "Dennis Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1980-magic-johnson",
+      "indices": [
+        "1980",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1981-cedric-maxwell",
+      "indices": [
+        "1981",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Cedric Maxwell",
+      "alias": [
+        "Maxwell"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1982-magic-johnson",
+      "indices": [
+        "1982",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1983-moses-malone",
+      "indices": [
+        "1983",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1984-larry-bird",
+      "indices": [
+        "1984",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1985-kareem-abdul-jabbar",
+      "indices": [
+        "1985",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1986-larry-bird",
+      "indices": [
+        "1986",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1987-magic-johnson",
+      "indices": [
+        "1987",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1988-james-worthy",
+      "indices": [
+        "1988",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "James Worthy",
+      "alias": [
+        "Worthy"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1989-joe-dumars",
+      "indices": [
+        "1989",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Joe Dumars",
+      "alias": [
+        "Dumars"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1990-isiah-thomas",
+      "indices": [
+        "1990",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Isiah Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1991-michael-jordan",
+      "indices": [
+        "1991",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1992-michael-jordan",
+      "indices": [
+        "1992",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1993-michael-jordan",
+      "indices": [
+        "1993",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1994-hakeem-olajuwon",
+      "indices": [
+        "1994",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1995-hakeem-olajuwon",
+      "indices": [
+        "1995",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1996-michael-jordan",
+      "indices": [
+        "1996",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1997-michael-jordan",
+      "indices": [
+        "1997",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1998-michael-jordan",
+      "indices": [
+        "1998",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-1999-tim-duncan",
+      "indices": [
+        "1999",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2000-shaquille-o-neal",
+      "indices": [
+        "2000",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2001-shaquille-o-neal",
+      "indices": [
+        "2001",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2002-shaquille-o-neal",
+      "indices": [
+        "2002",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2003-tim-duncan",
+      "indices": [
+        "2003",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2004-chauncey-billups",
+      "indices": [
+        "2004",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Chauncey Billups",
+      "alias": [
+        "Billups"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2005-tim-duncan",
+      "indices": [
+        "2005",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2006-dwyane-wade",
+      "indices": [
+        "2006",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "Dwyane Wade",
+      "alias": [
+        "Wade"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2007-tony-parker",
+      "indices": [
+        "2007",
+        "San Antonio Spurs",
+        "FRA"
+      ],
+      "affichee": "Tony Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2008-paul-pierce",
+      "indices": [
+        "2008",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Paul Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2009-kobe-bryant",
+      "indices": [
+        "2009",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2010-kobe-bryant",
+      "indices": [
+        "2010",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2011-dirk-nowitzki",
+      "indices": [
+        "2011",
+        "Dallas Mavericks",
+        "GER"
+      ],
+      "affichee": "Dirk Nowitzki",
+      "alias": [
+        "Nowitzki"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2012-lebron-james",
+      "indices": [
+        "2012",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2013-lebron-james",
+      "indices": [
+        "2013",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2014-kawhi-leonard",
+      "indices": [
+        "2014",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Kawhi Leonard",
+      "alias": [
+        "Leonard"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2015-andre-iguodala",
+      "indices": [
+        "2015",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Andre Iguodala",
+      "alias": [
+        "Iguodala"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2016-lebron-james",
+      "indices": [
+        "2016",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2017-kevin-durant",
+      "indices": [
+        "2017",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2018-kevin-durant",
+      "indices": [
+        "2018",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2019-kawhi-leonard",
+      "indices": [
+        "2019",
+        "Toronto Raptors",
+        "USA"
+      ],
+      "affichee": "Kawhi Leonard",
+      "alias": [
+        "Leonard"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2020-lebron-james",
+      "indices": [
+        "2020",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2021-giannis-antetokounmpo",
+      "indices": [
+        "2021",
+        "Milwaukee Bucks",
+        "GRE"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2022-stephen-curry",
+      "indices": [
+        "2022",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2023-nikola-jokic",
+      "indices": [
+        "2023",
+        "Denver Nuggets",
+        "SRB"
+      ],
+      "affichee": "Nikola Jokić",
+      "alias": [
+        "Jokić"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2024-jaylen-brown",
+      "indices": [
+        "2024",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Jaylen Brown",
+      "alias": [
+        "Brown"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2025-shai-gilgeous-alexander",
+      "indices": [
+        "2025",
+        "Oklahoma City Thunder",
+        "CAN"
+      ],
+      "affichee": "Shai Gilgeous-Alexander",
+      "alias": [
+        "Gilgeous-Alexander"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-finales-2026-jalen-brunson",
+      "indices": [
+        "2026",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Jalen Brunson",
+      "alias": [
+        "Brunson"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees"
+}

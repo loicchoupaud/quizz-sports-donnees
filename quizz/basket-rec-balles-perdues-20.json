@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-balles-perdues-20",
+  "titre": "NBA - Balles perdues (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont perdu le plus de balles dans l’histoire de la NBA (saison régulière ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-balles-perdues-20-2544",
+      "indices": [
+        "USA",
+        "5 705"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-201566",
+      "indices": [
+        "USA",
+        "5 038"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-201935",
+      "indices": [
+        "USA",
+        "4 589"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-252",
+      "indices": [
+        "USA",
+        "4 524"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-304",
+      "indices": [
+        "USA",
+        "4 244"
+      ],
+      "affichee": "John Stockton",
+      "alias": [
+        "Stockton"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-977",
+      "indices": [
+        "USA",
+        "4 010"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-467",
+      "indices": [
+        "USA",
+        "4 003"
+      ],
+      "affichee": "Jason Kidd",
+      "alias": [
+        "Kidd"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-201142",
+      "indices": [
+        "USA",
+        "3 872"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-77449",
+      "indices": [
+        "USA",
+        "3 804"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-78318",
+      "indices": [
+        "USA",
+        "3 682"
+      ],
+      "affichee": "Isiah Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-165",
+      "indices": [
+        "USA",
+        "3 667"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-121",
+      "indices": [
+        "USA",
+        "3 537"
+      ],
+      "affichee": "Patrick Ewing",
+      "alias": [
+        "Ewing"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-1718",
+      "indices": [
+        "USA",
+        "3 532"
+      ],
+      "affichee": "Paul Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-77142",
+      "indices": [
+        "USA",
+        "3 506"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-78310",
+      "indices": [
+        "USA",
+        "3 493"
+      ],
+      "affichee": "Reggie Theus",
+      "alias": [
+        "Theus"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-959",
+      "indices": [
+        "CAN",
+        "3 478"
+      ],
+      "affichee": "Steve Nash",
+      "alias": [
+        "Nash"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-1495",
+      "indices": [
+        "USA",
+        "3 381"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-787",
+      "indices": [
+        "USA",
+        "3 376"
+      ],
+      "affichee": "Charles Barkley",
+      "alias": [
+        "Barkley"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-201939",
+      "indices": [
+        "USA",
+        "3 339"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-rec-balles-perdues-20-2548",
+      "indices": [
+        "USA",
+        "3 326"
+      ],
+      "affichee": "Dwyane Wade",
+      "alias": [
+        "Wade"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

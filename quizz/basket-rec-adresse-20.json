@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-adresse-20",
+  "titre": "NBA - Adresse aux tirs (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, pourcentage",
+  "question": "Cite les 20 joueurs qui ont la meilleure adresse aux tirs de l’histoire de la NBA (saison régulière, minimum de la NBA ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-adresse-20-1629655",
+      "indices": [
+        "USA",
+        "70,1 %"
+      ],
+      "affichee": "Daniel Gafford",
+      "alias": [
+        "Gafford"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-201599",
+      "indices": [
+        "USA",
+        "67,4 %"
+      ],
+      "affichee": "DeAndre Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-203497",
+      "indices": [
+        "FRA",
+        "65,4 %"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1631105",
+      "indices": [
+        "USA",
+        "65,1 %"
+      ],
+      "affichee": "Jalen Duren",
+      "alias": [
+        "Duren"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1628386",
+      "indices": [
+        "USA",
+        "64,1 %"
+      ],
+      "affichee": "Jarrett Allen",
+      "alias": [
+        "Allen"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1627751",
+      "indices": [
+        "AUT",
+        "63,4 %"
+      ],
+      "affichee": "Jakob Poeltl",
+      "alias": [
+        "Poeltl"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1629651",
+      "indices": [
+        "USA",
+        "62,2 %"
+      ],
+      "affichee": "Nic Claxton",
+      "alias": [
+        "Claxton"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1626149",
+      "indices": [
+        "USA",
+        "61,9 %"
+      ],
+      "affichee": "Montrezl Harrell",
+      "alias": [
+        "Harrell"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-203991",
+      "indices": [
+        "SUI",
+        "61,3 %"
+      ],
+      "affichee": "Clint Capela",
+      "alias": [
+        "Capela"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1627826",
+      "indices": [
+        "CRO",
+        "61,2 %"
+      ],
+      "affichee": "Ivica Zubac",
+      "alias": [
+        "Zubac"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-201148",
+      "indices": [
+        "USA",
+        "60,7 %"
+      ],
+      "affichee": "Brandan Wright",
+      "alias": [
+        "Wright"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-203939",
+      "indices": [
+        "CAN",
+        "60,6 %"
+      ],
+      "affichee": "Dwight Powell",
+      "alias": [
+        "Powell"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1629634",
+      "indices": [
+        "CAN",
+        "60,5 %"
+      ],
+      "affichee": "Brandon Clarke",
+      "alias": [
+        "Clarke"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1626158",
+      "indices": [
+        "USA",
+        "60,5 %"
+      ],
+      "affichee": "Richaun Holmes",
+      "alias": [
+        "Holmes"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1629028",
+      "indices": [
+        "BAH",
+        "59,9 %"
+      ],
+      "affichee": "Deandre Ayton",
+      "alias": [
+        "Ayton"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-600014",
+      "indices": [
+        "USA",
+        "59,9 %"
+      ],
+      "affichee": "Artis Gilmore",
+      "alias": [
+        "Gilmore"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-2199",
+      "indices": [
+        "USA",
+        "59,7 %"
+      ],
+      "affichee": "Tyson Chandler",
+      "alias": [
+        "Chandler"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-203486",
+      "indices": [
+        "USA",
+        "59,6 %"
+      ],
+      "affichee": "Mason Plumlee",
+      "alias": [
+        "Plumlee"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-2740",
+      "indices": [
+        "LVA",
+        "59,4 %"
+      ],
+      "affichee": "Andris Biedrins",
+      "alias": [
+        "Biedrins"
+      ]
+    },
+    {
+      "id": "basket-rec-adresse-20-1628392",
+      "indices": [
+        "GER",
+        "59,2 %"
+      ],
+      "affichee": "Isaiah Hartenstein",
+      "alias": [
+        "Hartenstein"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}
