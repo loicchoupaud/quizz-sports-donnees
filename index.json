@@ -634,8 +634,31 @@
               "nom": "Trophées"
             },
             {
+              "id": "draft",
+              "nom": "Draft"
+            },
+            {
               "id": "records",
               "nom": "Records de carrière"
+            }
+          ]
+        },
+        {
+          "id": "competitions-internationales",
+          "nom": "Compétitions internationales",
+          "sous_titre": "JO, Coupe du monde FIBA, EuroBasket : vainqueurs et podiums",
+          "sous_categories": [
+            {
+              "id": "jeux-olympiques",
+              "nom": "Jeux olympiques"
+            },
+            {
+              "id": "coupe-du-monde-fiba",
+              "nom": "Coupe du monde FIBA"
+            },
+            {
+              "id": "eurobasket",
+              "nom": "EuroBasket"
             }
           ]
         }
@@ -643,6 +666,69 @@
     }
   ],
   "quizz": [
+    {
+      "id": "basket-coupe-du-monde-fiba-podiums-1950-2023",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "competitions-internationales",
+      "sous_categorie": "coupe-du-monde-fiba",
+      "titre": "Coupe du monde - Podiums 1950-2023",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-coupe-du-monde-fiba-vainqueurs",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "competitions-internationales",
+      "sous_categorie": "coupe-du-monde-fiba",
+      "titre": "Coupe du monde - Vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-eurobasket-podiums-1935-1979",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "competitions-internationales",
+      "sous_categorie": "eurobasket",
+      "titre": "EuroBasket - Podiums 1935-1979",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-eurobasket-podiums-1981-2025",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "competitions-internationales",
+      "sous_categorie": "eurobasket",
+      "titre": "EuroBasket - Podiums 1981-2025",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-eurobasket-vainqueurs",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "competitions-internationales",
+      "sous_categorie": "eurobasket",
+      "titre": "EuroBasket - Vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-jo-podiums-1936-2024",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "competitions-internationales",
+      "sous_categorie": "jeux-olympiques",
+      "titre": "JO - Podiums 1936-2024",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-jo-vainqueurs",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "competitions-internationales",
+      "sous_categorie": "jeux-olympiques",
+      "titre": "JO - Vainqueurs",
+      "duree_secondes": 300
+    },
     {
       "id": "basket-nba-all-star-mvp",
       "version": "2026-12-21",
@@ -669,6 +755,15 @@
       "sous_categorie": "trophees",
       "titre": "NBA - Meilleur défenseur de l’année depuis 1983",
       "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-draft-numero-1",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Premiers choix de la draft depuis 1947",
+      "duree_secondes": 1200
     },
     {
       "id": "basket-nba-finalistes",

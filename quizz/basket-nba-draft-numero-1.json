@@ -1,0 +1,984 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "basket-nba-draft-numero-1",
+  "titre": "NBA - Premiers choix de la draft depuis 1947",
+  "type_indice": "Année, équipe, pays",
+  "personnes": true,
+  "jusqu_a_edition": "2026",
+  "question": "Cite les joueurs choisis en première position de la draft NBA, année par année (une ligne par draft)",
+  "source": {
+    "nom": "Wikipédia EN (List of first overall NBA draft picks)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-nba-draft-numero-1-1947-clifton-mcneely",
+      "indices": [
+        "1947",
+        "Pittsburgh Ironmen",
+        "USA"
+      ],
+      "affichee": "Clifton McNeely",
+      "alias": [
+        "McNeely"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1948-andy-tonkovich",
+      "indices": [
+        "1948",
+        "Providence Steamrollers",
+        "USA"
+      ],
+      "affichee": "Andy Tonkovich",
+      "alias": [
+        "Tonkovich"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1949-howie-shannon",
+      "indices": [
+        "1949",
+        "Providence Steamrollers",
+        "USA"
+      ],
+      "affichee": "Howie Shannon",
+      "alias": [
+        "Shannon"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1950-charlie-share",
+      "indices": [
+        "1950",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Charlie Share",
+      "alias": [
+        "Share"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1951-gene-melchiorre",
+      "indices": [
+        "1951",
+        "Baltimore Bullets",
+        "USA"
+      ],
+      "affichee": "Gene Melchiorre",
+      "alias": [
+        "Melchiorre"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1952-mark-workman",
+      "indices": [
+        "1952",
+        "Milwaukee Hawks",
+        "USA"
+      ],
+      "affichee": "Mark Workman",
+      "alias": [
+        "Workman"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1953-ray-felix",
+      "indices": [
+        "1953",
+        "Baltimore Bullets",
+        "USA"
+      ],
+      "affichee": "Ray Felix",
+      "alias": [
+        "Felix"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1954-frank-selvy",
+      "indices": [
+        "1954",
+        "Baltimore Bullets",
+        "USA"
+      ],
+      "affichee": "Frank Selvy",
+      "alias": [
+        "Selvy"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1955-dick-ricketts",
+      "indices": [
+        "1955",
+        "Milwaukee Hawks",
+        "USA"
+      ],
+      "affichee": "Dick Ricketts",
+      "alias": [
+        "Ricketts"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1956-sihugo-green",
+      "indices": [
+        "1956",
+        "Rochester Royals",
+        "USA"
+      ],
+      "affichee": "Sihugo Green",
+      "alias": [
+        "Green"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1957-rod-hundley",
+      "indices": [
+        "1957",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Rod Hundley",
+      "alias": [
+        "Hundley"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1958-elgin-baylor",
+      "indices": [
+        "1958",
+        "Minneapolis Lakers",
+        "USA"
+      ],
+      "affichee": "Elgin Baylor",
+      "alias": [
+        "Baylor"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1959-bob-boozer",
+      "indices": [
+        "1959",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Bob Boozer",
+      "alias": [
+        "Boozer"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1960-oscar-robertson",
+      "indices": [
+        "1960",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1961-walt-bellamy",
+      "indices": [
+        "1961",
+        "Chicago Packers",
+        "USA"
+      ],
+      "affichee": "Walt Bellamy",
+      "alias": [
+        "Bellamy"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1962-bill-mcgill",
+      "indices": [
+        "1962",
+        "Chicago Zephyrs",
+        "USA"
+      ],
+      "affichee": "Bill McGill",
+      "alias": [
+        "McGill"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1963-art-heyman",
+      "indices": [
+        "1963",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Art Heyman",
+      "alias": [
+        "Heyman"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1964-jim-barnes",
+      "indices": [
+        "1964",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Jim Barnes",
+      "alias": [
+        "Barnes"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1965-fred-hetzel",
+      "indices": [
+        "1965",
+        "San Francisco Warriors",
+        "USA"
+      ],
+      "affichee": "Fred Hetzel",
+      "alias": [
+        "Hetzel"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1966-cazzie-russell",
+      "indices": [
+        "1966",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Cazzie Russell",
+      "alias": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1967-jimmy-walker",
+      "indices": [
+        "1967",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Jimmy Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1968-elvin-hayes",
+      "indices": [
+        "1968",
+        "San Diego Rockets",
+        "USA"
+      ],
+      "affichee": "Elvin Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1969-kareem-abdul-jabbar",
+      "indices": [
+        "1969",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1970-bob-lanier",
+      "indices": [
+        "1970",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Bob Lanier",
+      "alias": [
+        "Lanier"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1971-austin-carr",
+      "indices": [
+        "1971",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "Austin Carr",
+      "alias": [
+        "Carr"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1972-larue-martin",
+      "indices": [
+        "1972",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "LaRue Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1973-doug-collins",
+      "indices": [
+        "1973",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Doug Collins",
+      "alias": [
+        "Collins"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1974-bill-walton",
+      "indices": [
+        "1974",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Bill Walton",
+      "alias": [
+        "Walton"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1975-david-thompson",
+      "indices": [
+        "1975",
+        "Atlanta Hawks",
+        "USA"
+      ],
+      "affichee": "David Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1976-john-lucas",
+      "indices": [
+        "1976",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "John Lucas",
+      "alias": [
+        "Lucas"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1977-kent-benson",
+      "indices": [
+        "1977",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Kent Benson",
+      "alias": [
+        "Benson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1978-mychal-thompson",
+      "indices": [
+        "1978",
+        "Portland Trail Blazers",
+        "BAH"
+      ],
+      "affichee": "Mychal Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1979-magic-johnson",
+      "indices": [
+        "1979",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1980-joe-barry-carroll",
+      "indices": [
+        "1980",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Joe Barry Carroll",
+      "alias": [
+        "Carroll"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1981-mark-aguirre",
+      "indices": [
+        "1981",
+        "Dallas Mavericks",
+        "USA"
+      ],
+      "affichee": "Mark Aguirre",
+      "alias": [
+        "Aguirre"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1982-james-worthy",
+      "indices": [
+        "1982",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "James Worthy",
+      "alias": [
+        "Worthy"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1983-ralph-sampson",
+      "indices": [
+        "1983",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Ralph Sampson",
+      "alias": [
+        "Sampson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1984-hakeem-olajuwon",
+      "indices": [
+        "1984",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1985-patrick-ewing",
+      "indices": [
+        "1985",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Patrick Ewing",
+      "alias": [
+        "Ewing"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1986-brad-daugherty",
+      "indices": [
+        "1986",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "Brad Daugherty",
+      "alias": [
+        "Daugherty"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1987-david-robinson",
+      "indices": [
+        "1987",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "David Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1988-danny-manning",
+      "indices": [
+        "1988",
+        "Los Angeles Clippers",
+        "USA"
+      ],
+      "affichee": "Danny Manning",
+      "alias": [
+        "Manning"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1989-pervis-ellison",
+      "indices": [
+        "1989",
+        "Sacramento Kings",
+        "USA"
+      ],
+      "affichee": "Pervis Ellison",
+      "alias": [
+        "Ellison"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1990-derrick-coleman",
+      "indices": [
+        "1990",
+        "New Jersey Nets",
+        "USA"
+      ],
+      "affichee": "Derrick Coleman",
+      "alias": [
+        "Coleman"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1991-larry-johnson",
+      "indices": [
+        "1991",
+        "Charlotte Hornets",
+        "USA"
+      ],
+      "affichee": "Larry Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1992-shaquille-o-neal",
+      "indices": [
+        "1992",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1993-chris-webber",
+      "indices": [
+        "1993",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Chris Webber",
+      "alias": [
+        "Webber"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1994-glenn-robinson",
+      "indices": [
+        "1994",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Glenn Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1995-joe-smith",
+      "indices": [
+        "1995",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Joe Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1996-allen-iverson",
+      "indices": [
+        "1996",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Allen Iverson",
+      "alias": [
+        "Iverson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1997-tim-duncan",
+      "indices": [
+        "1997",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1998-michael-olowokandi",
+      "indices": [
+        "1998",
+        "Los Angeles Clippers",
+        "NGA"
+      ],
+      "affichee": "Michael Olowokandi",
+      "alias": [
+        "Olowokandi"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-1999-elton-brand",
+      "indices": [
+        "1999",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Elton Brand",
+      "alias": [
+        "Brand"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2000-kenyon-martin",
+      "indices": [
+        "2000",
+        "New Jersey Nets",
+        "USA"
+      ],
+      "affichee": "Kenyon Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2001-kwame-brown",
+      "indices": [
+        "2001",
+        "Washington Wizards",
+        "USA"
+      ],
+      "affichee": "Kwame Brown",
+      "alias": [
+        "Brown"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2002-yao-ming",
+      "indices": [
+        "2002",
+        "Houston Rockets",
+        "CHN"
+      ],
+      "affichee": "Yao Ming",
+      "alias": [
+        "Ming"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2003-lebron-james",
+      "indices": [
+        "2003",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2004-dwight-howard",
+      "indices": [
+        "2004",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2005-andrew-bogut",
+      "indices": [
+        "2005",
+        "Milwaukee Bucks",
+        "AUS"
+      ],
+      "affichee": "Andrew Bogut",
+      "alias": [
+        "Bogut"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2006-andrea-bargnani",
+      "indices": [
+        "2006",
+        "Toronto Raptors",
+        "ITA"
+      ],
+      "affichee": "Andrea Bargnani",
+      "alias": [
+        "Bargnani"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2007-greg-oden",
+      "indices": [
+        "2007",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Greg Oden",
+      "alias": [
+        "Oden"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2008-derrick-rose",
+      "indices": [
+        "2008",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Derrick Rose",
+      "alias": [
+        "Rose"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2009-blake-griffin",
+      "indices": [
+        "2009",
+        "Los Angeles Clippers",
+        "USA"
+      ],
+      "affichee": "Blake Griffin",
+      "alias": [
+        "Griffin"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2010-john-wall",
+      "indices": [
+        "2010",
+        "Washington Wizards",
+        "USA"
+      ],
+      "affichee": "John Wall",
+      "alias": [
+        "Wall"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2011-kyrie-irving",
+      "indices": [
+        "2011",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "Kyrie Irving",
+      "alias": [
+        "Irving"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2012-anthony-davis",
+      "indices": [
+        "2012",
+        "New Orleans Hornets",
+        "USA"
+      ],
+      "affichee": "Anthony Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2013-anthony-bennett",
+      "indices": [
+        "2013",
+        "Cleveland Cavaliers",
+        "CAN"
+      ],
+      "affichee": "Anthony Bennett",
+      "alias": [
+        "Bennett"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2014-andrew-wiggins",
+      "indices": [
+        "2014",
+        "Cleveland Cavaliers",
+        "CAN"
+      ],
+      "affichee": "Andrew Wiggins",
+      "alias": [
+        "Wiggins"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2015-karl-anthony-towns",
+      "indices": [
+        "2015",
+        "Minnesota Timberwolves",
+        "USA"
+      ],
+      "affichee": "Karl-Anthony Towns",
+      "alias": [
+        "Towns"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2016-ben-simmons",
+      "indices": [
+        "2016",
+        "Philadelphia 76ers",
+        "AUS"
+      ],
+      "affichee": "Ben Simmons",
+      "alias": [
+        "Simmons"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2017-markelle-fultz",
+      "indices": [
+        "2017",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Markelle Fultz",
+      "alias": [
+        "Fultz"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2018-deandre-ayton",
+      "indices": [
+        "2018",
+        "Phoenix Suns",
+        "BAH"
+      ],
+      "affichee": "Deandre Ayton",
+      "alias": [
+        "Ayton"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2019-zion-williamson",
+      "indices": [
+        "2019",
+        "New Orleans Pelicans",
+        "USA"
+      ],
+      "affichee": "Zion Williamson",
+      "alias": [
+        "Williamson"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2020-anthony-edwards",
+      "indices": [
+        "2020",
+        "Minnesota Timberwolves",
+        "USA"
+      ],
+      "affichee": "Anthony Edwards",
+      "alias": [
+        "Edwards"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2021-cade-cunningham",
+      "indices": [
+        "2021",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Cade Cunningham",
+      "alias": [
+        "Cunningham"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2022-paolo-banchero",
+      "indices": [
+        "2022",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Paolo Banchero",
+      "alias": [
+        "Banchero"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2023-victor-wembanyama",
+      "indices": [
+        "2023",
+        "San Antonio Spurs",
+        "FRA"
+      ],
+      "affichee": "Victor Wembanyama",
+      "alias": [
+        "Wembanyama"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2024-zaccharie-risacher",
+      "indices": [
+        "2024",
+        "Atlanta Hawks",
+        "FRA"
+      ],
+      "affichee": "Zaccharie Risacher",
+      "alias": [
+        "Risacher"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2025-cooper-flagg",
+      "indices": [
+        "2025",
+        "Dallas Mavericks",
+        "USA"
+      ],
+      "affichee": "Cooper Flagg",
+      "alias": [
+        "Flagg"
+      ]
+    },
+    {
+      "id": "basket-nba-draft-numero-1-2026-aj-dybantsa",
+      "indices": [
+        "2026",
+        "Washington Wizards",
+        "USA"
+      ],
+      "affichee": "AJ Dybantsa",
+      "alias": [
+        "Dybantsa"
+      ]
+    }
+  ],
+  "duree_secondes": 1200,
+  "sous_categorie": "draft"
+}
