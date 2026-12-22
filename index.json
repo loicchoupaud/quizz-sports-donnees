@@ -661,6 +661,21 @@
               "nom": "EuroBasket"
             }
           ]
+        },
+        {
+          "id": "clubs-europeens",
+          "nom": "Clubs européens",
+          "sous_titre": "EuroLeague et championnat de France",
+          "sous_categories": [
+            {
+              "id": "euroleague",
+              "nom": "EuroLeague"
+            },
+            {
+              "id": "championnat-de-france",
+              "nom": "Championnat de France"
+            }
+          ]
         }
       ]
     }
@@ -712,6 +727,42 @@
       "duree_secondes": 300
     },
     {
+      "id": "basket-euroleague-champions",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "euroleague",
+      "titre": "EuroLeague - Champions",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-euroleague-finalistes",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "euroleague",
+      "titre": "EuroLeague - Finalistes battus",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-euroleague-mvp-final-four",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "euroleague",
+      "titre": "EuroLeague - MVP du Final Four",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-france-champions",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "championnat-de-france",
+      "titre": "Championnat de France - Champions",
+      "duree_secondes": 600
+    },
+    {
       "id": "basket-jo-podiums-1936-2024",
       "version": "2026-12-21",
       "sport": "basket",
@@ -727,6 +778,78 @@
       "categorie": "competitions-internationales",
       "sous_categorie": "jeux-olympiques",
       "titre": "JO - Vainqueurs",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-all-nba-1946",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA First Team 1946–47 à 1959–60",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-all-nba-1960",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA First Team 1960–61 à 1969–70",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-all-nba-1970",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA First Team 1970–71 à 1979–80",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-all-nba-1980",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA First Team 1980–81 à 1989–90",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-all-nba-1990",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA First Team 1990–91 à 1999–00",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-all-nba-2000",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA First Team 2000–01 à 2009–10",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-all-nba-2010",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA First Team 2010–11 à 2019–20",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-all-nba-2020",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA First Team 2020–21 à 2025–26",
       "duree_secondes": 300
     },
     {
@@ -766,12 +889,84 @@
       "duree_secondes": 1200
     },
     {
+      "id": "basket-nba-entraineurs-champions",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Entraîneurs champions",
+      "duree_secondes": 600
+    },
+    {
       "id": "basket-nba-finalistes",
       "version": "2026-12-21",
       "sport": "basket",
       "categorie": "nba",
       "sous_categorie": "palmares",
       "titre": "NBA - Finalistes battus depuis 1947",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-francais-draftes",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Les Français draftés",
+      "duree_secondes": 900
+    },
+    {
+      "id": "basket-nba-franchises",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Les 30 franchises",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-hall-of-fame",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Joueurs au Hall of Fame",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-nba-matchs-60-points",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Matchs à 60 points et plus",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-meneur-passes",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Meilleur passeur de chaque saison",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-meneur-points",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Meilleur marqueur de chaque saison",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-meneur-rebonds",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Meilleur rebondeur de chaque saison",
       "duree_secondes": 600
     },
     {
