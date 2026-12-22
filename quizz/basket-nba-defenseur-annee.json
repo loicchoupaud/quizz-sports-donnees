@@ -1,0 +1,550 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-nba-defenseur-annee",
+  "titre": "NBA - Meilleur défenseur de l’année depuis 1983",
+  "question": "Cite les meilleurs défenseurs de l’année NBA, saison par saison (une ligne par trophée)",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Saison, équipe, pays",
+  "jusqu_a_edition": "2025–26",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (dpoy)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-nba-defenseur-annee-1982–83-sidney-moncrief",
+      "indices": [
+        "1982–83",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Sidney Moncrief",
+      "alias": [
+        "Moncrief"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1983–84-sidney-moncrief",
+      "indices": [
+        "1983–84",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Sidney Moncrief",
+      "alias": [
+        "Moncrief"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1984–85-mark-eaton",
+      "indices": [
+        "1984–85",
+        "Utah Jazz",
+        "USA"
+      ],
+      "affichee": "Mark Eaton",
+      "alias": [
+        "Eaton"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1985–86-alvin-robertson",
+      "indices": [
+        "1985–86",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Alvin Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1986–87-michael-cooper",
+      "indices": [
+        "1986–87",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Michael Cooper",
+      "alias": [
+        "Cooper"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1987–88-michael-jordan",
+      "indices": [
+        "1987–88",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1988–89-mark-eaton",
+      "indices": [
+        "1988–89",
+        "Utah Jazz",
+        "USA"
+      ],
+      "affichee": "Mark Eaton",
+      "alias": [
+        "Eaton"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1989–90-dennis-rodman",
+      "indices": [
+        "1989–90",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Dennis Rodman",
+      "alias": [
+        "Rodman"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1990–91-dennis-rodman",
+      "indices": [
+        "1990–91",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Dennis Rodman",
+      "alias": [
+        "Rodman"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1991–92-david-robinson",
+      "indices": [
+        "1991–92",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "David Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1992–93-hakeem-olajuwon",
+      "indices": [
+        "1992–93",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1993–94-hakeem-olajuwon",
+      "indices": [
+        "1993–94",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1994–95-dikembe-mutombo",
+      "indices": [
+        "1994–95",
+        "Denver Nuggets",
+        "COD"
+      ],
+      "affichee": "Dikembe Mutombo",
+      "alias": [
+        "Mutombo"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1995–96-gary-payton",
+      "indices": [
+        "1995–96",
+        "Seattle SuperSonics",
+        "USA"
+      ],
+      "affichee": "Gary Payton",
+      "alias": [
+        "Payton"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1996–97-dikembe-mutombo",
+      "indices": [
+        "1996–97",
+        "Atlanta Hawks",
+        "COD"
+      ],
+      "affichee": "Dikembe Mutombo",
+      "alias": [
+        "Mutombo"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1997–98-dikembe-mutombo",
+      "indices": [
+        "1997–98",
+        "Atlanta Hawks",
+        "COD"
+      ],
+      "affichee": "Dikembe Mutombo",
+      "alias": [
+        "Mutombo"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1998–99-alonzo-mourning",
+      "indices": [
+        "1998–99",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "Alonzo Mourning",
+      "alias": [
+        "Mourning"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-1999–00-alonzo-mourning",
+      "indices": [
+        "1999–00",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "Alonzo Mourning",
+      "alias": [
+        "Mourning"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2000–01-dikembe-mutombo",
+      "indices": [
+        "2000–01",
+        "Philadelphia 76ers",
+        "COD"
+      ],
+      "affichee": "Dikembe Mutombo",
+      "alias": [
+        "Mutombo"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2001–02-ben-wallace",
+      "indices": [
+        "2001–02",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Ben Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2002–03-ben-wallace",
+      "indices": [
+        "2002–03",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Ben Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2003–04-ron-artest",
+      "indices": [
+        "2003–04",
+        "Indiana Pacers",
+        "USA"
+      ],
+      "affichee": "Ron Artest",
+      "alias": [
+        "Artest"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2004–05-ben-wallace",
+      "indices": [
+        "2004–05",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Ben Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2005–06-ben-wallace",
+      "indices": [
+        "2005–06",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Ben Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2006–07-marcus-camby",
+      "indices": [
+        "2006–07",
+        "Denver Nuggets",
+        "USA"
+      ],
+      "affichee": "Marcus Camby",
+      "alias": [
+        "Camby"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2007–08-kevin-garnett",
+      "indices": [
+        "2007–08",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Kevin Garnett",
+      "alias": [
+        "Garnett"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2008–09-dwight-howard",
+      "indices": [
+        "2008–09",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2009–10-dwight-howard",
+      "indices": [
+        "2009–10",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2010–11-dwight-howard",
+      "indices": [
+        "2010–11",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2011–12-tyson-chandler",
+      "indices": [
+        "2011–12",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Tyson Chandler",
+      "alias": [
+        "Chandler"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2012–13-marc-gasol",
+      "indices": [
+        "2012–13",
+        "Memphis Grizzlies",
+        "ESP"
+      ],
+      "affichee": "Marc Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2013–14-joakim-noah",
+      "indices": [
+        "2013–14",
+        "Chicago Bulls",
+        "FRA"
+      ],
+      "affichee": "Joakim Noah",
+      "alias": [
+        "Noah"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2014–15-kawhi-leonard",
+      "indices": [
+        "2014–15",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Kawhi Leonard",
+      "alias": [
+        "Leonard"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2015–16-kawhi-leonard",
+      "indices": [
+        "2015–16",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Kawhi Leonard",
+      "alias": [
+        "Leonard"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2016–17-draymond-green",
+      "indices": [
+        "2016–17",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Draymond Green",
+      "alias": [
+        "Green"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2017–18-rudy-gobert",
+      "indices": [
+        "2017–18",
+        "Utah Jazz",
+        "FRA"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2018–19-rudy-gobert",
+      "indices": [
+        "2018–19",
+        "Utah Jazz",
+        "FRA"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2019–20-giannis-antetokounmpo",
+      "indices": [
+        "2019–20",
+        "Milwaukee Bucks",
+        "GRE"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2020–21-rudy-gobert",
+      "indices": [
+        "2020–21",
+        "Utah Jazz",
+        "FRA"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2021–22-marcus-smart",
+      "indices": [
+        "2021–22",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Marcus Smart",
+      "alias": [
+        "Smart"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2022–23-jaren-jackson-jr",
+      "indices": [
+        "2022–23",
+        "Memphis Grizzlies",
+        "USA"
+      ],
+      "affichee": "Jaren Jackson Jr.",
+      "alias": [
+        "Jackson"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2023–24-rudy-gobert",
+      "indices": [
+        "2023–24",
+        "Minnesota Timberwolves",
+        "FRA"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2024–25-evan-mobley",
+      "indices": [
+        "2024–25",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "Evan Mobley",
+      "alias": [
+        "Mobley"
+      ]
+    },
+    {
+      "id": "basket-nba-defenseur-annee-2025–26-victor-wembanyama",
+      "indices": [
+        "2025–26",
+        "San Antonio Spurs",
+        "FRA"
+      ],
+      "affichee": "Victor Wembanyama",
+      "alias": [
+        "Wembanyama"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees"
+}

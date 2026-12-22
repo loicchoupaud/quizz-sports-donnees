@@ -644,6 +644,15 @@
   ],
   "quizz": [
     {
+      "id": "basket-nba-all-star-mvp",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - MVP du All-Star Game depuis 1951",
+      "duree_secondes": 900
+    },
+    {
       "id": "basket-nba-champions",
       "version": "2026-12-21",
       "sport": "basket",
@@ -651,6 +660,15 @@
       "sous_categorie": "palmares",
       "titre": "NBA - Champions depuis 1947",
       "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-defenseur-annee",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Meilleur défenseur de l’année depuis 1983",
+      "duree_secondes": 600
     },
     {
       "id": "basket-nba-finalistes",
@@ -668,6 +686,42 @@
       "categorie": "nba",
       "sous_categorie": "trophees",
       "titre": "NBA - MVP des Finales depuis 1969",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-mvp-saison",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - MVP de la saison depuis 1956",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-progression",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Joueur ayant le plus progressé depuis 1986",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-rookie-annee",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Rookie de l’année depuis 1953",
+      "duree_secondes": 1200
+    },
+    {
+      "id": "basket-nba-sixieme-homme",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Meilleur sixième homme depuis 1983",
       "duree_secondes": 600
     },
     {

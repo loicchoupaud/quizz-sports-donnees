@@ -1,0 +1,970 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-nba-all-star-mvp",
+  "titre": "NBA - MVP du All-Star Game depuis 1951",
+  "question": "Cite les MVP du All-Star Game NBA, édition par édition (ex æquo : tous les joueurs)",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Saison, équipe, pays",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia EN (all-star-mvp)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-nba-all-star-mvp-1951-ed-macauley",
+      "indices": [
+        "1951",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Ed Macauley",
+      "alias": [
+        "Macauley"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1952-paul-arizin",
+      "indices": [
+        "1952",
+        "Philadelphia Warriors",
+        "USA"
+      ],
+      "affichee": "Paul Arizin",
+      "alias": [
+        "Arizin"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1953-george-mikan",
+      "indices": [
+        "1953",
+        "Minneapolis Lakers",
+        "USA"
+      ],
+      "affichee": "George Mikan",
+      "alias": [
+        "Mikan"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1954-bob-cousy",
+      "indices": [
+        "1954",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bob Cousy",
+      "alias": [
+        "Cousy"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1955-bill-sharman",
+      "indices": [
+        "1955",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Sharman",
+      "alias": [
+        "Sharman"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1956-bob-pettit",
+      "indices": [
+        "1956",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1957-bob-cousy",
+      "indices": [
+        "1957",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bob Cousy",
+      "alias": [
+        "Cousy"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1958-bob-pettit",
+      "indices": [
+        "1958",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1959-elgin-baylor",
+      "indices": [
+        "1959",
+        "Minneapolis Lakers",
+        "USA"
+      ],
+      "affichee": "Elgin Baylor",
+      "alias": [
+        "Baylor"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1959-bob-pettit",
+      "indices": [
+        "1959",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1960-wilt-chamberlain",
+      "indices": [
+        "1960",
+        "Philadelphia Warriors",
+        "USA"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1961-oscar-robertson",
+      "indices": [
+        "1961",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1962-bob-pettit",
+      "indices": [
+        "1962",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1963-bill-russell",
+      "indices": [
+        "1963",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1964-oscar-robertson",
+      "indices": [
+        "1964",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1965-jerry-lucas",
+      "indices": [
+        "1965",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Jerry Lucas",
+      "alias": [
+        "Lucas"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1966-adrian-smith",
+      "indices": [
+        "1966",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Adrian Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1967-rick-barry",
+      "indices": [
+        "1967",
+        "San Francisco Warriors",
+        "USA"
+      ],
+      "affichee": "Rick Barry",
+      "alias": [
+        "Barry"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1968-hal-greer",
+      "indices": [
+        "1968",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Hal Greer",
+      "alias": [
+        "Greer"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1969-oscar-robertson",
+      "indices": [
+        "1969",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1970-willis-reed",
+      "indices": [
+        "1970",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Willis Reed",
+      "alias": [
+        "Reed"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1971-lenny-wilkens",
+      "indices": [
+        "1971",
+        "Seattle SuperSonics",
+        "USA"
+      ],
+      "affichee": "Lenny Wilkens",
+      "alias": [
+        "Wilkens"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1972-jerry-west",
+      "indices": [
+        "1972",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Jerry West",
+      "alias": [
+        "West"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1973-dave-cowens",
+      "indices": [
+        "1973",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Dave Cowens",
+      "alias": [
+        "Cowens"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1974-bob-lanier",
+      "indices": [
+        "1974",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Bob Lanier",
+      "alias": [
+        "Lanier"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1975-walt-frazier",
+      "indices": [
+        "1975",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Walt Frazier",
+      "alias": [
+        "Frazier"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1976-dave-bing",
+      "indices": [
+        "1976",
+        "Washington Bullets",
+        "USA"
+      ],
+      "affichee": "Dave Bing",
+      "alias": [
+        "Bing"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1977-julius-erving",
+      "indices": [
+        "1977",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Julius Erving",
+      "alias": [
+        "Erving"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1978-randy-smith",
+      "indices": [
+        "1978",
+        "Buffalo Braves",
+        "USA"
+      ],
+      "affichee": "Randy Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1979-david-thompson",
+      "indices": [
+        "1979",
+        "Denver Nuggets",
+        "USA"
+      ],
+      "affichee": "David Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1980-george-gervin",
+      "indices": [
+        "1980",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "George Gervin",
+      "alias": [
+        "Gervin"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1981-nate-archibald",
+      "indices": [
+        "1981",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Nate Archibald",
+      "alias": [
+        "Archibald"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1982-larry-bird",
+      "indices": [
+        "1982",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1983-julius-erving",
+      "indices": [
+        "1983",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Julius Erving",
+      "alias": [
+        "Erving"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1984-isiah-thomas",
+      "indices": [
+        "1984",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Isiah Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1985-ralph-sampson",
+      "indices": [
+        "1985",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Ralph Sampson",
+      "alias": [
+        "Sampson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1986-isiah-thomas",
+      "indices": [
+        "1986",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Isiah Thomas",
+      "alias": [
+        "Thomas"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1987-tom-chambers",
+      "indices": [
+        "1987",
+        "Seattle SuperSonics",
+        "USA"
+      ],
+      "affichee": "Tom Chambers",
+      "alias": [
+        "Chambers"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1988-michael-jordan",
+      "indices": [
+        "1988",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1989-karl-malone",
+      "indices": [
+        "1989",
+        "Utah Jazz",
+        "USA"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1990-magic-johnson",
+      "indices": [
+        "1990",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1991-charles-barkley",
+      "indices": [
+        "1991",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Charles Barkley",
+      "alias": [
+        "Barkley"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1992-magic-johnson",
+      "indices": [
+        "1992",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1993-john-stockton",
+      "indices": [
+        "1993",
+        "Utah Jazz",
+        "USA"
+      ],
+      "affichee": "John Stockton",
+      "alias": [
+        "Stockton"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1993-karl-malone",
+      "indices": [
+        "1993",
+        "Utah Jazz",
+        "USA"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1994-scottie-pippen",
+      "indices": [
+        "1994",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Scottie Pippen",
+      "alias": [
+        "Pippen"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1995-mitch-richmond",
+      "indices": [
+        "1995",
+        "Sacramento Kings",
+        "USA"
+      ],
+      "affichee": "Mitch Richmond",
+      "alias": [
+        "Richmond"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1996-michael-jordan",
+      "indices": [
+        "1996",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1997-glen-rice",
+      "indices": [
+        "1997",
+        "Charlotte Hornets",
+        "USA"
+      ],
+      "affichee": "Glen Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-1998-michael-jordan",
+      "indices": [
+        "1998",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2000-shaquille-o-neal",
+      "indices": [
+        "2000",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2000-tim-duncan",
+      "indices": [
+        "2000",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2001-allen-iverson",
+      "indices": [
+        "2001",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Allen Iverson",
+      "alias": [
+        "Iverson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2002-kobe-bryant",
+      "indices": [
+        "2002",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2003-kevin-garnett",
+      "indices": [
+        "2003",
+        "Minnesota Timberwolves",
+        "USA"
+      ],
+      "affichee": "Kevin Garnett",
+      "alias": [
+        "Garnett"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2004-shaquille-o-neal",
+      "indices": [
+        "2004",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2005-allen-iverson",
+      "indices": [
+        "2005",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Allen Iverson",
+      "alias": [
+        "Iverson"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2006-lebron-james",
+      "indices": [
+        "2006",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2007-kobe-bryant",
+      "indices": [
+        "2007",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2008-lebron-james",
+      "indices": [
+        "2008",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2009-kobe-bryant",
+      "indices": [
+        "2009",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2009-shaquille-o-neal",
+      "indices": [
+        "2009",
+        "Phoenix Suns",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2010-dwyane-wade",
+      "indices": [
+        "2010",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "Dwyane Wade",
+      "alias": [
+        "Wade"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2011-kobe-bryant",
+      "indices": [
+        "2011",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2012-kevin-durant",
+      "indices": [
+        "2012",
+        "Oklahoma City Thunder",
+        "USA"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2013-chris-paul",
+      "indices": [
+        "2013",
+        "Los Angeles Clippers",
+        "USA"
+      ],
+      "affichee": "Chris Paul",
+      "alias": [
+        "Paul"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2014-kyrie-irving",
+      "indices": [
+        "2014",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "Kyrie Irving",
+      "alias": [
+        "Irving"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2015-russell-westbrook",
+      "indices": [
+        "2015",
+        "Oklahoma City Thunder",
+        "USA"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2016-russell-westbrook",
+      "indices": [
+        "2016",
+        "Oklahoma City Thunder",
+        "USA"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2017-anthony-davis",
+      "indices": [
+        "2017",
+        "New Orleans Pelicans",
+        "USA"
+      ],
+      "affichee": "Anthony Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2018-lebron-james",
+      "indices": [
+        "2018",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2019-kevin-durant",
+      "indices": [
+        "2019",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2020-kawhi-leonard",
+      "indices": [
+        "2020",
+        "Los Angeles Clippers",
+        "USA"
+      ],
+      "affichee": "Kawhi Leonard",
+      "alias": [
+        "Leonard"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2021-giannis-antetokounmpo",
+      "indices": [
+        "2021",
+        "Milwaukee Bucks",
+        "GRE"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2022-stephen-curry",
+      "indices": [
+        "2022",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2023-jayson-tatum",
+      "indices": [
+        "2023",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Jayson Tatum",
+      "alias": [
+        "Tatum"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2024-damian-lillard",
+      "indices": [
+        "2024",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Damian Lillard",
+      "alias": [
+        "Lillard"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2025-stephen-curry",
+      "indices": [
+        "2025",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-nba-all-star-mvp-2026-anthony-edwards",
+      "indices": [
+        "2026",
+        "Minnesota Timberwolves",
+        "USA"
+      ],
+      "affichee": "Anthony Edwards",
+      "alias": [
+        "Edwards"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees"
+}

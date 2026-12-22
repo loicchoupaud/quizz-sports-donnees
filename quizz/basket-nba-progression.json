@@ -1,0 +1,514 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-nba-progression",
+  "titre": "NBA - Joueur ayant le plus progressé depuis 1986",
+  "question": "Cite les joueurs ayant le plus progressé en NBA, saison par saison (une ligne par trophée)",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Saison, équipe, pays",
+  "jusqu_a_edition": "2025–26",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (mip)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-nba-progression-1985–86-alvin-robertson",
+      "indices": [
+        "1985–86",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Alvin Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1986–87-dale-ellis",
+      "indices": [
+        "1986–87",
+        "Seattle SuperSonics",
+        "USA"
+      ],
+      "affichee": "Dale Ellis",
+      "alias": [
+        "Ellis"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1987–88-kevin-duckworth",
+      "indices": [
+        "1987–88",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Kevin Duckworth",
+      "alias": [
+        "Duckworth"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1988–89-kevin-johnson",
+      "indices": [
+        "1988–89",
+        "Phoenix Suns",
+        "USA"
+      ],
+      "affichee": "Kevin Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1989–90-rony-seikaly",
+      "indices": [
+        "1989–90",
+        "Miami Heat",
+        "LBN"
+      ],
+      "affichee": "Rony Seikaly",
+      "alias": [
+        "Seikaly"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1990–91-scott-skiles",
+      "indices": [
+        "1990–91",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Scott Skiles",
+      "alias": [
+        "Skiles"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1991–92-pervis-ellison",
+      "indices": [
+        "1991–92",
+        "Washington Bullets",
+        "USA"
+      ],
+      "affichee": "Pervis Ellison",
+      "alias": [
+        "Ellison"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1992–93-chris-jackson",
+      "indices": [
+        "1992–93",
+        "Denver Nuggets",
+        "USA"
+      ],
+      "affichee": "Chris Jackson",
+      "alias": [
+        "Jackson"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1993–94-don-maclean",
+      "indices": [
+        "1993–94",
+        "Washington Bullets",
+        "USA"
+      ],
+      "affichee": "Don MacLean",
+      "alias": [
+        "MacLean"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1994–95-dana-barros",
+      "indices": [
+        "1994–95",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Dana Barros",
+      "alias": [
+        "Barros"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1995–96-gheorghe-muresan",
+      "indices": [
+        "1995–96",
+        "Washington Bullets",
+        "ROU"
+      ],
+      "affichee": "Gheorghe Mureșan",
+      "alias": [
+        "Mureșan"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1996–97-isaac-austin",
+      "indices": [
+        "1996–97",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "Isaac Austin",
+      "alias": [
+        "Austin"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1997–98-alan-henderson",
+      "indices": [
+        "1997–98",
+        "Atlanta Hawks",
+        "USA"
+      ],
+      "affichee": "Alan Henderson",
+      "alias": [
+        "Henderson"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1998–99-darrell-armstrong",
+      "indices": [
+        "1998–99",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Darrell Armstrong",
+      "alias": [
+        "Armstrong"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-1999–00-jalen-rose",
+      "indices": [
+        "1999–00",
+        "Indiana Pacers",
+        "USA"
+      ],
+      "affichee": "Jalen Rose",
+      "alias": [
+        "Rose"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2000–01-tracy-mcgrady",
+      "indices": [
+        "2000–01",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Tracy McGrady",
+      "alias": [
+        "McGrady"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2001–02-jermaine-o-neal",
+      "indices": [
+        "2001–02",
+        "Indiana Pacers",
+        "USA"
+      ],
+      "affichee": "Jermaine O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2002–03-gilbert-arenas",
+      "indices": [
+        "2002–03",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Gilbert Arenas",
+      "alias": [
+        "Arenas"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2003–04-zach-randolph",
+      "indices": [
+        "2003–04",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Zach Randolph",
+      "alias": [
+        "Randolph"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2004–05-bobby-simmons",
+      "indices": [
+        "2004–05",
+        "Los Angeles Clippers",
+        "USA"
+      ],
+      "affichee": "Bobby Simmons",
+      "alias": [
+        "Simmons"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2005–06-boris-diaw",
+      "indices": [
+        "2005–06",
+        "Phoenix Suns",
+        "FRA"
+      ],
+      "affichee": "Boris Diaw",
+      "alias": [
+        "Diaw"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2006–07-monta-ellis",
+      "indices": [
+        "2006–07",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Monta Ellis",
+      "alias": [
+        "Ellis"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2007–08-hedo-turkoglu",
+      "indices": [
+        "2007–08",
+        "Orlando Magic",
+        "TUR"
+      ],
+      "affichee": "Hedo Türkoğlu",
+      "alias": [
+        "Türkoğlu"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2008–09-danny-granger",
+      "indices": [
+        "2008–09",
+        "Indiana Pacers",
+        "USA"
+      ],
+      "affichee": "Danny Granger",
+      "alias": [
+        "Granger"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2009–10-aaron-brooks",
+      "indices": [
+        "2009–10",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Aaron Brooks",
+      "alias": [
+        "Brooks"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2010–11-kevin-love",
+      "indices": [
+        "2010–11",
+        "Minnesota Timberwolves",
+        "USA"
+      ],
+      "affichee": "Kevin Love",
+      "alias": [
+        "Love"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2011–12-ryan-anderson",
+      "indices": [
+        "2011–12",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Ryan Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2012–13-paul-george",
+      "indices": [
+        "2012–13",
+        "Indiana Pacers",
+        "USA"
+      ],
+      "affichee": "Paul George",
+      "alias": [
+        "George"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2013–14-goran-dragic",
+      "indices": [
+        "2013–14",
+        "Phoenix Suns",
+        "SVN"
+      ],
+      "affichee": "Goran Dragić",
+      "alias": [
+        "Dragić"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2014–15-jimmy-butler",
+      "indices": [
+        "2014–15",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Jimmy Butler",
+      "alias": [
+        "Butler"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2015–16-cj-mccollum",
+      "indices": [
+        "2015–16",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "CJ McCollum",
+      "alias": [
+        "McCollum"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2016–17-giannis-antetokounmpo",
+      "indices": [
+        "2016–17",
+        "Milwaukee Bucks",
+        "GRE"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2017–18-victor-oladipo",
+      "indices": [
+        "2017–18",
+        "Indiana Pacers",
+        "USA"
+      ],
+      "affichee": "Victor Oladipo",
+      "alias": [
+        "Oladipo"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2018–19-pascal-siakam",
+      "indices": [
+        "2018–19",
+        "Toronto Raptors",
+        "CMR"
+      ],
+      "affichee": "Pascal Siakam",
+      "alias": [
+        "Siakam"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2019–20-brandon-ingram",
+      "indices": [
+        "2019–20",
+        "New Orleans Pelicans",
+        "USA"
+      ],
+      "affichee": "Brandon Ingram",
+      "alias": [
+        "Ingram"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2020–21-julius-randle",
+      "indices": [
+        "2020–21",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Julius Randle",
+      "alias": [
+        "Randle"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2021–22-ja-morant",
+      "indices": [
+        "2021–22",
+        "Memphis Grizzlies",
+        "USA"
+      ],
+      "affichee": "Ja Morant",
+      "alias": [
+        "Morant"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2022–23-lauri-markkanen",
+      "indices": [
+        "2022–23",
+        "Utah Jazz",
+        "FIN"
+      ],
+      "affichee": "Lauri Markkanen",
+      "alias": [
+        "Markkanen"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2023–24-tyrese-maxey",
+      "indices": [
+        "2023–24",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Tyrese Maxey",
+      "alias": [
+        "Maxey"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2024–25-dyson-daniels",
+      "indices": [
+        "2024–25",
+        "Atlanta Hawks",
+        "AUS"
+      ],
+      "affichee": "Dyson Daniels",
+      "alias": [
+        "Daniels"
+      ]
+    },
+    {
+      "id": "basket-nba-progression-2025–26-nickeil-alexander-walker",
+      "indices": [
+        "2025–26",
+        "Atlanta Hawks",
+        "CAN"
+      ],
+      "affichee": "Nickeil Alexander-Walker",
+      "alias": [
+        "Alexander-Walker"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees"
+}

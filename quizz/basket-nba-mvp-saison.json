@@ -1,0 +1,886 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-nba-mvp-saison",
+  "titre": "NBA - MVP de la saison depuis 1956",
+  "question": "Cite les MVP de la saison régulière NBA, saison par saison (une ligne par trophée)",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Saison, équipe, pays",
+  "jusqu_a_edition": "2025–26",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (mvp)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-nba-mvp-saison-1955–56-bob-pettit",
+      "indices": [
+        "1955–56",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1956–57-bob-cousy",
+      "indices": [
+        "1956–57",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bob Cousy",
+      "alias": [
+        "Cousy"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1957–58-bill-russell",
+      "indices": [
+        "1957–58",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1958–59-bob-pettit",
+      "indices": [
+        "1958–59",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1959–60-wilt-chamberlain",
+      "indices": [
+        "1959–60",
+        "Philadelphia Warriors",
+        "USA"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1960–61-bill-russell",
+      "indices": [
+        "1960–61",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1961–62-bill-russell",
+      "indices": [
+        "1961–62",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1962–63-bill-russell",
+      "indices": [
+        "1962–63",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1963–64-oscar-robertson",
+      "indices": [
+        "1963–64",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1964–65-bill-russell",
+      "indices": [
+        "1964–65",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1965–66-wilt-chamberlain",
+      "indices": [
+        "1965–66",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1966–67-wilt-chamberlain",
+      "indices": [
+        "1966–67",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1967–68-wilt-chamberlain",
+      "indices": [
+        "1967–68",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1968–69-wes-unseld",
+      "indices": [
+        "1968–69",
+        "Baltimore Bullets",
+        "USA"
+      ],
+      "affichee": "Wes Unseld",
+      "alias": [
+        "Unseld"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1969–70-willis-reed",
+      "indices": [
+        "1969–70",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Willis Reed",
+      "alias": [
+        "Reed"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1970–71-kareem-abdul-jabbar",
+      "indices": [
+        "1970–71",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1971–72-kareem-abdul-jabbar",
+      "indices": [
+        "1971–72",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1972–73-dave-cowens",
+      "indices": [
+        "1972–73",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Dave Cowens",
+      "alias": [
+        "Cowens"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1973–74-kareem-abdul-jabbar",
+      "indices": [
+        "1973–74",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1974–75-bob-mcadoo",
+      "indices": [
+        "1974–75",
+        "Buffalo Braves",
+        "USA"
+      ],
+      "affichee": "Bob McAdoo",
+      "alias": [
+        "McAdoo"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1975–76-kareem-abdul-jabbar",
+      "indices": [
+        "1975–76",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1976–77-kareem-abdul-jabbar",
+      "indices": [
+        "1976–77",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1977–78-bill-walton",
+      "indices": [
+        "1977–78",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Bill Walton",
+      "alias": [
+        "Walton"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1978–79-moses-malone",
+      "indices": [
+        "1978–79",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1979–80-kareem-abdul-jabbar",
+      "indices": [
+        "1979–80",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1980–81-julius-erving",
+      "indices": [
+        "1980–81",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Julius Erving",
+      "alias": [
+        "Erving"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1981–82-moses-malone",
+      "indices": [
+        "1981–82",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1982–83-moses-malone",
+      "indices": [
+        "1982–83",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Moses Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1983–84-larry-bird",
+      "indices": [
+        "1983–84",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1984–85-larry-bird",
+      "indices": [
+        "1984–85",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1985–86-larry-bird",
+      "indices": [
+        "1985–86",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1986–87-magic-johnson",
+      "indices": [
+        "1986–87",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1987–88-michael-jordan",
+      "indices": [
+        "1987–88",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1988–89-magic-johnson",
+      "indices": [
+        "1988–89",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1989–90-magic-johnson",
+      "indices": [
+        "1989–90",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1990–91-michael-jordan",
+      "indices": [
+        "1990–91",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1991–92-michael-jordan",
+      "indices": [
+        "1991–92",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1992–93-charles-barkley",
+      "indices": [
+        "1992–93",
+        "Phoenix Suns",
+        "USA"
+      ],
+      "affichee": "Charles Barkley",
+      "alias": [
+        "Barkley"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1993–94-hakeem-olajuwon",
+      "indices": [
+        "1993–94",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1994–95-david-robinson",
+      "indices": [
+        "1994–95",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "David Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1995–96-michael-jordan",
+      "indices": [
+        "1995–96",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1996–97-karl-malone",
+      "indices": [
+        "1996–97",
+        "Utah Jazz",
+        "USA"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1997–98-michael-jordan",
+      "indices": [
+        "1997–98",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1998–99-karl-malone",
+      "indices": [
+        "1998–99",
+        "Utah Jazz",
+        "USA"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-1999–00-shaquille-o-neal",
+      "indices": [
+        "1999–00",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2000–01-allen-iverson",
+      "indices": [
+        "2000–01",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Allen Iverson",
+      "alias": [
+        "Iverson"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2001–02-tim-duncan",
+      "indices": [
+        "2001–02",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2002–03-tim-duncan",
+      "indices": [
+        "2002–03",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2003–04-kevin-garnett",
+      "indices": [
+        "2003–04",
+        "Minnesota Timberwolves",
+        "USA"
+      ],
+      "affichee": "Kevin Garnett",
+      "alias": [
+        "Garnett"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2004–05-steve-nash",
+      "indices": [
+        "2004–05",
+        "Phoenix Suns",
+        "CAN"
+      ],
+      "affichee": "Steve Nash",
+      "alias": [
+        "Nash"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2005–06-steve-nash",
+      "indices": [
+        "2005–06",
+        "Phoenix Suns",
+        "CAN"
+      ],
+      "affichee": "Steve Nash",
+      "alias": [
+        "Nash"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2006–07-dirk-nowitzki",
+      "indices": [
+        "2006–07",
+        "Dallas Mavericks",
+        "GER"
+      ],
+      "affichee": "Dirk Nowitzki",
+      "alias": [
+        "Nowitzki"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2007–08-kobe-bryant",
+      "indices": [
+        "2007–08",
+        "Los Angeles Lakers",
+        "USA"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2008–09-lebron-james",
+      "indices": [
+        "2008–09",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2009–10-lebron-james",
+      "indices": [
+        "2009–10",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2010–11-derrick-rose",
+      "indices": [
+        "2010–11",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Derrick Rose",
+      "alias": [
+        "Rose"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2011–12-lebron-james",
+      "indices": [
+        "2011–12",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2012–13-lebron-james",
+      "indices": [
+        "2012–13",
+        "Miami Heat",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2013–14-kevin-durant",
+      "indices": [
+        "2013–14",
+        "Oklahoma City Thunder",
+        "USA"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2014–15-stephen-curry",
+      "indices": [
+        "2014–15",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2015–16-stephen-curry",
+      "indices": [
+        "2015–16",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2016–17-russell-westbrook",
+      "indices": [
+        "2016–17",
+        "Oklahoma City Thunder",
+        "USA"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2017–18-james-harden",
+      "indices": [
+        "2017–18",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2018–19-giannis-antetokounmpo",
+      "indices": [
+        "2018–19",
+        "Milwaukee Bucks",
+        "GRE"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2019–20-giannis-antetokounmpo",
+      "indices": [
+        "2019–20",
+        "Milwaukee Bucks",
+        "GRE"
+      ],
+      "affichee": "Giannis Antetokounmpo",
+      "alias": [
+        "Antetokounmpo"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2020–21-nikola-jokic",
+      "indices": [
+        "2020–21",
+        "Denver Nuggets",
+        "SRB"
+      ],
+      "affichee": "Nikola Jokić",
+      "alias": [
+        "Jokić"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2021–22-nikola-jokic",
+      "indices": [
+        "2021–22",
+        "Denver Nuggets",
+        "SRB"
+      ],
+      "affichee": "Nikola Jokić",
+      "alias": [
+        "Jokić"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2022–23-joel-embiid",
+      "indices": [
+        "2022–23",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Joel Embiid",
+      "alias": [
+        "Embiid"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2023–24-nikola-jokic",
+      "indices": [
+        "2023–24",
+        "Denver Nuggets",
+        "SRB"
+      ],
+      "affichee": "Nikola Jokić",
+      "alias": [
+        "Jokić"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2024–25-shai-gilgeous-alexander",
+      "indices": [
+        "2024–25",
+        "Oklahoma City Thunder",
+        "CAN"
+      ],
+      "affichee": "Shai Gilgeous-Alexander",
+      "alias": [
+        "Gilgeous-Alexander"
+      ]
+    },
+    {
+      "id": "basket-nba-mvp-saison-2025–26-shai-gilgeous-alexander",
+      "indices": [
+        "2025–26",
+        "Oklahoma City Thunder",
+        "CAN"
+      ],
+      "affichee": "Shai Gilgeous-Alexander",
+      "alias": [
+        "Gilgeous-Alexander"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees"
+}

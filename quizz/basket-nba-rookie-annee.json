@@ -1,0 +1,948 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-nba-rookie-annee",
+  "titre": "NBA - Rookie de l’année depuis 1953",
+  "question": "Cite les rookies de l’année NBA, saison par saison (ex æquo : tous les joueurs)",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Saison, équipe, pays",
+  "jusqu_a_edition": "2025–26",
+  "duree_secondes": 1200,
+  "source": {
+    "nom": "Wikipédia EN (roy)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-nba-rookie-annee-1952–53-don-meineke",
+      "indices": [
+        "1952–53",
+        "Fort Wayne Pistons",
+        "USA"
+      ],
+      "affichee": "Don Meineke",
+      "alias": [
+        "Meineke"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1953–54-ray-felix",
+      "indices": [
+        "1953–54",
+        "Baltimore Bullets",
+        "USA"
+      ],
+      "affichee": "Ray Felix",
+      "alias": [
+        "Felix"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1954–55-bob-pettit",
+      "indices": [
+        "1954–55",
+        "Milwaukee Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1955–56-maurice-stokes",
+      "indices": [
+        "1955–56",
+        "Rochester Royals",
+        "USA"
+      ],
+      "affichee": "Maurice Stokes",
+      "alias": [
+        "Stokes"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1956–57-tom-heinsohn",
+      "indices": [
+        "1956–57",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Tom Heinsohn",
+      "alias": [
+        "Heinsohn"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1957–58-woody-sauldsberry",
+      "indices": [
+        "1957–58",
+        "Philadelphia Warriors",
+        "USA"
+      ],
+      "affichee": "Woody Sauldsberry",
+      "alias": [
+        "Sauldsberry"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1958–59-elgin-baylor",
+      "indices": [
+        "1958–59",
+        "Minneapolis Lakers",
+        "USA"
+      ],
+      "affichee": "Elgin Baylor",
+      "alias": [
+        "Baylor"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1959–60-wilt-chamberlain",
+      "indices": [
+        "1959–60",
+        "Philadelphia Warriors",
+        "USA"
+      ],
+      "affichee": "Wilt Chamberlain",
+      "alias": [
+        "Chamberlain"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1960–61-oscar-robertson",
+      "indices": [
+        "1960–61",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Oscar Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1961–62-walt-bellamy",
+      "indices": [
+        "1961–62",
+        "Chicago Packers",
+        "USA"
+      ],
+      "affichee": "Walt Bellamy",
+      "alias": [
+        "Bellamy"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1962–63-terry-dischinger",
+      "indices": [
+        "1962–63",
+        "Chicago Zephyrs",
+        "USA"
+      ],
+      "affichee": "Terry Dischinger",
+      "alias": [
+        "Dischinger"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1963–64-jerry-lucas",
+      "indices": [
+        "1963–64",
+        "Cincinnati Royals",
+        "USA"
+      ],
+      "affichee": "Jerry Lucas",
+      "alias": [
+        "Lucas"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1964–65-willis-reed",
+      "indices": [
+        "1964–65",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Willis Reed",
+      "alias": [
+        "Reed"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1965–66-rick-barry",
+      "indices": [
+        "1965–66",
+        "San Francisco Warriors",
+        "USA"
+      ],
+      "affichee": "Rick Barry",
+      "alias": [
+        "Barry"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1966–67-dave-bing",
+      "indices": [
+        "1966–67",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Dave Bing",
+      "alias": [
+        "Bing"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1967–68-earl-monroe",
+      "indices": [
+        "1967–68",
+        "Baltimore Bullets",
+        "USA"
+      ],
+      "affichee": "Earl Monroe",
+      "alias": [
+        "Monroe"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1968–69-wes-unseld",
+      "indices": [
+        "1968–69",
+        "Baltimore Bullets",
+        "USA"
+      ],
+      "affichee": "Wes Unseld",
+      "alias": [
+        "Unseld"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1969–70-kareem-abdul-jabbar",
+      "indices": [
+        "1969–70",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar",
+        "Lew Alcindor",
+        "Alcindor"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1970–71-dave-cowens",
+      "indices": [
+        "1970–71",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Dave Cowens",
+      "alias": [
+        "Cowens"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1970–71-geoff-petrie",
+      "indices": [
+        "1970–71",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Geoff Petrie",
+      "alias": [
+        "Petrie"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1971–72-sidney-wicks",
+      "indices": [
+        "1971–72",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Sidney Wicks",
+      "alias": [
+        "Wicks"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1972–73-bob-mcadoo",
+      "indices": [
+        "1972–73",
+        "Buffalo Braves",
+        "USA"
+      ],
+      "affichee": "Bob McAdoo",
+      "alias": [
+        "McAdoo"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1973–74-ernie-digregorio",
+      "indices": [
+        "1973–74",
+        "Buffalo Braves",
+        "USA"
+      ],
+      "affichee": "Ernie DiGregorio",
+      "alias": [
+        "DiGregorio"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1974–75-jamaal-wilkes",
+      "indices": [
+        "1974–75",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Jamaal Wilkes",
+      "alias": [
+        "Wilkes"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1975–76-alvan-adams",
+      "indices": [
+        "1975–76",
+        "Phoenix Suns",
+        "USA"
+      ],
+      "affichee": "Alvan Adams",
+      "alias": [
+        "Adams"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1976–77-adrian-dantley",
+      "indices": [
+        "1976–77",
+        "Buffalo Braves",
+        "USA"
+      ],
+      "affichee": "Adrian Dantley",
+      "alias": [
+        "Dantley"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1977–78-walter-davis",
+      "indices": [
+        "1977–78",
+        "Phoenix Suns",
+        "USA"
+      ],
+      "affichee": "Walter Davis",
+      "alias": [
+        "Davis"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1978–79-phil-ford",
+      "indices": [
+        "1978–79",
+        "Kansas City Kings",
+        "USA"
+      ],
+      "affichee": "Phil Ford",
+      "alias": [
+        "Ford"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1979–80-larry-bird",
+      "indices": [
+        "1979–80",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1980–81-darrell-griffith",
+      "indices": [
+        "1980–81",
+        "Utah Jazz",
+        "USA"
+      ],
+      "affichee": "Darrell Griffith",
+      "alias": [
+        "Griffith"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1981–82-buck-williams",
+      "indices": [
+        "1981–82",
+        "New Jersey Nets",
+        "USA"
+      ],
+      "affichee": "Buck Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1982–83-terry-cummings",
+      "indices": [
+        "1982–83",
+        "San Diego Clippers",
+        "USA"
+      ],
+      "affichee": "Terry Cummings",
+      "alias": [
+        "Cummings"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1983–84-ralph-sampson",
+      "indices": [
+        "1983–84",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Ralph Sampson",
+      "alias": [
+        "Sampson"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1984–85-michael-jordan",
+      "indices": [
+        "1984–85",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1985–86-patrick-ewing",
+      "indices": [
+        "1985–86",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Patrick Ewing",
+      "alias": [
+        "Ewing"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1986–87-chuck-person",
+      "indices": [
+        "1986–87",
+        "Indiana Pacers",
+        "USA"
+      ],
+      "affichee": "Chuck Person",
+      "alias": [
+        "Person"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1987–88-mark-jackson",
+      "indices": [
+        "1987–88",
+        "New York Knicks",
+        "USA"
+      ],
+      "affichee": "Mark Jackson",
+      "alias": [
+        "Jackson"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1988–89-mitch-richmond",
+      "indices": [
+        "1988–89",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Mitch Richmond",
+      "alias": [
+        "Richmond"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1989–90-david-robinson",
+      "indices": [
+        "1989–90",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "David Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1990–91-derrick-coleman",
+      "indices": [
+        "1990–91",
+        "New Jersey Nets",
+        "USA"
+      ],
+      "affichee": "Derrick Coleman",
+      "alias": [
+        "Coleman"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1991–92-larry-johnson",
+      "indices": [
+        "1991–92",
+        "Charlotte Hornets",
+        "USA"
+      ],
+      "affichee": "Larry Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1992–93-shaquille-o-neal",
+      "indices": [
+        "1992–93",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1993–94-chris-webber",
+      "indices": [
+        "1993–94",
+        "Golden State Warriors",
+        "USA"
+      ],
+      "affichee": "Chris Webber",
+      "alias": [
+        "Webber"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1994–95-grant-hill",
+      "indices": [
+        "1994–95",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "Grant Hill",
+      "alias": [
+        "Hill"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1994–95-jason-kidd",
+      "indices": [
+        "1994–95",
+        "Dallas Mavericks",
+        "USA"
+      ],
+      "affichee": "Jason Kidd",
+      "alias": [
+        "Kidd"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1995–96-damon-stoudamire",
+      "indices": [
+        "1995–96",
+        "Toronto Raptors",
+        "USA"
+      ],
+      "affichee": "Damon Stoudamire",
+      "alias": [
+        "Stoudamire"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1996–97-allen-iverson",
+      "indices": [
+        "1996–97",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Allen Iverson",
+      "alias": [
+        "Iverson"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1997–98-tim-duncan",
+      "indices": [
+        "1997–98",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1998–99-vince-carter",
+      "indices": [
+        "1998–99",
+        "Toronto Raptors",
+        "USA"
+      ],
+      "affichee": "Vince Carter",
+      "alias": [
+        "Carter"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1999–00-elton-brand",
+      "indices": [
+        "1999–00",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Elton Brand",
+      "alias": [
+        "Brand"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-1999–00-steve-francis",
+      "indices": [
+        "1999–00",
+        "Houston Rockets",
+        "USA"
+      ],
+      "affichee": "Steve Francis",
+      "alias": [
+        "Francis"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2000–01-mike-miller",
+      "indices": [
+        "2000–01",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Mike Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2001–02-pau-gasol",
+      "indices": [
+        "2001–02",
+        "Memphis Grizzlies",
+        "ESP"
+      ],
+      "affichee": "Pau Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2002–03-amare-stoudemire",
+      "indices": [
+        "2002–03",
+        "Phoenix Suns",
+        "USA"
+      ],
+      "affichee": "Amare Stoudemire",
+      "alias": [
+        "Stoudemire"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2003–04-lebron-james",
+      "indices": [
+        "2003–04",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2004–05-emeka-okafor",
+      "indices": [
+        "2004–05",
+        "Charlotte Bobcats",
+        "USA"
+      ],
+      "affichee": "Emeka Okafor",
+      "alias": [
+        "Okafor"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2005–06-chris-paul",
+      "indices": [
+        "2005–06",
+        "New Orleans/Oklahoma City Hornets",
+        "USA"
+      ],
+      "affichee": "Chris Paul",
+      "alias": [
+        "Paul"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2006–07-brandon-roy",
+      "indices": [
+        "2006–07",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Brandon Roy",
+      "alias": [
+        "Roy"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2007–08-kevin-durant",
+      "indices": [
+        "2007–08",
+        "Seattle SuperSonics",
+        "USA"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2008–09-derrick-rose",
+      "indices": [
+        "2008–09",
+        "Chicago Bulls",
+        "USA"
+      ],
+      "affichee": "Derrick Rose",
+      "alias": [
+        "Rose"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2009–10-tyreke-evans",
+      "indices": [
+        "2009–10",
+        "Sacramento Kings",
+        "USA"
+      ],
+      "affichee": "Tyreke Evans",
+      "alias": [
+        "Evans"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2010–11-blake-griffin",
+      "indices": [
+        "2010–11",
+        "Los Angeles Clippers",
+        "USA"
+      ],
+      "affichee": "Blake Griffin",
+      "alias": [
+        "Griffin"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2011–12-kyrie-irving",
+      "indices": [
+        "2011–12",
+        "Cleveland Cavaliers",
+        "USA"
+      ],
+      "affichee": "Kyrie Irving",
+      "alias": [
+        "Irving"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2012–13-damian-lillard",
+      "indices": [
+        "2012–13",
+        "Portland Trail Blazers",
+        "USA"
+      ],
+      "affichee": "Damian Lillard",
+      "alias": [
+        "Lillard"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2013–14-michael-carter-williams",
+      "indices": [
+        "2013–14",
+        "Philadelphia 76ers",
+        "USA"
+      ],
+      "affichee": "Michael Carter-Williams",
+      "alias": [
+        "Carter-Williams"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2014–15-andrew-wiggins",
+      "indices": [
+        "2014–15",
+        "Minnesota Timberwolves",
+        "CAN"
+      ],
+      "affichee": "Andrew Wiggins",
+      "alias": [
+        "Wiggins"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2015–16-karl-anthony-towns",
+      "indices": [
+        "2015–16",
+        "Minnesota Timberwolves",
+        "DOM"
+      ],
+      "affichee": "Karl-Anthony Towns",
+      "alias": [
+        "Towns"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2016–17-malcolm-brogdon",
+      "indices": [
+        "2016–17",
+        "Milwaukee Bucks",
+        "USA"
+      ],
+      "affichee": "Malcolm Brogdon",
+      "alias": [
+        "Brogdon"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2017–18-ben-simmons",
+      "indices": [
+        "2017–18",
+        "Philadelphia 76ers",
+        "AUS"
+      ],
+      "affichee": "Ben Simmons",
+      "alias": [
+        "Simmons"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2018–19-luka-doncic",
+      "indices": [
+        "2018–19",
+        "Dallas Mavericks",
+        "SVN"
+      ],
+      "affichee": "Luka Dončić",
+      "alias": [
+        "Dončić"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2019–20-ja-morant",
+      "indices": [
+        "2019–20",
+        "Memphis Grizzlies",
+        "USA"
+      ],
+      "affichee": "Ja Morant",
+      "alias": [
+        "Morant"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2020–21-lamelo-ball",
+      "indices": [
+        "2020–21",
+        "Charlotte Hornets",
+        "USA"
+      ],
+      "affichee": "LaMelo Ball",
+      "alias": [
+        "Ball"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2021–22-scottie-barnes",
+      "indices": [
+        "2021–22",
+        "Toronto Raptors",
+        "USA"
+      ],
+      "affichee": "Scottie Barnes",
+      "alias": [
+        "Barnes"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2022–23-paolo-banchero",
+      "indices": [
+        "2022–23",
+        "Orlando Magic",
+        "USA"
+      ],
+      "affichee": "Paolo Banchero",
+      "alias": [
+        "Banchero"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2023–24-victor-wembanyama",
+      "indices": [
+        "2023–24",
+        "San Antonio Spurs",
+        "FRA"
+      ],
+      "affichee": "Victor Wembanyama",
+      "alias": [
+        "Wembanyama"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2024–25-stephon-castle",
+      "indices": [
+        "2024–25",
+        "San Antonio Spurs",
+        "USA"
+      ],
+      "affichee": "Stephon Castle",
+      "alias": [
+        "Castle"
+      ]
+    },
+    {
+      "id": "basket-nba-rookie-annee-2025–26-cooper-flagg",
+      "indices": [
+        "2025–26",
+        "Dallas Mavericks",
+        "USA"
+      ],
+      "affichee": "Cooper Flagg",
+      "alias": [
+        "Flagg"
+      ]
+    }
+  ],
+  "sous_categorie": "trophees"
+}
