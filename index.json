@@ -400,6 +400,7 @@
       "id": "cyclisme",
       "nom": "Cyclisme",
       "icone": "🚴",
+      "jour_depuis": 1960,
       "categories": [
         {
           "id": "monuments",
@@ -1751,11 +1752,11 @@
     },
     {
       "id": "foot-ballon-dor-f-classees-2018-2029",
-      "version": "620fb25ed86d",
+      "version": "f8dbf8aaaa1e",
       "sport": "football",
       "categorie": "ballon-dor",
       "sous_categorie": "ballon-dor-feminin",
-      "titre": "Ballon d’or féminin - Joueuses classées 2018-2029",
+      "titre": "Ballon d’or féminin - Joueuses classées 2018-2026",
       "duree_secondes": 1500
     },
     {
@@ -3227,11 +3228,11 @@
     },
     {
       "id": "foot-kopa-classes-2018-2029",
-      "version": "f7e39ade3d4f",
+      "version": "18901bb99eea",
       "sport": "football",
       "categorie": "ballon-dor",
       "sous_categorie": "trophee-kopa",
-      "titre": "Trophée Kopa - Joueurs classés 2018-2029",
+      "titre": "Trophée Kopa - Joueurs classés 2018-2026",
       "duree_secondes": 900
     },
     {
@@ -4541,11 +4542,11 @@
     },
     {
       "id": "foot-yachine-classes-2019-2029",
-      "version": "b48ef2e95a9a",
+      "version": "2283e3b4848d",
       "sport": "football",
       "categorie": "ballon-dor",
       "sous_categorie": "trophee-yachine",
-      "titre": "Trophée Yachine - Gardiens classés 2019-2029",
+      "titre": "Trophée Yachine - Gardiens classés 2019-2026",
       "duree_secondes": 600
     },
     {
@@ -6035,11 +6036,11 @@
     },
     {
       "id": "velo-monuments-vainqueurs-2020-2029",
-      "version": "fa5495b4ccea",
+      "version": "812b3299bde2",
       "sport": "cyclisme",
       "categorie": "monuments",
       "sous_categorie": "tous-les-monuments",
-      "titre": "Monuments - Vainqueurs 2020-2029",
+      "titre": "Monuments - Vainqueurs 2020-2026",
       "duree_secondes": 300
     },
     {
