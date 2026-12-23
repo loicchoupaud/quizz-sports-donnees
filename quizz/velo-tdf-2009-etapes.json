@@ -1,5 +1,5 @@
 {
-  "version": "b3b06fe4813b",
+  "version": "360d57240c0d",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -381,6 +381,7 @@
     {
       "id": "velo-tdf-2009-etapes-etape-4-1",
       "indices": [
+        "",
         "1er"
       ],
       "affichee": "Caisse d'épargne",
@@ -390,6 +391,7 @@
     {
       "id": "velo-tdf-2009-etapes-etape-4-2",
       "indices": [
+        "",
         "2e"
       ],
       "affichee": "Astana",
@@ -399,24 +401,31 @@
     {
       "id": "velo-tdf-2009-etapes-etape-4-3",
       "indices": [
+        "",
         "3e"
       ],
       "affichee": "Garmin-Slipstream",
-      "alias": [],
+      "alias": [
+        "Garmin"
+      ],
       "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
     },
     {
       "id": "velo-tdf-2009-etapes-etape-4-4",
       "indices": [
+        "",
         "4e"
       ],
       "affichee": "Team Katusha",
-      "alias": [],
+      "alias": [
+        "Katusha"
+      ],
       "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
     },
     {
       "id": "velo-tdf-2009-etapes-etape-4-5",
       "indices": [
+        "",
         "5e"
       ],
       "affichee": "Liquigas",
@@ -426,46 +435,64 @@
     {
       "id": "velo-tdf-2009-etapes-etape-4-6",
       "indices": [
+        "",
         "6e"
       ],
       "affichee": "Team Saxo Bank",
-      "alias": [],
+      "alias": [
+        "Saxo",
+        "Saxo Bank"
+      ],
       "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
     },
     {
       "id": "velo-tdf-2009-etapes-etape-4-7",
       "indices": [
+        "",
         "7e"
       ],
       "affichee": "Team Columbia-HTC",
-      "alias": [],
+      "alias": [
+        "Columbia",
+        "HTC",
+        "Columbia-HTC"
+      ],
       "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
     },
     {
       "id": "velo-tdf-2009-etapes-etape-4-8",
       "indices": [
+        "",
         "8e"
       ],
       "affichee": "AG2R La Mondiale",
-      "alias": [],
+      "alias": [
+        "AG2R"
+      ],
       "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
     },
     {
       "id": "velo-tdf-2009-etapes-etape-4-9",
       "indices": [
+        "",
         "9e"
       ],
       "affichee": "Cervélo TestTeam",
-      "alias": [],
+      "alias": [
+        "Cervélo"
+      ],
       "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
     },
     {
       "id": "velo-tdf-2009-etapes-etape-4-10",
       "indices": [
+        "",
         "10e"
       ],
       "affichee": "Euskaltel-Euskadi",
-      "alias": [],
+      "alias": [
+        "Euskaltel"
+      ],
       "section": "Étape 4 · Montpellier – Montpellier · CLM par équipes"
     },
     {

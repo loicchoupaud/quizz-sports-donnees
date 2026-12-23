@@ -1,5 +1,5 @@
 {
-  "version": "2eea559dc14f",
+  "version": "9bc92710cb9d",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -20,6 +20,7 @@
     {
       "id": "velo-vuelta-2013-etapes-etape-1-1",
       "indices": [
+        "",
         "1er"
       ],
       "affichee": "Astana",
@@ -29,24 +30,31 @@
     {
       "id": "velo-vuelta-2013-etapes-etape-1-2",
       "indices": [
+        "",
         "2e"
       ],
       "affichee": "RadioShack-Leopard",
-      "alias": [],
+      "alias": [
+        "RadioShack"
+      ],
       "section": "Étape 1 · Vilanova de Arousa – Sanxenxo · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2013-etapes-etape-1-3",
       "indices": [
+        "",
         "3e"
       ],
       "affichee": "Omega Pharma-Quick Step",
-      "alias": [],
+      "alias": [
+        "Omega Pharma"
+      ],
       "section": "Étape 1 · Vilanova de Arousa – Sanxenxo · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2013-etapes-etape-1-4",
       "indices": [
+        "",
         "4e"
       ],
       "affichee": "Sky",
@@ -56,6 +64,7 @@
     {
       "id": "velo-vuelta-2013-etapes-etape-1-5",
       "indices": [
+        "",
         "5e"
       ],
       "affichee": "Movistar",
@@ -65,42 +74,56 @@
     {
       "id": "velo-vuelta-2013-etapes-etape-1-6",
       "indices": [
+        "",
         "6e"
       ],
       "affichee": "Saxo-Tinkoff",
-      "alias": [],
+      "alias": [
+        "Saxo",
+        "Tinkoff"
+      ],
       "section": "Étape 1 · Vilanova de Arousa – Sanxenxo · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2013-etapes-etape-1-7",
       "indices": [
+        "",
         "7e"
       ],
       "affichee": "NetApp-Endura",
-      "alias": [],
+      "alias": [
+        "NetApp"
+      ],
       "section": "Étape 1 · Vilanova de Arousa – Sanxenxo · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2013-etapes-etape-1-8",
       "indices": [
+        "",
         "8e"
       ],
       "affichee": "BMC Racing",
-      "alias": [],
+      "alias": [
+        "BMC"
+      ],
       "section": "Étape 1 · Vilanova de Arousa – Sanxenxo · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2013-etapes-etape-1-9",
       "indices": [
+        "",
         "9e"
       ],
       "affichee": "Orica-GreenEDGE",
-      "alias": [],
+      "alias": [
+        "Orica"
+      ],
       "section": "Étape 1 · Vilanova de Arousa – Sanxenxo · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2013-etapes-etape-1-10",
       "indices": [
+        "",
         "10e"
       ],
       "affichee": "Belkin",

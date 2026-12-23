@@ -1,5 +1,5 @@
 {
-  "version": "67ac90414c15",
+  "version": "32a4013fc0ef",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -623,6 +623,7 @@
     {
       "id": "velo-tdf-2001-etapes-etape-5-1",
       "indices": [
+        "",
         "1er"
       ],
       "affichee": "Crédit agricole",
@@ -632,15 +633,19 @@
     {
       "id": "velo-tdf-2001-etapes-etape-5-2",
       "indices": [
+        "",
         "2e"
       ],
       "affichee": "ONCE-Eroski",
-      "alias": [],
+      "alias": [
+        "ONCE"
+      ],
       "section": "Étape 5 · Verdun – Bar-le-Duc · CLM par équipes"
     },
     {
       "id": "velo-tdf-2001-etapes-etape-5-3",
       "indices": [
+        "",
         "3e"
       ],
       "affichee": "Festina",
@@ -650,24 +655,31 @@
     {
       "id": "velo-tdf-2001-etapes-etape-5-4",
       "indices": [
+        "",
         "4e"
       ],
       "affichee": "US Postal Service",
-      "alias": [],
+      "alias": [
+        "US Postal"
+      ],
       "section": "Étape 5 · Verdun – Bar-le-Duc · CLM par équipes"
     },
     {
       "id": "velo-tdf-2001-etapes-etape-5-5",
       "indices": [
+        "",
         "5e"
       ],
       "affichee": "Kelme-Costa Blanca",
-      "alias": [],
+      "alias": [
+        "Kelme"
+      ],
       "section": "Étape 5 · Verdun – Bar-le-Duc · CLM par équipes"
     },
     {
       "id": "velo-tdf-2001-etapes-etape-5-6",
       "indices": [
+        "",
         "6e"
       ],
       "affichee": "Rabobank",
@@ -677,37 +689,50 @@
     {
       "id": "velo-tdf-2001-etapes-etape-5-7",
       "indices": [
+        "",
         "7e"
       ],
       "affichee": "Deutsche Telekom",
-      "alias": [],
+      "alias": [
+        "Telekom"
+      ],
       "section": "Étape 5 · Verdun – Bar-le-Duc · CLM par équipes"
     },
     {
       "id": "velo-tdf-2001-etapes-etape-5-8",
       "indices": [
+        "",
         "8e"
       ],
       "affichee": "Cofidis-Le Crédit par Téléphone",
-      "alias": [],
+      "alias": [
+        "Cofidis"
+      ],
       "section": "Étape 5 · Verdun – Bar-le-Duc · CLM par équipes"
     },
     {
       "id": "velo-tdf-2001-etapes-etape-5-9",
       "indices": [
+        "",
         "9e"
       ],
       "affichee": "BigMat-Auber 93",
-      "alias": [],
+      "alias": [
+        "BigMat",
+        "Auber 93"
+      ],
       "section": "Étape 5 · Verdun – Bar-le-Duc · CLM par équipes"
     },
     {
       "id": "velo-tdf-2001-etapes-etape-5-10",
       "indices": [
+        "",
         "10e"
       ],
       "affichee": "Mapei-Quick Step",
-      "alias": [],
+      "alias": [
+        "Mapei"
+      ],
       "section": "Étape 5 · Verdun – Bar-le-Duc · CLM par équipes"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "version": "bc1dcd10b6df",
+  "version": "62cb357be40f",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -501,6 +501,7 @@
     {
       "id": "velo-giro-2006-etapes-etape-5-1",
       "indices": [
+        "",
         "1er"
       ],
       "affichee": "CSC",
@@ -510,6 +511,7 @@
     {
       "id": "velo-giro-2006-etapes-etape-5-2",
       "indices": [
+        "",
         "2e"
       ],
       "affichee": "T-Mobile",
@@ -519,15 +521,19 @@
     {
       "id": "velo-giro-2006-etapes-etape-5-3",
       "indices": [
+        "",
         "3e"
       ],
       "affichee": "Discovery Channel",
-      "alias": [],
+      "alias": [
+        "Discovery"
+      ],
       "section": "Étape 5 · Plaisance – Crémone · CLM par équipes"
     },
     {
       "id": "velo-giro-2006-etapes-etape-5-4",
       "indices": [
+        "",
         "4e"
       ],
       "affichee": "Liquigas",
@@ -537,15 +543,20 @@
     {
       "id": "velo-giro-2006-etapes-etape-5-5",
       "indices": [
+        "",
         "5e"
       ],
       "affichee": "La Française des jeux",
-      "alias": [],
+      "alias": [
+        "Française des jeux",
+        "FDJ"
+      ],
       "section": "Étape 5 · Plaisance – Crémone · CLM par équipes"
     },
     {
       "id": "velo-giro-2006-etapes-etape-5-6",
       "indices": [
+        "",
         "6e"
       ],
       "affichee": "Gerolsteiner",
@@ -555,24 +566,31 @@
     {
       "id": "velo-giro-2006-etapes-etape-5-7",
       "indices": [
+        "",
         "7e"
       ],
       "affichee": "Quick Step-Innergetic",
-      "alias": [],
+      "alias": [
+        "Quick Step"
+      ],
       "section": "Étape 5 · Plaisance – Crémone · CLM par équipes"
     },
     {
       "id": "velo-giro-2006-etapes-etape-5-8",
       "indices": [
+        "",
         "8e"
       ],
       "affichee": "Lampre-Fondital",
-      "alias": [],
+      "alias": [
+        "Lampre"
+      ],
       "section": "Étape 5 · Plaisance – Crémone · CLM par équipes"
     },
     {
       "id": "velo-giro-2006-etapes-etape-5-9",
       "indices": [
+        "",
         "9e"
       ],
       "affichee": "Phonak",
@@ -582,6 +600,7 @@
     {
       "id": "velo-giro-2006-etapes-etape-5-10",
       "indices": [
+        "",
         "10e"
       ],
       "affichee": "Crédit agricole",

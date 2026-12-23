@@ -1,5 +1,5 @@
 {
-  "version": "52be22170b27",
+  "version": "6a57e42615bf",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -20,6 +20,7 @@
     {
       "id": "velo-vuelta-2016-etapes-etape-1-1",
       "indices": [
+        "",
         "1er"
       ],
       "affichee": "Sky",
@@ -29,24 +30,31 @@
     {
       "id": "velo-vuelta-2016-etapes-etape-1-2",
       "indices": [
+        "",
         "2e"
       ],
       "affichee": "Movistar Team",
-      "alias": [],
+      "alias": [
+        "Movistar"
+      ],
       "section": "Étape 1 · Cenlle – Castrelo de Miño · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2016-etapes-etape-1-3",
       "indices": [
+        "",
         "3e"
       ],
       "affichee": "Orica-BikeExchange",
-      "alias": [],
+      "alias": [
+        "Orica"
+      ],
       "section": "Étape 1 · Cenlle – Castrelo de Miño · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2016-etapes-etape-1-4",
       "indices": [
+        "",
         "4e"
       ],
       "affichee": "BMC Racing Team",
@@ -59,42 +67,57 @@
     {
       "id": "velo-vuelta-2016-etapes-etape-1-5",
       "indices": [
+        "",
         "5e"
       ],
       "affichee": "Etixx-Quick Step",
-      "alias": [],
+      "alias": [
+        "Etixx",
+        "Quick Step"
+      ],
       "section": "Étape 1 · Cenlle – Castrelo de Miño · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2016-etapes-etape-1-6",
       "indices": [
+        "",
         "6e"
       ],
       "affichee": "Lotto NL-Jumbo",
-      "alias": [],
+      "alias": [
+        "Lotto NL",
+        "Jumbo"
+      ],
       "section": "Étape 1 · Cenlle – Castrelo de Miño · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2016-etapes-etape-1-7",
       "indices": [
+        "",
         "7e"
       ],
       "affichee": "Trek-Segafredo",
-      "alias": [],
+      "alias": [
+        "Trek"
+      ],
       "section": "Étape 1 · Cenlle – Castrelo de Miño · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2016-etapes-etape-1-8",
       "indices": [
+        "",
         "8e"
       ],
       "affichee": "Cannondale-Drapac",
-      "alias": [],
+      "alias": [
+        "Cannondale"
+      ],
       "section": "Étape 1 · Cenlle – Castrelo de Miño · CLM par équipes"
     },
     {
       "id": "velo-vuelta-2016-etapes-etape-1-9",
       "indices": [
+        "",
         "9e"
       ],
       "affichee": "Tinkoff",
@@ -104,10 +127,13 @@
     {
       "id": "velo-vuelta-2016-etapes-etape-1-10",
       "indices": [
+        "",
         "10e"
       ],
       "affichee": "Bora-Argon 18",
-      "alias": [],
+      "alias": [
+        "Bora"
+      ],
       "section": "Étape 1 · Cenlle – Castrelo de Miño · CLM par équipes"
     },
     {
