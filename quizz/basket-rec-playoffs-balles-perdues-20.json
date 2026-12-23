@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-playoffs-balles-perdues-20",
+  "titre": "NBA - Balles perdues en playoffs (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont perdu le plus de balles dans l’histoire de la NBA (playoffs ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-2544",
+      "indices": [
+        "USA",
+        "1 085"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-77142",
+      "indices": [
+        "USA",
+        "696"
+      ],
+      "affichee": "Magic Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-201935",
+      "indices": [
+        "USA",
+        "674"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-406",
+      "indices": [
+        "USA",
+        "649"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-977",
+      "indices": [
+        "USA",
+        "647"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-1495",
+      "indices": [
+        "USA",
+        "633"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-937",
+      "indices": [
+        "USA",
+        "602"
+      ],
+      "affichee": "Scottie Pippen",
+      "alias": [
+        "Pippen"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-2225",
+      "indices": [
+        "FRA",
+        "594"
+      ],
+      "affichee": "Tony Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-2548",
+      "indices": [
+        "USA",
+        "583"
+      ],
+      "affichee": "Dwyane Wade",
+      "alias": [
+        "Wade"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-201142",
+      "indices": [
+        "USA",
+        "559"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-252",
+      "indices": [
+        "USA",
+        "550"
+      ],
+      "affichee": "Karl Malone",
+      "alias": [
+        "Malone"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-893",
+      "indices": [
+        "USA",
+        "546"
+      ],
+      "affichee": "Michael Jordan",
+      "alias": [
+        "Jordan"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-304",
+      "indices": [
+        "USA",
+        "517"
+      ],
+      "affichee": "John Stockton",
+      "alias": [
+        "Stockton"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-201939",
+      "indices": [
+        "USA",
+        "516"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-1449",
+      "indices": [
+        "USA",
+        "506"
+      ],
+      "affichee": "Larry Bird",
+      "alias": [
+        "Bird"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-201566",
+      "indices": [
+        "USA",
+        "501"
+      ],
+      "affichee": "Russell Westbrook",
+      "alias": [
+        "Westbrook"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-1938",
+      "indices": [
+        "ARG",
+        "481"
+      ],
+      "affichee": "Manu Ginobili",
+      "alias": [
+        "Ginobili"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-77141",
+      "indices": [
+        "USA",
+        "480"
+      ],
+      "affichee": "Dennis Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-1718",
+      "indices": [
+        "USA",
+        "476"
+      ],
+      "affichee": "Paul Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20-467",
+      "indices": [
+        "USA",
+        "450"
+      ],
+      "affichee": "Jason Kidd",
+      "alias": [
+        "Kidd"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

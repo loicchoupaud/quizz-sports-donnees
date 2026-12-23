@@ -640,6 +640,10 @@
             {
               "id": "records",
               "nom": "Records de carrière"
+            },
+            {
+              "id": "compositions-finales-nba",
+              "nom": "Compositions des finales"
             }
           ]
         },
@@ -869,6 +873,60 @@
       "sous_categorie": "palmares",
       "titre": "NBA - Champions depuis 1947",
       "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-compos-finales-1970",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "compositions-finales-nba",
+      "titre": "NBA - Compositions des finales 1970-1979",
+      "duree_secondes": 900
+    },
+    {
+      "id": "basket-nba-compos-finales-1980",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "compositions-finales-nba",
+      "titre": "NBA - Compositions des finales 1980-1989",
+      "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-compos-finales-1990",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "compositions-finales-nba",
+      "titre": "NBA - Compositions des finales 1990-1999",
+      "duree_secondes": 900
+    },
+    {
+      "id": "basket-nba-compos-finales-2000",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "compositions-finales-nba",
+      "titre": "NBA - Compositions des finales 2000-2009",
+      "duree_secondes": 900
+    },
+    {
+      "id": "basket-nba-compos-finales-2010",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "compositions-finales-nba",
+      "titre": "NBA - Compositions des finales 2010-2019",
+      "duree_secondes": 900
+    },
+    {
+      "id": "basket-nba-compos-finales-2020",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "compositions-finales-nba",
+      "titre": "NBA - Compositions des finales 2020-2026",
+      "duree_secondes": 900
     },
     {
       "id": "basket-nba-defenseur-annee",
@@ -1210,6 +1268,150 @@
       "categorie": "nba",
       "sous_categorie": "records",
       "titre": "NBA - Passes décisives (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-balles-perdues-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Balles perdues en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Contres en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-fautes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Fautes personnelles en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-interceptions-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Interceptions en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-lancers-francs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Lancers francs réussis en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-lancers-francs-tentes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Lancers francs tentés en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-matchs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Matchs joués en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-passes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Passes décisives en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-points-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Points en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-rebonds-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-rebonds-defensifs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds défensifs en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-rebonds-offensifs-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Rebonds offensifs en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-tirs-reussis-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs réussis en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-tirs-tentes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs tentés en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Paniers à 3 points en playoffs (top 20)",
+      "duree_secondes": 300
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-tentes-20",
+      "version": "2026-12-21",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "records",
+      "titre": "NBA - Tirs à 3 points tentés en playoffs (top 20)",
       "duree_secondes": 300
     },
     {

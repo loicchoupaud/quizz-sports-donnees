@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-playoffs-trois-points-20",
+  "titre": "NBA - Paniers à 3 points en playoffs (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont marqué le plus de paniers à 3 points dans l’histoire de la NBA (playoffs ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-playoffs-trois-points-20-201939",
+      "indices": [
+        "USA",
+        "650"
+      ],
+      "affichee": "Stephen Curry",
+      "alias": [
+        "Curry"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-202691",
+      "indices": [
+        "USA",
+        "501"
+      ],
+      "affichee": "Klay Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-2544",
+      "indices": [
+        "USA",
+        "497"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-201935",
+      "indices": [
+        "USA",
+        "472"
+      ],
+      "affichee": "James Harden",
+      "alias": [
+        "Harden"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-951",
+      "indices": [
+        "USA",
+        "385"
+      ],
+      "affichee": "Ray Allen",
+      "alias": [
+        "Allen"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-201142",
+      "indices": [
+        "USA",
+        "367"
+      ],
+      "affichee": "Kevin Durant",
+      "alias": [
+        "Durant"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-1938",
+      "indices": [
+        "ARG",
+        "324"
+      ],
+      "affichee": "Manu Ginobili",
+      "alias": [
+        "Ginobili"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-397",
+      "indices": [
+        "USA",
+        "320"
+      ],
+      "affichee": "Reggie Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-201980",
+      "indices": [
+        "USA",
+        "315"
+      ],
+      "affichee": "Danny Green",
+      "alias": [
+        "Green"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-1628369",
+      "indices": [
+        "USA",
+        "311"
+      ],
+      "affichee": "Jayson Tatum",
+      "alias": [
+        "Tatum"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-202331",
+      "indices": [
+        "USA",
+        "311"
+      ],
+      "affichee": "Paul George",
+      "alias": [
+        "George"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-2747",
+      "indices": [
+        "USA",
+        "294"
+      ],
+      "affichee": "JR Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-977",
+      "indices": [
+        "USA",
+        "292"
+      ],
+      "affichee": "Kobe Bryant",
+      "alias": [
+        "Bryant"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-965",
+      "indices": [
+        "USA",
+        "285"
+      ],
+      "affichee": "Derek Fisher",
+      "alias": [
+        "Fisher"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-1627759",
+      "indices": [
+        "USA",
+        "280"
+      ],
+      "affichee": "Jaylen Brown",
+      "alias": [
+        "Brown"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-1718",
+      "indices": [
+        "USA",
+        "276"
+      ],
+      "affichee": "Paul Pierce",
+      "alias": [
+        "Pierce"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-1497",
+      "indices": [
+        "USA",
+        "267"
+      ],
+      "affichee": "Chauncey Billups",
+      "alias": [
+        "Billups"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-109",
+      "indices": [
+        "USA",
+        "261"
+      ],
+      "affichee": "Robert Horry",
+      "alias": [
+        "Horry"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-2594",
+      "indices": [
+        "USA",
+        "254"
+      ],
+      "affichee": "Kyle Korver",
+      "alias": [
+        "Korver"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-trois-points-20-1628378",
+      "indices": [
+        "USA",
+        "250"
+      ],
+      "affichee": "Donovan Mitchell",
+      "alias": [
+        "Mitchell"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

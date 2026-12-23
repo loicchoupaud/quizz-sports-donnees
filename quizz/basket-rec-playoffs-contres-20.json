@@ -1,0 +1,242 @@
+{
+  "version": "2026-12-21",
+  "sport": "basket",
+  "categorie": "nba",
+  "id": "basket-rec-playoffs-contres-20",
+  "titre": "NBA - Contres en playoffs (top 20)",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "type_indice": "Pays, total",
+  "question": "Cite les 20 joueurs qui ont réalisé le plus de contres dans l’histoire de la NBA (playoffs ; ex æquo au dernier rang : tous les joueurs)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "NBA.com (records de tous les temps, via nba_api)",
+    "repli": null,
+    "recoupement": "Pays de sélection : Wikipédia EN (rubrique « Representing »), sinon pays NBA.com",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "basket-rec-playoffs-contres-20-1495",
+      "indices": [
+        "USA",
+        "568"
+      ],
+      "affichee": "Tim Duncan",
+      "alias": [
+        "Duncan"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-76003",
+      "indices": [
+        "USA",
+        "476"
+      ],
+      "affichee": "Kareem Abdul-Jabbar",
+      "alias": [
+        "Abdul-Jabbar"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-165",
+      "indices": [
+        "USA",
+        "472"
+      ],
+      "affichee": "Hakeem Olajuwon",
+      "alias": [
+        "Olajuwon"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-406",
+      "indices": [
+        "USA",
+        "459"
+      ],
+      "affichee": "Shaquille O'Neal",
+      "alias": [
+        "O'Neal"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-764",
+      "indices": [
+        "USA",
+        "312"
+      ],
+      "affichee": "David Robinson",
+      "alias": [
+        "Robinson"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-305",
+      "indices": [
+        "USA",
+        "309"
+      ],
+      "affichee": "Robert Parish",
+      "alias": [
+        "Parish"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-121",
+      "indices": [
+        "USA",
+        "303"
+      ],
+      "affichee": "Patrick Ewing",
+      "alias": [
+        "Ewing"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-201586",
+      "indices": [
+        "ESP",
+        "292"
+      ],
+      "affichee": "Serge Ibaka",
+      "alias": [
+        "Ibaka"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-2544",
+      "indices": [
+        "USA",
+        "287"
+      ],
+      "affichee": "LeBron James",
+      "alias": [
+        "James"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-1450",
+      "indices": [
+        "USA",
+        "281"
+      ],
+      "affichee": "Kevin McHale",
+      "alias": [
+        "McHale"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-87",
+      "indices": [
+        "COD",
+        "251"
+      ],
+      "affichee": "Dikembe Mutombo",
+      "alias": [
+        "Mutombo"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-1112",
+      "indices": [
+        "USA",
+        "250"
+      ],
+      "affichee": "Ben Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-2730",
+      "indices": [
+        "USA",
+        "248"
+      ],
+      "affichee": "Dwight Howard",
+      "alias": [
+        "Howard"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-201143",
+      "indices": [
+        "DOM",
+        "243"
+      ],
+      "affichee": "Al Horford",
+      "alias": [
+        "Horford"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-76681",
+      "indices": [
+        "USA",
+        "239"
+      ],
+      "affichee": "Julius Erving",
+      "alias": [
+        "Erving"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-2200",
+      "indices": [
+        "ESP",
+        "233"
+      ],
+      "affichee": "Pau Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-203110",
+      "indices": [
+        "USA",
+        "225"
+      ],
+      "affichee": "Draymond Green",
+      "alias": [
+        "Green"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-739",
+      "indices": [
+        "USA",
+        "225"
+      ],
+      "affichee": "Rasheed Wallace",
+      "alias": [
+        "Wallace"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-109",
+      "indices": [
+        "USA",
+        "225"
+      ],
+      "affichee": "Robert Horry",
+      "alias": [
+        "Horry"
+      ]
+    },
+    {
+      "id": "basket-rec-playoffs-contres-20-77175",
+      "indices": [
+        "USA",
+        "223"
+      ],
+      "affichee": "Caldwell Jones",
+      "alias": [
+        "Jones"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}
