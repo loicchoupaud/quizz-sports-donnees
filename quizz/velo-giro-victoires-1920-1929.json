@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21",
+  "version": "5a1e606bbfb9",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -10,11 +10,11 @@
   "type_indice": "Pays, victoires",
   "question": "Cite les coureurs qui ont gagné au moins une étape du Tour d’Italie de 1920 à 1929, avec leur nombre de victoires d’étape",
   "jusqu_a_edition": "1929",
-  "duree_secondes": 300,
+  "duree_secondes": 600,
   "source": {
     "nom": "Wikipédia FR (pages « Tour d’Italie AAAA »)",
     "repli": null,
-    "date_import": "2026-12-08"
+    "date_import": "2026-12-21"
   },
   "reponses": [
     {
@@ -43,7 +43,7 @@
       "id": "velo-giro-victoires-1920-1929-gaetano-belloni-ita",
       "indices": [
         "ITA",
-        "10 victoires"
+        "11 victoires"
       ],
       "affichee": "Gaetano Belloni",
       "alias": [
@@ -95,6 +95,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1920-1929-jean-alavoine-fra",
+      "indices": [
+        "FRA",
+        "3 victoires"
+      ],
+      "affichee": "Jean Alavoine",
+      "alias": [
+        "Alavoine"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1920-1929-alfredo-sivocci-ita",
       "indices": [
         "ITA",
@@ -114,17 +125,6 @@
       "affichee": "Luigi Annoni",
       "alias": [
         "Annoni"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1920-1929-jean-alavoine-fra",
-      "indices": [
-        "FRA",
-        "2 victoires"
-      ],
-      "affichee": "Jean Alavoine",
-      "alias": [
-        "Alavoine"
       ]
     },
     {
@@ -194,14 +194,14 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1920-1929-enrico-sala-fra",
+      "id": "velo-giro-victoires-1920-1929-marcel-buysse-bel",
       "indices": [
-        "FRA",
+        "BEL",
         "1 victoire"
       ],
-      "affichee": "Enrico Sala",
+      "affichee": "Marcel Buysse",
       "alias": [
-        "Sala"
+        "Buysse"
       ]
     },
     {
@@ -227,6 +227,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1920-1929-angelo-gremo-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Angelo Gremo",
+      "alias": [
+        "Gremo"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1920-1929-arturo-bresciani-ita",
       "indices": [
         "ITA",
@@ -235,6 +246,39 @@
       "affichee": "Arturo Bresciani",
       "alias": [
         "Bresciani"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1920-1929-emilio-petiva-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Emilio Petiva",
+      "alias": [
+        "Petiva"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1920-1929-enrico-sala-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Enrico Sala",
+      "alias": [
+        "Sala"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1920-1929-giovanni-rossignoli-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Giovanni Rossignoli",
+      "alias": [
+        "Rossignoli"
       ]
     },
     {
@@ -260,14 +304,15 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1920-1929-neuf-coureurs-classes-ex-quo-ugo-agostoni-jean-alavoine-gaetano-belloni-marcel-buysse-nicola-di-biase-angelo-gremo-giovanni-rossignoli-emilio-petiva-ita",
+      "id": "velo-giro-victoires-1920-1929-nicola-di-biase-ita",
       "indices": [
         "ITA",
         "1 victoire"
       ],
-      "affichee": "Neuf coureurs classés ex æquo : Ugo Agostoni , Jean Alavoine , Gaetano Belloni , Marcel Buysse , Nicola Di Biase , Angelo Gremo , Giovanni Rossignoli , Emilio Petiva",
+      "affichee": "Nicola Di Biase",
       "alias": [
-        "Petiva"
+        "Biase",
+        "Di Biase"
       ]
     },
     {
@@ -290,6 +335,17 @@
       "affichee": "Romolo Lazzaretti",
       "alias": [
         "Lazzaretti"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1920-1929-ugo-agostoni-ita",
+      "indices": [
+        "ITA",
+        "1 victoire"
+      ],
+      "affichee": "Ugo Agostoni",
+      "alias": [
+        "Agostoni"
       ]
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21",
+  "version": "835f76281728",
   "sport": "cyclisme",
   "type": "fixe",
   "tolerance_fautes": 0,
@@ -10,11 +10,11 @@
   "type_indice": "Pays, victoires",
   "question": "Cite les coureurs qui ont gagné au moins une étape du Tour d’Italie de 1910 à 1919, avec leur nombre de victoires d’étape",
   "jusqu_a_edition": "1919",
-  "duree_secondes": 600,
+  "duree_secondes": 300,
   "source": {
     "nom": "Wikipédia FR (pages « Tour d’Italie AAAA »)",
     "repli": null,
-    "date_import": "2026-12-08"
+    "date_import": "2026-12-21"
   },
   "reponses": [
     {
@@ -32,7 +32,7 @@
       "id": "velo-giro-victoires-1910-1919-carlo-galetti-ita",
       "indices": [
         "ITA",
-        "5 victoires"
+        "6 victoires"
       ],
       "affichee": "Carlo Galetti",
       "alias": [
@@ -62,6 +62,17 @@
       ]
     },
     {
+      "id": "velo-giro-victoires-1910-1919-vincenzo-borgarello-ita",
+      "indices": [
+        "ITA",
+        "4 victoires"
+      ],
+      "affichee": "Vincenzo Borgarello",
+      "alias": [
+        "Borgarello"
+      ]
+    },
+    {
       "id": "velo-giro-victoires-1910-1919-ezio-corlaita-ita",
       "indices": [
         "ITA",
@@ -81,6 +92,17 @@
       "affichee": "Giuseppe Santhià",
       "alias": [
         "Santhià"
+      ]
+    },
+    {
+      "id": "velo-giro-victoires-1910-1919-lauro-bordin-ita",
+      "indices": [
+        "ITA",
+        "3 victoires"
+      ],
+      "affichee": "Lauro Bordin",
+      "alias": [
+        "Bordin"
       ]
     },
     {
@@ -106,36 +128,25 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1910-1919-vincenzo-borgarello-legnano-ita",
-      "indices": [
-        "ITA",
-        "3 victoires"
-      ],
-      "affichee": "Vincenzo Borgarello (Legnano)",
-      "alias": [
-        "(Legnano)"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1910-1919-giovanni-micheletto-atala-ita",
+      "id": "velo-giro-victoires-1910-1919-ernesto-azzini-ita",
       "indices": [
         "ITA",
         "2 victoires"
       ],
-      "affichee": "Giovanni Micheletto (Atala)",
+      "affichee": "Ernesto Azzini",
       "alias": [
-        "(Atala)"
+        "Azzini"
       ]
     },
     {
-      "id": "velo-giro-victoires-1910-1919-lauro-bordin-ita",
+      "id": "velo-giro-victoires-1910-1919-giovanni-micheletto-ita",
       "indices": [
         "ITA",
         "2 victoires"
       ],
-      "affichee": "Lauro Bordin",
+      "affichee": "Giovanni Micheletto",
       "alias": [
-        "Bordin"
+        "Micheletto"
       ]
     },
     {
@@ -194,17 +205,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1910-1919-carlo-galetti-atala-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Carlo Galetti (Atala)",
-      "alias": [
-        "(Atala)"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1910-1919-clemente-canepari-ita",
       "indices": [
         "ITA",
@@ -224,28 +224,6 @@
       "affichee": "Dario Beni",
       "alias": [
         "Beni"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1910-1919-ernesto-azzini-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Ernesto Azzini",
-      "alias": [
-        "Azzini"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1910-1919-ernesto-azzini-legnano-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Ernesto Azzini (Legnano)",
-      "alias": [
-        "(Legnano)"
       ]
     },
     {
@@ -271,17 +249,6 @@
       ]
     },
     {
-      "id": "velo-giro-victoires-1910-1919-lauro-bordin-gerbi-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Lauro Bordin (Gerbi)",
-      "alias": [
-        "(Gerbi)"
-      ]
-    },
-    {
       "id": "velo-giro-victoires-1910-1919-luigi-lucotti-ita",
       "indices": [
         "ITA",
@@ -290,17 +257,6 @@
       "affichee": "Luigi Lucotti",
       "alias": [
         "Lucotti"
-      ]
-    },
-    {
-      "id": "velo-giro-victoires-1910-1919-vincenzo-borgarello-ita",
-      "indices": [
-        "ITA",
-        "1 victoire"
-      ],
-      "affichee": "Vincenzo Borgarello",
-      "alias": [
-        "Borgarello"
       ]
     },
     {
