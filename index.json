@@ -8,7 +8,7 @@
         {
           "id": "coupe-du-monde",
           "nom": "Coupe du monde",
-          "sous_titre": "Vainqueurs, hôtes, buteurs, France 98",
+          "sous_titre": "Vainqueurs, hôtes, buteurs, finales",
           "sous_categories": [
             {
               "id": "palmares",
@@ -21,41 +21,6 @@
             {
               "id": "compositions-finales",
               "nom": "Compositions des finales"
-            }
-          ]
-        },
-        {
-          "id": "ballon-dor",
-          "nom": "Ballon d’or et trophées",
-          "sous_titre": "Lauréats, classements, Soulier d’or, trophées",
-          "sous_categories": [
-            {
-              "id": "ballon-dor",
-              "nom": "Ballon d’or"
-            },
-            {
-              "id": "soulier-or",
-              "nom": "Soulier d’or"
-            },
-            {
-              "id": "ballon-dor-feminin",
-              "nom": "Ballon d’or féminin"
-            },
-            {
-              "id": "trophee-kopa",
-              "nom": "Trophée Kopa"
-            },
-            {
-              "id": "trophee-yachine",
-              "nom": "Trophée Yachine"
-            },
-            {
-              "id": "trophee-gerd-muller",
-              "nom": "Trophée Gerd Müller"
-            },
-            {
-              "id": "fifa-the-best",
-              "nom": "FIFA The Best"
             }
           ]
         },
@@ -97,6 +62,21 @@
             {
               "id": "palmares",
               "nom": "Palmarès et pays"
+            }
+          ]
+        },
+        {
+          "id": "france",
+          "nom": "France",
+          "sous_titre": "Équipe de France, Coupe de France",
+          "sous_categories": [
+            {
+              "id": "equipe-de-france",
+              "nom": "Équipe de France"
+            },
+            {
+              "id": "coupe-de-france",
+              "nom": "Coupe de France"
             }
           ]
         },
@@ -236,7 +216,7 @@
         {
           "id": "clubs",
           "nom": "Clubs",
-          "sous_titre": "Joueurs les plus capés, buteurs et transferts de chaque club, par pays",
+          "sous_titre": "Joueurs les plus capés et meilleurs buteurs, par pays",
           "sous_categories": [
             {
               "id": "clubs-france",
@@ -375,17 +355,37 @@
           ]
         },
         {
-          "id": "france",
-          "nom": "France",
-          "sous_titre": "Équipe de France, Coupe de France",
+          "id": "ballon-dor",
+          "nom": "Ballon d’or et trophées",
+          "sous_titre": "Lauréats, classements, Soulier d’or, trophées",
           "sous_categories": [
             {
-              "id": "equipe-de-france",
-              "nom": "Équipe de France"
+              "id": "ballon-dor",
+              "nom": "Ballon d’or"
             },
             {
-              "id": "coupe-de-france",
-              "nom": "Coupe de France"
+              "id": "soulier-or",
+              "nom": "Soulier d’or"
+            },
+            {
+              "id": "ballon-dor-feminin",
+              "nom": "Ballon d’or féminin"
+            },
+            {
+              "id": "trophee-kopa",
+              "nom": "Trophée Kopa"
+            },
+            {
+              "id": "trophee-yachine",
+              "nom": "Trophée Yachine"
+            },
+            {
+              "id": "trophee-gerd-muller",
+              "nom": "Trophée Gerd Müller"
+            },
+            {
+              "id": "fifa-the-best",
+              "nom": "FIFA The Best"
             }
           ]
         },
@@ -443,27 +443,69 @@
             },
             {
               "id": "tour-de-france",
-              "nom": "Tour de France"
+              "nom": "Tour de France",
+              "sous_categories": [
+                {
+                  "id": "tdf-palmares",
+                  "nom": "Palmarès"
+                },
+                {
+                  "id": "tdf-classement",
+                  "nom": "Classement général (top 10)"
+                },
+                {
+                  "id": "tdf-victoires",
+                  "nom": "Victoires d’étape"
+                },
+                {
+                  "id": "etapes-tdf",
+                  "nom": "Étapes année par année"
+                }
+              ]
             },
             {
               "id": "tour-d-italie",
-              "nom": "Tour d’Italie"
+              "nom": "Tour d’Italie",
+              "sous_categories": [
+                {
+                  "id": "giro-palmares",
+                  "nom": "Palmarès"
+                },
+                {
+                  "id": "giro-classement",
+                  "nom": "Classement général (top 10)"
+                },
+                {
+                  "id": "giro-victoires",
+                  "nom": "Victoires d’étape"
+                },
+                {
+                  "id": "etapes-giro",
+                  "nom": "Étapes année par année"
+                }
+              ]
             },
             {
               "id": "tour-d-espagne",
-              "nom": "Tour d’Espagne"
-            },
-            {
-              "id": "etapes-tdf",
-              "nom": "Étapes du Tour de France"
-            },
-            {
-              "id": "etapes-giro",
-              "nom": "Étapes du Tour d’Italie"
-            },
-            {
-              "id": "etapes-vuelta",
-              "nom": "Étapes du Tour d’Espagne"
+              "nom": "Tour d’Espagne",
+              "sous_categories": [
+                {
+                  "id": "vuelta-palmares",
+                  "nom": "Palmarès"
+                },
+                {
+                  "id": "vuelta-classement",
+                  "nom": "Classement général (top 10)"
+                },
+                {
+                  "id": "vuelta-victoires",
+                  "nom": "Victoires d’étape"
+                },
+                {
+                  "id": "etapes-vuelta",
+                  "nom": "Étapes année par année"
+                }
+              ]
             }
           ]
         },
@@ -643,7 +685,25 @@
             },
             {
               "id": "records",
-              "nom": "Records de carrière"
+              "nom": "Records",
+              "sous_categories": [
+                {
+                  "id": "records-top-20",
+                  "nom": "Carrière : top 20"
+                },
+                {
+                  "id": "records-top-100",
+                  "nom": "Carrière : top 100"
+                },
+                {
+                  "id": "records-playoffs",
+                  "nom": "Playoffs"
+                },
+                {
+                  "id": "records-saisons",
+                  "nom": "Saison par saison"
+                }
+              ]
             },
             {
               "id": "compositions-finales-nba",
@@ -746,20 +806,20 @@
   "quizz": [
     {
       "id": "basket-coupe-du-monde-fiba-podiums-1950-2023",
-      "version": "03e6cc07f4ac",
+      "version": "d5f54bb21da9",
       "sport": "basket",
       "categorie": "competitions-internationales",
       "sous_categorie": "coupe-du-monde-fiba",
-      "titre": "Coupe du monde - Podiums 1950-2023",
+      "titre": "Coupe du monde FIBA - Podiums 1950-2023",
       "duree_secondes": 300
     },
     {
       "id": "basket-coupe-du-monde-fiba-vainqueurs",
-      "version": "361cd1444acb",
+      "version": "6e73ac5a04aa",
       "sport": "basket",
       "categorie": "competitions-internationales",
       "sous_categorie": "coupe-du-monde-fiba",
-      "titre": "Coupe du monde - Vainqueurs",
+      "titre": "Coupe du monde FIBA - Vainqueurs",
       "duree_secondes": 300
     },
     {
@@ -827,20 +887,20 @@
     },
     {
       "id": "basket-jo-podiums-1936-2024",
-      "version": "3534d60efed7",
+      "version": "989302925740",
       "sport": "basket",
       "categorie": "competitions-internationales",
       "sous_categorie": "jeux-olympiques",
-      "titre": "JO - Podiums 1936-2024",
+      "titre": "Jeux olympiques - Podiums 1936-2024",
       "duree_secondes": 300
     },
     {
       "id": "basket-jo-vainqueurs",
-      "version": "355dbfb52cf4",
+      "version": "f88dc4885003",
       "sport": "basket",
       "categorie": "competitions-internationales",
       "sous_categorie": "jeux-olympiques",
-      "titre": "JO - Vainqueurs",
+      "titre": "Jeux olympiques - Vainqueurs",
       "duree_secondes": 300
     },
     {
@@ -1052,37 +1112,37 @@
     },
     {
       "id": "basket-nba-matchs-60-points",
-      "version": "3aa436246d4e",
+      "version": "52276cf3dbc7",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-saisons",
       "titre": "NBA - Matchs à 60 points et plus",
       "duree_secondes": 600
     },
     {
       "id": "basket-nba-meneur-passes",
-      "version": "1763d7281959",
+      "version": "24c649cf47aa",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-saisons",
       "titre": "NBA - Meilleur passeur de chaque saison",
       "duree_secondes": 600
     },
     {
       "id": "basket-nba-meneur-points",
-      "version": "d749ec4ae0d1",
+      "version": "1bce563a5cb3",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-saisons",
       "titre": "NBA - Meilleur marqueur de chaque saison",
       "duree_secondes": 600
     },
     {
       "id": "basket-nba-meneur-rebonds",
-      "version": "9ed36c9eb976",
+      "version": "317b640d9858",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-saisons",
       "titre": "NBA - Meilleur rebondeur de chaque saison",
       "duree_secondes": 600
     },
@@ -1133,487 +1193,487 @@
     },
     {
       "id": "basket-rec-adresse-100",
-      "version": "63940a9a4345",
+      "version": "39f6b29ddeb8",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Adresse aux tirs (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-adresse-20",
-      "version": "c9d645242038",
+      "version": "2433c1d08093",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Adresse aux tirs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-adresse-lancers-francs-100",
-      "version": "5f0ecebea63a",
+      "version": "b06a205fbe9c",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Adresse aux lancers francs (top 100)",
       "duree_secondes": 1500
     },
     {
       "id": "basket-rec-adresse-lancers-francs-20",
-      "version": "fc06d8258ed2",
+      "version": "136edebe931f",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Adresse aux lancers francs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-adresse-trois-points-100",
-      "version": "2c43d5034c7f",
+      "version": "7ca8da77da76",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Adresse à 3 points (top 100)",
       "duree_secondes": 1500
     },
     {
       "id": "basket-rec-adresse-trois-points-20",
-      "version": "d34f1227435b",
+      "version": "dbf82678389c",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Adresse à 3 points (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-balles-perdues-100",
-      "version": "ec9fdde81200",
+      "version": "cbf133ebf55a",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Balles perdues (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-balles-perdues-20",
-      "version": "e99cb604574d",
+      "version": "a519a0d2f44d",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Balles perdues (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-contres-100",
-      "version": "34446d196036",
+      "version": "2828d57d875b",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Contres (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-contres-20",
-      "version": "2de926892f34",
+      "version": "7afa16334815",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Contres (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-fautes-100",
-      "version": "ee8ef9f465d6",
+      "version": "1556ddcc7709",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Fautes personnelles (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-fautes-20",
-      "version": "377806e55363",
+      "version": "0b635f5f6e82",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Fautes personnelles (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-interceptions-100",
-      "version": "895a63a76797",
+      "version": "357a72752213",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Interceptions (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-interceptions-20",
-      "version": "503aaf43cdb5",
+      "version": "01bd23672270",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Interceptions (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-lancers-francs-100",
-      "version": "0955b717981f",
+      "version": "b55b001d6ee4",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Lancers francs réussis (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-lancers-francs-20",
-      "version": "41b16ff6e05a",
+      "version": "2863193ed4b5",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Lancers francs réussis (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-lancers-francs-tentes-100",
-      "version": "ac0ba3afca95",
+      "version": "2958321fbb61",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Lancers francs tentés (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-lancers-francs-tentes-20",
-      "version": "3ddbc4da32d0",
+      "version": "47de1b55ff81",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Lancers francs tentés (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-matchs-100",
-      "version": "9f2cb885b7ee",
+      "version": "e75503882fdd",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Matchs joués (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-matchs-20",
-      "version": "c506ce9a2077",
+      "version": "782f5939da99",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Matchs joués (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-passes-100",
-      "version": "128e5a19f28d",
+      "version": "56da86bf4c30",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Passes décisives (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-passes-20",
-      "version": "1cd1947629d1",
+      "version": "07bad0b576a7",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Passes décisives (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-balles-perdues-20",
-      "version": "e0ab0140e23f",
+      "version": "96024f20de66",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Balles perdues en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-contres-20",
-      "version": "39baaf2f2985",
+      "version": "db6fc98225fc",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Contres en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-fautes-20",
-      "version": "5249e28dc5ba",
+      "version": "973cfa4bfee4",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Fautes personnelles en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-interceptions-20",
-      "version": "55f4221ec1ba",
+      "version": "362ee59bbe5a",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Interceptions en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-lancers-francs-20",
-      "version": "d69efadff9cb",
+      "version": "9ee10c90de13",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Lancers francs réussis en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-lancers-francs-tentes-20",
-      "version": "52aa3ac35d3c",
+      "version": "83fbbad27d51",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Lancers francs tentés en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-matchs-20",
-      "version": "fe23eddeea49",
+      "version": "99cf431aa859",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Matchs joués en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-passes-20",
-      "version": "90f7456f4450",
+      "version": "64aa8600efff",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Passes décisives en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-points-20",
-      "version": "0c9139ece3f2",
+      "version": "bd99af479bf2",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Points en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-rebonds-20",
-      "version": "818076df77da",
+      "version": "ebb4d0c32773",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Rebonds en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-rebonds-defensifs-20",
-      "version": "373c0c89605c",
+      "version": "ff3f6a3f7c25",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Rebonds défensifs en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-rebonds-offensifs-20",
-      "version": "beef2208528f",
+      "version": "e97b583c123f",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Rebonds offensifs en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-tirs-reussis-20",
-      "version": "d34d42b2e8f6",
+      "version": "4042701b9d4d",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Tirs réussis en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-tirs-tentes-20",
-      "version": "26b814e7384b",
+      "version": "753d64a50436",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Tirs tentés en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-trois-points-20",
-      "version": "16b29610812e",
+      "version": "3ebc55d33f59",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Paniers à 3 points en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-playoffs-trois-points-tentes-20",
-      "version": "124b597df60f",
+      "version": "d4ad32b889bc",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-playoffs",
       "titre": "NBA - Tirs à 3 points tentés en playoffs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-points-100",
-      "version": "ffabbe53f84d",
+      "version": "88cb968b22ec",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Points (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-points-20",
-      "version": "5041c934413a",
+      "version": "c3ed541c8bba",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Points (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-rebonds-100",
-      "version": "be2e4beda218",
+      "version": "df61eb8d28da",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Rebonds (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-rebonds-20",
-      "version": "4fc35e975f2d",
+      "version": "a855b5e1e51a",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Rebonds (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-rebonds-defensifs-100",
-      "version": "71aae4c2bd93",
+      "version": "c0c41cfb1ce3",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Rebonds défensifs (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-rebonds-defensifs-20",
-      "version": "2fe74e5e57c4",
+      "version": "816a450ec7c9",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Rebonds défensifs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-rebonds-offensifs-100",
-      "version": "d37b5fb41cb8",
+      "version": "eea275f313e1",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Rebonds offensifs (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-rebonds-offensifs-20",
-      "version": "e605e1ba6f6d",
+      "version": "0d35cf3d9453",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Rebonds offensifs (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-tirs-reussis-100",
-      "version": "06143e753ee5",
+      "version": "241f70a112a1",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Tirs réussis (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-tirs-reussis-20",
-      "version": "ca4af68e42b1",
+      "version": "99537861aaa8",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Tirs réussis (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-tirs-tentes-100",
-      "version": "babbbcd68d6f",
+      "version": "6853c1c3a52b",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Tirs tentés (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-tirs-tentes-20",
-      "version": "cc85722ab6cd",
+      "version": "8c3935c9639a",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Tirs tentés (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-trois-points-100",
-      "version": "b8640206a858",
+      "version": "09b6aab39224",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Paniers à 3 points (top 100)",
       "duree_secondes": 1500
     },
     {
       "id": "basket-rec-trois-points-20",
-      "version": "19bea9e0969a",
+      "version": "a29f27370fce",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Paniers à 3 points (top 20)",
       "duree_secondes": 300
     },
     {
       "id": "basket-rec-trois-points-tentes-100",
-      "version": "86eb397d1758",
+      "version": "274926fad00c",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-100",
       "titre": "NBA - Tirs à 3 points tentés (top 100)",
       "duree_secondes": 1200
     },
     {
       "id": "basket-rec-trois-points-tentes-20",
-      "version": "8814d0c75fbe",
+      "version": "335bc78d1daa",
       "sport": "basket",
       "categorie": "nba",
-      "sous_categorie": "records",
+      "sous_categorie": "records-top-20",
       "titre": "NBA - Tirs à 3 points tentés (top 20)",
       "duree_secondes": 300
     },
@@ -3266,10 +3326,10 @@
     },
     {
       "id": "foot-l1-entraineurs-champions",
-      "version": "061bb579e090",
+      "version": "439ee98cf54c",
       "sport": "football",
       "categorie": "ligue-1",
-      "sous_categorie": "palmares",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Ligue 1 - Entraîneur champion de chaque saison",
       "duree_secondes": 900
     },
@@ -3383,10 +3443,10 @@
     },
     {
       "id": "foot-ldc-entraineurs",
-      "version": "02ccbf964bf0",
+      "version": "bbe7d5397435",
       "sport": "football",
       "categorie": "ligue-des-champions",
-      "sous_categorie": "palmares",
+      "sous_categorie": "joueurs-buteurs",
       "titre": "Ligue des champions - Entraîneurs vainqueurs",
       "duree_secondes": 600
     },
@@ -5255,289 +5315,289 @@
     },
     {
       "id": "velo-giro-classement-1909-1919",
-      "version": "fd26484490b3",
+      "version": "a7eadd936ed6",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1909-1919",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-1920-1929",
-      "version": "f2333058f2e9",
+      "version": "63bad829d935",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1920-1929",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-1930-1939",
-      "version": "98e8d8852f46",
+      "version": "c32b4c6138ab",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1930-1939",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-1940-1949",
-      "version": "a6f186e2592f",
+      "version": "cab5884f67e0",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1940-1949",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-1950-1959",
-      "version": "05144650f981",
+      "version": "8096cfbbe4c5",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1950-1959",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-1960-1969",
-      "version": "fc59234b93c3",
+      "version": "8f92930669f9",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1960-1969",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-1970-1979",
-      "version": "06a6366fbe27",
+      "version": "6c836dcdc8dd",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1970-1979",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-1980-1989",
-      "version": "f38453176467",
+      "version": "da013d93a429",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1980-1989",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-1990-1999",
-      "version": "9fe7f7f8514c",
+      "version": "2c9f56478c7e",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 1990-1999",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-2000-2009",
-      "version": "cf923d69bebd",
+      "version": "b2a38fa63450",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 2000-2009",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-2010-2019",
-      "version": "d3d3cf26c755",
+      "version": "c6e19be68d72",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 2010-2019",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-classement-2020-2026",
-      "version": "96d8f433f84c",
+      "version": "c7c59ac9de35",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-classement",
       "titre": "Tour d’Italie - Top 10 du classement général 2020-2026",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-maillots-1933-1959",
-      "version": "b13b7a54130f",
+      "version": "bbcd1129a96d",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-palmares",
       "titre": "Tour d’Italie - Classements annexes 1933-1959",
       "duree_secondes": 300
     },
     {
       "id": "velo-giro-maillots-1960-1979",
-      "version": "f09bb2bd8f9b",
+      "version": "1cc353f79d60",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-palmares",
       "titre": "Tour d’Italie - Classements annexes 1960-1979",
       "duree_secondes": 300
     },
     {
       "id": "velo-giro-maillots-1980-1999",
-      "version": "95cafef20537",
+      "version": "140eaabad2f6",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-palmares",
       "titre": "Tour d’Italie - Classements annexes 1980-1999",
       "duree_secondes": 600
     },
     {
       "id": "velo-giro-maillots-2000-2026",
-      "version": "fad70fef614e",
+      "version": "83c68de8bf34",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-palmares",
       "titre": "Tour d’Italie - Classements annexes 2000-2026",
       "duree_secondes": 600
     },
     {
       "id": "velo-giro-pays-vainqueurs",
-      "version": "502a632144cd",
+      "version": "ab25d94a9d46",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-palmares",
       "titre": "Tour d’Italie - Pays des vainqueurs",
       "duree_secondes": 300
     },
     {
       "id": "velo-giro-vainqueurs-1909-1959",
-      "version": "b09cb61446bf",
+      "version": "426fad68d326",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-palmares",
       "titre": "Tour d’Italie - Vainqueurs 1909-1959",
       "duree_secondes": 300
     },
     {
       "id": "velo-giro-vainqueurs-1960-1999",
-      "version": "7f876c5b08af",
+      "version": "d0389461de83",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-palmares",
       "titre": "Tour d’Italie - Vainqueurs 1960-1999",
       "duree_secondes": 600
     },
     {
       "id": "velo-giro-vainqueurs-2000-2026",
-      "version": "f282a250a58d",
+      "version": "0c381f558557",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-palmares",
       "titre": "Tour d’Italie - Vainqueurs 2000-2026",
       "duree_secondes": 300
     },
     {
       "id": "velo-giro-victoires-1910-1919",
-      "version": "835f76281728",
+      "version": "c8a3c3f289ac",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1910-1919",
       "duree_secondes": 300
     },
     {
       "id": "velo-giro-victoires-1920-1929",
-      "version": "5a1e606bbfb9",
+      "version": "e88d2cebd1e6",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1920-1929",
       "duree_secondes": 600
     },
     {
       "id": "velo-giro-victoires-1930-1939",
-      "version": "d72f61425b28",
+      "version": "2a15db4cc07a",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1930-1939",
       "duree_secondes": 600
     },
     {
       "id": "velo-giro-victoires-1940-1949",
-      "version": "ef4d8cff003b",
+      "version": "966953d88405",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1940-1949",
       "duree_secondes": 600
     },
     {
       "id": "velo-giro-victoires-1950-1959",
-      "version": "ae023fa17419",
+      "version": "45fdebc3fce0",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1950-1959",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-victoires-1960-1969",
-      "version": "44cc99f8ae1d",
+      "version": "8f492c322a6b",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1960-1969",
       "duree_secondes": 1500
     },
     {
       "id": "velo-giro-victoires-1970-1979",
-      "version": "8b5cf6adc8dd",
+      "version": "23fd48ffe6e0",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1970-1979",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-victoires-1980-1989",
-      "version": "86b921dabc2c",
+      "version": "42178cd313d4",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1980-1989",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-victoires-1990-1999",
-      "version": "0c872d884cc0",
+      "version": "5ce87096fed9",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 1990-1999",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-victoires-2000-2009",
-      "version": "91a87a6d56db",
+      "version": "0e3d5fc794ec",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 2000-2009",
       "duree_secondes": 1200
     },
     {
       "id": "velo-giro-victoires-2010-2019",
-      "version": "38e688be3340",
+      "version": "8b3e65e24368",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 2010-2019",
       "duree_secondes": 1500
     },
     {
       "id": "velo-giro-victoires-2020-2026",
-      "version": "466aefb763ec",
+      "version": "2fd227eb75db",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-italie",
+      "sous_categorie": "giro-victoires",
       "titre": "Tour d’Italie - Victoires d’étape 2020-2026",
       "duree_secondes": 1200
     },
@@ -6497,289 +6557,289 @@
     },
     {
       "id": "velo-tdf-classement-1903-1909",
-      "version": "71f11d5321e0",
+      "version": "3bfddcc60c6e",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1903-1909",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-1910-1919",
-      "version": "47a6ffe2d7e9",
+      "version": "5271f440d7ce",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1910-1919",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-1920-1929",
-      "version": "0c51b2954fd7",
+      "version": "7ace59ef604a",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1920-1929",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-1930-1939",
-      "version": "5636933ae67d",
+      "version": "1eb22f89d72b",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1930-1939",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-1940-1959",
-      "version": "c4c671bfeffd",
+      "version": "552a8d652a86",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1940-1959",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-1960-1969",
-      "version": "4f939a712f58",
+      "version": "d02fa52d428d",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1960-1969",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-1970-1979",
-      "version": "1613aca6e750",
+      "version": "fcb81211bef0",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1970-1979",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-1980-1989",
-      "version": "2e7a9a772cf9",
+      "version": "b599d37620c1",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1980-1989",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-1990-1999",
-      "version": "ebfe86e12579",
+      "version": "d343830d0065",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 1990-1999",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-2000-2009",
-      "version": "cae9fed0851b",
+      "version": "6805b539cff0",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 2000-2009",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-2010-2019",
-      "version": "aaf7377d0312",
+      "version": "3aabb8a75058",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 2010-2019",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-classement-2020-2026",
-      "version": "40f4d5455636",
+      "version": "f80d4853da31",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-classement",
       "titre": "Tour de France - Top 10 du classement général 2020-2026",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-maillots-1933-1959",
-      "version": "3fb50a0b1782",
+      "version": "c4085aa857ab",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-palmares",
       "titre": "Tour de France - Classements annexes 1933-1959",
       "duree_secondes": 300
     },
     {
       "id": "velo-tdf-maillots-1960-1979",
-      "version": "f8f12086695d",
+      "version": "b32c7b4afbe4",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-palmares",
       "titre": "Tour de France - Classements annexes 1960-1979",
       "duree_secondes": 600
     },
     {
       "id": "velo-tdf-maillots-1980-1999",
-      "version": "e53050c9c79d",
+      "version": "ed4c23389b47",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-palmares",
       "titre": "Tour de France - Classements annexes 1980-1999",
       "duree_secondes": 600
     },
     {
       "id": "velo-tdf-maillots-2000-2026",
-      "version": "ef6fea8191dc",
+      "version": "c709a0e1f0f3",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-palmares",
       "titre": "Tour de France - Classements annexes 2000-2026",
       "duree_secondes": 900
     },
     {
       "id": "velo-tdf-pays-vainqueurs",
-      "version": "81192983dbf5",
+      "version": "93e9c72e936c",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-palmares",
       "titre": "Tour de France - Pays des vainqueurs",
       "duree_secondes": 300
     },
     {
       "id": "velo-tdf-vainqueurs-1903-1959",
-      "version": "4cc299fa39cf",
+      "version": "7d377323db79",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-palmares",
       "titre": "Tour de France - Vainqueurs 1903-1959",
       "duree_secondes": 600
     },
     {
       "id": "velo-tdf-vainqueurs-1960-1999",
-      "version": "ca2e05573377",
+      "version": "522bc7cddcab",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-palmares",
       "titre": "Tour de France - Vainqueurs 1960-1999",
       "duree_secondes": 300
     },
     {
       "id": "velo-tdf-vainqueurs-2000-2026",
-      "version": "89822bf9dca2",
+      "version": "aa4af372996e",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-palmares",
       "titre": "Tour de France - Vainqueurs 2000-2026",
       "duree_secondes": 300
     },
     {
       "id": "velo-tdf-victoires-1903-1909",
-      "version": "81bdfc44eb2b",
+      "version": "6c3750f6da02",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1903-1909",
       "duree_secondes": 300
     },
     {
       "id": "velo-tdf-victoires-1910-1919",
-      "version": "426c430a1ad3",
+      "version": "b62cdee42df4",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1910-1919",
       "duree_secondes": 600
     },
     {
       "id": "velo-tdf-victoires-1920-1929",
-      "version": "39f6c812caf4",
+      "version": "ff1a7b0172ae",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1920-1929",
       "duree_secondes": 900
     },
     {
       "id": "velo-tdf-victoires-1930-1939",
-      "version": "caba47d86560",
+      "version": "368f099f7fc4",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1930-1939",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-victoires-1940-1959",
-      "version": "af9afdb8f884",
+      "version": "354f60d9f0d6",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1940-1959",
       "duree_secondes": 1800
     },
     {
       "id": "velo-tdf-victoires-1960-1969",
-      "version": "e60673fea4da",
+      "version": "c89b900cb962",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1960-1969",
       "duree_secondes": 1500
     },
     {
       "id": "velo-tdf-victoires-1970-1979",
-      "version": "bbe03502bebd",
+      "version": "7a0565b07f9a",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1970-1979",
       "duree_secondes": 1500
     },
     {
       "id": "velo-tdf-victoires-1980-1989",
-      "version": "c7183423392b",
+      "version": "4468a1b7f75f",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1980-1989",
       "duree_secondes": 1800
     },
     {
       "id": "velo-tdf-victoires-1990-1999",
-      "version": "341e950e2d4d",
+      "version": "ee1ffa455033",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 1990-1999",
       "duree_secondes": 1500
     },
     {
       "id": "velo-tdf-victoires-2000-2009",
-      "version": "92744308a544",
+      "version": "c27e408b45dd",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 2000-2009",
       "duree_secondes": 1500
     },
     {
       "id": "velo-tdf-victoires-2010-2019",
-      "version": "a8cbc6632297",
+      "version": "ff90090a0154",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 2010-2019",
       "duree_secondes": 1200
     },
     {
       "id": "velo-tdf-victoires-2020-2026",
-      "version": "eaccfc2edb66",
+      "version": "4794ac88918a",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-de-france",
+      "sous_categorie": "tdf-victoires",
       "titre": "Tour de France - Victoires d’étape 2020-2026",
       "duree_secondes": 900
     },
@@ -7595,235 +7655,235 @@
     },
     {
       "id": "velo-vuelta-classement-1935-1949",
-      "version": "7b722cd731b9",
+      "version": "3a5cac69d435",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 1935-1949",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-classement-1950-1959",
-      "version": "1b264fd08267",
+      "version": "0bc30a7e27f6",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 1950-1959",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-classement-1960-1969",
-      "version": "57bbbca97c6a",
+      "version": "0d085a5ac8bd",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 1960-1969",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-classement-1970-1979",
-      "version": "a8a82bc33e7f",
+      "version": "cca8969e1322",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 1970-1979",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-classement-1980-1989",
-      "version": "c4f9513ebeb3",
+      "version": "a0c831a7a74f",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 1980-1989",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-classement-1990-1999",
-      "version": "80de2875cb30",
+      "version": "2289cd2afdf2",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 1990-1999",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-classement-2000-2009",
-      "version": "55318043e3d9",
+      "version": "ded4022424d2",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 2000-2009",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-classement-2010-2019",
-      "version": "7a808504dfe1",
+      "version": "2aba770ca973",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 2010-2019",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-classement-2020-2026",
-      "version": "861562c5dcc7",
+      "version": "1532c5ddffa4",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-classement",
       "titre": "Tour d’Espagne - Top 10 du classement général 2020-2026",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-maillots-1935-1959",
-      "version": "acf92d650b1e",
+      "version": "c4b8cc738182",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-palmares",
       "titre": "Tour d’Espagne - Classements annexes 1935-1959",
       "duree_secondes": 300
     },
     {
       "id": "velo-vuelta-maillots-1960-1979",
-      "version": "40a90afe3fa0",
+      "version": "412aa53aa3ec",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-palmares",
       "titre": "Tour d’Espagne - Classements annexes 1960-1979",
       "duree_secondes": 600
     },
     {
       "id": "velo-vuelta-maillots-1980-1999",
-      "version": "77df84575461",
+      "version": "4d614f8a0fb3",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-palmares",
       "titre": "Tour d’Espagne - Classements annexes 1980-1999",
       "duree_secondes": 300
     },
     {
       "id": "velo-vuelta-maillots-2000-2026",
-      "version": "1e27b287db20",
+      "version": "368458016f24",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-palmares",
       "titre": "Tour d’Espagne - Classements annexes 2000-2026",
       "duree_secondes": 600
     },
     {
       "id": "velo-vuelta-pays-vainqueurs",
-      "version": "bea68d0f1752",
+      "version": "d5e7cc80280b",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-palmares",
       "titre": "Tour d’Espagne - Pays des vainqueurs",
       "duree_secondes": 300
     },
     {
       "id": "velo-vuelta-vainqueurs-1935-1959",
-      "version": "5cef30caf1e4",
+      "version": "14625beeddb0",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-palmares",
       "titre": "Tour d’Espagne - Vainqueurs 1935-1959",
       "duree_secondes": 300
     },
     {
       "id": "velo-vuelta-vainqueurs-1960-1999",
-      "version": "0b80934d00cd",
+      "version": "b7cce4afced0",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-palmares",
       "titre": "Tour d’Espagne - Vainqueurs 1960-1999",
       "duree_secondes": 600
     },
     {
       "id": "velo-vuelta-vainqueurs-2000-2026",
-      "version": "4607c889ae9a",
+      "version": "2e679c4bc9e0",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-palmares",
       "titre": "Tour d’Espagne - Vainqueurs 2000-2026",
       "duree_secondes": 300
     },
     {
       "id": "velo-vuelta-victoires-1935-1949",
-      "version": "976f6289650a",
+      "version": "020e1944ec27",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 1935-1949",
       "duree_secondes": 900
     },
     {
       "id": "velo-vuelta-victoires-1950-1959",
-      "version": "3aa4aff09c2a",
+      "version": "8f38dfad44a2",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 1950-1959",
       "duree_secondes": 900
     },
     {
       "id": "velo-vuelta-victoires-1960-1969",
-      "version": "a81ac40ef6d2",
+      "version": "08524112c7a4",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 1960-1969",
       "duree_secondes": 1200
     },
     {
       "id": "velo-vuelta-victoires-1970-1979",
-      "version": "d0bfac33b5fe",
+      "version": "681f0836f0fc",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 1970-1979",
       "duree_secondes": 1500
     },
     {
       "id": "velo-vuelta-victoires-1980-1989",
-      "version": "367f0eb7fb55",
+      "version": "119995092c5e",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 1980-1989",
       "duree_secondes": 1800
     },
     {
       "id": "velo-vuelta-victoires-1990-1999",
-      "version": "67fb42f24bd3",
+      "version": "546394801348",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 1990-1999",
       "duree_secondes": 1500
     },
     {
       "id": "velo-vuelta-victoires-2000-2009",
-      "version": "62073ac46a00",
+      "version": "afdf07490ca1",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 2000-2009",
       "duree_secondes": 1500
     },
     {
       "id": "velo-vuelta-victoires-2010-2019",
-      "version": "79f772c20d2c",
+      "version": "f757cb67d11c",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 2010-2019",
       "duree_secondes": 1800
     },
     {
       "id": "velo-vuelta-victoires-2020-2026",
-      "version": "395bd074ee73",
+      "version": "5981fb453e77",
       "sport": "cyclisme",
       "categorie": "grands-tours",
-      "sous_categorie": "tour-d-espagne",
+      "sous_categorie": "vuelta-victoires",
       "titre": "Tour d’Espagne - Victoires d’étape 2020-2026",
       "duree_secondes": 900
     },
