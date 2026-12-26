@@ -1,0 +1,974 @@
+{
+  "version": "d4c227b1172f",
+  "sport": "football",
+  "categorie": "bundesliga",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-dfb-pokal-vainqueurs",
+  "titre": "Coupe d’Allemagne - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les clubs vainqueurs de la Coupe d’Allemagne, édition par édition",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR (année par année)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "dfb-pokal1935",
+      "indices": [
+        "1935"
+      ],
+      "affichee": "1. FC Nuremberg",
+      "alias": [
+        "Nuremberg",
+        "Nürnberg",
+        "1. FC Nürnberg"
+      ]
+    },
+    {
+      "id": "dfb-pokal1936",
+      "indices": [
+        "1936"
+      ],
+      "affichee": "VfB Leipzig",
+      "alias": []
+    },
+    {
+      "id": "dfb-pokal1937",
+      "indices": [
+        "1937"
+      ],
+      "affichee": "Schalke 04",
+      "alias": [
+        "Schalke",
+        "FC Schalke 04"
+      ]
+    },
+    {
+      "id": "dfb-pokal1938",
+      "indices": [
+        "1938"
+      ],
+      "affichee": "Rapid Vienne",
+      "alias": [
+        "Rapid Wien"
+      ]
+    },
+    {
+      "id": "dfb-pokal1939",
+      "indices": [
+        "1939"
+      ],
+      "affichee": "1. FC Nuremberg",
+      "alias": [
+        "Nuremberg",
+        "Nürnberg",
+        "1. FC Nürnberg"
+      ]
+    },
+    {
+      "id": "dfb-pokal1940",
+      "indices": [
+        "1940"
+      ],
+      "affichee": "Dresdner SC",
+      "alias": [
+        "Dresde",
+        "Dresden"
+      ]
+    },
+    {
+      "id": "dfb-pokal1941",
+      "indices": [
+        "1941"
+      ],
+      "affichee": "Dresdner SC",
+      "alias": [
+        "Dresde",
+        "Dresden"
+      ]
+    },
+    {
+      "id": "dfb-pokal1942",
+      "indices": [
+        "1942"
+      ],
+      "affichee": "TSV 1860 Munich",
+      "alias": [
+        "1860 Munich"
+      ]
+    },
+    {
+      "id": "dfb-pokal1943",
+      "indices": [
+        "1943"
+      ],
+      "affichee": "FC Vienna",
+      "alias": [
+        "First Vienna",
+        "First Vienna FC 1894"
+      ]
+    },
+    {
+      "id": "dfb-pokal1953",
+      "indices": [
+        "1953"
+      ],
+      "affichee": "Rot-Weiss Essen",
+      "alias": [
+        "RW Essen"
+      ]
+    },
+    {
+      "id": "dfb-pokal1954",
+      "indices": [
+        "1954"
+      ],
+      "affichee": "VfB Stuttgart",
+      "alias": [
+        "Stuttgart"
+      ]
+    },
+    {
+      "id": "dfb-pokal1955",
+      "indices": [
+        "1955"
+      ],
+      "affichee": "Karlsruher SC",
+      "alias": [
+        "Karlsruhe"
+      ]
+    },
+    {
+      "id": "dfb-pokal1956",
+      "indices": [
+        "1956"
+      ],
+      "affichee": "Karlsruher SC",
+      "alias": [
+        "Karlsruhe"
+      ]
+    },
+    {
+      "id": "dfb-pokal1957",
+      "indices": [
+        "1957"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1958",
+      "indices": [
+        "1958"
+      ],
+      "affichee": "VfB Stuttgart",
+      "alias": [
+        "Stuttgart"
+      ]
+    },
+    {
+      "id": "dfb-pokal1959",
+      "indices": [
+        "1959"
+      ],
+      "affichee": "Schwarz-Weiss Essen",
+      "alias": []
+    },
+    {
+      "id": "dfb-pokal1960",
+      "indices": [
+        "1960"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Mönchengladbach",
+        "Gladbach",
+        "Borussia M'gladbach"
+      ]
+    },
+    {
+      "id": "dfb-pokal1961",
+      "indices": [
+        "1961"
+      ],
+      "affichee": "Werder Brême",
+      "alias": [
+        "Werder Bremen",
+        "SV Werder Bremen"
+      ]
+    },
+    {
+      "id": "dfb-pokal1962",
+      "indices": [
+        "1962"
+      ],
+      "affichee": "1. FC Nuremberg",
+      "alias": [
+        "Nuremberg",
+        "Nürnberg",
+        "1. FC Nürnberg"
+      ]
+    },
+    {
+      "id": "dfb-pokal1963",
+      "indices": [
+        "1963"
+      ],
+      "affichee": "Hambourg SV",
+      "alias": [
+        "Hambourg",
+        "Hamburg",
+        "Hamburger SV",
+        "HSV"
+      ]
+    },
+    {
+      "id": "dfb-pokal1964",
+      "indices": [
+        "1964"
+      ],
+      "affichee": "TSV 1860 Munich",
+      "alias": [
+        "1860 Munich"
+      ]
+    },
+    {
+      "id": "dfb-pokal1965",
+      "indices": [
+        "1965"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "dfb-pokal1966",
+      "indices": [
+        "1966"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1967",
+      "indices": [
+        "1967"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1968",
+      "indices": [
+        "1968"
+      ],
+      "affichee": "1. FC Cologne",
+      "alias": [
+        "Cologne",
+        "Köln",
+        "1. FC Köln"
+      ]
+    },
+    {
+      "id": "dfb-pokal1969",
+      "indices": [
+        "1969"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1970",
+      "indices": [
+        "1970"
+      ],
+      "affichee": "Kickers Offenbach",
+      "alias": [
+        "Offenbach"
+      ]
+    },
+    {
+      "id": "dfb-pokal1971",
+      "indices": [
+        "1971"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1972",
+      "indices": [
+        "1972"
+      ],
+      "affichee": "Schalke 04",
+      "alias": [
+        "Schalke",
+        "FC Schalke 04"
+      ]
+    },
+    {
+      "id": "dfb-pokal1973",
+      "indices": [
+        "1973"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Mönchengladbach",
+        "Gladbach",
+        "Borussia M'gladbach"
+      ]
+    },
+    {
+      "id": "dfb-pokal1974",
+      "indices": [
+        "1974"
+      ],
+      "affichee": "Eintracht Francfort",
+      "alias": [
+        "Francfort",
+        "Eintracht Frankfurt",
+        "Frankfurt"
+      ]
+    },
+    {
+      "id": "dfb-pokal1975",
+      "indices": [
+        "1975"
+      ],
+      "affichee": "Eintracht Francfort",
+      "alias": [
+        "Francfort",
+        "Eintracht Frankfurt",
+        "Frankfurt"
+      ]
+    },
+    {
+      "id": "dfb-pokal1976",
+      "indices": [
+        "1976"
+      ],
+      "affichee": "Hambourg SV",
+      "alias": [
+        "Hambourg",
+        "Hamburg",
+        "Hamburger SV",
+        "HSV"
+      ]
+    },
+    {
+      "id": "dfb-pokal1977",
+      "indices": [
+        "1977"
+      ],
+      "affichee": "1. FC Cologne",
+      "alias": [
+        "Cologne",
+        "Köln",
+        "1. FC Köln"
+      ]
+    },
+    {
+      "id": "dfb-pokal1978",
+      "indices": [
+        "1978"
+      ],
+      "affichee": "1. FC Cologne",
+      "alias": [
+        "Cologne",
+        "Köln",
+        "1. FC Köln"
+      ]
+    },
+    {
+      "id": "dfb-pokal1979",
+      "indices": [
+        "1979"
+      ],
+      "affichee": "Fortuna Düsseldorf",
+      "alias": [
+        "Düsseldorf"
+      ]
+    },
+    {
+      "id": "dfb-pokal1980",
+      "indices": [
+        "1980"
+      ],
+      "affichee": "Fortuna Düsseldorf",
+      "alias": [
+        "Düsseldorf"
+      ]
+    },
+    {
+      "id": "dfb-pokal1981",
+      "indices": [
+        "1981"
+      ],
+      "affichee": "Eintracht Francfort",
+      "alias": [
+        "Francfort",
+        "Eintracht Frankfurt",
+        "Frankfurt"
+      ]
+    },
+    {
+      "id": "dfb-pokal1982",
+      "indices": [
+        "1982"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1983",
+      "indices": [
+        "1983"
+      ],
+      "affichee": "1. FC Cologne",
+      "alias": [
+        "Cologne",
+        "Köln",
+        "1. FC Köln"
+      ]
+    },
+    {
+      "id": "dfb-pokal1984",
+      "indices": [
+        "1984"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1985",
+      "indices": [
+        "1985"
+      ],
+      "affichee": "Bayer Uerdingen",
+      "alias": [
+        "Uerdingen",
+        "KFC Uerdingen 05"
+      ]
+    },
+    {
+      "id": "dfb-pokal1986",
+      "indices": [
+        "1986"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1987",
+      "indices": [
+        "1987"
+      ],
+      "affichee": "Hambourg SV",
+      "alias": [
+        "Hambourg",
+        "Hamburg",
+        "Hamburger SV",
+        "HSV"
+      ]
+    },
+    {
+      "id": "dfb-pokal1988",
+      "indices": [
+        "1988"
+      ],
+      "affichee": "Eintracht Francfort",
+      "alias": [
+        "Francfort",
+        "Eintracht Frankfurt",
+        "Frankfurt"
+      ]
+    },
+    {
+      "id": "dfb-pokal1989",
+      "indices": [
+        "1989"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "dfb-pokal1990",
+      "indices": [
+        "1990"
+      ],
+      "affichee": "1. FC Kaiserslautern",
+      "alias": [
+        "Kaiserslautern"
+      ]
+    },
+    {
+      "id": "dfb-pokal1991",
+      "indices": [
+        "1991"
+      ],
+      "affichee": "Werder Brême",
+      "alias": [
+        "Werder Bremen",
+        "SV Werder Bremen"
+      ]
+    },
+    {
+      "id": "dfb-pokal1992",
+      "indices": [
+        "1992"
+      ],
+      "affichee": "Hanovre 96",
+      "alias": [
+        "Hannover 96"
+      ]
+    },
+    {
+      "id": "dfb-pokal1993",
+      "indices": [
+        "1993"
+      ],
+      "affichee": "Bayer Leverkusen",
+      "alias": [
+        "Leverkusen",
+        "Bayer 04 Leverkusen"
+      ]
+    },
+    {
+      "id": "dfb-pokal1994",
+      "indices": [
+        "1994"
+      ],
+      "affichee": "Werder Brême",
+      "alias": [
+        "Werder Bremen",
+        "SV Werder Bremen"
+      ]
+    },
+    {
+      "id": "dfb-pokal1995",
+      "indices": [
+        "1995"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Mönchengladbach",
+        "Gladbach",
+        "Borussia M'gladbach"
+      ]
+    },
+    {
+      "id": "dfb-pokal1996",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "1. FC Kaiserslautern",
+      "alias": [
+        "Kaiserslautern"
+      ]
+    },
+    {
+      "id": "dfb-pokal1997",
+      "indices": [
+        "1997"
+      ],
+      "affichee": "VfB Stuttgart",
+      "alias": [
+        "Stuttgart"
+      ]
+    },
+    {
+      "id": "dfb-pokal1998",
+      "indices": [
+        "1998"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal1999",
+      "indices": [
+        "1999"
+      ],
+      "affichee": "Werder Brême",
+      "alias": [
+        "Werder Bremen",
+        "SV Werder Bremen"
+      ]
+    },
+    {
+      "id": "dfb-pokal2000",
+      "indices": [
+        "2000"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2001",
+      "indices": [
+        "2001"
+      ],
+      "affichee": "Schalke 04",
+      "alias": [
+        "Schalke",
+        "FC Schalke 04"
+      ]
+    },
+    {
+      "id": "dfb-pokal2002",
+      "indices": [
+        "2002"
+      ],
+      "affichee": "Schalke 04",
+      "alias": [
+        "Schalke",
+        "FC Schalke 04"
+      ]
+    },
+    {
+      "id": "dfb-pokal2003",
+      "indices": [
+        "2003"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2004",
+      "indices": [
+        "2004"
+      ],
+      "affichee": "Werder Brême",
+      "alias": [
+        "Werder Bremen",
+        "SV Werder Bremen"
+      ]
+    },
+    {
+      "id": "dfb-pokal2005",
+      "indices": [
+        "2005"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2006",
+      "indices": [
+        "2006"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2007",
+      "indices": [
+        "2007"
+      ],
+      "affichee": "1. FC Nuremberg",
+      "alias": [
+        "Nuremberg",
+        "Nürnberg",
+        "1. FC Nürnberg"
+      ]
+    },
+    {
+      "id": "dfb-pokal2008",
+      "indices": [
+        "2008"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2009",
+      "indices": [
+        "2009"
+      ],
+      "affichee": "Werder Brême",
+      "alias": [
+        "Werder Bremen",
+        "SV Werder Bremen"
+      ]
+    },
+    {
+      "id": "dfb-pokal2010",
+      "indices": [
+        "2010"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2011",
+      "indices": [
+        "2011"
+      ],
+      "affichee": "Schalke 04",
+      "alias": [
+        "Schalke",
+        "FC Schalke 04"
+      ]
+    },
+    {
+      "id": "dfb-pokal2012",
+      "indices": [
+        "2012"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "dfb-pokal2013",
+      "indices": [
+        "2013"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2014",
+      "indices": [
+        "2014"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2015",
+      "indices": [
+        "2015"
+      ],
+      "affichee": "VfL Wolfsburg",
+      "alias": [
+        "Wolfsburg"
+      ]
+    },
+    {
+      "id": "dfb-pokal2016",
+      "indices": [
+        "2016"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2017",
+      "indices": [
+        "2017"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "dfb-pokal2018",
+      "indices": [
+        "2018"
+      ],
+      "affichee": "Eintracht Francfort",
+      "alias": [
+        "Francfort",
+        "Eintracht Frankfurt",
+        "Frankfurt"
+      ]
+    },
+    {
+      "id": "dfb-pokal2019",
+      "indices": [
+        "2019"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2020",
+      "indices": [
+        "2020"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "dfb-pokal2021",
+      "indices": [
+        "2021"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "dfb-pokal2022",
+      "indices": [
+        "2022"
+      ],
+      "affichee": "RB Leipzig",
+      "alias": [
+        "Leipzig"
+      ]
+    },
+    {
+      "id": "dfb-pokal2023",
+      "indices": [
+        "2023"
+      ],
+      "affichee": "RB Leipzig",
+      "alias": [
+        "Leipzig"
+      ]
+    },
+    {
+      "id": "dfb-pokal2024",
+      "indices": [
+        "2024"
+      ],
+      "affichee": "Bayer Leverkusen",
+      "alias": [
+        "Leverkusen",
+        "Bayer 04 Leverkusen"
+      ]
+    },
+    {
+      "id": "dfb-pokal2025",
+      "indices": [
+        "2025"
+      ],
+      "affichee": "VfB Stuttgart",
+      "alias": [
+        "Stuttgart"
+      ]
+    },
+    {
+      "id": "dfb-pokal2026",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

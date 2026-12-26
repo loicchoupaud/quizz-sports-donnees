@@ -4254,12 +4254,32 @@
       "duree_secondes": 600
     },
     {
+      "id": "foot-conference-vainqueurs",
+      "version": "ca2b7bdbf155",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "palmares",
+      "titre": "Ligue Conférence - Vainqueur de chaque édition",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "foot-copa-buteurs",
       "version": "f3b9ceb90ae7",
       "sport": "football",
       "categorie": "copa-america",
       "sous_categorie": "joueurs-buteurs",
       "titre": "Copa América - Meilleurs buteurs de l’histoire (10)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-copa-del-rey-vainqueurs",
+      "version": "a6c1b52c735c",
+      "sport": "football",
+      "categorie": "liga",
+      "sous_categorie": "palmares",
+      "titre": "Coupe d’Espagne - Vainqueur de chaque édition",
       "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
@@ -4281,6 +4301,26 @@
       "sous_categorie": "palmares",
       "titre": "Copa América - Vainqueur de chaque édition",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-coppa-italia-vainqueurs",
+      "version": "8762abee5a83",
+      "sport": "football",
+      "categorie": "serie-a",
+      "sous_categorie": "palmares",
+      "titre": "Coupe d’Italie - Vainqueur de chaque édition",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-coupe-ligue-vainqueurs",
+      "version": "5f31aa6d26bd",
+      "sport": "football",
+      "categorie": "ligue-1",
+      "sous_categorie": "palmares",
+      "titre": "Coupe de la Ligue - Vainqueur de chaque édition",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-derby-clasico-buteurs",
@@ -4339,6 +4379,16 @@
       "categorie": "derbys",
       "sous_categorie": "derbys-deux-clubs",
       "titre": "Real et Barça - Ils ont joué pour les deux",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-dfb-pokal-vainqueurs",
+      "version": "d4c227b1172f",
+      "sport": "football",
+      "categorie": "bundesliga",
+      "sous_categorie": "palmares",
+      "titre": "Coupe d’Allemagne - Vainqueur de chaque édition",
       "duree_secondes": 600,
       "ajoute": "2026-12-26"
     },
@@ -4840,6 +4890,16 @@
       "sous_categorie": "palmares",
       "titre": "Ligue Europa - Vainqueur de chaque saison",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-fa-cup-vainqueurs",
+      "version": "546e9b18fb33",
+      "sport": "football",
+      "categorie": "premier-league",
+      "sous_categorie": "palmares",
+      "titre": "FA Cup - Vainqueur de chaque édition",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-france-selectionneurs",
@@ -5914,6 +5974,16 @@
       "sous_categorie": "trophees",
       "titre": "Liga - Trophée Zamora (meilleur gardien)",
       "duree_secondes": 900
+    },
+    {
+      "id": "foot-mondial-clubs-vainqueurs",
+      "version": "ba82673de08c",
+      "sport": "football",
+      "categorie": "ligue-des-champions",
+      "sous_categorie": "palmares",
+      "titre": "Coupe du monde des clubs - Vainqueur de chaque édition",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-mythique-1970-italie-allemagne",

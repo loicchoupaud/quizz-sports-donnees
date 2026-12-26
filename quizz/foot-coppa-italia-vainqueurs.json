@@ -1,0 +1,938 @@
+{
+  "version": "8762abee5a83",
+  "sport": "football",
+  "categorie": "serie-a",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-coppa-italia-vainqueurs",
+  "titre": "Coupe d’Italie - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les clubs vainqueurs de la Coupe d’Italie, édition par édition",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR (année par année)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "coppa-italia1922",
+      "indices": [
+        "1922"
+      ],
+      "affichee": "Vado FC",
+      "alias": [
+        "Vado",
+        "Vado Football Club 1913"
+      ]
+    },
+    {
+      "id": "coppa-italia1936",
+      "indices": [
+        "1936"
+      ],
+      "affichee": "Torino FC",
+      "alias": [
+        "Torino"
+      ]
+    },
+    {
+      "id": "coppa-italia1937",
+      "indices": [
+        "1937"
+      ],
+      "affichee": "CFC Genoa",
+      "alias": [
+        "Genoa",
+        "Gênes",
+        "Genoa CFC",
+        "Genova",
+        "Genoa Cricket and"
+      ]
+    },
+    {
+      "id": "coppa-italia1938",
+      "indices": [
+        "1938"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1939",
+      "indices": [
+        "1939"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia1940",
+      "indices": [
+        "1940"
+      ],
+      "affichee": "ACF Fiorentina",
+      "alias": [
+        "Fiorentina",
+        "AC Fiorentina"
+      ]
+    },
+    {
+      "id": "coppa-italia1941",
+      "indices": [
+        "1941"
+      ],
+      "affichee": "Venise FC",
+      "alias": [
+        "Venezia"
+      ]
+    },
+    {
+      "id": "coppa-italia1942",
+      "indices": [
+        "1942"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1943",
+      "indices": [
+        "1943"
+      ],
+      "affichee": "Torino FC",
+      "alias": [
+        "Torino"
+      ]
+    },
+    {
+      "id": "coppa-italia1958",
+      "indices": [
+        "1958"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Società Sportiva Lazio"
+      ]
+    },
+    {
+      "id": "coppa-italia1959",
+      "indices": [
+        "1959"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1960",
+      "indices": [
+        "1960"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1961",
+      "indices": [
+        "1961"
+      ],
+      "affichee": "ACF Fiorentina",
+      "alias": [
+        "Fiorentina",
+        "AC Fiorentina"
+      ]
+    },
+    {
+      "id": "coppa-italia1962",
+      "indices": [
+        "1962"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli",
+        "SSC Naples",
+        "Società Sportiva Calcio Napoli"
+      ]
+    },
+    {
+      "id": "coppa-italia1963",
+      "indices": [
+        "1963"
+      ],
+      "affichee": "Atalanta",
+      "alias": [
+        "Atalanta Bergame",
+        "Atalanta Bergamo"
+      ]
+    },
+    {
+      "id": "coppa-italia1964",
+      "indices": [
+        "1964"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia1965",
+      "indices": [
+        "1965"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1966",
+      "indices": [
+        "1966"
+      ],
+      "affichee": "ACF Fiorentina",
+      "alias": [
+        "Fiorentina",
+        "AC Fiorentina"
+      ]
+    },
+    {
+      "id": "coppa-italia1967",
+      "indices": [
+        "1967"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC",
+        "Milan",
+        "Associazione Calcio Milan"
+      ]
+    },
+    {
+      "id": "coppa-italia1968",
+      "indices": [
+        "1968"
+      ],
+      "affichee": "Torino FC",
+      "alias": [
+        "Torino"
+      ]
+    },
+    {
+      "id": "coppa-italia1969",
+      "indices": [
+        "1969"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia1970",
+      "indices": [
+        "1970"
+      ],
+      "affichee": "Bologne FC",
+      "alias": [
+        "Bologna",
+        "Bologna Football Club 1909"
+      ]
+    },
+    {
+      "id": "coppa-italia1971",
+      "indices": [
+        "1971"
+      ],
+      "affichee": "Torino FC",
+      "alias": [
+        "Torino"
+      ]
+    },
+    {
+      "id": "coppa-italia1972",
+      "indices": [
+        "1972"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC",
+        "Milan",
+        "Associazione Calcio Milan"
+      ]
+    },
+    {
+      "id": "coppa-italia1973",
+      "indices": [
+        "1973"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC",
+        "Milan",
+        "Associazione Calcio Milan"
+      ]
+    },
+    {
+      "id": "coppa-italia1974",
+      "indices": [
+        "1974"
+      ],
+      "affichee": "Bologne FC",
+      "alias": [
+        "Bologna",
+        "Bologna Football Club 1909"
+      ]
+    },
+    {
+      "id": "coppa-italia1975",
+      "indices": [
+        "1975"
+      ],
+      "affichee": "ACF Fiorentina",
+      "alias": [
+        "Fiorentina",
+        "AC Fiorentina"
+      ]
+    },
+    {
+      "id": "coppa-italia1976",
+      "indices": [
+        "1976"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli",
+        "SSC Naples",
+        "Società Sportiva Calcio Napoli"
+      ]
+    },
+    {
+      "id": "coppa-italia1977",
+      "indices": [
+        "1977"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC",
+        "Milan",
+        "Associazione Calcio Milan"
+      ]
+    },
+    {
+      "id": "coppa-italia1978",
+      "indices": [
+        "1978"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia1979",
+      "indices": [
+        "1979"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1980",
+      "indices": [
+        "1980"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia1981",
+      "indices": [
+        "1981"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia1982",
+      "indices": [
+        "1982"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia1983",
+      "indices": [
+        "1983"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1984",
+      "indices": [
+        "1984"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia1985",
+      "indices": [
+        "1985"
+      ],
+      "affichee": "UC Sampdoria",
+      "alias": [
+        "Sampdoria",
+        "Unione Calcio Sampdoria"
+      ]
+    },
+    {
+      "id": "coppa-italia1986",
+      "indices": [
+        "1986"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia1987",
+      "indices": [
+        "1987"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli",
+        "SSC Naples",
+        "Società Sportiva Calcio Napoli"
+      ]
+    },
+    {
+      "id": "coppa-italia1988",
+      "indices": [
+        "1988"
+      ],
+      "affichee": "UC Sampdoria",
+      "alias": [
+        "Sampdoria",
+        "Unione Calcio Sampdoria"
+      ]
+    },
+    {
+      "id": "coppa-italia1989",
+      "indices": [
+        "1989"
+      ],
+      "affichee": "UC Sampdoria",
+      "alias": [
+        "Sampdoria",
+        "Unione Calcio Sampdoria"
+      ]
+    },
+    {
+      "id": "coppa-italia1990",
+      "indices": [
+        "1990"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1991",
+      "indices": [
+        "1991"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia1992",
+      "indices": [
+        "1992"
+      ],
+      "affichee": "Parme FC",
+      "alias": [
+        "Parma",
+        "Parma Calcio 1913"
+      ]
+    },
+    {
+      "id": "coppa-italia1993",
+      "indices": [
+        "1993"
+      ],
+      "affichee": "Torino FC",
+      "alias": [
+        "Torino"
+      ]
+    },
+    {
+      "id": "coppa-italia1994",
+      "indices": [
+        "1994"
+      ],
+      "affichee": "UC Sampdoria",
+      "alias": [
+        "Sampdoria",
+        "Unione Calcio Sampdoria"
+      ]
+    },
+    {
+      "id": "coppa-italia1995",
+      "indices": [
+        "1995"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia1996",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "ACF Fiorentina",
+      "alias": [
+        "Fiorentina",
+        "AC Fiorentina"
+      ]
+    },
+    {
+      "id": "coppa-italia1997",
+      "indices": [
+        "1997"
+      ],
+      "affichee": "Vicence",
+      "alias": [
+        "Vicenza",
+        "L. R. Vicence"
+      ]
+    },
+    {
+      "id": "coppa-italia1998",
+      "indices": [
+        "1998"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Società Sportiva Lazio"
+      ]
+    },
+    {
+      "id": "coppa-italia1999",
+      "indices": [
+        "1999"
+      ],
+      "affichee": "Parme FC",
+      "alias": [
+        "Parma",
+        "Parma Calcio 1913"
+      ]
+    },
+    {
+      "id": "coppa-italia2000",
+      "indices": [
+        "2000"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Società Sportiva Lazio"
+      ]
+    },
+    {
+      "id": "coppa-italia2001",
+      "indices": [
+        "2001"
+      ],
+      "affichee": "ACF Fiorentina",
+      "alias": [
+        "Fiorentina",
+        "AC Fiorentina"
+      ]
+    },
+    {
+      "id": "coppa-italia2002",
+      "indices": [
+        "2002"
+      ],
+      "affichee": "Parme FC",
+      "alias": [
+        "Parma",
+        "Parma Calcio 1913"
+      ]
+    },
+    {
+      "id": "coppa-italia2003",
+      "indices": [
+        "2003"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC",
+        "Milan",
+        "Associazione Calcio Milan"
+      ]
+    },
+    {
+      "id": "coppa-italia2004",
+      "indices": [
+        "2004"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Società Sportiva Lazio"
+      ]
+    },
+    {
+      "id": "coppa-italia2005",
+      "indices": [
+        "2005"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia2006",
+      "indices": [
+        "2006"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia2007",
+      "indices": [
+        "2007"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia2008",
+      "indices": [
+        "2008"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "coppa-italia2009",
+      "indices": [
+        "2009"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Società Sportiva Lazio"
+      ]
+    },
+    {
+      "id": "coppa-italia2010",
+      "indices": [
+        "2010"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia2011",
+      "indices": [
+        "2011"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia2012",
+      "indices": [
+        "2012"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli",
+        "SSC Naples",
+        "Società Sportiva Calcio Napoli"
+      ]
+    },
+    {
+      "id": "coppa-italia2013",
+      "indices": [
+        "2013"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Società Sportiva Lazio"
+      ]
+    },
+    {
+      "id": "coppa-italia2014",
+      "indices": [
+        "2014"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli",
+        "SSC Naples",
+        "Società Sportiva Calcio Napoli"
+      ]
+    },
+    {
+      "id": "coppa-italia2015",
+      "indices": [
+        "2015"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia2016",
+      "indices": [
+        "2016"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia2017",
+      "indices": [
+        "2017"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia2018",
+      "indices": [
+        "2018"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia2019",
+      "indices": [
+        "2019"
+      ],
+      "affichee": "Lazio",
+      "alias": [
+        "SS Lazio",
+        "Società Sportiva Lazio"
+      ]
+    },
+    {
+      "id": "coppa-italia2020",
+      "indices": [
+        "2020"
+      ],
+      "affichee": "Naples",
+      "alias": [
+        "Napoli",
+        "SSC Napoli",
+        "SSC Naples",
+        "Società Sportiva Calcio Napoli"
+      ]
+    },
+    {
+      "id": "coppa-italia2021",
+      "indices": [
+        "2021"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia2022",
+      "indices": [
+        "2022"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia2023",
+      "indices": [
+        "2023"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    },
+    {
+      "id": "coppa-italia2024",
+      "indices": [
+        "2024"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "coppa-italia2025",
+      "indices": [
+        "2025"
+      ],
+      "affichee": "Bologne FC",
+      "alias": [
+        "Bologna",
+        "Bologna Football Club 1909"
+      ]
+    },
+    {
+      "id": "coppa-italia2026",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano",
+        "Ambrosiana"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

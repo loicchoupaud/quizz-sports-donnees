@@ -1,0 +1,74 @@
+{
+  "version": "ca2b7bdbf155",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-conference-vainqueurs",
+  "titre": "Ligue Conférence - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les clubs vainqueurs de la Ligue Conférence, édition par édition",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR (année par année)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "conference2022",
+      "indices": [
+        "2022"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma",
+        "Associazione Sportiva Roma"
+      ]
+    },
+    {
+      "id": "conference2023",
+      "indices": [
+        "2023"
+      ],
+      "affichee": "West Ham United",
+      "alias": [
+        "West Ham"
+      ]
+    },
+    {
+      "id": "conference2024",
+      "indices": [
+        "2024"
+      ],
+      "affichee": "Olympiakós",
+      "alias": [
+        "Olympiacos"
+      ]
+    },
+    {
+      "id": "conference2025",
+      "indices": [
+        "2025"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "conference2026",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "Crystal Palace",
+      "alias": [
+        "Palace"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

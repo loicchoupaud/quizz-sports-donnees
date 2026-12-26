@@ -1,0 +1,318 @@
+{
+  "version": "5f31aa6d26bd",
+  "sport": "football",
+  "categorie": "ligue-1",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-coupe-ligue-vainqueurs",
+  "titre": "Coupe de la Ligue - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les clubs vainqueurs de la Coupe de la Ligue (version professionnelle), édition par édition",
+  "jusqu_a_edition": "2020",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR (année par année)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "coupe-ligue1995",
+      "indices": [
+        "1995"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "coupe-ligue1996",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "FC Metz",
+      "alias": [
+        "Metz",
+        "de Metz"
+      ]
+    },
+    {
+      "id": "coupe-ligue1997",
+      "indices": [
+        "1997"
+      ],
+      "affichee": "RC Strasbourg",
+      "alias": [
+        "Strasbourg",
+        "Racing Club de Strasbourg Alsace"
+      ]
+    },
+    {
+      "id": "coupe-ligue1998",
+      "indices": [
+        "1998"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "coupe-ligue1999",
+      "indices": [
+        "1999"
+      ],
+      "affichee": "RC Lens",
+      "alias": [
+        "Lens",
+        "Racing Club de Lens"
+      ]
+    },
+    {
+      "id": "coupe-ligue2000",
+      "indices": [
+        "2000"
+      ],
+      "affichee": "FC Gueugnon",
+      "alias": [
+        "Gueugnon",
+        "gueugnonnais"
+      ]
+    },
+    {
+      "id": "coupe-ligue2001",
+      "indices": [
+        "2001"
+      ],
+      "affichee": "Olympique lyonnais",
+      "alias": [
+        "Lyon"
+      ]
+    },
+    {
+      "id": "coupe-ligue2002",
+      "indices": [
+        "2002"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "des Girondins de Bordeaux"
+      ]
+    },
+    {
+      "id": "coupe-ligue2003",
+      "indices": [
+        "2003"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "AS Monaco FC",
+        "Association sportive de Monaco"
+      ]
+    },
+    {
+      "id": "coupe-ligue2004",
+      "indices": [
+        "2004"
+      ],
+      "affichee": "FC Sochaux-Montbéliard",
+      "alias": [
+        "Sochaux",
+        "Sochaux-Montbéliard"
+      ]
+    },
+    {
+      "id": "coupe-ligue2005",
+      "indices": [
+        "2005"
+      ],
+      "affichee": "RC Strasbourg",
+      "alias": [
+        "Strasbourg",
+        "Racing Club de Strasbourg Alsace"
+      ]
+    },
+    {
+      "id": "coupe-ligue2006",
+      "indices": [
+        "2006"
+      ],
+      "affichee": "AS Nancy-Lorraine",
+      "alias": [
+        "Nancy",
+        "Association sportive Nancy-Lorraine"
+      ]
+    },
+    {
+      "id": "coupe-ligue2007",
+      "indices": [
+        "2007"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "des Girondins de Bordeaux"
+      ]
+    },
+    {
+      "id": "coupe-ligue2008",
+      "indices": [
+        "2008"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "coupe-ligue2009",
+      "indices": [
+        "2009"
+      ],
+      "affichee": "Girondins de Bordeaux",
+      "alias": [
+        "Bordeaux",
+        "des Girondins de Bordeaux"
+      ]
+    },
+    {
+      "id": "coupe-ligue2010",
+      "indices": [
+        "2010"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "coupe-ligue2011",
+      "indices": [
+        "2011"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "coupe-ligue2012",
+      "indices": [
+        "2012"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "coupe-ligue2013",
+      "indices": [
+        "2013"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE",
+        "Association sportive de Saint-Étienne"
+      ]
+    },
+    {
+      "id": "coupe-ligue2014",
+      "indices": [
+        "2014"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "coupe-ligue2015",
+      "indices": [
+        "2015"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "coupe-ligue2016",
+      "indices": [
+        "2016"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "coupe-ligue2017",
+      "indices": [
+        "2017"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "coupe-ligue2018",
+      "indices": [
+        "2018"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "coupe-ligue2019",
+      "indices": [
+        "2019"
+      ],
+      "affichee": "RC Strasbourg",
+      "alias": [
+        "Strasbourg",
+        "Racing Club de Strasbourg Alsace"
+      ]
+    },
+    {
+      "id": "coupe-ligue2020",
+      "indices": [
+        "2020"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}
