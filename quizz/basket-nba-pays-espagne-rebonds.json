@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-espagne-rebonds",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Espagne - Rebonds (top 20)",
+  "question": "Cite les 20 joueurs espagnols qui ont pris le plus de rebonds en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "b9d5e1289fee",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-espagne-rebonds-2200",
+      "indices": [
+        "11 305"
+      ],
+      "affichee": "Pau Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-201188",
+      "indices": [
+        "6 604"
+      ],
+      "affichee": "Marc Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-201586",
+      "indices": [
+        "6 513"
+      ],
+      "affichee": "Serge Ibaka",
+      "alias": [
+        "Ibaka"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-201937",
+      "indices": [
+        "2 830"
+      ],
+      "affichee": "Ricky Rubio",
+      "alias": [
+        "Rubio"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-101181",
+      "indices": [
+        "2 148"
+      ],
+      "affichee": "Jose Calderon",
+      "alias": [
+        "Calderon"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-1626195",
+      "indices": [
+        "1 982"
+      ],
+      "affichee": "Willy Hernangomez",
+      "alias": [
+        "Hernangomez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-202703",
+      "indices": [
+        "1 894"
+      ],
+      "affichee": "Nikola Mirotic",
+      "alias": [
+        "Mirotic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-1630583",
+      "indices": [
+        "1 585"
+      ],
+      "affichee": "Santi Aldama",
+      "alias": [
+        "Aldama"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-1627823",
+      "indices": [
+        "1 131"
+      ],
+      "affichee": "Juancho Hernangomez",
+      "alias": [
+        "Hernangomez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-201164",
+      "indices": [
+        "608"
+      ],
+      "affichee": "Rudy Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-200771",
+      "indices": [
+        "525"
+      ],
+      "affichee": "Sergio Rodriguez",
+      "alias": [
+        "Rodriguez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-1630586",
+      "indices": [
+        "397"
+      ],
+      "affichee": "Usman Garuba",
+      "alias": [
+        "Garuba"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-200816",
+      "indices": [
+        "345"
+      ],
+      "affichee": "Jorge Garbajosa",
+      "alias": [
+        "Garbajosa"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-1642864",
+      "indices": [
+        "331"
+      ],
+      "affichee": "Hugo González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-203518",
+      "indices": [
+        "248"
+      ],
+      "affichee": "Alex Abrines",
+      "alias": [
+        "Abrines"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-2434",
+      "indices": [
+        "210"
+      ],
+      "affichee": "Juan Carlos Navarro",
+      "alias": [
+        "Navarro"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-1643530",
+      "indices": [
+        "202"
+      ],
+      "affichee": "Aday Mara",
+      "alias": [
+        "Mara"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-2221",
+      "indices": [
+        "194"
+      ],
+      "affichee": "Raul Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-201964",
+      "indices": [
+        "178"
+      ],
+      "affichee": "Victor Claver",
+      "alias": [
+        "Claver"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds-1642394",
+      "indices": [
+        "62"
+      ],
+      "affichee": "Baba Miller",
+      "alias": [
+        "Miller"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-espagne"
+}

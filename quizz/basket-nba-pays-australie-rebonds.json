@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-australie-rebonds",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Australie - Rebonds (top 20)",
+  "question": "Cite les 20 joueurs australiens qui ont pris le plus de rebonds en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "94d2b90fa2c7",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-australie-rebonds-101106",
+      "indices": [
+        "6 112"
+      ],
+      "affichee": "Andrew Bogut",
+      "alias": [
+        "Bogut"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1627732",
+      "indices": [
+        "2 840"
+      ],
+      "affichee": "Ben Simmons",
+      "alias": [
+        "Simmons"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-26",
+      "indices": [
+        "2 794"
+      ],
+      "affichee": "Luc Longley",
+      "alias": [
+        "Longley"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1630581",
+      "indices": [
+        "2 734"
+      ],
+      "affichee": "Josh Giddey",
+      "alias": [
+        "Giddey"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-203382",
+      "indices": [
+        "2 396"
+      ],
+      "affichee": "Aron Baynes",
+      "alias": [
+        "Baynes"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-204060",
+      "indices": [
+        "2 214"
+      ],
+      "affichee": "Joe Ingles",
+      "alias": [
+        "Ingles"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1630700",
+      "indices": [
+        "1 631"
+      ],
+      "affichee": "Dyson Daniels",
+      "alias": [
+        "Daniels"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-201988",
+      "indices": [
+        "1 491"
+      ],
+      "affichee": "Patty Mills",
+      "alias": [
+        "Mills"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1629111",
+      "indices": [
+        "1 188"
+      ],
+      "affichee": "Jock Landale",
+      "alias": [
+        "Landale"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1630182",
+      "indices": [
+        "914"
+      ],
+      "affichee": "Josh Green",
+      "alias": [
+        "Green"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-203521",
+      "indices": [
+        "811"
+      ],
+      "affichee": "Matthew Dellavedova",
+      "alias": [
+        "Dellavedova"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1627748",
+      "indices": [
+        "726"
+      ],
+      "affichee": "Thon Maker",
+      "alias": [
+        "Maker"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-203957",
+      "indices": [
+        "623"
+      ],
+      "affichee": "Dante Exum",
+      "alias": [
+        "Exum"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1512",
+      "indices": [
+        "534"
+      ],
+      "affichee": "Chris Anstey",
+      "alias": [
+        "Anstey"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1641871",
+      "indices": [
+        "390"
+      ],
+      "affichee": "Duop Reath",
+      "alias": [
+        "Reath"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-2431",
+      "indices": [
+        "292"
+      ],
+      "affichee": "David Andersen",
+      "alias": [
+        "Andersen"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1642277",
+      "indices": [
+        "230"
+      ],
+      "affichee": "Johnny Furphy",
+      "alias": [
+        "Furphy"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1628413",
+      "indices": [
+        "174"
+      ],
+      "affichee": "Jonah Bolden",
+      "alias": [
+        "Bolden"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1642878",
+      "indices": [
+        "131"
+      ],
+      "affichee": "Tyrese Proctor",
+      "alias": [
+        "Proctor"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds-1642950",
+      "indices": [
+        "112"
+      ],
+      "affichee": "Lachlan Olbrich",
+      "alias": [
+        "Olbrich"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-australie"
+}

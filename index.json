@@ -709,6 +709,66 @@
             {
               "id": "compositions-finales-nba",
               "nom": "Compositions des finales"
+            },
+            {
+              "id": "pays-nba",
+              "nom": "Par pays",
+              "sous_categories": [
+                {
+                  "id": "pays-allemagne",
+                  "nom": "Allemagne"
+                },
+                {
+                  "id": "pays-australie",
+                  "nom": "Australie"
+                },
+                {
+                  "id": "pays-canada",
+                  "nom": "Canada"
+                },
+                {
+                  "id": "pays-espagne",
+                  "nom": "Espagne"
+                },
+                {
+                  "id": "pays-france",
+                  "nom": "France"
+                },
+                {
+                  "id": "pays-serbie",
+                  "nom": "Serbie"
+                }
+              ]
+            },
+            {
+              "id": "franchises",
+              "nom": "Franchises",
+              "sous_categories": [
+                {
+                  "id": "franchise-bulls",
+                  "nom": "Bulls"
+                },
+                {
+                  "id": "franchise-celtics",
+                  "nom": "Celtics"
+                },
+                {
+                  "id": "franchise-heat",
+                  "nom": "Heat"
+                },
+                {
+                  "id": "franchise-lakers",
+                  "nom": "Lakers"
+                },
+                {
+                  "id": "franchise-spurs",
+                  "nom": "Spurs"
+                },
+                {
+                  "id": "franchise-warriors",
+                  "nom": "Warriors"
+                }
+              ]
             }
           ]
         },
@@ -734,7 +794,7 @@
         {
           "id": "clubs-europeens",
           "nom": "Clubs européens",
-          "sous_titre": "EuroLeague et championnat de France",
+          "sous_titre": "EuroLeague, Ligue des champions, championnats",
           "sous_categories": [
             {
               "id": "euroleague",
@@ -743,6 +803,14 @@
             {
               "id": "championnat-de-france",
               "nom": "Championnat de France"
+            },
+            {
+              "id": "championnats",
+              "nom": "Championnats européens"
+            },
+            {
+              "id": "ligue-des-champions",
+              "nom": "Ligue des champions"
             }
           ]
         }
@@ -932,6 +1000,196 @@
   },
   "quizz": [
     {
+      "id": "basket-allemagne-champions",
+      "version": "956908f50a83",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "championnats",
+      "titre": "Championnat d’Allemagne - Champions",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-bulls-buteurs-20",
+      "version": "b65d4bed9c1b",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-bulls",
+      "titre": "Chicago Bulls - Meilleurs marqueurs (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-bulls-champions",
+      "version": "6492c47c1b6b",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-bulls",
+      "titre": "Chicago Bulls - Les champions",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-bulls-matchs-20",
+      "version": "98d7199195a6",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-bulls",
+      "titre": "Chicago Bulls - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-celtics-buteurs-20",
+      "version": "a45e0b4d2b4e",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-celtics",
+      "titre": "Boston Celtics - Meilleurs marqueurs (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-celtics-champions",
+      "version": "91d99483374c",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-celtics",
+      "titre": "Boston Celtics - Les champions",
+      "duree_secondes": 1500,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-celtics-matchs-20",
+      "version": "2d9222b18333",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-celtics",
+      "titre": "Boston Celtics - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-heat-buteurs-20",
+      "version": "e28d5cca3dcb",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-heat",
+      "titre": "Miami Heat - Meilleurs marqueurs (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-heat-champions",
+      "version": "dc94c74dbe57",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-heat",
+      "titre": "Miami Heat - Les champions",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-heat-matchs-20",
+      "version": "653885ae4e4f",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-heat",
+      "titre": "Miami Heat - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-lakers-buteurs-20",
+      "version": "7978d8b93255",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-lakers",
+      "titre": "Los Angeles Lakers - Meilleurs marqueurs (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-lakers-champions",
+      "version": "a85a0a757120",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-lakers",
+      "titre": "Los Angeles Lakers - Les champions",
+      "duree_secondes": 1500,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-lakers-matchs-20",
+      "version": "2f0ee1dfb132",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-lakers",
+      "titre": "Los Angeles Lakers - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-spurs-buteurs-20",
+      "version": "a58e70215cba",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-spurs",
+      "titre": "San Antonio Spurs - Meilleurs marqueurs (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-spurs-champions",
+      "version": "f7e982e0c44f",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-spurs",
+      "titre": "San Antonio Spurs - Les champions",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-spurs-matchs-20",
+      "version": "df702cfd5c6d",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-spurs",
+      "titre": "San Antonio Spurs - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-warriors-buteurs-20",
+      "version": "5e6ec01b8621",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-warriors",
+      "titre": "Golden State Warriors - Meilleurs marqueurs (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-warriors-champions",
+      "version": "03413a8c9bd8",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-warriors",
+      "titre": "Golden State Warriors - Les champions",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-club-warriors-matchs-20",
+      "version": "92b6bc8cb424",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "franchise-warriors",
+      "titre": "Golden State Warriors - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "basket-coupe-du-monde-fiba-podiums-1950-2023",
       "version": "d5f54bb21da9",
       "sport": "basket",
@@ -948,6 +1206,16 @@
       "sous_categorie": "coupe-du-monde-fiba",
       "titre": "Coupe du monde FIBA - Vainqueurs",
       "duree_secondes": 300
+    },
+    {
+      "id": "basket-espagne-champions",
+      "version": "718600ba5f41",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "championnats",
+      "titre": "Championnat d’Espagne - Champions",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "basket-eurobasket-podiums-1935-1979",
@@ -986,6 +1254,36 @@
       "duree_secondes": 300
     },
     {
+      "id": "basket-euroleague-equipe-type-2000",
+      "version": "86eccb2b6632",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "euroleague",
+      "titre": "EuroLeague - Équipe type 2000–01 à 2009–10",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-euroleague-equipe-type-2010",
+      "version": "62ec48919984",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "euroleague",
+      "titre": "EuroLeague - Équipe type 2010–11 à 2018–19",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-euroleague-equipe-type-2020",
+      "version": "4cea40344046",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "euroleague",
+      "titre": "EuroLeague - Équipe type 2020–21 à 2025–26",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "basket-euroleague-finalistes",
       "version": "fb3e1cb5c5b5",
       "sport": "basket",
@@ -993,6 +1291,16 @@
       "sous_categorie": "euroleague",
       "titre": "EuroLeague - Finalistes battus",
       "duree_secondes": 300
+    },
+    {
+      "id": "basket-euroleague-marqueurs",
+      "version": "84b505faad97",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "euroleague",
+      "titre": "EuroLeague - Meilleur marqueur de chaque saison",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "basket-euroleague-mvp-final-four",
@@ -1004,6 +1312,16 @@
       "duree_secondes": 600
     },
     {
+      "id": "basket-euroleague-mvp-saison",
+      "version": "06babf58a094",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "euroleague",
+      "titre": "EuroLeague - MVP de la saison",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "basket-france-champions",
       "version": "3e349cb023db",
       "sport": "basket",
@@ -1011,6 +1329,36 @@
       "sous_categorie": "championnat-de-france",
       "titre": "Championnat de France - Champions",
       "duree_secondes": 600
+    },
+    {
+      "id": "basket-france-mvp",
+      "version": "c6fabdb5526a",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "championnat-de-france",
+      "titre": "Championnat de France - MVP",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-grece-champions",
+      "version": "f7db32eec563",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "championnats",
+      "titre": "Championnat de Grèce - Champions",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-italie-champions",
+      "version": "fd6cb93842c7",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "championnats",
+      "titre": "Championnat d’Italie - Champions",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "basket-jo-podiums-1936-2024",
@@ -1029,6 +1377,86 @@
       "sous_categorie": "jeux-olympiques",
       "titre": "Jeux olympiques - Vainqueurs",
       "duree_secondes": 300
+    },
+    {
+      "id": "basket-ligue-champions",
+      "version": "b70ff26d97f9",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "ligue-des-champions",
+      "titre": "Ligue des champions - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-defensive-1960",
+      "version": "ac5e789c26f6",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-Defensive First Team 1968–69 à 1969–70",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-defensive-1970",
+      "version": "0a7ec4c15baa",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-Defensive First Team 1970–71 à 1979–80",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-defensive-1980",
+      "version": "358d0ce70e05",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-Defensive First Team 1980–81 à 1989–90",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-defensive-1990",
+      "version": "35a5f8cc797d",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-Defensive First Team 1990–91 à 1999–00",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-defensive-2000",
+      "version": "d91fd9162cc2",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-Defensive First Team 2000–01 à 2009–10",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-defensive-2010",
+      "version": "a409e2062544",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-Defensive First Team 2010–11 à 2019–20",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-defensive-2020",
+      "version": "8559b197d23a",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-Defensive First Team 2020–21 à 2025–26",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "basket-nba-all-nba-1946",
@@ -1074,6 +1502,86 @@
       "sous_categorie": "trophees",
       "titre": "NBA - All-NBA First Team 1990–91 à 1999–00",
       "duree_secondes": 300
+    },
+    {
+      "id": "basket-nba-all-nba-2-1950",
+      "version": "53dfbc468eef",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA Second Team 1946–47 à 1959–60",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-nba-2-1960",
+      "version": "805d6afe99c9",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA Second Team 1960–61 à 1969–70",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-nba-2-1970",
+      "version": "0f269c7a067a",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA Second Team 1970–71 à 1979–80",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-nba-2-1980",
+      "version": "5692ecc2fab5",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA Second Team 1980–81 à 1989–90",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-nba-2-1990",
+      "version": "8f8570ee8b30",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA Second Team 1990–91 à 1999–00",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-nba-2-2000",
+      "version": "f06e337386ca",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA Second Team 2000–01 à 2009–10",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-nba-2-2010",
+      "version": "5eb823b47283",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA Second Team 2010–11 à 2019–20",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-all-nba-2-2020",
+      "version": "3e662982ded6",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - All-NBA Second Team 2020–21 à 2025–26",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "basket-nba-all-nba-2000",
@@ -1175,6 +1683,26 @@
       "duree_secondes": 900
     },
     {
+      "id": "basket-nba-concours-3-points",
+      "version": "a93ff89e26b3",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Vainqueurs du concours à 3 points",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-concours-dunks",
+      "version": "7868b99b91ef",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Vainqueurs du concours de dunks",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "basket-nba-defenseur-annee",
       "version": "3b7db55eb3e3",
       "sport": "basket",
@@ -1193,6 +1721,86 @@
       "duree_secondes": 1200
     },
     {
+      "id": "basket-nba-draft-top5-1950",
+      "version": "cbce4659f94b",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Draft : les 5 premiers choix 1947-1959",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-draft-top5-1960",
+      "version": "12c6471b206f",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Draft : les 5 premiers choix 1960-1969",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-draft-top5-1970",
+      "version": "68bd8f2afa65",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Draft : les 5 premiers choix 1970-1979",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-draft-top5-1980",
+      "version": "0b1ba67efddb",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Draft : les 5 premiers choix 1980-1989",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-draft-top5-1990",
+      "version": "6d4e07608169",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Draft : les 5 premiers choix 1990-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-draft-top5-2000",
+      "version": "e02c350d993d",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Draft : les 5 premiers choix 2000-2009",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-draft-top5-2010",
+      "version": "8d9d53153b26",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Draft : les 5 premiers choix 2010-2019",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-draft-top5-2020",
+      "version": "67088a0e7cc5",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "draft",
+      "titre": "NBA - Draft : les 5 premiers choix 2020-2026",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "basket-nba-entraineurs-champions",
       "version": "e45d18021476",
       "sport": "basket",
@@ -1200,6 +1808,126 @@
       "sous_categorie": "palmares",
       "titre": "NBA - Entraîneurs champions",
       "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-finales-est-1970",
+      "version": "204ba82d5f20",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Est 1971-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-est-1980",
+      "version": "4a71517098ab",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Est 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-est-1990",
+      "version": "cd5e9601ef7a",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Est 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-est-2000",
+      "version": "515d08d3491f",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Est 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-est-2010",
+      "version": "4ea59cfa2b5a",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Est 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-est-2020",
+      "version": "be85f64fa189",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Est 2020-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-ouest-1970",
+      "version": "6df6aa211ebf",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Ouest 1971-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-ouest-1980",
+      "version": "92f9d0f77e4c",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Ouest 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-ouest-1990",
+      "version": "c53d963619f3",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Ouest 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2000",
+      "version": "2b7198b3d193",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Ouest 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2010",
+      "version": "60f019d8ac6a",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Ouest 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2020",
+      "version": "62dc543ce044",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "palmares",
+      "titre": "NBA - Finales de conférence Ouest 2020-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "basket-nba-finalistes",
@@ -1292,6 +2020,246 @@
       "duree_secondes": 600
     },
     {
+      "id": "basket-nba-pays-allemagne-matchs",
+      "version": "a19812754de3",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-allemagne",
+      "titre": "NBA Allemagne - Matchs joués",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-allemagne-passes",
+      "version": "41924308bd30",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-allemagne",
+      "titre": "NBA Allemagne - Passes décisives",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points",
+      "version": "bb11844a086b",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-allemagne",
+      "titre": "NBA Allemagne - Points",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-allemagne-rebonds",
+      "version": "38eceb92b8aa",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-allemagne",
+      "titre": "NBA Allemagne - Rebonds",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs",
+      "version": "00a1c72911b1",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-australie",
+      "titre": "NBA Australie - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-australie-passes",
+      "version": "8739ccd9fed9",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-australie",
+      "titre": "NBA Australie - Passes décisives (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-australie-points",
+      "version": "942144883cb6",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-australie",
+      "titre": "NBA Australie - Points (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-australie-rebonds",
+      "version": "94d2b90fa2c7",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-australie",
+      "titre": "NBA Australie - Rebonds (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs",
+      "version": "0894bde198d2",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-canada",
+      "titre": "NBA Canada - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-canada-passes",
+      "version": "f1d443cdfb9f",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-canada",
+      "titre": "NBA Canada - Passes décisives (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-canada-points",
+      "version": "32453ba9209f",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-canada",
+      "titre": "NBA Canada - Points (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds",
+      "version": "1528e0a2dd45",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-canada",
+      "titre": "NBA Canada - Rebonds (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs",
+      "version": "30b9131d5d0f",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-espagne",
+      "titre": "NBA Espagne - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-espagne-passes",
+      "version": "2c2c9d706013",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-espagne",
+      "titre": "NBA Espagne - Passes décisives (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-espagne-points",
+      "version": "d15b77311bb8",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-espagne",
+      "titre": "NBA Espagne - Points (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-espagne-rebonds",
+      "version": "b9d5e1289fee",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-espagne",
+      "titre": "NBA Espagne - Rebonds (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-france-matchs",
+      "version": "e5f45900c298",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-france",
+      "titre": "NBA France - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-france-passes",
+      "version": "67339e383141",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-france",
+      "titre": "NBA France - Passes décisives (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-france-points",
+      "version": "a647a504bd0b",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-france",
+      "titre": "NBA France - Points (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds",
+      "version": "e0c5fa28bc8f",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-france",
+      "titre": "NBA France - Rebonds (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-serbie-matchs",
+      "version": "84b9524d0b18",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-serbie",
+      "titre": "NBA Serbie - Matchs joués (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-serbie-passes",
+      "version": "cc9d180df2cf",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-serbie",
+      "titre": "NBA Serbie - Passes décisives",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-serbie-points",
+      "version": "ef0f4b632577",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-serbie",
+      "titre": "NBA Serbie - Points (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-pays-serbie-rebonds",
+      "version": "5072ac98fec0",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "pays-serbie",
+      "titre": "NBA Serbie - Rebonds (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "basket-nba-progression",
       "version": "dcce6ae057be",
       "sport": "basket",
@@ -1317,6 +2285,96 @@
       "sous_categorie": "trophees",
       "titre": "NBA - Meilleur sixième homme depuis 1983",
       "duree_secondes": 600
+    },
+    {
+      "id": "basket-nba-titres-joueurs",
+      "version": "8820a9fdb656",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Les joueurs les plus titrés",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1950",
+      "version": "949fdefe5589",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Podium du vote MVP 1956-1959",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1960",
+      "version": "7db7bd425d91",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Podium du vote MVP 1960-1969",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1970",
+      "version": "e516a1b521c0",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Podium du vote MVP 1970-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1980",
+      "version": "7c4f06c561a3",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Podium du vote MVP 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1990",
+      "version": "073eddacd025",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Podium du vote MVP 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-vote-mvp-2000",
+      "version": "b71d31abb2bd",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Podium du vote MVP 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-vote-mvp-2010",
+      "version": "3cd95c3ceeb3",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Podium du vote MVP 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "basket-nba-vote-mvp-2020",
+      "version": "50b24af70dd6",
+      "sport": "basket",
+      "categorie": "nba",
+      "sous_categorie": "trophees",
+      "titre": "NBA - Podium du vote MVP 2020-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "basket-rec-adresse-100",
@@ -1803,6 +2861,16 @@
       "sous_categorie": "records-top-20",
       "titre": "NBA - Tirs à 3 points tentés (top 20)",
       "duree_secondes": 300
+    },
+    {
+      "id": "basket-turquie-champions",
+      "version": "d54e821d4d48",
+      "sport": "basket",
+      "categorie": "clubs-europeens",
+      "sous_categorie": "championnats",
+      "titre": "Championnat de Turquie - Champions",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-ballon-dor-classes-1956-1969",

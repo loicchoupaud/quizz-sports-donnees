@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-serbie-points",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Serbie - Points (top 20)",
+  "question": "Cite les 20 joueurs serbes qui ont marqué le plus de points en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "ef0f4b632577",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-serbie-points-203999",
+      "indices": [
+        "18 683"
+      ],
+      "affichee": "Nikola Jokić",
+      "alias": [
+        "Jokić"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-203992",
+      "indices": [
+        "7 460"
+      ],
+      "affichee": "Bogdan Bogdanović",
+      "alias": [
+        "Bogdanović"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-2209",
+      "indices": [
+        "5 879"
+      ],
+      "affichee": "Vladimir Radmanovic",
+      "alias": [
+        "Radmanovic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-2420",
+      "indices": [
+        "4 210"
+      ],
+      "affichee": "Nenad Krstic",
+      "alias": [
+        "Krstic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-202357",
+      "indices": [
+        "3 412"
+      ],
+      "affichee": "Nemanja Bjelica",
+      "alias": [
+        "Bjelica"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1626246",
+      "indices": [
+        "1 835"
+      ],
+      "affichee": "Boban Marjanovic",
+      "alias": [
+        "Marjanovic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1631107",
+      "indices": [
+        "1 397"
+      ],
+      "affichee": "Nikola Jović",
+      "alias": [
+        "Jović"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1630197",
+      "indices": [
+        "1 253"
+      ],
+      "affichee": "Aleksej Pokusevski",
+      "alias": [
+        "Pokusevski"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-203995",
+      "indices": [
+        "691"
+      ],
+      "affichee": "Vasilije Micic",
+      "alias": [
+        "Micic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1628462",
+      "indices": [
+        "477"
+      ],
+      "affichee": "Milos Teodosic",
+      "alias": [
+        "Teodosic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-203545",
+      "indices": [
+        "189"
+      ],
+      "affichee": "Miroslav Raduljica",
+      "alias": [
+        "Raduljica"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1629741",
+      "indices": [
+        "173"
+      ],
+      "affichee": "Marko Guduric",
+      "alias": [
+        "Guduric"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1642260",
+      "indices": [
+        "101"
+      ],
+      "affichee": "Nikola Topić",
+      "alias": [
+        "Topić"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1629346",
+      "indices": [
+        "87"
+      ],
+      "affichee": "Alen Smailagic",
+      "alias": [
+        "Smailagic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-2453",
+      "indices": [
+        "83"
+      ],
+      "affichee": "Predrag Savovic",
+      "alias": [
+        "Savovic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-203136",
+      "indices": [
+        "35"
+      ],
+      "affichee": "Ognjen Kuzmic",
+      "alias": [
+        "Kuzmic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-203517",
+      "indices": [
+        "26"
+      ],
+      "affichee": "Nemanja Nedovic",
+      "alias": [
+        "Nedovic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-200785",
+      "indices": [
+        "10"
+      ],
+      "affichee": "Kosta Perovic",
+      "alias": [
+        "Perovic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1630196",
+      "indices": [
+        "3"
+      ],
+      "affichee": "Filip Petrusev",
+      "alias": [
+        "Petrusev"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-serbie-points-1642881",
+      "indices": [
+        "2"
+      ],
+      "affichee": "Bogoljub Marković",
+      "alias": [
+        "Marković"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-serbie"
+}

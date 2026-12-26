@@ -1,0 +1,230 @@
+{
+  "id": "basket-nba-pays-espagne-matchs",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Espagne - Matchs joués (top 20)",
+  "question": "Cite les 21 joueurs espagnols qui ont disputé le plus de matchs en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "30b9131d5d0f",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-espagne-matchs-2200",
+      "indices": [
+        "1 226"
+      ],
+      "affichee": "Pau Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-201586",
+      "indices": [
+        "919"
+      ],
+      "affichee": "Serge Ibaka",
+      "alias": [
+        "Ibaka"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-101181",
+      "indices": [
+        "895"
+      ],
+      "affichee": "Jose Calderon",
+      "alias": [
+        "Calderon"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-201188",
+      "indices": [
+        "891"
+      ],
+      "affichee": "Marc Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-201937",
+      "indices": [
+        "698"
+      ],
+      "affichee": "Ricky Rubio",
+      "alias": [
+        "Rubio"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-200771",
+      "indices": [
+        "353"
+      ],
+      "affichee": "Sergio Rodriguez",
+      "alias": [
+        "Rodriguez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-1626195",
+      "indices": [
+        "344"
+      ],
+      "affichee": "Willy Hernangomez",
+      "alias": [
+        "Hernangomez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-1627823",
+      "indices": [
+        "339"
+      ],
+      "affichee": "Juancho Hernangomez",
+      "alias": [
+        "Hernangomez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-202703",
+      "indices": [
+        "319"
+      ],
+      "affichee": "Nikola Mirotic",
+      "alias": [
+        "Mirotic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-1630583",
+      "indices": [
+        "298"
+      ],
+      "affichee": "Santi Aldama",
+      "alias": [
+        "Aldama"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-201164",
+      "indices": [
+        "249"
+      ],
+      "affichee": "Rudy Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-203518",
+      "indices": [
+        "174"
+      ],
+      "affichee": "Alex Abrines",
+      "alias": [
+        "Abrines"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-2221",
+      "indices": [
+        "113"
+      ],
+      "affichee": "Raul Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-1642864",
+      "indices": [
+        "105"
+      ],
+      "affichee": "Hugo González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-1630586",
+      "indices": [
+        "105"
+      ],
+      "affichee": "Usman Garuba",
+      "alias": [
+        "Garuba"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-2434",
+      "indices": [
+        "82"
+      ],
+      "affichee": "Juan Carlos Navarro",
+      "alias": [
+        "Navarro"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-201964",
+      "indices": [
+        "80"
+      ],
+      "affichee": "Victor Claver",
+      "alias": [
+        "Claver"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-200816",
+      "indices": [
+        "74"
+      ],
+      "affichee": "Jorge Garbajosa",
+      "alias": [
+        "Garbajosa"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-1643530",
+      "indices": [
+        "26"
+      ],
+      "affichee": "Aday Mara",
+      "alias": [
+        "Mara"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-1642394",
+      "indices": [
+        "24"
+      ],
+      "affichee": "Baba Miller",
+      "alias": [
+        "Miller"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-matchs-77472",
+      "indices": [
+        "24"
+      ],
+      "affichee": "Fernando Martin",
+      "alias": [
+        "Martin"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-espagne"
+}

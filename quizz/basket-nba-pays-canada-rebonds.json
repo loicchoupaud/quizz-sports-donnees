@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-canada-rebonds",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Canada - Rebonds (top 20)",
+  "question": "Cite les 20 joueurs canadiens qui ont pris le plus de rebonds en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "1528e0a2dd45",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-canada-rebonds-202684",
+      "indices": [
+        "6 428"
+      ],
+      "affichee": "Tristan Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-2048",
+      "indices": [
+        "4 408"
+      ],
+      "affichee": "Jamaal Magloire",
+      "alias": [
+        "Magloire"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-203482",
+      "indices": [
+        "4 200"
+      ],
+      "affichee": "Kelly Olynyk",
+      "alias": [
+        "Olynyk"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-203952",
+      "indices": [
+        "3 830"
+      ],
+      "affichee": "Andrew Wiggins",
+      "alias": [
+        "Wiggins"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-959",
+      "indices": [
+        "3 642"
+      ],
+      "affichee": "Steve Nash",
+      "alias": [
+        "Nash"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-296",
+      "indices": [
+        "3 517"
+      ],
+      "affichee": "Rick Fox",
+      "alias": [
+        "Fox"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-203939",
+      "indices": [
+        "3 252"
+      ],
+      "affichee": "Dwight Powell",
+      "alias": [
+        "Powell"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1626168",
+      "indices": [
+        "2 978"
+      ],
+      "affichee": "Trey Lyles",
+      "alias": [
+        "Lyles"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1628983",
+      "indices": [
+        "2 627"
+      ],
+      "affichee": "Shai Gilgeous-Alexander",
+      "alias": [
+        "Gilgeous-Alexander"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1629628",
+      "indices": [
+        "2 574"
+      ],
+      "affichee": "RJ Barrett",
+      "alias": [
+        "Barrett"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1627750",
+      "indices": [
+        "2 473"
+      ],
+      "affichee": "Jamal Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-82",
+      "indices": [
+        "2 148"
+      ],
+      "affichee": "Bill Wennington",
+      "alias": [
+        "Wennington"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-202709",
+      "indices": [
+        "2 094"
+      ],
+      "affichee": "Cory Joseph",
+      "alias": [
+        "Joseph"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1628415",
+      "indices": [
+        "1 888"
+      ],
+      "affichee": "Dillon Brooks",
+      "alias": [
+        "Brooks"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1629652",
+      "indices": [
+        "1 741"
+      ],
+      "affichee": "Luguentz Dort",
+      "alias": [
+        "Dort"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1629634",
+      "indices": [
+        "1 689"
+      ],
+      "affichee": "Brandon Clarke",
+      "alias": [
+        "Clarke"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-201202",
+      "indices": [
+        "1 353"
+      ],
+      "affichee": "Joel Anthony",
+      "alias": [
+        "Anthony"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1629638",
+      "indices": [
+        "1 315"
+      ],
+      "affichee": "Nickeil Alexander-Walker",
+      "alias": [
+        "Alexander-Walker"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-1631097",
+      "indices": [
+        "1 249"
+      ],
+      "affichee": "Bennedict Mathurin",
+      "alias": [
+        "Mathurin"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-rebonds-203920",
+      "indices": [
+        "1 241"
+      ],
+      "affichee": "Khem Birch",
+      "alias": [
+        "Birch"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-canada"
+}

@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-france-matchs",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA France - Matchs joués (top 20)",
+  "question": "Cite les 20 joueurs français qui ont disputé le plus de matchs en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "e5f45900c298",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-france-matchs-2225",
+      "indices": [
+        "1 254"
+      ],
+      "affichee": "Tony Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-201587",
+      "indices": [
+        "1 205"
+      ],
+      "affichee": "Nicolas Batum",
+      "alias": [
+        "Batum"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-2564",
+      "indices": [
+        "1 064"
+      ],
+      "affichee": "Boris Diaw",
+      "alias": [
+        "Diaw"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-203497",
+      "indices": [
+        "935"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-203095",
+      "indices": [
+        "704"
+      ],
+      "affichee": "Evan Fournier",
+      "alias": [
+        "Fournier"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-101133",
+      "indices": [
+        "618"
+      ],
+      "affichee": "Ian Mahinmi",
+      "alias": [
+        "Mahinmi"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-2554",
+      "indices": [
+        "557"
+      ],
+      "affichee": "Mickael Pietrus",
+      "alias": [
+        "Pietrus"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-101130",
+      "indices": [
+        "473"
+      ],
+      "affichee": "Johan Petro",
+      "alias": [
+        "Petro"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-101142",
+      "indices": [
+        "473"
+      ],
+      "affichee": "Ronny Turiaf",
+      "alias": [
+        "Turiaf"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-202338",
+      "indices": [
+        "423"
+      ],
+      "affichee": "Kevin Seraphin",
+      "alias": [
+        "Seraphin"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-1627789",
+      "indices": [
+        "328"
+      ],
+      "affichee": "Timothe Luwawu-Cabarrot",
+      "alias": [
+        "Luwawu-Cabarrot"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-1628373",
+      "indices": [
+        "321"
+      ],
+      "affichee": "Frank Ntilikina",
+      "alias": [
+        "Ntilikina"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-201582",
+      "indices": [
+        "293"
+      ],
+      "affichee": "Alexis Ajinca",
+      "alias": [
+        "Ajinca"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-1630165",
+      "indices": [
+        "239"
+      ],
+      "affichee": "Killian Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-1505",
+      "indices": [
+        "236"
+      ],
+      "affichee": "Tariq Abdul-Wahad",
+      "alias": [
+        "Abdul-Wahad"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-1627824",
+      "indices": [
+        "211"
+      ],
+      "affichee": "Guerschon Yabusele",
+      "alias": [
+        "Yabusele"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-1641705",
+      "indices": [
+        "211"
+      ],
+      "affichee": "Victor Wembanyama",
+      "alias": [
+        "Wembanyama"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-1641731",
+      "indices": [
+        "209"
+      ],
+      "affichee": "Bilal Coulibaly",
+      "alias": [
+        "Coulibaly"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-203530",
+      "indices": [
+        "208"
+      ],
+      "affichee": "Joffrey Lauvergne",
+      "alias": [
+        "Lauvergne"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-matchs-1631217",
+      "indices": [
+        "202"
+      ],
+      "affichee": "Moussa Diabaté",
+      "alias": [
+        "Diabaté"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-france"
+}

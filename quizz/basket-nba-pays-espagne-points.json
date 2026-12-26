@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-espagne-points",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Espagne - Points (top 20)",
+  "question": "Cite les 20 joueurs espagnols qui ont marqué le plus de points en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "d15b77311bb8",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-espagne-points-2200",
+      "indices": [
+        "20 894"
+      ],
+      "affichee": "Pau Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-201188",
+      "indices": [
+        "12 514"
+      ],
+      "affichee": "Marc Gasol",
+      "alias": [
+        "Gasol"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-201586",
+      "indices": [
+        "11 028"
+      ],
+      "affichee": "Serge Ibaka",
+      "alias": [
+        "Ibaka"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-101181",
+      "indices": [
+        "7 921"
+      ],
+      "affichee": "Jose Calderon",
+      "alias": [
+        "Calderon"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-201937",
+      "indices": [
+        "7 570"
+      ],
+      "affichee": "Ricky Rubio",
+      "alias": [
+        "Rubio"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-202703",
+      "indices": [
+        "3 910"
+      ],
+      "affichee": "Nikola Mirotic",
+      "alias": [
+        "Mirotic"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-1630583",
+      "indices": [
+        "3 036"
+      ],
+      "affichee": "Santi Aldama",
+      "alias": [
+        "Aldama"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-1626195",
+      "indices": [
+        "2 524"
+      ],
+      "affichee": "Willy Hernangomez",
+      "alias": [
+        "Hernangomez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-201164",
+      "indices": [
+        "2 254"
+      ],
+      "affichee": "Rudy Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-200771",
+      "indices": [
+        "1 747"
+      ],
+      "affichee": "Sergio Rodriguez",
+      "alias": [
+        "Rodriguez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-1627823",
+      "indices": [
+        "1 711"
+      ],
+      "affichee": "Juancho Hernangomez",
+      "alias": [
+        "Hernangomez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-203518",
+      "indices": [
+        "924"
+      ],
+      "affichee": "Alex Abrines",
+      "alias": [
+        "Abrines"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-2434",
+      "indices": [
+        "896"
+      ],
+      "affichee": "Juan Carlos Navarro",
+      "alias": [
+        "Navarro"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-2221",
+      "indices": [
+        "733"
+      ],
+      "affichee": "Raul Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-200816",
+      "indices": [
+        "589"
+      ],
+      "affichee": "Jorge Garbajosa",
+      "alias": [
+        "Garbajosa"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-1642864",
+      "indices": [
+        "415"
+      ],
+      "affichee": "Hugo González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-1643530",
+      "indices": [
+        "306"
+      ],
+      "affichee": "Aday Mara",
+      "alias": [
+        "Mara"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-1630586",
+      "indices": [
+        "276"
+      ],
+      "affichee": "Usman Garuba",
+      "alias": [
+        "Garuba"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-201964",
+      "indices": [
+        "258"
+      ],
+      "affichee": "Victor Claver",
+      "alias": [
+        "Claver"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-espagne-points-1642394",
+      "indices": [
+        "120"
+      ],
+      "affichee": "Baba Miller",
+      "alias": [
+        "Miller"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-espagne"
+}

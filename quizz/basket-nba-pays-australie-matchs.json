@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-australie-matchs",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Australie - Matchs joués (top 20)",
+  "question": "Cite les 20 joueurs australiens qui ont disputé le plus de matchs en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "00a1c72911b1",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-australie-matchs-201988",
+      "indices": [
+        "921"
+      ],
+      "affichee": "Patty Mills",
+      "alias": [
+        "Mills"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-204060",
+      "indices": [
+        "750"
+      ],
+      "affichee": "Joe Ingles",
+      "alias": [
+        "Ingles"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-101106",
+      "indices": [
+        "706"
+      ],
+      "affichee": "Andrew Bogut",
+      "alias": [
+        "Bogut"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-26",
+      "indices": [
+        "567"
+      ],
+      "affichee": "Luc Longley",
+      "alias": [
+        "Longley"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-203382",
+      "indices": [
+        "522"
+      ],
+      "affichee": "Aron Baynes",
+      "alias": [
+        "Baynes"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-203521",
+      "indices": [
+        "479"
+      ],
+      "affichee": "Matthew Dellavedova",
+      "alias": [
+        "Dellavedova"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1627732",
+      "indices": [
+        "383"
+      ],
+      "affichee": "Ben Simmons",
+      "alias": [
+        "Simmons"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1630182",
+      "indices": [
+        "369"
+      ],
+      "affichee": "Josh Green",
+      "alias": [
+        "Green"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1630581",
+      "indices": [
+        "362"
+      ],
+      "affichee": "Josh Giddey",
+      "alias": [
+        "Giddey"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-203957",
+      "indices": [
+        "320"
+      ],
+      "affichee": "Dante Exum",
+      "alias": [
+        "Exum"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1629111",
+      "indices": [
+        "305"
+      ],
+      "affichee": "Jock Landale",
+      "alias": [
+        "Landale"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1630700",
+      "indices": [
+        "301"
+      ],
+      "affichee": "Dyson Daniels",
+      "alias": [
+        "Daniels"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1627748",
+      "indices": [
+        "263"
+      ],
+      "affichee": "Thon Maker",
+      "alias": [
+        "Maker"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1641871",
+      "indices": [
+        "156"
+      ],
+      "affichee": "Duop Reath",
+      "alias": [
+        "Reath"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1512",
+      "indices": [
+        "155"
+      ],
+      "affichee": "Chris Anstey",
+      "alias": [
+        "Anstey"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-2431",
+      "indices": [
+        "103"
+      ],
+      "affichee": "David Andersen",
+      "alias": [
+        "Andersen"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1642277",
+      "indices": [
+        "88"
+      ],
+      "affichee": "Johnny Furphy",
+      "alias": [
+        "Furphy"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1642878",
+      "indices": [
+        "76"
+      ],
+      "affichee": "Tyrese Proctor",
+      "alias": [
+        "Proctor"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1629151",
+      "indices": [
+        "59"
+      ],
+      "affichee": "Ryan Broekhoff",
+      "alias": [
+        "Broekhoff"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-australie-matchs-1628413",
+      "indices": [
+        "51"
+      ],
+      "affichee": "Jonah Bolden",
+      "alias": [
+        "Bolden"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-australie"
+}

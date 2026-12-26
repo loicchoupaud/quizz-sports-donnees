@@ -1,0 +1,189 @@
+{
+  "id": "basket-nba-finales-est-2020",
+  "titre": "NBA - Finales de conférence Est 2020-2026",
+  "question": "Cite les deux équipes de chaque finale de conférence Est, de 2020 à 2026",
+  "type_indice": "Vainqueur ou finaliste, score",
+  "reponses": [
+    {
+      "id": "basket-nba-finales-est-2020-v-miami-heat",
+      "indices": [
+        "Vainqueur",
+        "4–2"
+      ],
+      "affichee": "Miami Heat",
+      "alias": [
+        "Heat"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "basket-nba-finales-est-2020-f-boston-celtics",
+      "indices": [
+        "Battu",
+        "4–2"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "basket-nba-finales-est-2021-v-milwaukee-bucks",
+      "indices": [
+        "Vainqueur",
+        "4–2"
+      ],
+      "affichee": "Milwaukee Bucks",
+      "alias": [
+        "Bucks"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "basket-nba-finales-est-2021-f-atlanta-hawks",
+      "indices": [
+        "Battu",
+        "4–2"
+      ],
+      "affichee": "Atlanta Hawks",
+      "alias": [
+        "Hawks"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "basket-nba-finales-est-2022-v-boston-celtics",
+      "indices": [
+        "Vainqueur",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "basket-nba-finales-est-2022-f-miami-heat",
+      "indices": [
+        "Battu",
+        "4–3"
+      ],
+      "affichee": "Miami Heat",
+      "alias": [
+        "Heat"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "basket-nba-finales-est-2023-v-miami-heat",
+      "indices": [
+        "Vainqueur",
+        "4–3"
+      ],
+      "affichee": "Miami Heat",
+      "alias": [
+        "Heat"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "basket-nba-finales-est-2023-f-boston-celtics",
+      "indices": [
+        "Battu",
+        "4–3"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "basket-nba-finales-est-2024-v-boston-celtics",
+      "indices": [
+        "Vainqueur",
+        "4–0"
+      ],
+      "affichee": "Boston Celtics",
+      "alias": [
+        "Celtics"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "basket-nba-finales-est-2024-f-indiana-pacers",
+      "indices": [
+        "Battu",
+        "4–0"
+      ],
+      "affichee": "Indiana Pacers",
+      "alias": [
+        "Pacers"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "basket-nba-finales-est-2025-v-indiana-pacers",
+      "indices": [
+        "Vainqueur",
+        "4–2"
+      ],
+      "affichee": "Indiana Pacers",
+      "alias": [
+        "Pacers"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "basket-nba-finales-est-2025-f-new-york-knicks",
+      "indices": [
+        "Battu",
+        "4–2"
+      ],
+      "affichee": "New York Knicks",
+      "alias": [
+        "Knicks"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "basket-nba-finales-est-2026-v-new-york-knicks",
+      "indices": [
+        "Vainqueur",
+        "4–0"
+      ],
+      "affichee": "New York Knicks",
+      "alias": [
+        "Knicks"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "basket-nba-finales-est-2026-f-cleveland-cavaliers",
+      "indices": [
+        "Battu",
+        "4–0"
+      ],
+      "affichee": "Cleveland Cavaliers",
+      "alias": [
+        "Cavaliers"
+      ],
+      "section": "2026"
+    }
+  ],
+  "categorie": "nba",
+  "version": "be85f64fa189",
+  "sport": "basket",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (NBA Conference Finals)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "palmares"
+}

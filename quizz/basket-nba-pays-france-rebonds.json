@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-france-rebonds",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA France - Rebonds (top 20)",
+  "question": "Cite les 20 joueurs français qui ont pris le plus de rebonds en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "e0c5fa28bc8f",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-france-rebonds-203497",
+      "indices": [
+        "10 888"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-201587",
+      "indices": [
+        "5 656"
+      ],
+      "affichee": "Nicolas Batum",
+      "alias": [
+        "Batum"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-2564",
+      "indices": [
+        "4 634"
+      ],
+      "affichee": "Boris Diaw",
+      "alias": [
+        "Diaw"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-2225",
+      "indices": [
+        "3 396"
+      ],
+      "affichee": "Tony Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-101133",
+      "indices": [
+        "2 705"
+      ],
+      "affichee": "Ian Mahinmi",
+      "alias": [
+        "Mahinmi"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-1641705",
+      "indices": [
+        "2 377"
+      ],
+      "affichee": "Victor Wembanyama",
+      "alias": [
+        "Wembanyama"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-203095",
+      "indices": [
+        "1 878"
+      ],
+      "affichee": "Evan Fournier",
+      "alias": [
+        "Fournier"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-101130",
+      "indices": [
+        "1 836"
+      ],
+      "affichee": "Johan Petro",
+      "alias": [
+        "Petro"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-101142",
+      "indices": [
+        "1 757"
+      ],
+      "affichee": "Ronny Turiaf",
+      "alias": [
+        "Turiaf"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-2554",
+      "indices": [
+        "1 723"
+      ],
+      "affichee": "Mickael Pietrus",
+      "alias": [
+        "Pietrus"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-202338",
+      "indices": [
+        "1 462"
+      ],
+      "affichee": "Kevin Seraphin",
+      "alias": [
+        "Seraphin"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-1631217",
+      "indices": [
+        "1 401"
+      ],
+      "affichee": "Moussa Diabaté",
+      "alias": [
+        "Diabaté"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-201582",
+      "indices": [
+        "1 150"
+      ],
+      "affichee": "Alexis Ajinca",
+      "alias": [
+        "Ajinca"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-1642259",
+      "indices": [
+        "982"
+      ],
+      "affichee": "Alex Sarr",
+      "alias": [
+        "Sarr"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-1641731",
+      "indices": [
+        "903"
+      ],
+      "affichee": "Bilal Coulibaly",
+      "alias": [
+        "Coulibaly"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-203530",
+      "indices": [
+        "789"
+      ],
+      "affichee": "Joffrey Lauvergne",
+      "alias": [
+        "Lauvergne"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-1505",
+      "indices": [
+        "776"
+      ],
+      "affichee": "Tariq Abdul-Wahad",
+      "alias": [
+        "Abdul-Wahad"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-1627824",
+      "indices": [
+        "734"
+      ],
+      "affichee": "Guerschon Yabusele",
+      "alias": [
+        "Yabusele"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-1630165",
+      "indices": [
+        "691"
+      ],
+      "affichee": "Killian Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-rebonds-1627789",
+      "indices": [
+        "656"
+      ],
+      "affichee": "Timothe Luwawu-Cabarrot",
+      "alias": [
+        "Luwawu-Cabarrot"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-france"
+}

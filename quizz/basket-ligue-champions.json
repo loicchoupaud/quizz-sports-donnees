@@ -1,0 +1,126 @@
+{
+  "id": "basket-ligue-champions",
+  "titre": "Ligue des champions - Vainqueurs",
+  "question": "Cite les vainqueurs de la Ligue des champions de basket (FIBA), saison par saison",
+  "type_indice": "Saison",
+  "reponses": [
+    {
+      "id": "basket-ligue-champions-2016–17-tenerife",
+      "indices": [
+        "2016–17"
+      ],
+      "affichee": "Tenerife",
+      "alias": [
+        "La Laguna Tenerife"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2017–18-aek-athenes",
+      "indices": [
+        "2017–18"
+      ],
+      "affichee": "AEK Athènes",
+      "alias": [
+        "AEK"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2018–19-virtus-bologne",
+      "indices": [
+        "2018–19"
+      ],
+      "affichee": "Virtus Bologne",
+      "alias": [
+        "Virtus",
+        "Virtus Bologna",
+        "Kinder Bologna"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2019–20-san-pablo-burgos",
+      "indices": [
+        "2019–20"
+      ],
+      "affichee": "San Pablo Burgos",
+      "alias": [
+        "Burgos"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2020–21-san-pablo-burgos",
+      "indices": [
+        "2020–21"
+      ],
+      "affichee": "San Pablo Burgos",
+      "alias": [
+        "Burgos"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2021–22-tenerife",
+      "indices": [
+        "2021–22"
+      ],
+      "affichee": "Tenerife",
+      "alias": [
+        "La Laguna Tenerife"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2022–23-telekom-baskets-bonn",
+      "indices": [
+        "2022–23"
+      ],
+      "affichee": "Telekom Baskets Bonn",
+      "alias": [
+        "Bonn"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2023–24-unicaja-malaga",
+      "indices": [
+        "2023–24"
+      ],
+      "affichee": "Unicaja Málaga",
+      "alias": [
+        "Unicaja",
+        "Málaga"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2024–25-unicaja-malaga",
+      "indices": [
+        "2024–25"
+      ],
+      "affichee": "Unicaja Málaga",
+      "alias": [
+        "Unicaja",
+        "Málaga"
+      ]
+    },
+    {
+      "id": "basket-ligue-champions-2025–26-rytas-vilnius",
+      "indices": [
+        "2025–26"
+      ],
+      "affichee": "Rytas Vilnius",
+      "alias": [
+        "Rytas",
+        "Vilnius"
+      ]
+    }
+  ],
+  "categorie": "clubs-europeens",
+  "version": "b70ff26d97f9",
+  "sport": "basket",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "jusqu_a_edition": "2025–26",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (Basketball Champions League)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "ligue-des-champions"
+}

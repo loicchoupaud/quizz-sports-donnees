@@ -1,0 +1,189 @@
+{
+  "id": "basket-nba-finales-ouest-2020",
+  "titre": "NBA - Finales de conférence Ouest 2020-2026",
+  "question": "Cite les deux équipes de chaque finale de conférence Ouest, de 2020 à 2026",
+  "type_indice": "Vainqueur ou finaliste, score",
+  "reponses": [
+    {
+      "id": "basket-nba-finales-ouest-2020-v-los-angeles-lakers",
+      "indices": [
+        "Vainqueur",
+        "4–1"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2020-f-denver-nuggets",
+      "indices": [
+        "Battu",
+        "4–1"
+      ],
+      "affichee": "Denver Nuggets",
+      "alias": [
+        "Nuggets"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2021-v-phoenix-suns",
+      "indices": [
+        "Vainqueur",
+        "4–2"
+      ],
+      "affichee": "Phoenix Suns",
+      "alias": [
+        "Suns"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2021-f-los-angeles-clippers",
+      "indices": [
+        "Battu",
+        "4–2"
+      ],
+      "affichee": "Los Angeles Clippers",
+      "alias": [
+        "Clippers"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2022-v-golden-state-warriors",
+      "indices": [
+        "Vainqueur",
+        "4–1"
+      ],
+      "affichee": "Golden State Warriors",
+      "alias": [
+        "Warriors"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2022-f-dallas-mavericks",
+      "indices": [
+        "Battu",
+        "4–1"
+      ],
+      "affichee": "Dallas Mavericks",
+      "alias": [
+        "Mavericks"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2023-v-denver-nuggets",
+      "indices": [
+        "Vainqueur",
+        "4–0"
+      ],
+      "affichee": "Denver Nuggets",
+      "alias": [
+        "Nuggets"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2023-f-los-angeles-lakers",
+      "indices": [
+        "Battu",
+        "4–0"
+      ],
+      "affichee": "Los Angeles Lakers",
+      "alias": [
+        "Lakers"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2024-v-dallas-mavericks",
+      "indices": [
+        "Vainqueur",
+        "4–1"
+      ],
+      "affichee": "Dallas Mavericks",
+      "alias": [
+        "Mavericks"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2024-f-minnesota-timberwolves",
+      "indices": [
+        "Battu",
+        "4–1"
+      ],
+      "affichee": "Minnesota Timberwolves",
+      "alias": [
+        "Timberwolves"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2025-v-oklahoma-city-thunder",
+      "indices": [
+        "Vainqueur",
+        "4–1"
+      ],
+      "affichee": "Oklahoma City Thunder",
+      "alias": [
+        "Thunder"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2025-f-minnesota-timberwolves",
+      "indices": [
+        "Battu",
+        "4–1"
+      ],
+      "affichee": "Minnesota Timberwolves",
+      "alias": [
+        "Timberwolves"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2026-v-san-antonio-spurs",
+      "indices": [
+        "Vainqueur",
+        "4–3"
+      ],
+      "affichee": "San Antonio Spurs",
+      "alias": [
+        "Spurs"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "basket-nba-finales-ouest-2026-f-oklahoma-city-thunder",
+      "indices": [
+        "Battu",
+        "4–3"
+      ],
+      "affichee": "Oklahoma City Thunder",
+      "alias": [
+        "Thunder"
+      ],
+      "section": "2026"
+    }
+  ],
+  "categorie": "nba",
+  "version": "62dc543ce044",
+  "sport": "basket",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (NBA Conference Finals)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "palmares"
+}

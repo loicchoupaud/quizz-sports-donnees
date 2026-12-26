@@ -1,0 +1,178 @@
+{
+  "id": "basket-nba-vote-mvp-1950",
+  "titre": "NBA - Podium du vote MVP 1956-1959",
+  "question": "Cite les trois premiers du vote MVP de la saison, de 1956 à 1959 (année de fin de saison)",
+  "type_indice": "Rang, franchise, pays",
+  "personnes": true,
+  "reponses": [
+    {
+      "id": "basket-nba-vote-mvp-1956-bob-pettit",
+      "indices": [
+        "1er",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1956-paul-arizin",
+      "indices": [
+        "2e",
+        "Philadelphia Warriors",
+        "USA"
+      ],
+      "affichee": "Paul Arizin",
+      "alias": [
+        "Arizin"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1956-bob-cousy",
+      "indices": [
+        "3e",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bob Cousy",
+      "alias": [
+        "Cousy"
+      ],
+      "section": "1956"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1957-bob-cousy",
+      "indices": [
+        "1er",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bob Cousy",
+      "alias": [
+        "Cousy"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1957-bob-pettit",
+      "indices": [
+        "2e",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1957-paul-arizin",
+      "indices": [
+        "3e",
+        "Philadelphia Warriors",
+        "USA"
+      ],
+      "affichee": "Paul Arizin",
+      "alias": [
+        "Arizin"
+      ],
+      "section": "1957"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1958-bill-russell",
+      "indices": [
+        "1er",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1958-dolph-schayes",
+      "indices": [
+        "2e",
+        "Syracuse Nationals",
+        "USA"
+      ],
+      "affichee": "Dolph Schayes",
+      "alias": [
+        "Schayes"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1958-george-yardley",
+      "indices": [
+        "3e",
+        "Detroit Pistons",
+        "USA"
+      ],
+      "affichee": "George Yardley",
+      "alias": [
+        "Yardley"
+      ],
+      "section": "1958"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1959-bob-pettit",
+      "indices": [
+        "1er",
+        "St. Louis Hawks",
+        "USA"
+      ],
+      "affichee": "Bob Pettit",
+      "alias": [
+        "Pettit"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1959-bill-russell",
+      "indices": [
+        "2e",
+        "Boston Celtics",
+        "USA"
+      ],
+      "affichee": "Bill Russell",
+      "alias": [
+        "Russell"
+      ],
+      "section": "1959"
+    },
+    {
+      "id": "basket-nba-vote-mvp-1959-elgin-baylor",
+      "indices": [
+        "3e",
+        "Minneapolis Lakers",
+        "USA"
+      ],
+      "affichee": "Elgin Baylor",
+      "alias": [
+        "Baylor"
+      ],
+      "section": "1959"
+    }
+  ],
+  "categorie": "nba",
+  "version": "949fdefe5589",
+  "sport": "basket",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "jusqu_a_edition": "1959",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Basketball-Reference (NBA Awards Voting)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "trophees"
+}

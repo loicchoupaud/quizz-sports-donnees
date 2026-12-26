@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-france-points",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA France - Points (top 20)",
+  "question": "Cite les 20 joueurs français qui ont marqué le plus de points en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "a647a504bd0b",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-france-points-2225",
+      "indices": [
+        "19 473"
+      ],
+      "affichee": "Tony Parker",
+      "alias": [
+        "Parker"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-203497",
+      "indices": [
+        "11 571"
+      ],
+      "affichee": "Rudy Gobert",
+      "alias": [
+        "Gobert"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-201587",
+      "indices": [
+        "11 553"
+      ],
+      "affichee": "Nicolas Batum",
+      "alias": [
+        "Batum"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-203095",
+      "indices": [
+        "9 607"
+      ],
+      "affichee": "Evan Fournier",
+      "alias": [
+        "Fournier"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-2564",
+      "indices": [
+        "9 139"
+      ],
+      "affichee": "Boris Diaw",
+      "alias": [
+        "Diaw"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1641705",
+      "indices": [
+        "5 196"
+      ],
+      "affichee": "Victor Wembanyama",
+      "alias": [
+        "Wembanyama"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-2554",
+      "indices": [
+        "4 629"
+      ],
+      "affichee": "Mickael Pietrus",
+      "alias": [
+        "Pietrus"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-101133",
+      "indices": [
+        "3 209"
+      ],
+      "affichee": "Ian Mahinmi",
+      "alias": [
+        "Mahinmi"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-202338",
+      "indices": [
+        "2 516"
+      ],
+      "affichee": "Kevin Seraphin",
+      "alias": [
+        "Seraphin"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-101142",
+      "indices": [
+        "2 209"
+      ],
+      "affichee": "Ronny Turiaf",
+      "alias": [
+        "Turiaf"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-101130",
+      "indices": [
+        "2 202"
+      ],
+      "affichee": "Johan Petro",
+      "alias": [
+        "Petro"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1641731",
+      "indices": [
+        "2 115"
+      ],
+      "affichee": "Bilal Coulibaly",
+      "alias": [
+        "Coulibaly"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1642259",
+      "indices": [
+        "1 989"
+      ],
+      "affichee": "Alex Sarr",
+      "alias": [
+        "Sarr"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1627789",
+      "indices": [
+        "1 937"
+      ],
+      "affichee": "Timothe Luwawu-Cabarrot",
+      "alias": [
+        "Luwawu-Cabarrot"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1630165",
+      "indices": [
+        "1 885"
+      ],
+      "affichee": "Killian Hayes",
+      "alias": [
+        "Hayes"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1642258",
+      "indices": [
+        "1 867"
+      ],
+      "affichee": "Zaccharie Risacher",
+      "alias": [
+        "Risacher"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1505",
+      "indices": [
+        "1 830"
+      ],
+      "affichee": "Tariq Abdul-Wahad",
+      "alias": [
+        "Abdul-Wahad"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-201582",
+      "indices": [
+        "1 553"
+      ],
+      "affichee": "Alexis Ajinca",
+      "alias": [
+        "Ajinca"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1628373",
+      "indices": [
+        "1 535"
+      ],
+      "affichee": "Frank Ntilikina",
+      "alias": [
+        "Ntilikina"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-france-points-1630177",
+      "indices": [
+        "1 373"
+      ],
+      "affichee": "Theo Maledon",
+      "alias": [
+        "Maledon"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-france"
+}

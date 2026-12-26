@@ -1,0 +1,191 @@
+{
+  "id": "basket-nba-pays-allemagne-points",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Allemagne - Points",
+  "question": "Cite les 17 joueurs allemands qui ont marqué le plus de points en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "bb11844a086b",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-allemagne-points-1717",
+      "indices": [
+        "31 560"
+      ],
+      "affichee": "Dirk Nowitzki",
+      "alias": [
+        "Nowitzki"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-96",
+      "indices": [
+        "15 761"
+      ],
+      "affichee": "Detlef Schrempf",
+      "alias": [
+        "Schrempf"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-203471",
+      "indices": [
+        "12 647"
+      ],
+      "affichee": "Dennis Schröder",
+      "alias": [
+        "Schröder"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-kamanch01",
+      "indices": [
+        "8 208"
+      ],
+      "affichee": "Chris Kaman",
+      "alias": [
+        "Kaman"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1630532",
+      "indices": [
+        "6 819"
+      ],
+      "affichee": "Franz Wagner",
+      "alias": [
+        "Wagner"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1629021",
+      "indices": [
+        "3 756"
+      ],
+      "affichee": "Moritz Wagner",
+      "alias": [
+        "Wagner"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1628392",
+      "indices": [
+        "3 264"
+      ],
+      "affichee": "Isaiah Hartenstein",
+      "alias": [
+        "Hartenstein"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1628467",
+      "indices": [
+        "2 907"
+      ],
+      "affichee": "Maxi Kleber",
+      "alias": [
+        "Kleber"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1628464",
+      "indices": [
+        "2 904"
+      ],
+      "affichee": "Daniel Theis",
+      "alias": [
+        "Theis"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1641783",
+      "indices": [
+        "1 672"
+      ],
+      "affichee": "Tristan da Silva",
+      "alias": [
+        "Silva",
+        "da Silva"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1630613",
+      "indices": [
+        "717"
+      ],
+      "affichee": "Duane Washington Jr.",
+      "alias": [
+        "Washington"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1627835",
+      "indices": [
+        "458"
+      ],
+      "affichee": "Paul Zipser",
+      "alias": [
+        "Zipser"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1629067",
+      "indices": [
+        "439"
+      ],
+      "affichee": "Isaac Bonga",
+      "alias": [
+        "Bonga"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1630574",
+      "indices": [
+        "165"
+      ],
+      "affichee": "Ariel Hukporti",
+      "alias": [
+        "Hukporti"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-1643419",
+      "indices": [
+        "36"
+      ],
+      "affichee": "Hannes Steinbach",
+      "alias": [
+        "Steinbach"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-202353",
+      "indices": [
+        "24"
+      ],
+      "affichee": "Tibor Pleiss",
+      "alias": [
+        "Pleiss"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-allemagne-points-203317",
+      "indices": [
+        "3"
+      ],
+      "affichee": "Tim Ohlbrecht",
+      "alias": [
+        "Ohlbrecht"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-allemagne"
+}

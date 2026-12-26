@@ -1,0 +1,220 @@
+{
+  "id": "basket-nba-pays-canada-matchs",
+  "categorie": "nba",
+  "sport": "basket",
+  "titre": "NBA Canada - Matchs joués (top 20)",
+  "question": "Cite les 20 joueurs canadiens qui ont disputé le plus de matchs en NBA (saison régulière)",
+  "type": "vivant",
+  "version": "0894bde198d2",
+  "type_indice": "Total",
+  "tolerance_fautes": 0,
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "basket-nba-pays-canada-matchs-959",
+      "indices": [
+        "1 217"
+      ],
+      "affichee": "Steve Nash",
+      "alias": [
+        "Nash"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-296",
+      "indices": [
+        "930"
+      ],
+      "affichee": "Rick Fox",
+      "alias": [
+        "Fox"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-202709",
+      "indices": [
+        "866"
+      ],
+      "affichee": "Cory Joseph",
+      "alias": [
+        "Joseph"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-203952",
+      "indices": [
+        "863"
+      ],
+      "affichee": "Andrew Wiggins",
+      "alias": [
+        "Wiggins"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-203482",
+      "indices": [
+        "842"
+      ],
+      "affichee": "Kelly Olynyk",
+      "alias": [
+        "Olynyk"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-202684",
+      "indices": [
+        "819"
+      ],
+      "affichee": "Tristan Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-203939",
+      "indices": [
+        "768"
+      ],
+      "affichee": "Dwight Powell",
+      "alias": [
+        "Powell"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-82",
+      "indices": [
+        "720"
+      ],
+      "affichee": "Bill Wennington",
+      "alias": [
+        "Wennington"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1626168",
+      "indices": [
+        "682"
+      ],
+      "affichee": "Trey Lyles",
+      "alias": [
+        "Lyles"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-2048",
+      "indices": [
+        "680"
+      ],
+      "affichee": "Jamaal Magloire",
+      "alias": [
+        "Magloire"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1627750",
+      "indices": [
+        "639"
+      ],
+      "affichee": "Jamal Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1628415",
+      "indices": [
+        "575"
+      ],
+      "affichee": "Dillon Brooks",
+      "alias": [
+        "Brooks"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1628983",
+      "indices": [
+        "560"
+      ],
+      "affichee": "Shai Gilgeous-Alexander",
+      "alias": [
+        "Gilgeous-Alexander"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-201202",
+      "indices": [
+        "490"
+      ],
+      "affichee": "Joel Anthony",
+      "alias": [
+        "Anthony"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1629638",
+      "indices": [
+        "488"
+      ],
+      "affichee": "Nickeil Alexander-Walker",
+      "alias": [
+        "Alexander-Walker"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1629628",
+      "indices": [
+        "465"
+      ],
+      "affichee": "RJ Barrett",
+      "alias": [
+        "Barrett"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1629652",
+      "indices": [
+        "459"
+      ],
+      "affichee": "Luguentz Dort",
+      "alias": [
+        "Dort"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-203917",
+      "indices": [
+        "343"
+      ],
+      "affichee": "Nik Stauskas",
+      "alias": [
+        "Stauskas"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1629634",
+      "indices": [
+        "309"
+      ],
+      "affichee": "Brandon Clarke",
+      "alias": [
+        "Clarke"
+      ]
+    },
+    {
+      "id": "basket-nba-pays-canada-matchs-1629614",
+      "indices": [
+        "291"
+      ],
+      "affichee": "Andrew Nembhard",
+      "alias": [
+        "Nembhard"
+      ]
+    }
+  ],
+  "source": {
+    "nom": "NBA.com (records en carrière, via nba_api) ; Basketball-Reference pour les joueurs nés aux États-Unis",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "sous_categorie": "pays-canada"
+}
