@@ -1,0 +1,92 @@
+{
+  "version": "6a06850dd913",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-etats-unis-500",
+  "categorie": "pays",
+  "titre": "États-Unis - Vainqueurs en ATP 500",
+  "type_indice": "Titres",
+  "question": "Cite les joueurs américains qui ont gagné un tournoi ATP 500 en simple depuis 2009",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-etats-unis-500-ben-shelton",
+      "indices": [
+        "3 titres"
+      ],
+      "affichee": "Ben Shelton",
+      "alias": [
+        "Shelton"
+      ]
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-andy-roddick",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-sam-querrey",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Sam Querrey",
+      "alias": [
+        "Querrey"
+      ]
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-taylor-fritz",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Taylor Fritz",
+      "alias": [
+        "Fritz"
+      ]
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-frances-tiafoe",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Frances Tiafoe",
+      "alias": [
+        "Tiafoe"
+      ]
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-sebastian-korda",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Sebastian Korda",
+      "alias": [
+        "Korda"
+      ]
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-tommy-paul",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Tommy Paul",
+      "alias": [
+        "Paul"
+      ]
+    }
+  ],
+  "sous_categorie": "tennis-etats-unis"
+}

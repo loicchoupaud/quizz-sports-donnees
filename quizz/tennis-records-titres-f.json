@@ -1,0 +1,178 @@
+{
+  "version": "109d6132a07b",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-records-titres-f",
+  "categorie": "classements",
+  "titre": "Records - Dames : titres en simple",
+  "type_indice": "Titres, pays",
+  "question": "Cite les joueuses qui ont gagné au moins 40 titres en simple depuis 1968",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (List of tennis title leaders in the Open Era)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-records-titres-f-martina-navratilova",
+      "indices": [
+        "167 titres",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-chris-evert",
+      "indices": [
+        "157 titres",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-steffi-graf",
+      "indices": [
+        "107 titres",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-margaret-smith-court",
+      "indices": [
+        "92 titres",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-serena-williams",
+      "indices": [
+        "73 titres",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-evonne-goolagong",
+      "indices": [
+        "68 titres",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-billie-jean-king",
+      "indices": [
+        "67 titres",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-virginia-wade",
+      "indices": [
+        "55 titres",
+        "GBR"
+      ],
+      "affichee": "Virginia Wade",
+      "alias": [
+        "Wade"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-lindsay-davenport",
+      "indices": [
+        "55 titres",
+        "USA"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-monica-seles",
+      "indices": [
+        "53 titres",
+        "YUG"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-venus-williams",
+      "indices": [
+        "49 titres",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-justine-henin",
+      "indices": [
+        "43 titres",
+        "BEL"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-martina-hingis",
+      "indices": [
+        "43 titres",
+        "SUI"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ]
+    },
+    {
+      "id": "tennis-records-titres-f-kim-clijsters",
+      "indices": [
+        "41 titres",
+        "BEL"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

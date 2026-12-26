@@ -1,0 +1,142 @@
+{
+  "version": "88dc773d7c56",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-allemagne-finalistes",
+  "categorie": "pays",
+  "titre": "Allemagne - Finalistes en Grand Chelem",
+  "type_indice": "Finales, titres",
+  "question": "Cite les joueurs et joueuses allemands qui ont joué une finale de Grand Chelem en simple depuis 1968",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-allemagne-finalistes-boris-becker",
+      "indices": [
+        "10 finales",
+        "6 titres"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-alexander-zverev",
+      "indices": [
+        "6 finales",
+        "2 titres"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-michael-stich",
+      "indices": [
+        "3 finales",
+        "1 titre"
+      ],
+      "affichee": "Michael Stich",
+      "alias": [
+        "Stich"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-rainer-schuttler",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Rainer Schüttler",
+      "alias": [
+        "Schüttler"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-steffi-graf",
+      "indices": [
+        "31 finales",
+        "22 titres"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-angelique-kerber",
+      "indices": [
+        "4 finales",
+        "3 titres"
+      ],
+      "affichee": "Angelique Kerber",
+      "alias": [
+        "Kerber"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-anke-huber",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Anke Huber",
+      "alias": [
+        "Huber"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-helga-masthoff",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Helga Masthoff",
+      "alias": [
+        "Masthoff"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-sabine-lisicki",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Sabine Lisicki",
+      "alias": [
+        "Lisicki"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-finalistes-sylvia-hanika",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Sylvia Hanika",
+      "alias": [
+        "Hanika"
+      ],
+      "section": "Dames"
+    }
+  ],
+  "sous_categorie": "tennis-allemagne"
+}

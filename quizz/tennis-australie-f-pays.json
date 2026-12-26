@@ -1,0 +1,168 @@
+{
+  "version": "f66ba543cdeb",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": false,
+  "id": "tennis-australie-f-pays",
+  "categorie": "grand-chelem",
+  "titre": "Open d’Australie - Pays des vainqueurs dames",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont une joueuse a gagné le simple dames de l’Open d’Australie depuis 1969, avec leur nombre de titres",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès du simple dames de l’Open d’Australie)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-australie-f-pays-USA",
+      "indices": [
+        "19 victoires"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-australie-f-pays-AUS",
+      "indices": [
+        "11 victoires"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-BLR",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Biélorussie",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-FRG",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "tennis-australie-f-pays-SUI",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-YUG",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Yougoslavie",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-BEL",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-FRA",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-GER",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-JPN",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Japon",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-TCH",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-australie-f-pays-CHN",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Chine",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-DEN",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Danemark",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-GBR",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Royaume-Uni",
+      "alias": [
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "tennis-australie-f-pays-KAZ",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Kazakhstan",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-f-pays-RUS",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "australie"
+}

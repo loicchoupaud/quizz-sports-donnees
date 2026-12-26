@@ -1,0 +1,510 @@
+{
+  "version": "6c53c01c5bbe",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-us-open-f-demis-1990-1999",
+  "categorie": "grand-chelem",
+  "titre": "US Open - Demi-finalistes dames 1990-1999",
+  "type_indice": "Pays, parcours",
+  "question": "Cite les quatre demi-finalistes du simple dames de l’US Open, édition par édition, de 1990 à 1999",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (tableaux des éditions, Wikipédia EN, et palmarès Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1990-gabriela-sabatini",
+      "indices": [
+        "ARG",
+        "Vainqueure"
+      ],
+      "affichee": "Gabriela Sabatini",
+      "alias": [
+        "Sabatini"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1990-steffi-graf",
+      "indices": [
+        "FRG",
+        "Finaliste"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1990-arantxa-sanchez",
+      "indices": [
+        "ESP",
+        "Demi-finaliste"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1990-mary-joe-fernandez",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Mary Joe Fernández",
+      "alias": [
+        "Fernández"
+      ],
+      "section": "1990"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1991-monica-seles",
+      "indices": [
+        "YUG",
+        "Vainqueure"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1991-martina-navratilova",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1991-steffi-graf",
+      "indices": [
+        "GER",
+        "Demi-finaliste"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1991-jennifer-capriati",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Jennifer Capriati",
+      "alias": [
+        "Capriati"
+      ],
+      "section": "1991"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1992-monica-seles",
+      "indices": [
+        "YUG",
+        "Vainqueure"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1992-arantxa-sanchez",
+      "indices": [
+        "ESP",
+        "Finaliste"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1992-mary-joe-fernandez",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Mary Joe Fernández",
+      "alias": [
+        "Fernández"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1992-manuela-maleeva",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Manuela Maleeva",
+      "alias": [
+        "Maleeva"
+      ],
+      "section": "1992"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1993-steffi-graf",
+      "indices": [
+        "GER",
+        "Vainqueure"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1993-helena-sukova",
+      "indices": [
+        "CZE",
+        "Finaliste"
+      ],
+      "affichee": "Helena Suková",
+      "alias": [
+        "Suková"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1993-manuela-maleeva",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Manuela Maleeva",
+      "alias": [
+        "Maleeva"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1993-arantxa-sanchez",
+      "indices": [
+        "ESP",
+        "Demi-finaliste"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ],
+      "section": "1993"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1994-arantxa-sanchez",
+      "indices": [
+        "ESP",
+        "Vainqueure"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1994-steffi-graf",
+      "indices": [
+        "GER",
+        "Finaliste"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1994-jana-novotna",
+      "indices": [
+        "CZE",
+        "Demi-finaliste"
+      ],
+      "affichee": "Jana Novotná",
+      "alias": [
+        "Novotná"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1994-gabriela-sabatini",
+      "indices": [
+        "ARG",
+        "Demi-finaliste"
+      ],
+      "affichee": "Gabriela Sabatini",
+      "alias": [
+        "Sabatini"
+      ],
+      "section": "1994"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1995-steffi-graf",
+      "indices": [
+        "GER",
+        "Vainqueure"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1995-monica-seles",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1995-gabriela-sabatini",
+      "indices": [
+        "ARG",
+        "Demi-finaliste"
+      ],
+      "affichee": "Gabriela Sabatini",
+      "alias": [
+        "Sabatini"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1995-conchita-martinez",
+      "indices": [
+        "ESP",
+        "Demi-finaliste"
+      ],
+      "affichee": "Conchita Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "1995"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1996-steffi-graf",
+      "indices": [
+        "GER",
+        "Vainqueure"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1996-monica-seles",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1996-martina-hingis",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1996-conchita-martinez",
+      "indices": [
+        "ESP",
+        "Demi-finaliste"
+      ],
+      "affichee": "Conchita Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "1996"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1997-martina-hingis",
+      "indices": [
+        "SUI",
+        "Vainqueure"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1997-venus-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1997-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1997-irina-spirlea",
+      "indices": [
+        "ROU",
+        "Demi-finaliste"
+      ],
+      "affichee": "Irina Spîrlea",
+      "alias": [
+        "Spîrlea"
+      ],
+      "section": "1997"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1998-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1998-martina-hingis",
+      "indices": [
+        "SUI",
+        "Finaliste"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1998-jana-novotna",
+      "indices": [
+        "CZE",
+        "Demi-finaliste"
+      ],
+      "affichee": "Jana Novotná",
+      "alias": [
+        "Novotná"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1998-venus-williams",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "1998"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1999-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1999-martina-hingis",
+      "indices": [
+        "SUI",
+        "Finaliste"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1999-venus-williams",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "1999"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999-1999-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "1999"
+    }
+  ],
+  "sous_categorie": "us-open"
+}

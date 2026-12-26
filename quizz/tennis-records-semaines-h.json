@@ -1,0 +1,308 @@
+{
+  "version": "8ec4f453deb8",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-records-semaines-h",
+  "categorie": "classements",
+  "titre": "Records - Semaines numéro 1 ATP",
+  "type_indice": "Semaines, pays",
+  "question": "Cite les joueurs qui ont été numéro 1 mondial au classement ATP, classés par nombre de semaines",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia (List of ATP number 1 ranked singles tennis players)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-records-semaines-h-novak-djokovic",
+      "indices": [
+        "428 semaines",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-roger-federer",
+      "indices": [
+        "310 semaines",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-pete-sampras",
+      "indices": [
+        "286 semaines",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-ivan-lendl",
+      "indices": [
+        "270 semaines",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-jimmy-connors",
+      "indices": [
+        "268 semaines",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-rafael-nadal",
+      "indices": [
+        "209 semaines",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-john-mcenroe",
+      "indices": [
+        "170 semaines",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-bjorn-borg",
+      "indices": [
+        "109 semaines",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-andre-agassi",
+      "indices": [
+        "101 semaines",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-jannik-sinner",
+      "indices": [
+        "95 semaines",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-lleyton-hewitt",
+      "indices": [
+        "80 semaines",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-stefan-edberg",
+      "indices": [
+        "72 semaines",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-carlos-alcaraz",
+      "indices": [
+        "66 semaines",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-jim-courier",
+      "indices": [
+        "58 semaines",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-gustavo-kuerten",
+      "indices": [
+        "43 semaines",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-andy-murray",
+      "indices": [
+        "41 semaines",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-ilie-nastase",
+      "indices": [
+        "40 semaines",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-mats-wilander",
+      "indices": [
+        "20 semaines",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-daniil-medvedev",
+      "indices": [
+        "16 semaines",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-andy-roddick",
+      "indices": [
+        "13 semaines",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-boris-becker",
+      "indices": [
+        "12 semaines",
+        "FRG"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-marat-safin",
+      "indices": [
+        "9 semaines",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-john-newcombe",
+      "indices": [
+        "8 semaines",
+        "AUS"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-thomas-muster",
+      "indices": [
+        "6 semaines",
+        "AUT"
+      ],
+      "affichee": "Thomas Muster",
+      "alias": [
+        "Muster"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-carlos-moya",
+      "indices": [
+        "2 semaines",
+        "ESP"
+      ],
+      "affichee": "Carlos Moyà",
+      "alias": [
+        "Moyà"
+      ]
+    },
+    {
+      "id": "tennis-records-semaines-h-patrick-rafter",
+      "indices": [
+        "1 semaine",
+        "AUS"
+      ],
+      "affichee": "Patrick Rafter",
+      "alias": [
+        "Rafter"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

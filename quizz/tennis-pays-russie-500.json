@@ -1,0 +1,72 @@
+{
+  "version": "3869fd1ee5de",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-russie-500",
+  "categorie": "pays",
+  "titre": "Russie - Vainqueurs en ATP 500",
+  "type_indice": "Titres",
+  "question": "Cite les joueurs russes qui ont gagné un tournoi ATP 500 en simple depuis 2009",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-russie-500-andrey-rublev",
+      "indices": [
+        "5 titres"
+      ],
+      "affichee": "Andrey Rublev",
+      "alias": [
+        "Rublev"
+      ]
+    },
+    {
+      "id": "tennis-pays-russie-500-daniil-medvedev",
+      "indices": [
+        "5 titres"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-pays-russie-500-aslan-karatsev",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Aslan Karatsev",
+      "alias": [
+        "Karatsev"
+      ]
+    },
+    {
+      "id": "tennis-pays-russie-500-mikhail-youzhny",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Mikhail Youzhny",
+      "alias": [
+        "Youzhny"
+      ]
+    },
+    {
+      "id": "tennis-pays-russie-500-nikolay-davydenko",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Nikolay Davydenko",
+      "alias": [
+        "Davydenko"
+      ]
+    }
+  ],
+  "sous_categorie": "tennis-russie"
+}

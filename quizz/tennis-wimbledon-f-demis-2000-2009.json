@@ -1,0 +1,502 @@
+{
+  "version": "9d2d87f11d89",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-wimbledon-f-demis-2000-2009",
+  "categorie": "grand-chelem",
+  "titre": "Wimbledon - Demi-finalistes dames 2000-2009",
+  "type_indice": "Pays, parcours",
+  "question": "Cite les quatre demi-finalistes du simple dames de Wimbledon, édition par édition, de 2000 à 2009",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (tableaux des éditions, Wikipédia EN, et palmarès Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2000-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2000-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2000-serena-williams",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2000-jelena-dokic",
+      "indices": [
+        "AUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Jelena Dokic",
+      "alias": [
+        "Dokic"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2001-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2001-justine-henin",
+      "indices": [
+        "BEL",
+        "Finaliste"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2001-jennifer-capriati",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Jennifer Capriati",
+      "alias": [
+        "Capriati"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2001-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2002-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2002-venus-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2002-justine-henin",
+      "indices": [
+        "BEL",
+        "Demi-finaliste"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2002-amelie-mauresmo",
+      "indices": [
+        "FRA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2003-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2003-venus-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2003-justine-henin",
+      "indices": [
+        "BEL",
+        "Demi-finaliste"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2003-kim-clijsters",
+      "indices": [
+        "BEL",
+        "Demi-finaliste"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2004-maria-sharapova",
+      "indices": [
+        "RUS",
+        "Vainqueure"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2004-serena-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2004-amelie-mauresmo",
+      "indices": [
+        "FRA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2004-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2005-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2005-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2005-amelie-mauresmo",
+      "indices": [
+        "FRA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2005-maria-sharapova",
+      "indices": [
+        "RUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2006-amelie-mauresmo",
+      "indices": [
+        "FRA",
+        "Vainqueure"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2006-justine-henin",
+      "indices": [
+        "BEL",
+        "Finaliste"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2006-maria-sharapova",
+      "indices": [
+        "RUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2006-kim-clijsters",
+      "indices": [
+        "BEL",
+        "Demi-finaliste"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2007-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2007-marion-bartoli",
+      "indices": [
+        "FRA",
+        "Finaliste"
+      ],
+      "affichee": "Marion Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2007-justine-henin",
+      "indices": [
+        "BEL",
+        "Demi-finaliste"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2007-ana-ivanovic",
+      "indices": [
+        "SRB",
+        "Demi-finaliste"
+      ],
+      "affichee": "Ana Ivanović",
+      "alias": [
+        "Ivanović"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2008-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2008-serena-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2008-zheng-jie",
+      "indices": [
+        "CHN",
+        "Demi-finaliste"
+      ],
+      "affichee": "Zheng Jie",
+      "alias": [
+        "Jie"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2008-elena-dementieva",
+      "indices": [
+        "RUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Elena Dementieva",
+      "alias": [
+        "Dementieva"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2009-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2009-venus-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2009-dinara-safina",
+      "indices": [
+        "RUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Dinara Safina",
+      "alias": [
+        "Safina"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009-2009-elena-dementieva",
+      "indices": [
+        "RUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Elena Dementieva",
+      "alias": [
+        "Dementieva"
+      ],
+      "section": "2009"
+    }
+  ],
+  "sous_categorie": "wimbledon"
+}

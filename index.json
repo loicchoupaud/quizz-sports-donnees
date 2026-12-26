@@ -796,6 +796,10 @@
             {
               "id": "francais",
               "nom": "Français et Françaises"
+            },
+            {
+              "id": "records",
+              "nom": "Records"
             }
           ]
         },
@@ -819,6 +823,37 @@
             {
               "id": "jeux-olympiques",
               "nom": "Jeux olympiques"
+            }
+          ]
+        },
+        {
+          "id": "pays",
+          "nom": "Par pays",
+          "sous_titre": "Finalistes et titres, pays par pays",
+          "sous_categories": [
+            {
+              "id": "tennis-allemagne",
+              "nom": "Allemagne"
+            },
+            {
+              "id": "tennis-australie",
+              "nom": "Australie"
+            },
+            {
+              "id": "tennis-espagne",
+              "nom": "Espagne"
+            },
+            {
+              "id": "tennis-etats-unis",
+              "nom": "États-Unis"
+            },
+            {
+              "id": "tennis-france",
+              "nom": "France"
+            },
+            {
+              "id": "tennis-russie",
+              "nom": "Russie"
             }
           ]
         },
@@ -4677,6 +4712,66 @@
       "duree_secondes": 300
     },
     {
+      "id": "tennis-australie-f-demis-1969-1979",
+      "version": "bd604b7400fd",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes dames 1969-1979",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-f-demis-1980-1989",
+      "version": "a80b32f5eddc",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes dames 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-f-demis-1990-1999",
+      "version": "ea0ad770d050",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes dames 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-f-demis-2000-2009",
+      "version": "95c8f4b042f3",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes dames 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-f-demis-2010-2019",
+      "version": "966684a6af35",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes dames 2010-2019",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-f-demis-2020-2026",
+      "version": "5f6388fc2f39",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes dames 2020-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "tennis-australie-f-finales-1969-1999",
       "version": "785dd3d7a6b5",
       "sport": "tennis",
@@ -4697,6 +4792,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "tennis-australie-f-pays",
+      "version": "f66ba543cdeb",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Pays des vainqueurs dames",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "tennis-australie-f-vainqueurs",
       "version": "0af39b736820",
       "sport": "tennis",
@@ -4704,6 +4809,66 @@
       "sous_categorie": "australie",
       "titre": "Open d’Australie - Vainqueures dames",
       "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-demis-1969-1979",
+      "version": "57a2cf2734cf",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes messieurs 1969-1979",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-demis-1980-1989",
+      "version": "d2df60ecf763",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes messieurs 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-demis-1990-1999",
+      "version": "2ee05cfaedae",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes messieurs 1990-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-demis-2000-2009",
+      "version": "05e8dc275f42",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes messieurs 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-demis-2010-2019",
+      "version": "e26f8707384c",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes messieurs 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026",
+      "version": "392551da02b7",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Demi-finalistes messieurs 2020-2026",
+      "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
     {
@@ -4723,6 +4888,16 @@
       "categorie": "grand-chelem",
       "sous_categorie": "australie",
       "titre": "Open d’Australie - Finales messieurs 2000-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-pays",
+      "version": "5050c9b7d2a4",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie - Pays des vainqueurs messieurs",
       "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
@@ -4803,6 +4978,66 @@
       "categorie": "equipes",
       "sous_categorie": "coupe-davis",
       "titre": "Coupe Davis - Vainqueurs 1972-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979",
+      "version": "2e7566c2bc64",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-davis",
+      "titre": "Coupe Davis - Joueurs vainqueurs 1972-1979",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1980-1989",
+      "version": "9a8aec3717c4",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-davis",
+      "titre": "Coupe Davis - Joueurs vainqueurs 1980-1989",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1990-1999",
+      "version": "6fb115912ba5",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-davis",
+      "titre": "Coupe Davis - Joueurs vainqueurs 1990-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-2000-2009",
+      "version": "1ff70f00c020",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-davis",
+      "titre": "Coupe Davis - Joueurs vainqueurs 2000-2009",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-2010-2019",
+      "version": "c36cc0e97101",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-davis",
+      "titre": "Coupe Davis - Joueurs vainqueurs 2010-2019",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-2020-2026",
+      "version": "6c4235ed74d0",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-davis",
+      "titre": "Coupe Davis - Joueurs vainqueurs 2020-2026",
       "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
@@ -5147,12 +5382,282 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "tennis-pays-allemagne-finalistes",
+      "version": "88dc773d7c56",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-allemagne",
+      "titre": "Allemagne - Finalistes en Grand Chelem",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-australie-1000",
+      "version": "d31592f648ce",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-australie",
+      "titre": "Australie - Vainqueurs en Masters 1000",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-australie-finalistes",
+      "version": "89641166058f",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-australie",
+      "titre": "Australie - Finalistes en Grand Chelem",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-espagne-1000",
+      "version": "8e8ee6be3e8d",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-espagne",
+      "titre": "Espagne - Vainqueurs en Masters 1000",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-espagne-500",
+      "version": "9225c8c1fd7e",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-espagne",
+      "titre": "Espagne - Vainqueurs en ATP 500",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes",
+      "version": "2483cfa4fc7a",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-espagne",
+      "titre": "Espagne - Finalistes en Grand Chelem",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-etats-unis-1000",
+      "version": "f99868ce5949",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-etats-unis",
+      "titre": "États-Unis - Vainqueurs en Masters 1000",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500",
+      "version": "6a06850dd913",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-etats-unis",
+      "titre": "États-Unis - Vainqueurs en ATP 500",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-etats-unis-finalistes",
+      "version": "342973aac173",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-etats-unis",
+      "titre": "États-Unis - Finalistes en Grand Chelem",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-france-1000",
+      "version": "623e2a01e77b",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-france",
+      "titre": "France - Vainqueurs en Masters 1000",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-france-500",
+      "version": "d8a3b96fabec",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-france",
+      "titre": "France - Vainqueurs en ATP 500",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-france-finalistes",
+      "version": "d853606186dd",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-france",
+      "titre": "France - Finalistes en Grand Chelem",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-russie-1000",
+      "version": "190ed88a329b",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-russie",
+      "titre": "Russie - Vainqueurs en Masters 1000",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-russie-500",
+      "version": "3869fd1ee5de",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-russie",
+      "titre": "Russie - Vainqueurs en ATP 500",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pays-russie-finalistes",
+      "version": "27232aea2764",
+      "sport": "tennis",
+      "categorie": "pays",
+      "sous_categorie": "tennis-russie",
+      "titre": "Russie - Finalistes en Grand Chelem",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "tennis-pekin-f-vainqueurs",
       "version": "b5e25bb487b1",
       "sport": "tennis",
       "categorie": "tournois",
       "sous_categorie": "wta-1000",
       "titre": "Pékin Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-records-1000-f",
+      "version": "2878df34e767",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "records",
+      "titre": "Records - Titres en WTA 1000",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-records-1000-h",
+      "version": "7ab24565342f",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "records",
+      "titre": "Records - Titres en Masters 1000",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-records-semaines-f",
+      "version": "b4e8cc137754",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "records",
+      "titre": "Records - Semaines numéro 1 WTA",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-records-semaines-h",
+      "version": "8ec4f453deb8",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "records",
+      "titre": "Records - Semaines numéro 1 ATP",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-records-titres-f",
+      "version": "109d6132a07b",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "records",
+      "titre": "Records - Dames : titres en simple",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-records-titres-h",
+      "version": "c69bc3b8d832",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "records",
+      "titre": "Records - Messieurs : titres en simple",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-demis-1968-1979",
+      "version": "cc16b35d054f",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes dames 1968-1979",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-demis-1980-1989",
+      "version": "6f04d8108bff",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes dames 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-demis-1990-1999",
+      "version": "719aa5746982",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes dames 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-demis-2000-2009",
+      "version": "4497d65c05d9",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes dames 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-demis-2010-2019",
+      "version": "7beb8d8bc5e1",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes dames 2010-2019",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-demis-2020-2026",
+      "version": "0ada6822da97",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes dames 2020-2026",
       "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
@@ -5177,6 +5682,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "tennis-roland-garros-f-pays",
+      "version": "2f23ef1ef45b",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Pays des vainqueurs dames",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "tennis-roland-garros-f-vainqueurs",
       "version": "c9d9c6a06266",
       "sport": "tennis",
@@ -5184,6 +5699,66 @@
       "sous_categorie": "roland-garros",
       "titre": "Roland-Garros - Vainqueures dames",
       "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-demis-1968-1979",
+      "version": "de9814fd0e97",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes messieurs 1968-1979",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-demis-1980-1989",
+      "version": "4c4f83dbc413",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes messieurs 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-demis-1990-1999",
+      "version": "b5992f817891",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes messieurs 1990-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-demis-2000-2009",
+      "version": "f49169b8d748",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes messieurs 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-demis-2010-2019",
+      "version": "dc7907d073b9",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes messieurs 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-demis-2020-2026",
+      "version": "7ede01eaa17f",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Demi-finalistes messieurs 2020-2026",
+      "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
     {
@@ -5203,6 +5778,16 @@
       "categorie": "grand-chelem",
       "sous_categorie": "roland-garros",
       "titre": "Roland-Garros - Finales messieurs 2000-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-pays",
+      "version": "f433c5f5a47b",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros - Pays des vainqueurs messieurs",
       "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
@@ -5367,6 +5952,66 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "tennis-us-open-f-demis-1968-1979",
+      "version": "5ffa80eaadc8",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes dames 1968-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1980-1989",
+      "version": "c7b22910d4e1",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes dames 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-f-demis-1990-1999",
+      "version": "6c53c01c5bbe",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes dames 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-f-demis-2000-2009",
+      "version": "78cdb60de7e3",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes dames 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-f-demis-2010-2019",
+      "version": "4a2cf1f32f8c",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes dames 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-f-demis-2020-2026",
+      "version": "77a370f301b6",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes dames 2020-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "tennis-us-open-f-finales-1968-1999",
       "version": "b2248630ec59",
       "sport": "tennis",
@@ -5387,6 +6032,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "tennis-us-open-f-pays",
+      "version": "9a2b5e210d5e",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Pays des vainqueurs dames",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "tennis-us-open-f-vainqueurs",
       "version": "62899ff04a5a",
       "sport": "tennis",
@@ -5394,6 +6049,66 @@
       "sous_categorie": "us-open",
       "titre": "US Open - Vainqueures dames",
       "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-demis-1968-1979",
+      "version": "6ac749924302",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes messieurs 1968-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-demis-1980-1989",
+      "version": "8382e3ccdc89",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes messieurs 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-demis-1990-1999",
+      "version": "29050ec710f2",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes messieurs 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2000-2009",
+      "version": "1fd45e2227f5",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes messieurs 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019",
+      "version": "42a1950d260c",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes messieurs 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2020-2026",
+      "version": "0c195bb93c29",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Demi-finalistes messieurs 2020-2026",
+      "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
     {
@@ -5417,6 +6132,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "tennis-us-open-h-pays",
+      "version": "a1ba67f6d2b5",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open - Pays des vainqueurs messieurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "tennis-us-open-h-vainqueurs",
       "version": "3535f0461082",
       "sport": "tennis",
@@ -5424,6 +6149,66 @@
       "sous_categorie": "us-open",
       "titre": "US Open - Vainqueurs messieurs",
       "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-1968-1979",
+      "version": "510698489812",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes dames 1968-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-1980-1989",
+      "version": "9153227d84cf",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes dames 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-1990-1999",
+      "version": "32fced7cf515",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes dames 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2000-2009",
+      "version": "9d2d87f11d89",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes dames 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2010-2019",
+      "version": "2f02f3098cca",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes dames 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-demis-2020-2026",
+      "version": "7e56bb73abd5",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes dames 2020-2026",
+      "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
     {
@@ -5447,6 +6232,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "tennis-wimbledon-f-pays",
+      "version": "545f02933007",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Pays des vainqueurs dames",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "tennis-wimbledon-f-vainqueurs",
       "version": "be6196266bf7",
       "sport": "tennis",
@@ -5454,6 +6249,66 @@
       "sous_categorie": "wimbledon",
       "titre": "Wimbledon - Vainqueures dames",
       "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-demis-1968-1979",
+      "version": "56ff3e76601f",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes messieurs 1968-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-demis-1980-1989",
+      "version": "a0cf955a5d87",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes messieurs 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-demis-1990-1999",
+      "version": "455edbff32d9",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes messieurs 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-demis-2000-2009",
+      "version": "02a7b2482c69",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes messieurs 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-demis-2010-2019",
+      "version": "04a34361cb35",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes messieurs 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-demis-2020-2026",
+      "version": "10bd757fb2d1",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Demi-finalistes messieurs 2020-2026",
+      "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },
     {
@@ -5473,6 +6328,16 @@
       "categorie": "grand-chelem",
       "sous_categorie": "wimbledon",
       "titre": "Wimbledon - Finales messieurs 2000-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-pays",
+      "version": "ed41439b02c6",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon - Pays des vainqueurs messieurs",
       "duree_secondes": 300,
       "ajoute": "2026-12-26"
     },

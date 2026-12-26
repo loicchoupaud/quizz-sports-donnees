@@ -1,0 +1,264 @@
+{
+  "version": "7ab24565342f",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-records-1000-h",
+  "categorie": "classements",
+  "titre": "Records - Titres en Masters 1000",
+  "type_indice": "Titres, pays",
+  "question": "Cite les joueurs qui ont gagné au moins 3 tournois Masters 1000 (ou équivalent) en simple depuis 1990",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-records-1000-h-novak-djokovic",
+      "indices": [
+        "40 titres",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-rafael-nadal",
+      "indices": [
+        "35 titres",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-roger-federer",
+      "indices": [
+        "24 titres",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-andre-agassi",
+      "indices": [
+        "17 titres",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-andy-murray",
+      "indices": [
+        "14 titres",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-pete-sampras",
+      "indices": [
+        "11 titres",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-jannik-sinner",
+      "indices": [
+        "10 titres",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-carlos-alcaraz",
+      "indices": [
+        "9 titres",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-alexander-zverev",
+      "indices": [
+        "7 titres",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-michael-chang",
+      "indices": [
+        "7 titres",
+        "USA"
+      ],
+      "affichee": "Michael Chang",
+      "alias": [
+        "Chang"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-thomas-muster",
+      "indices": [
+        "7 titres",
+        "AUT"
+      ],
+      "affichee": "Thomas Muster",
+      "alias": [
+        "Muster"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-daniil-medvedev",
+      "indices": [
+        "6 titres",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-andy-roddick",
+      "indices": [
+        "5 titres",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-jim-courier",
+      "indices": [
+        "5 titres",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-marat-safin",
+      "indices": [
+        "5 titres",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-gustavo-kuerten",
+      "indices": [
+        "4 titres",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-juan-carlos-ferrero",
+      "indices": [
+        "4 titres",
+        "ESP"
+      ],
+      "affichee": "Juan Carlos Ferrero",
+      "alias": [
+        "Ferrero"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-marcelo-rios",
+      "indices": [
+        "4 titres",
+        "CHI"
+      ],
+      "affichee": "Marcelo Ríos",
+      "alias": [
+        "Ríos"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-carlos-moya",
+      "indices": [
+        "3 titres",
+        "ESP"
+      ],
+      "affichee": "Carlos Moyà",
+      "alias": [
+        "Moyà"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-nikolay-davydenko",
+      "indices": [
+        "3 titres",
+        "RUS"
+      ],
+      "affichee": "Nikolay Davydenko",
+      "alias": [
+        "Davydenko"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-stefan-edberg",
+      "indices": [
+        "3 titres",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-records-1000-h-stefanos-tsitsipas",
+      "indices": [
+        "3 titres",
+        "GRE"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ]
+    }
+  ],
+  "sous_categorie": "records"
+}

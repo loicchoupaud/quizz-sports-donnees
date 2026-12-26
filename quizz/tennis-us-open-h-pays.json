@@ -1,0 +1,168 @@
+{
+  "version": "a1ba67f6d2b5",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": false,
+  "id": "tennis-us-open-h-pays",
+  "categorie": "grand-chelem",
+  "titre": "US Open - Pays des vainqueurs messieurs",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont un joueur a gagné le simple messieurs de l’US Open depuis 1968, avec leur nombre de titres",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès du simple messieurs de l’US Open)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-us-open-h-pays-USA",
+      "indices": [
+        "19 victoires"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-pays-ESP",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-AUS",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-SUI",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-SRB",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Serbie",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-SWE",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-TCH",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-pays-ARG",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-RUS",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-AUT",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Autriche",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-CRO",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Croatie",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-FRG",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-pays-GBR",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Royaume-Uni",
+      "alias": [
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-pays-GER",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-ITA",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-us-open-h-pays-ROU",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Roumanie",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "us-open"
+}

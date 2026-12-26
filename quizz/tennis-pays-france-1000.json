@@ -1,0 +1,121 @@
+{
+  "version": "623e2a01e77b",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-france-1000",
+  "categorie": "pays",
+  "titre": "France - Vainqueurs en Masters 1000",
+  "type_indice": "Titres",
+  "question": "Cite les joueurs et joueuses français qui ont gagné un Masters 1000 ou un WTA 1000 (ou équivalent) en simple depuis 1990",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-france-1000-guy-forget",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Guy Forget",
+      "alias": [
+        "Forget"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-1000-jo-wilfried-tsonga",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Jo-Wilfried Tsonga",
+      "alias": [
+        "Tsonga"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-1000-arthur-fils",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Arthur Fils",
+      "alias": [
+        "Fils"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-1000-cedric-pioline",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Cédric Pioline",
+      "alias": [
+        "Pioline"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-1000-sebastien-grosjean",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Sébastien Grosjean",
+      "alias": [
+        "Grosjean"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-1000-amelie-mauresmo",
+      "indices": [
+        "4 titres"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-1000-caroline-garcia",
+      "indices": [
+        "3 titres"
+      ],
+      "affichee": "Caroline Garcia",
+      "alias": [
+        "Garcia"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-1000-aravane-rezai",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Aravane Rezaï",
+      "alias": [
+        "Rezaï"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-1000-mary-pierce",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Mary Pierce",
+      "alias": [
+        "Pierce"
+      ],
+      "section": "Dames"
+    }
+  ],
+  "sous_categorie": "tennis-france"
+}

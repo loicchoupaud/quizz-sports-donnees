@@ -1,0 +1,146 @@
+{
+  "version": "ed41439b02c6",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": false,
+  "id": "tennis-wimbledon-h-pays",
+  "categorie": "grand-chelem",
+  "titre": "Wimbledon - Pays des vainqueurs messieurs",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont un joueur a gagné le simple messieurs de Wimbledon depuis 1968, avec leur nombre de titres",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès du simple messieurs de Wimbledon)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-wimbledon-h-pays-USA",
+      "indices": [
+        "15 victoires"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-SUI",
+      "indices": [
+        "8 victoires"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-SRB",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Serbie",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-SWE",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-AUS",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-ESP",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-FRG",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-GBR",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Royaume-Uni",
+      "alias": [
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-ITA",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-CRO",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Croatie",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-GER",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-NED",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-pays-TCH",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    }
+  ],
+  "sous_categorie": "wimbledon"
+}

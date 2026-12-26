@@ -1,0 +1,154 @@
+{
+  "version": "545f02933007",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": false,
+  "id": "tennis-wimbledon-f-pays",
+  "categorie": "grand-chelem",
+  "titre": "Wimbledon - Pays des vainqueurs dames",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont une joueuse a gagné le simple dames de Wimbledon depuis 1968, avec leur nombre de titres",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès du simple dames de Wimbledon)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-wimbledon-f-pays-USA",
+      "indices": [
+        "27 victoires"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-CZE",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-GER",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-AUS",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-ESP",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-FRA",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-FRG",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-GBR",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Royaume-Uni",
+      "alias": [
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-TCH",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-KAZ",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Kazakhstan",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-POL",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Pologne",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-ROU",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Roumanie",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-RUS",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "tennis-wimbledon-f-pays-SUI",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "wimbledon"
+}

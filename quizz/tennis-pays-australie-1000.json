@@ -1,0 +1,77 @@
+{
+  "version": "d31592f648ce",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-australie-1000",
+  "categorie": "pays",
+  "titre": "Australie - Vainqueurs en Masters 1000",
+  "type_indice": "Titres",
+  "question": "Cite les joueurs et joueuses australiens qui ont gagné un Masters 1000 ou un WTA 1000 (ou équivalent) en simple depuis 1990",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-australie-1000-lleyton-hewitt",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-australie-1000-patrick-rafter",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Patrick Rafter",
+      "alias": [
+        "Rafter"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-australie-1000-alexei-popyrin",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Alexei Popyrin",
+      "alias": [
+        "Popyrin"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-australie-1000-mark-philippoussis",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Mark Philippoussis",
+      "alias": [
+        "Philippoussis"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-australie-1000-ashleigh-barty",
+      "indices": [
+        "3 titres"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ],
+      "section": "Dames"
+    }
+  ],
+  "sous_categorie": "tennis-australie"
+}

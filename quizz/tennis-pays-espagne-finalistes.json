@@ -1,0 +1,192 @@
+{
+  "version": "2483cfa4fc7a",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-espagne-finalistes",
+  "categorie": "pays",
+  "titre": "Espagne - Finalistes en Grand Chelem",
+  "type_indice": "Finales, titres",
+  "question": "Cite les joueurs et joueuses espagnols qui ont joué une finale de Grand Chelem en simple depuis 1968",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-espagne-finalistes-rafael-nadal",
+      "indices": [
+        "30 finales",
+        "22 titres"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-carlos-alcaraz",
+      "indices": [
+        "8 finales",
+        "7 titres"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-juan-carlos-ferrero",
+      "indices": [
+        "3 finales",
+        "1 titre"
+      ],
+      "affichee": "Juan Carlos Ferrero",
+      "alias": [
+        "Ferrero"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-sergi-bruguera",
+      "indices": [
+        "3 finales",
+        "2 titres"
+      ],
+      "affichee": "Sergi Bruguera",
+      "alias": [
+        "Bruguera"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-alex-corretja",
+      "indices": [
+        "2 finales",
+        "0 titre"
+      ],
+      "affichee": "Àlex Corretja",
+      "alias": [
+        "Corretja"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-andres-gimeno",
+      "indices": [
+        "2 finales",
+        "1 titre"
+      ],
+      "affichee": "Andrés Gimeno",
+      "alias": [
+        "Gimeno"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-carlos-moya",
+      "indices": [
+        "2 finales",
+        "1 titre"
+      ],
+      "affichee": "Carlos Moyà",
+      "alias": [
+        "Moyà"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-manuel-orantes",
+      "indices": [
+        "2 finales",
+        "1 titre"
+      ],
+      "affichee": "Manuel Orantes",
+      "alias": [
+        "Orantes"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-albert-costa",
+      "indices": [
+        "1 finale",
+        "1 titre"
+      ],
+      "affichee": "Albert Costa",
+      "alias": [
+        "Costa"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-alberto-berasategui",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Alberto Berasategui",
+      "alias": [
+        "Berasategui"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-david-ferrer",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "David Ferrer",
+      "alias": [
+        "Ferrer"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-arantxa-sanchez",
+      "indices": [
+        "12 finales",
+        "4 titres"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-garbine-muguruza",
+      "indices": [
+        "4 finales",
+        "2 titres"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-espagne-finalistes-conchita-martinez",
+      "indices": [
+        "3 finales",
+        "1 titre"
+      ],
+      "affichee": "Conchita Martínez",
+      "alias": [
+        "Martínez"
+      ],
+      "section": "Dames"
+    }
+  ],
+  "sous_categorie": "tennis-espagne"
+}

@@ -1,0 +1,358 @@
+{
+  "version": "392551da02b7",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-australie-h-demis-2020-2026",
+  "categorie": "grand-chelem",
+  "titre": "Open d’Australie - Demi-finalistes messieurs 2020-2026",
+  "type_indice": "Pays, parcours",
+  "question": "Cite les quatre demi-finalistes du simple messieurs de l’Open d’Australie, édition par édition, de 2020 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (tableaux des éditions, Wikipédia EN, et palmarès Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2020-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Vainqueur"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2020-dominic-thiem",
+      "indices": [
+        "AUT",
+        "Finaliste"
+      ],
+      "affichee": "Dominic Thiem",
+      "alias": [
+        "Thiem"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2020-alexander-zverev",
+      "indices": [
+        "GER",
+        "Demi-finaliste"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2020-roger-federer",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2021-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Vainqueur"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2021-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "Finaliste"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2021-aslan-karatsev",
+      "indices": [
+        "RUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Aslan Karatsev",
+      "alias": [
+        "Karatsev"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2021-stefanos-tsitsipas",
+      "indices": [
+        "GRE",
+        "Demi-finaliste"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2022-rafael-nadal",
+      "indices": [
+        "ESP",
+        "Vainqueur"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2022-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "Finaliste"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2022-matteo-berrettini",
+      "indices": [
+        "ITA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Matteo Berrettini",
+      "alias": [
+        "Berrettini"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2022-stefanos-tsitsipas",
+      "indices": [
+        "GRE",
+        "Demi-finaliste"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2023-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Vainqueur"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2023-stefanos-tsitsipas",
+      "indices": [
+        "GRE",
+        "Finaliste"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2023-karen-khachanov",
+      "indices": [
+        "RUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Karen Khachanov",
+      "alias": [
+        "Khachanov"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2023-tommy-paul",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Tommy Paul",
+      "alias": [
+        "Paul"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2024-jannik-sinner",
+      "indices": [
+        "ITA",
+        "Vainqueur"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2024-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "Finaliste"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2024-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Demi-finaliste"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2024-alexander-zverev",
+      "indices": [
+        "GER",
+        "Demi-finaliste"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2025-jannik-sinner",
+      "indices": [
+        "ITA",
+        "Vainqueur"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2025-alexander-zverev",
+      "indices": [
+        "GER",
+        "Finaliste"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2025-ben-shelton",
+      "indices": [
+        "USA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Ben Shelton",
+      "alias": [
+        "Shelton"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2025-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Demi-finaliste"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2026-carlos-alcaraz",
+      "indices": [
+        "ESP",
+        "Vainqueur"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2026-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Finaliste"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2026-alexander-zverev",
+      "indices": [
+        "GER",
+        "Demi-finaliste"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-australie-h-demis-2020-2026-2026-jannik-sinner",
+      "indices": [
+        "ITA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "australie"
+}

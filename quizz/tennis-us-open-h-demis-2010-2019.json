@@ -1,0 +1,506 @@
+{
+  "version": "42a1950d260c",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-us-open-h-demis-2010-2019",
+  "categorie": "grand-chelem",
+  "titre": "US Open - Demi-finalistes messieurs 2010-2019",
+  "type_indice": "Pays, parcours",
+  "question": "Cite les quatre demi-finalistes du simple messieurs de l’US Open, édition par édition, de 2010 à 2019",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (tableaux des éditions, Wikipédia EN, et palmarès Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2010-rafael-nadal",
+      "indices": [
+        "ESP",
+        "Vainqueur"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2010-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Finaliste"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2010-mikhail-youzhny",
+      "indices": [
+        "RUS",
+        "Demi-finaliste"
+      ],
+      "affichee": "Mikhail Youzhny",
+      "alias": [
+        "Youzhny"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2010-roger-federer",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2011-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Vainqueur"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2011-rafael-nadal",
+      "indices": [
+        "ESP",
+        "Finaliste"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2011-roger-federer",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2011-andy-murray",
+      "indices": [
+        "GBR",
+        "Demi-finaliste"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2012-andy-murray",
+      "indices": [
+        "GBR",
+        "Vainqueur"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2012-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Finaliste"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2012-tomas-berdych",
+      "indices": [
+        "CZE",
+        "Demi-finaliste"
+      ],
+      "affichee": "Tomáš Berdych",
+      "alias": [
+        "Berdych"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2012-david-ferrer",
+      "indices": [
+        "ESP",
+        "Demi-finaliste"
+      ],
+      "affichee": "David Ferrer",
+      "alias": [
+        "Ferrer"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2013-rafael-nadal",
+      "indices": [
+        "ESP",
+        "Vainqueur"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2013-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Finaliste"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2013-stanislas-wawrinka",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2013-richard-gasquet",
+      "indices": [
+        "FRA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Richard Gasquet",
+      "alias": [
+        "Gasquet"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2014-marin-cilic",
+      "indices": [
+        "CRO",
+        "Vainqueur"
+      ],
+      "affichee": "Marin Čilić",
+      "alias": [
+        "Čilić"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2014-kei-nishikori",
+      "indices": [
+        "JPN",
+        "Finaliste"
+      ],
+      "affichee": "Kei Nishikori",
+      "alias": [
+        "Nishikori"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2014-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Demi-finaliste"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2014-roger-federer",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2015-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Vainqueur"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2015-roger-federer",
+      "indices": [
+        "SUI",
+        "Finaliste"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2015-marin-cilic",
+      "indices": [
+        "CRO",
+        "Demi-finaliste"
+      ],
+      "affichee": "Marin Čilić",
+      "alias": [
+        "Čilić"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2015-stanislas-wawrinka",
+      "indices": [
+        "SUI",
+        "Demi-finaliste"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2016-stanislas-wawrinka",
+      "indices": [
+        "SUI",
+        "Vainqueur"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2016-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Finaliste"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2016-gael-monfils",
+      "indices": [
+        "FRA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Gaël Monfils",
+      "alias": [
+        "Monfils"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2016-kei-nishikori",
+      "indices": [
+        "JPN",
+        "Demi-finaliste"
+      ],
+      "affichee": "Kei Nishikori",
+      "alias": [
+        "Nishikori"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2017-rafael-nadal",
+      "indices": [
+        "ESP",
+        "Vainqueur"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2017-kevin-anderson",
+      "indices": [
+        "RSA",
+        "Finaliste"
+      ],
+      "affichee": "Kevin Anderson",
+      "alias": [
+        "Anderson"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2017-juan-martin-del-potro",
+      "indices": [
+        "ARG",
+        "Demi-finaliste"
+      ],
+      "affichee": "Juan Martín del Potro",
+      "alias": [
+        "del Potro",
+        "Potro"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2017-pablo-carreno-busta",
+      "indices": [
+        "ESP",
+        "Demi-finaliste"
+      ],
+      "affichee": "Pablo Carreño Busta",
+      "alias": [
+        "Carreño",
+        "Busta",
+        "Carreño Busta"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2018-novak-djokovic",
+      "indices": [
+        "SRB",
+        "Vainqueur"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2018-juan-martin-del-potro",
+      "indices": [
+        "ARG",
+        "Finaliste"
+      ],
+      "affichee": "Juan Martín del Potro",
+      "alias": [
+        "del Potro",
+        "Potro"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2018-rafael-nadal",
+      "indices": [
+        "ESP",
+        "Demi-finaliste"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2018-kei-nishikori",
+      "indices": [
+        "JPN",
+        "Demi-finaliste"
+      ],
+      "affichee": "Kei Nishikori",
+      "alias": [
+        "Nishikori"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2019-rafael-nadal",
+      "indices": [
+        "ESP",
+        "Vainqueur"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2019-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "Finaliste"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2019-grigor-dimitrov",
+      "indices": [
+        "BUL",
+        "Demi-finaliste"
+      ],
+      "affichee": "Grigor Dimitrov",
+      "alias": [
+        "Dimitrov"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "tennis-us-open-h-demis-2010-2019-2019-matteo-berrettini",
+      "indices": [
+        "ITA",
+        "Demi-finaliste"
+      ],
+      "affichee": "Matteo Berrettini",
+      "alias": [
+        "Berrettini"
+      ],
+      "section": "2019"
+    }
+  ],
+  "sous_categorie": "us-open"
+}

@@ -1,0 +1,137 @@
+{
+  "version": "5050c9b7d2a4",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": false,
+  "id": "tennis-australie-h-pays",
+  "categorie": "grand-chelem",
+  "titre": "Open d’Australie - Pays des vainqueurs messieurs",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont un joueur a gagné le simple messieurs de l’Open d’Australie depuis 1969, avec leur nombre de titres",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès du simple messieurs de l’Open d’Australie)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-australie-h-pays-USA",
+      "indices": [
+        "14 victoires"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-pays-SRB",
+      "indices": [
+        "10 victoires"
+      ],
+      "affichee": "Serbie",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-SUI",
+      "indices": [
+        "7 victoires"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-AUS",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-SWE",
+      "indices": [
+        "6 victoires"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-ESP",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-ARG",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-GER",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-ITA",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-RUS",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "tennis-australie-h-pays-TCH",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-pays-CZE",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-pays-RSA",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Afrique du Sud",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "australie"
+}

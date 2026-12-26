@@ -1,0 +1,142 @@
+{
+  "version": "d853606186dd",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-france-finalistes",
+  "categorie": "pays",
+  "titre": "France - Finalistes en Grand Chelem",
+  "type_indice": "Finales, titres",
+  "question": "Cite les joueurs et joueuses français qui ont joué une finale de Grand Chelem en simple depuis 1968",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-france-finalistes-cedric-pioline",
+      "indices": [
+        "2 finales",
+        "0 titre"
+      ],
+      "affichee": "Cédric Pioline",
+      "alias": [
+        "Pioline"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-arnaud-clement",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Arnaud Clément",
+      "alias": [
+        "Clément"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-henri-leconte",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Henri Leconte",
+      "alias": [
+        "Leconte"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-jo-wilfried-tsonga",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Jo-Wilfried Tsonga",
+      "alias": [
+        "Tsonga"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-patrick-proisy",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Patrick Proisy",
+      "alias": [
+        "Proisy"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-yannick-noah",
+      "indices": [
+        "1 finale",
+        "1 titre"
+      ],
+      "affichee": "Yannick Noah",
+      "alias": [
+        "Noah"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-mary-pierce",
+      "indices": [
+        "6 finales",
+        "2 titres"
+      ],
+      "affichee": "Mary Pierce",
+      "alias": [
+        "Pierce"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-amelie-mauresmo",
+      "indices": [
+        "3 finales",
+        "2 titres"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-marion-bartoli",
+      "indices": [
+        "2 finales",
+        "1 titre"
+      ],
+      "affichee": "Marion Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-finalistes-nathalie-tauziat",
+      "indices": [
+        "1 finale",
+        "0 titre"
+      ],
+      "affichee": "Nathalie Tauziat",
+      "alias": [
+        "Tauziat"
+      ],
+      "section": "Dames"
+    }
+  ],
+  "sous_categorie": "tennis-france"
+}

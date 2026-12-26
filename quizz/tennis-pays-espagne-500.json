@@ -1,0 +1,114 @@
+{
+  "version": "9225c8c1fd7e",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-espagne-500",
+  "categorie": "pays",
+  "titre": "Espagne - Vainqueurs en ATP 500",
+  "type_indice": "Titres",
+  "question": "Cite les joueurs espagnols qui ont gagné un tournoi ATP 500 en simple depuis 2009",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-espagne-500-rafael-nadal",
+      "indices": [
+        "15 titres"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-pays-espagne-500-carlos-alcaraz",
+      "indices": [
+        "11 titres"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-pays-espagne-500-david-ferrer",
+      "indices": [
+        "8 titres"
+      ],
+      "affichee": "David Ferrer",
+      "alias": [
+        "Ferrer"
+      ]
+    },
+    {
+      "id": "tennis-pays-espagne-500-feliciano-lopez",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Feliciano López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "tennis-pays-espagne-500-fernando-verdasco",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Fernando Verdasco",
+      "alias": [
+        "Verdasco"
+      ]
+    },
+    {
+      "id": "tennis-pays-espagne-500-marcel-granollers",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Marcel Granollers",
+      "alias": [
+        "Granollers"
+      ]
+    },
+    {
+      "id": "tennis-pays-espagne-500-nicolas-almagro",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Nicolás Almagro",
+      "alias": [
+        "Almagro"
+      ]
+    },
+    {
+      "id": "tennis-pays-espagne-500-pablo-carreno-busta",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Pablo Carreño Busta",
+      "alias": [
+        "Carreño",
+        "Busta",
+        "Carreño Busta"
+      ]
+    },
+    {
+      "id": "tennis-pays-espagne-500-roberto-bautista-agut",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Roberto Bautista-Agut",
+      "alias": [
+        "Bautista-Agut"
+      ]
+    }
+  ],
+  "sous_categorie": "tennis-espagne"
+}

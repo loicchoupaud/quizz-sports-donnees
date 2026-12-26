@@ -1,0 +1,518 @@
+{
+  "version": "2e7566c2bc64",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-coupe-davis-joueurs-1972-1979",
+  "categorie": "equipes",
+  "titre": "Coupe Davis - Joueurs vainqueurs 1972-1979",
+  "type_indice": "Pays",
+  "question": "Cite les joueurs des équipes qui ont gagné la Coupe Davis, année par année, de 1972 à 1979",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia (Davis Cup winning players)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1972-stan-smith",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Stan Smith",
+      "alias": [
+        "Smith"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1972-erik-van-dillen",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Erik van Dillen",
+      "alias": [
+        "Dillen",
+        "van Dillen"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1972-harold-solomon",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Harold Solomon",
+      "alias": [
+        "Solomon"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1972-tom-gorman",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Tom Gorman",
+      "alias": [
+        "Gorman"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1973-john-newcombe",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1973-rod-laver",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "Rod Laver",
+      "alias": [
+        "Laver"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1973-ken-rosewall",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "Ken Rosewall",
+      "alias": [
+        "Rosewall"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1973-mal-anderson",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "Mal Anderson",
+      "alias": [
+        "Anderson"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1973-geoff-masters",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "Geoff Masters",
+      "alias": [
+        "Masters"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1973-john-cooper",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "John Cooper",
+      "alias": [
+        "Cooper"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1974-ray-moore",
+      "indices": [
+        "Afrique du Sud"
+      ],
+      "affichee": "Ray Moore",
+      "alias": [
+        "Moore"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1974-bob-hewitt",
+      "indices": [
+        "Afrique du Sud"
+      ],
+      "affichee": "Bob Hewitt",
+      "alias": [
+        "Hewitt"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1974-frew-mcmillan",
+      "indices": [
+        "Afrique du Sud"
+      ],
+      "affichee": "Frew McMillan",
+      "alias": [
+        "McMillan"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1974-byron-bertram",
+      "indices": [
+        "Afrique du Sud"
+      ],
+      "affichee": "Byron Bertram",
+      "alias": [
+        "Bertram"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1974-cliff-drysdale",
+      "indices": [
+        "Afrique du Sud"
+      ],
+      "affichee": "Cliff Drysdale",
+      "alias": [
+        "Drysdale"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1975-ove-bengtson",
+      "indices": [
+        "Suède"
+      ],
+      "affichee": "Ove Bengtson",
+      "alias": [
+        "Bengtson"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1975-bjorn-borg",
+      "indices": [
+        "Suède"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1975-rolf-norberg",
+      "indices": [
+        "Suède"
+      ],
+      "affichee": "Rolf Norberg",
+      "alias": [
+        "Norberg"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1975-birger-andersson",
+      "indices": [
+        "Suède"
+      ],
+      "affichee": "Birger Andersson",
+      "alias": [
+        "Andersson"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1976-adriano-panatta",
+      "indices": [
+        "Italie"
+      ],
+      "affichee": "Adriano Panatta",
+      "alias": [
+        "Panatta"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1976-tonino-zugarelli",
+      "indices": [
+        "Italie"
+      ],
+      "affichee": "Tonino Zugarelli",
+      "alias": [
+        "Zugarelli"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1976-corrado-barazzutti",
+      "indices": [
+        "Italie"
+      ],
+      "affichee": "Corrado Barazzutti",
+      "alias": [
+        "Barazzutti"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1976-paolo-bertolucci",
+      "indices": [
+        "Italie"
+      ],
+      "affichee": "Paolo Bertolucci",
+      "alias": [
+        "Bertolucci"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1977-john-newcombe",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1977-tony-roche",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "Tony Roche",
+      "alias": [
+        "Roche"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1977-mark-edmondson",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "Mark Edmondson",
+      "alias": [
+        "Edmondson"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1977-john-alexander",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "John Alexander",
+      "alias": [
+        "Alexander"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1977-phil-dent",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "Phil Dent",
+      "alias": [
+        "Dent"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1977-ross-case",
+      "indices": [
+        "Australie"
+      ],
+      "affichee": "Ross Case",
+      "alias": [
+        "Case"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-stan-smith",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Stan Smith",
+      "alias": [
+        "Smith"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-bob-lutz",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Bob Lutz",
+      "alias": [
+        "Lutz"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-john-mcenroe",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-arthur-ashe",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Arthur Ashe",
+      "alias": [
+        "Ashe"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-sherwood-stewart",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Sherwood Stewart",
+      "alias": [
+        "Stewart"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-harold-solomon",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Harold Solomon",
+      "alias": [
+        "Solomon"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-vitas-gerulaitis",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Vitas Gerulaitis",
+      "alias": [
+        "Gerulaitis"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-brian-gottfried",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Brian Gottfried",
+      "alias": [
+        "Gottfried"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1978-fred-mcnair",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Fred McNair",
+      "alias": [
+        "McNair"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1979-stan-smith",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Stan Smith",
+      "alias": [
+        "Smith"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1979-bob-lutz",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Bob Lutz",
+      "alias": [
+        "Lutz"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1979-john-mcenroe",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1979-peter-fleming",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Peter Fleming",
+      "alias": [
+        "Fleming"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1979-vitas-gerulaitis",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Vitas Gerulaitis",
+      "alias": [
+        "Gerulaitis"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1979-brian-gottfried",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Brian Gottfried",
+      "alias": [
+        "Gottfried"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-coupe-davis-joueurs-1972-1979-1979-dick-stockton",
+      "indices": [
+        "États-Unis"
+      ],
+      "affichee": "Dick Stockton",
+      "alias": [
+        "Stockton"
+      ],
+      "section": "1979"
+    }
+  ],
+  "sous_categorie": "coupe-davis"
+}

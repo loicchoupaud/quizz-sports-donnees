@@ -1,0 +1,159 @@
+{
+  "version": "f433c5f5a47b",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": false,
+  "id": "tennis-roland-garros-h-pays",
+  "categorie": "grand-chelem",
+  "titre": "Roland-Garros - Pays des vainqueurs messieurs",
+  "type_indice": "Victoires",
+  "question": "Cite les pays dont un joueur a gagné le simple messieurs de Roland-Garros depuis 1968, avec leur nombre de titres",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (palmarès du simple messieurs de Roland-Garros)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-roland-garros-h-pays-ESP",
+      "indices": [
+        "22 victoires"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-SWE",
+      "indices": [
+        "9 victoires"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-TCH",
+      "indices": [
+        "5 victoires"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-USA",
+      "indices": [
+        "4 victoires"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-BRA",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Brésil",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-SRB",
+      "indices": [
+        "3 victoires"
+      ],
+      "affichee": "Serbie",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-ARG",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Argentine",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-AUS",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-SUI",
+      "indices": [
+        "2 victoires"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-AUT",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Autriche",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-ECU",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Équateur",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-FRA",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-GER",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-ITA",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-ROU",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Roumanie",
+      "alias": []
+    },
+    {
+      "id": "tennis-roland-garros-h-pays-RUS",
+      "indices": [
+        "1 victoire"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "roland-garros"
+}

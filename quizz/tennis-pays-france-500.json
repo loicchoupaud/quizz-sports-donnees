@@ -1,0 +1,92 @@
+{
+  "version": "d8a3b96fabec",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-france-500",
+  "categorie": "pays",
+  "titre": "France - Vainqueurs en ATP 500",
+  "type_indice": "Titres",
+  "question": "Cite les joueurs français qui ont gagné un tournoi ATP 500 en simple depuis 2009",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-france-500-arthur-fils",
+      "indices": [
+        "3 titres"
+      ],
+      "affichee": "Arthur Fils",
+      "alias": [
+        "Fils"
+      ]
+    },
+    {
+      "id": "tennis-pays-france-500-gael-monfils",
+      "indices": [
+        "3 titres"
+      ],
+      "affichee": "Gaël Monfils",
+      "alias": [
+        "Monfils"
+      ]
+    },
+    {
+      "id": "tennis-pays-france-500-jo-wilfried-tsonga",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Jo-Wilfried Tsonga",
+      "alias": [
+        "Tsonga"
+      ]
+    },
+    {
+      "id": "tennis-pays-france-500-ugo-humbert",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Ugo Humbert",
+      "alias": [
+        "Humbert"
+      ]
+    },
+    {
+      "id": "tennis-pays-france-500-gilles-simon",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Gilles Simon",
+      "alias": [
+        "Simon"
+      ]
+    },
+    {
+      "id": "tennis-pays-france-500-giovanni-mpetshi-perricard",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Giovanni Mpetshi Perricard",
+      "alias": [
+        "Perricard"
+      ]
+    },
+    {
+      "id": "tennis-pays-france-500-lucas-pouille",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Lucas Pouille",
+      "alias": [
+        "Pouille"
+      ]
+    }
+  ],
+  "sous_categorie": "tennis-france"
+}
