@@ -1,0 +1,418 @@
+{
+  "version": "3ce3f8831751",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-miami-h-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Miami Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs du tournoi de Miami depuis 1990, quand il était classé Masters 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Miami)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-miami-h-vainqueurs-1990-0-andre-agassi",
+      "indices": [
+        "1990",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1991-1-jim-courier",
+      "indices": [
+        "1991",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1992-2-michael-chang",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Michael Chang",
+      "alias": [
+        "Chang"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1993-3-pete-sampras",
+      "indices": [
+        "1993",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1994-4-pete-sampras",
+      "indices": [
+        "1994",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1995-5-andre-agassi",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1996-6-andre-agassi",
+      "indices": [
+        "1996",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1997-7-thomas-muster",
+      "indices": [
+        "1997",
+        "AUT"
+      ],
+      "affichee": "Thomas Muster",
+      "alias": [
+        "Muster"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1998-8-marcelo-rios",
+      "indices": [
+        "1998",
+        "CHI"
+      ],
+      "affichee": "Marcelo Ríos",
+      "alias": [
+        "Ríos"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-1999-9-richard-krajicek",
+      "indices": [
+        "1999",
+        "NED"
+      ],
+      "affichee": "Richard Krajicek",
+      "alias": [
+        "Krajicek"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2000-10-pete-sampras",
+      "indices": [
+        "2000",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2001-11-andre-agassi",
+      "indices": [
+        "2001",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2002-12-andre-agassi",
+      "indices": [
+        "2002",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2003-13-andre-agassi",
+      "indices": [
+        "2003",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2004-14-andy-roddick",
+      "indices": [
+        "2004",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2005-15-roger-federer",
+      "indices": [
+        "2005",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2006-16-roger-federer",
+      "indices": [
+        "2006",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2007-17-novak-djokovic",
+      "indices": [
+        "2007",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2008-18-nikolay-davydenko",
+      "indices": [
+        "2008",
+        "RUS"
+      ],
+      "affichee": "Nikolay Davydenko",
+      "alias": [
+        "Davydenko"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2009-19-andy-murray",
+      "indices": [
+        "2009",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2010-20-andy-roddick",
+      "indices": [
+        "2010",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2011-21-novak-djokovic",
+      "indices": [
+        "2011",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2012-22-novak-djokovic",
+      "indices": [
+        "2012",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2013-23-andy-murray",
+      "indices": [
+        "2013",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2014-24-novak-djokovic",
+      "indices": [
+        "2014",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2015-25-novak-djokovic",
+      "indices": [
+        "2015",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2016-26-novak-djokovic",
+      "indices": [
+        "2016",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2017-27-roger-federer",
+      "indices": [
+        "2017",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2018-28-john-isner",
+      "indices": [
+        "2018",
+        "USA"
+      ],
+      "affichee": "John Isner",
+      "alias": [
+        "Isner"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2019-29-roger-federer",
+      "indices": [
+        "2019",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2021-30-hubert-hurkacz",
+      "indices": [
+        "2021",
+        "POL"
+      ],
+      "affichee": "Hubert Hurkacz",
+      "alias": [
+        "Hurkacz"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2022-31-carlos-alcaraz",
+      "indices": [
+        "2022",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2023-32-daniil-medvedev",
+      "indices": [
+        "2023",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2024-33-jannik-sinner",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2025-34-jakub-mensik",
+      "indices": [
+        "2025",
+        "CZE"
+      ],
+      "affichee": "Jakub Menšík",
+      "alias": [
+        "Menšík"
+      ]
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs-2026-35-jannik-sinner",
+      "indices": [
+        "2026",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    }
+  ],
+  "sous_categorie": "masters-1000"
+}

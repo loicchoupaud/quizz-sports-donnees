@@ -1,0 +1,862 @@
+{
+  "version": "b89d6717737a",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-top10-f-2020-2026",
+  "categorie": "classements",
+  "titre": "Top 10 WTA en fin d’année 2020-2026",
+  "type_indice": "Pays, rang",
+  "question": "Cite les joueuses du top 10 WTA en fin d’année, saison par saison, de 2020 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia (pages « Top ten ranked female tennis players » et « Saison 2026 de la WTA »)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-top10-f-2020-2026-2020-ashleigh-barty",
+      "indices": [
+        "AUS",
+        "1re"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-simona-halep",
+      "indices": [
+        "ROU",
+        "2e"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-naomi-osaka",
+      "indices": [
+        "JPN",
+        "3e"
+      ],
+      "affichee": "Naomi Osaka",
+      "alias": [
+        "Osaka"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-sofia-kenin",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Sofia Kenin",
+      "alias": [
+        "Kenin"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-elina-svitolina",
+      "indices": [
+        "UKR",
+        "5e"
+      ],
+      "affichee": "Elina Svitolina",
+      "alias": [
+        "Svitolina"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-karolina-pliskova",
+      "indices": [
+        "CZE",
+        "6e"
+      ],
+      "affichee": "Karolína Plíšková",
+      "alias": [
+        "Plíšková"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-bianca-andreescu",
+      "indices": [
+        "CAN",
+        "7e"
+      ],
+      "affichee": "Bianca Andreescu",
+      "alias": [
+        "Andreescu"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-petra-kvitova",
+      "indices": [
+        "CZE",
+        "8e"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-kiki-bertens",
+      "indices": [
+        "NED",
+        "9e"
+      ],
+      "affichee": "Kiki Bertens",
+      "alias": [
+        "Bertens"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2020-aryna-sabalenka",
+      "indices": [
+        "BLR",
+        "10e"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-ashleigh-barty",
+      "indices": [
+        "AUS",
+        "1re"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-aryna-sabalenka",
+      "indices": [
+        "BLR",
+        "2e"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-garbine-muguruza",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-karolina-pliskova",
+      "indices": [
+        "CZE",
+        "4e"
+      ],
+      "affichee": "Karolína Plíšková",
+      "alias": [
+        "Plíšková"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-barbora-krejcikova",
+      "indices": [
+        "CZE",
+        "5e"
+      ],
+      "affichee": "Barbora Krejčíková",
+      "alias": [
+        "Krejčíková"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-maria-sakkari",
+      "indices": [
+        "GRE",
+        "6e"
+      ],
+      "affichee": "Maria Sakkari",
+      "alias": [
+        "Sakkari"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-anett-kontaveit",
+      "indices": [
+        "EST",
+        "7e"
+      ],
+      "affichee": "Anett Kontaveit",
+      "alias": [
+        "Kontaveit"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-paula-badosa",
+      "indices": [
+        "ESP",
+        "8e"
+      ],
+      "affichee": "Paula Badosa",
+      "alias": [
+        "Badosa"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-iga-swiatek",
+      "indices": [
+        "POL",
+        "9e"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2021-ons-jabeur",
+      "indices": [
+        "TUN",
+        "10e"
+      ],
+      "affichee": "Ons Jabeur",
+      "alias": [
+        "Jabeur"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-iga-swiatek",
+      "indices": [
+        "POL",
+        "1re"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-ons-jabeur",
+      "indices": [
+        "TUN",
+        "2e"
+      ],
+      "affichee": "Ons Jabeur",
+      "alias": [
+        "Jabeur"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-jessica-pegula",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-caroline-garcia",
+      "indices": [
+        "FRA",
+        "4e"
+      ],
+      "affichee": "Caroline Garcia",
+      "alias": [
+        "Garcia"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-aryna-sabalenka",
+      "indices": [
+        "BLR",
+        "5e"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-maria-sakkari",
+      "indices": [
+        "GRE",
+        "6e"
+      ],
+      "affichee": "Maria Sakkari",
+      "alias": [
+        "Sakkari"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-coco-gauff",
+      "indices": [
+        "USA",
+        "7e"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-daria-kasatkina",
+      "indices": [
+        "RUS",
+        "8e"
+      ],
+      "affichee": "Daria Kasatkina",
+      "alias": [
+        "Kasatkina"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-veronika-kudermetova",
+      "indices": [
+        "RUS",
+        "9e"
+      ],
+      "affichee": "Veronika Kudermetova",
+      "alias": [
+        "Kudermetova"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2022-simona-halep",
+      "indices": [
+        "ROU",
+        "10e"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-iga-swiatek",
+      "indices": [
+        "POL",
+        "1re"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-aryna-sabalenka",
+      "indices": [
+        "BLR",
+        "2e"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-coco-gauff",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-elena-rybakina",
+      "indices": [
+        "KAZ",
+        "4e"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-jessica-pegula",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-ons-jabeur",
+      "indices": [
+        "TUN",
+        "6e"
+      ],
+      "affichee": "Ons Jabeur",
+      "alias": [
+        "Jabeur"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-marketa-vondrousova",
+      "indices": [
+        "CZE",
+        "7e"
+      ],
+      "affichee": "Markéta Vondroušová",
+      "alias": [
+        "Vondroušová"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-karolina-muchova",
+      "indices": [
+        "CZE",
+        "8e"
+      ],
+      "affichee": "Karolína Muchová",
+      "alias": [
+        "Muchová"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-maria-sakkari",
+      "indices": [
+        "GRE",
+        "9e"
+      ],
+      "affichee": "Maria Sakkari",
+      "alias": [
+        "Sakkari"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2023-barbora-krejcikova",
+      "indices": [
+        "CZE",
+        "10e"
+      ],
+      "affichee": "Barbora Krejčíková",
+      "alias": [
+        "Krejčíková"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-aryna-sabalenka",
+      "indices": [
+        "BLR",
+        "1re"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-iga-swiatek",
+      "indices": [
+        "POL",
+        "2e"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-coco-gauff",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-jasmine-paolini",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Jasmine Paolini",
+      "alias": [
+        "Paolini"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-zheng-qinwen",
+      "indices": [
+        "CHN",
+        "5e"
+      ],
+      "affichee": "Zheng Qinwen",
+      "alias": [
+        "Zheng"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-elena-rybakina",
+      "indices": [
+        "KAZ",
+        "6e"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-jessica-pegula",
+      "indices": [
+        "USA",
+        "7e"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-emma-navarro",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Emma Navarro",
+      "alias": [
+        "Navarro"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-daria-kasatkina",
+      "indices": [
+        "RUS",
+        "9e"
+      ],
+      "affichee": "Daria Kasatkina",
+      "alias": [
+        "Kasatkina"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2024-barbora-krejcikova",
+      "indices": [
+        "CZE",
+        "10e"
+      ],
+      "affichee": "Barbora Krejčíková",
+      "alias": [
+        "Krejčíková"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-aryna-sabalenka",
+      "indices": [
+        "BLR",
+        "1re"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-iga-swiatek",
+      "indices": [
+        "POL",
+        "2e"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-coco-gauff",
+      "indices": [
+        "USA",
+        "3e"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-amanda-anisimova",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Amanda Anisimova",
+      "alias": [
+        "Anisimova"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-elena-rybakina",
+      "indices": [
+        "KAZ",
+        "5e"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-jessica-pegula",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-madison-keys",
+      "indices": [
+        "USA",
+        "7e"
+      ],
+      "affichee": "Madison Keys",
+      "alias": [
+        "Keys"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-jasmine-paolini",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Jasmine Paolini",
+      "alias": [
+        "Paolini"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-mirra-andreeva",
+      "indices": [
+        "RUS",
+        "9e"
+      ],
+      "affichee": "Mirra Andreeva",
+      "alias": [
+        "Andreeva"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2025-ekaterina-alexandrova",
+      "indices": [
+        "RUS",
+        "10e"
+      ],
+      "affichee": "Ekaterina Alexandrova",
+      "alias": [
+        "Alexandrova"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-elena-rybakina",
+      "indices": [
+        "KAZ",
+        "1re"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-mirra-andreeva",
+      "indices": [
+        "RUS",
+        "2e"
+      ],
+      "affichee": "Mirra Andreeva",
+      "alias": [
+        "Andreeva"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-aryna-sabalenka",
+      "indices": [
+        "BLR",
+        "3e"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-coco-gauff",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-jessica-pegula",
+      "indices": [
+        "USA",
+        "5e"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-elina-svitolina",
+      "indices": [
+        "UKR",
+        "6e"
+      ],
+      "affichee": "Elina Svitolina",
+      "alias": [
+        "Svitolina"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-linda-noskova",
+      "indices": [
+        "CZE",
+        "7e"
+      ],
+      "affichee": "Linda Nosková",
+      "alias": [
+        "Nosková"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-karolina-muchova",
+      "indices": [
+        "CZE",
+        "8e"
+      ],
+      "affichee": "Karolína Muchová",
+      "alias": [
+        "Muchová"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-iga-swiatek",
+      "indices": [
+        "POL",
+        "9e"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026-2026-marta-kostyuk",
+      "indices": [
+        "UKR",
+        "10e"
+      ],
+      "affichee": "Marta Kostyuk",
+      "alias": [
+        "Kostyuk"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "top-10"
+}

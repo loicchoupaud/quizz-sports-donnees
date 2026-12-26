@@ -1,0 +1,671 @@
+{
+  "version": "47e962acd787",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-roland-garros-h-vainqueurs",
+  "categorie": "grand-chelem",
+  "titre": "Roland-Garros Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs de Roland-Garros, édition par édition, de 1968 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du simple messieurs de Roland-Garros)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1968-ken-rosewall",
+      "indices": [
+        "1968",
+        "AUS"
+      ],
+      "affichee": "Ken Rosewall",
+      "alias": [
+        "Rosewall"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1969-rod-laver",
+      "indices": [
+        "1969",
+        "AUS"
+      ],
+      "affichee": "Rod Laver",
+      "alias": [
+        "Laver"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1970-jan-kodes",
+      "indices": [
+        "1970",
+        "TCH"
+      ],
+      "affichee": "Jan Kodeš",
+      "alias": [
+        "Kodeš"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1971-jan-kodes",
+      "indices": [
+        "1971",
+        "TCH"
+      ],
+      "affichee": "Jan Kodeš",
+      "alias": [
+        "Kodeš"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1972-andres-gimeno",
+      "indices": [
+        "1972",
+        "ESP"
+      ],
+      "affichee": "Andrés Gimeno",
+      "alias": [
+        "Gimeno"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1973-ilie-nastase",
+      "indices": [
+        "1973",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1974-bjorn-borg",
+      "indices": [
+        "1974",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1975-bjorn-borg",
+      "indices": [
+        "1975",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1976-adriano-panatta",
+      "indices": [
+        "1976",
+        "ITA"
+      ],
+      "affichee": "Adriano Panatta",
+      "alias": [
+        "Panatta"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1977-guillermo-vilas",
+      "indices": [
+        "1977",
+        "ARG"
+      ],
+      "affichee": "Guillermo Vilas",
+      "alias": [
+        "Vilas"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1978-bjorn-borg",
+      "indices": [
+        "1978",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1979-bjorn-borg",
+      "indices": [
+        "1979",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1980-bjorn-borg",
+      "indices": [
+        "1980",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1981-bjorn-borg",
+      "indices": [
+        "1981",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1982-mats-wilander",
+      "indices": [
+        "1982",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1983-yannick-noah",
+      "indices": [
+        "1983",
+        "FRA"
+      ],
+      "affichee": "Yannick Noah",
+      "alias": [
+        "Noah"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1984-ivan-lendl",
+      "indices": [
+        "1984",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1985-mats-wilander",
+      "indices": [
+        "1985",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1986-ivan-lendl",
+      "indices": [
+        "1986",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1987-ivan-lendl",
+      "indices": [
+        "1987",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1988-mats-wilander",
+      "indices": [
+        "1988",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1989-michael-chang",
+      "indices": [
+        "1989",
+        "USA"
+      ],
+      "affichee": "Michael Chang",
+      "alias": [
+        "Chang"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1990-andres-gomez",
+      "indices": [
+        "1990",
+        "ECU"
+      ],
+      "affichee": "Andrés Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1991-jim-courier",
+      "indices": [
+        "1991",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1992-jim-courier",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1993-sergi-bruguera",
+      "indices": [
+        "1993",
+        "ESP"
+      ],
+      "affichee": "Sergi Bruguera",
+      "alias": [
+        "Bruguera"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1994-sergi-bruguera",
+      "indices": [
+        "1994",
+        "ESP"
+      ],
+      "affichee": "Sergi Bruguera",
+      "alias": [
+        "Bruguera"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1995-thomas-muster",
+      "indices": [
+        "1995",
+        "AUT"
+      ],
+      "affichee": "Thomas Muster",
+      "alias": [
+        "Muster"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1996-ievgueni-kafelnikov",
+      "indices": [
+        "1996",
+        "RUS"
+      ],
+      "affichee": "Ievgueni Kafelnikov",
+      "alias": [
+        "Kafelnikov"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1997-gustavo-kuerten",
+      "indices": [
+        "1997",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1998-carlos-moya",
+      "indices": [
+        "1998",
+        "ESP"
+      ],
+      "affichee": "Carlos Moyà",
+      "alias": [
+        "Moyà"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-1999-andre-agassi",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2000-gustavo-kuerten",
+      "indices": [
+        "2000",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2001-gustavo-kuerten",
+      "indices": [
+        "2001",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2002-albert-costa",
+      "indices": [
+        "2002",
+        "ESP"
+      ],
+      "affichee": "Albert Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2003-juan-carlos-ferrero",
+      "indices": [
+        "2003",
+        "ESP"
+      ],
+      "affichee": "Juan Carlos Ferrero",
+      "alias": [
+        "Ferrero"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2004-gaston-gaudio",
+      "indices": [
+        "2004",
+        "ARG"
+      ],
+      "affichee": "Gastón Gaudio",
+      "alias": [
+        "Gaudio"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2005-rafael-nadal",
+      "indices": [
+        "2005",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2006-rafael-nadal",
+      "indices": [
+        "2006",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2007-rafael-nadal",
+      "indices": [
+        "2007",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2008-rafael-nadal",
+      "indices": [
+        "2008",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2009-roger-federer",
+      "indices": [
+        "2009",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2010-rafael-nadal",
+      "indices": [
+        "2010",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2011-rafael-nadal",
+      "indices": [
+        "2011",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2012-rafael-nadal",
+      "indices": [
+        "2012",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2013-rafael-nadal",
+      "indices": [
+        "2013",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2014-rafael-nadal",
+      "indices": [
+        "2014",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2015-stanislas-wawrinka",
+      "indices": [
+        "2015",
+        "SUI"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2016-novak-djokovic",
+      "indices": [
+        "2016",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2017-rafael-nadal",
+      "indices": [
+        "2017",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2018-rafael-nadal",
+      "indices": [
+        "2018",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2019-rafael-nadal",
+      "indices": [
+        "2019",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2020-rafael-nadal",
+      "indices": [
+        "2020",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2021-novak-djokovic",
+      "indices": [
+        "2021",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2022-rafael-nadal",
+      "indices": [
+        "2022",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2023-novak-djokovic",
+      "indices": [
+        "2023",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2024-carlos-alcaraz",
+      "indices": [
+        "2024",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2025-carlos-alcaraz",
+      "indices": [
+        "2025",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs-2026-alexander-zverev",
+      "indices": [
+        "2026",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    }
+  ],
+  "sous_categorie": "roland-garros"
+}

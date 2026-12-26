@@ -1,0 +1,422 @@
+{
+  "version": "400d43512113",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-canada-f-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Canada Dames - Vainqueures",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueures du simple dames du tournoi du Canada depuis 1990, quand il était classé WTA 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi du Canada)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-canada-f-vainqueurs-1990-0-steffi-graf",
+      "indices": [
+        "1990",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1991-1-jennifer-capriati",
+      "indices": [
+        "1991",
+        "USA"
+      ],
+      "affichee": "Jennifer Capriati",
+      "alias": [
+        "Capriati"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1992-2-arantxa-sanchez",
+      "indices": [
+        "1992",
+        "ESP"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1993-3-steffi-graf",
+      "indices": [
+        "1993",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1994-4-arantxa-sanchez",
+      "indices": [
+        "1994",
+        "ESP"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1995-5-monica-seles",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1996-6-monica-seles",
+      "indices": [
+        "1996",
+        "USA"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1997-7-monica-seles",
+      "indices": [
+        "1997",
+        "USA"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1998-8-monica-seles",
+      "indices": [
+        "1998",
+        "USA"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-1999-9-martina-hingis",
+      "indices": [
+        "1999",
+        "SUI"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2000-10-martina-hingis",
+      "indices": [
+        "2000",
+        "SUI"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2001-11-serena-williams",
+      "indices": [
+        "2001",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2002-12-amelie-mauresmo",
+      "indices": [
+        "2002",
+        "FRA"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2003-13-justine-henin",
+      "indices": [
+        "2003",
+        "BEL"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2004-14-amelie-mauresmo",
+      "indices": [
+        "2004",
+        "FRA"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2005-15-kim-clijsters",
+      "indices": [
+        "2005",
+        "BEL"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2006-16-ana-ivanovic",
+      "indices": [
+        "2006",
+        "SRB"
+      ],
+      "affichee": "Ana Ivanović",
+      "alias": [
+        "Ivanović"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2007-17-justine-henin",
+      "indices": [
+        "2007",
+        "BEL"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2008-18-dinara-safina",
+      "indices": [
+        "2008",
+        "RUS"
+      ],
+      "affichee": "Dinara Safina",
+      "alias": [
+        "Safina"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2009-19-elena-dementieva",
+      "indices": [
+        "2009",
+        "RUS"
+      ],
+      "affichee": "Elena Dementieva",
+      "alias": [
+        "Dementieva"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2010-20-caroline-wozniacki",
+      "indices": [
+        "2010",
+        "DEN"
+      ],
+      "affichee": "Caroline Wozniacki",
+      "alias": [
+        "Wozniacki"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2011-21-serena-williams",
+      "indices": [
+        "2011",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2012-22-petra-kvitova",
+      "indices": [
+        "2012",
+        "CZE"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2013-23-serena-williams",
+      "indices": [
+        "2013",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2014-24-agnieszka-radwanska",
+      "indices": [
+        "2014",
+        "POL"
+      ],
+      "affichee": "Agnieszka Radwańska",
+      "alias": [
+        "Radwańska"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2015-25-belinda-bencic",
+      "indices": [
+        "2015",
+        "SUI"
+      ],
+      "affichee": "Belinda Bencic",
+      "alias": [
+        "Bencic"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2016-26-simona-halep",
+      "indices": [
+        "2016",
+        "ROU"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2017-27-elina-svitolina",
+      "indices": [
+        "2017",
+        "UKR"
+      ],
+      "affichee": "Elina Svitolina",
+      "alias": [
+        "Svitolina"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2018-28-simona-halep",
+      "indices": [
+        "2018",
+        "ROU"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2019-29-bianca-andreescu",
+      "indices": [
+        "2019",
+        "CAN"
+      ],
+      "affichee": "Bianca Andreescu",
+      "alias": [
+        "Andreescu"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2021-30-camila-giorgi",
+      "indices": [
+        "2021",
+        "ITA"
+      ],
+      "affichee": "Camila Giorgi",
+      "alias": [
+        "Giorgi"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2022-31-simona-halep",
+      "indices": [
+        "2022",
+        "ROU"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2023-32-jessica-pegula",
+      "indices": [
+        "2023",
+        "USA"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2024-33-jessica-pegula",
+      "indices": [
+        "2024",
+        "USA"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2025-34-victoria-mboko",
+      "indices": [
+        "2025",
+        "CAN"
+      ],
+      "affichee": "Victoria Mboko",
+      "alias": [
+        "Mboko"
+      ]
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs-2026-35-iga-swiatek",
+      "indices": [
+        "2026",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ]
+    }
+  ],
+  "sous_categorie": "wta-1000"
+}

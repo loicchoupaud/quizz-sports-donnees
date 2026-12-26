@@ -1,0 +1,187 @@
+{
+  "version": "b3c04732767b",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-jo-f-vainqueurs",
+  "categorie": "tournois",
+  "titre": "JO Dames - Championnes olympiques",
+  "type_indice": "Année, pays",
+  "question": "Cite les championnes olympiques de tennis en simple dames, de 1900 à 2024 (tournois en salle de 1908 et 1912 non compris)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Liste des médaillés olympiques en tennis)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-jo-f-vainqueurs-1900-0-charlotte-cooper",
+      "indices": [
+        "1900",
+        "GBR"
+      ],
+      "affichee": "Charlotte Cooper",
+      "alias": [
+        "Cooper"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-1908-1-dorothea-chambers",
+      "indices": [
+        "1908",
+        "GBR"
+      ],
+      "affichee": "Dorothea Chambers",
+      "alias": [
+        "Chambers"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-1912-2-marguerite-broquedis",
+      "indices": [
+        "1912",
+        "FRA"
+      ],
+      "affichee": "Marguerite Broquedis",
+      "alias": [
+        "Broquedis"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-1920-3-suzanne-lenglen",
+      "indices": [
+        "1920",
+        "FRA"
+      ],
+      "affichee": "Suzanne Lenglen",
+      "alias": [
+        "Lenglen"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-1924-4-helen-wills",
+      "indices": [
+        "1924",
+        "USA"
+      ],
+      "affichee": "Helen Wills",
+      "alias": [
+        "Wills"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-1988-5-steffi-graf",
+      "indices": [
+        "1988",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-1992-6-jennifer-capriati",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Jennifer Capriati",
+      "alias": [
+        "Capriati"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-1996-7-lindsay-davenport",
+      "indices": [
+        "1996",
+        "USA"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-2000-8-venus-williams",
+      "indices": [
+        "2000",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-2004-9-justine-henin",
+      "indices": [
+        "2004",
+        "BEL"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-2008-10-elena-dementieva",
+      "indices": [
+        "2008",
+        "RUS"
+      ],
+      "affichee": "Elena Dementieva",
+      "alias": [
+        "Dementieva"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-2012-11-serena-williams",
+      "indices": [
+        "2012",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-2016-12-monica-puig",
+      "indices": [
+        "2016",
+        "PUR"
+      ],
+      "affichee": "Mónica Puig",
+      "alias": [
+        "Puig"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-2020-13-belinda-bencic",
+      "indices": [
+        "2020",
+        "SUI"
+      ],
+      "affichee": "Belinda Bencic",
+      "alias": [
+        "Bencic"
+      ]
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs-2024-14-zheng-qinwen",
+      "indices": [
+        "2024",
+        "CHN"
+      ],
+      "affichee": "Zheng Qinwen",
+      "alias": [
+        "Zheng"
+      ]
+    }
+  ],
+  "sous_categorie": "jeux-olympiques"
+}

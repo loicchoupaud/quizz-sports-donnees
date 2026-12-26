@@ -1,0 +1,286 @@
+{
+  "version": "347f5bd6a2e8",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-grand-chelem-h-plus-titres",
+  "categorie": "grand-chelem",
+  "titre": "Grand Chelem Messieurs - Les plus titrés",
+  "type_indice": "Titres, pays",
+  "question": "Cite les joueurs qui ont gagné au moins 3 tournois du Grand Chelem en simple depuis 1968",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-novak-djokovic",
+      "indices": [
+        "24 titres",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-rafael-nadal",
+      "indices": [
+        "22 titres",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-roger-federer",
+      "indices": [
+        "20 titres",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-pete-sampras",
+      "indices": [
+        "14 titres",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-bjorn-borg",
+      "indices": [
+        "11 titres",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-andre-agassi",
+      "indices": [
+        "8 titres",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-ivan-lendl",
+      "indices": [
+        "8 titres",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-jimmy-connors",
+      "indices": [
+        "8 titres",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-carlos-alcaraz",
+      "indices": [
+        "7 titres",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-john-mcenroe",
+      "indices": [
+        "7 titres",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-mats-wilander",
+      "indices": [
+        "7 titres",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-boris-becker",
+      "indices": [
+        "6 titres",
+        "FRG"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-stefan-edberg",
+      "indices": [
+        "6 titres",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-jannik-sinner",
+      "indices": [
+        "5 titres",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-john-newcombe",
+      "indices": [
+        "5 titres",
+        "AUS"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-rod-laver",
+      "indices": [
+        "5 titres",
+        "AUS"
+      ],
+      "affichee": "Rod Laver",
+      "alias": [
+        "Laver"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-guillermo-vilas",
+      "indices": [
+        "4 titres",
+        "ARG"
+      ],
+      "affichee": "Guillermo Vilas",
+      "alias": [
+        "Vilas"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-jim-courier",
+      "indices": [
+        "4 titres",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-ken-rosewall",
+      "indices": [
+        "4 titres",
+        "AUS"
+      ],
+      "affichee": "Ken Rosewall",
+      "alias": [
+        "Rosewall"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-andy-murray",
+      "indices": [
+        "3 titres",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-arthur-ashe",
+      "indices": [
+        "3 titres",
+        "USA"
+      ],
+      "affichee": "Arthur Ashe",
+      "alias": [
+        "Ashe"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-gustavo-kuerten",
+      "indices": [
+        "3 titres",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-jan-kodes",
+      "indices": [
+        "3 titres",
+        "TCH"
+      ],
+      "affichee": "Jan Kodeš",
+      "alias": [
+        "Kodeš"
+      ]
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres-stanislas-wawrinka",
+      "indices": [
+        "3 titres",
+        "SUI"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ]
+    }
+  ],
+  "sous_categorie": "les-quatre-tournois"
+}

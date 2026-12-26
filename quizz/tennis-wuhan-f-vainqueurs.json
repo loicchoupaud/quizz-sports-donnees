@@ -1,0 +1,121 @@
+{
+  "version": "69dcb05b39b6",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-wuhan-f-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Wuhan Dames - Vainqueures",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueures du simple dames du tournoi de Wuhan depuis 2014, quand il était classé WTA 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Wuhan)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2014-0-petra-kvitova",
+      "indices": [
+        "2014",
+        "CZE"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ]
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2015-1-venus-williams",
+      "indices": [
+        "2015",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2016-2-petra-kvitova",
+      "indices": [
+        "2016",
+        "CZE"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ]
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2017-3-caroline-garcia",
+      "indices": [
+        "2017",
+        "FRA"
+      ],
+      "affichee": "Caroline Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2018-4-aryna-sabalenka",
+      "indices": [
+        "2018",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ]
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2019-5-aryna-sabalenka",
+      "indices": [
+        "2019",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ]
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2024-6-aryna-sabalenka",
+      "indices": [
+        "2024",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ]
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2025-7-coco-gauff",
+      "indices": [
+        "2025",
+        "USA"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ]
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs-2026-8-maja-chwalinska",
+      "indices": [
+        "2026",
+        "POL"
+      ],
+      "affichee": "Maja Chwalińska",
+      "alias": [
+        "Chwalińska"
+      ]
+    }
+  ],
+  "sous_categorie": "wta-1000"
+}

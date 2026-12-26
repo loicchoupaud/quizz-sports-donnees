@@ -1,0 +1,352 @@
+{
+  "version": "76b36b4a2103",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-numeros1-h-tous",
+  "categorie": "classements",
+  "titre": "Tous les numéros 1 ATP",
+  "type_indice": "Année, pays",
+  "question": "Cite tous les joueurs qui ont été numéro 1 mondial (ATP) depuis 1973, dans l’ordre de leur première arrivée en tête",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia (Joueurs numéros 1 mondiaux à l’ATP en simple)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-numeros1-h-tous-ilie-nastase",
+      "indices": [
+        "1973",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-john-newcombe",
+      "indices": [
+        "1974",
+        "AUS"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-jimmy-connors",
+      "indices": [
+        "1974",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-bjorn-borg",
+      "indices": [
+        "1977",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-john-mcenroe",
+      "indices": [
+        "1980",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-ivan-lendl",
+      "indices": [
+        "1983",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-mats-wilander",
+      "indices": [
+        "1988",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-stefan-edberg",
+      "indices": [
+        "1990",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-boris-becker",
+      "indices": [
+        "1991",
+        "GER"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-jim-courier",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-pete-sampras",
+      "indices": [
+        "1993",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-andre-agassi",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-thomas-muster",
+      "indices": [
+        "1996",
+        "AUT"
+      ],
+      "affichee": "Thomas Muster",
+      "alias": [
+        "Muster"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-marcelo-rios",
+      "indices": [
+        "1998",
+        "CHI"
+      ],
+      "affichee": "Marcelo Ríos",
+      "alias": [
+        "Ríos"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-carlos-moya",
+      "indices": [
+        "1999",
+        "ESP"
+      ],
+      "affichee": "Carlos Moyà",
+      "alias": [
+        "Moyà"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-ievgueni-kafelnikov",
+      "indices": [
+        "1999",
+        "RUS"
+      ],
+      "affichee": "Ievgueni Kafelnikov",
+      "alias": [
+        "Kafelnikov"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-patrick-rafter",
+      "indices": [
+        "1999",
+        "AUS"
+      ],
+      "affichee": "Patrick Rafter",
+      "alias": [
+        "Rafter"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-marat-safin",
+      "indices": [
+        "2000",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-gustavo-kuerten",
+      "indices": [
+        "2000",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-lleyton-hewitt",
+      "indices": [
+        "2001",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-juan-carlos-ferrero",
+      "indices": [
+        "2003",
+        "ESP"
+      ],
+      "affichee": "Juan Carlos Ferrero",
+      "alias": [
+        "Ferrero"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-andy-roddick",
+      "indices": [
+        "2003",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-roger-federer",
+      "indices": [
+        "2004",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-rafael-nadal",
+      "indices": [
+        "2008",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-novak-djokovic",
+      "indices": [
+        "2011",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-andy-murray",
+      "indices": [
+        "2016",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-daniil-medvedev",
+      "indices": [
+        "2022",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-carlos-alcaraz",
+      "indices": [
+        "2022",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-jannik-sinner",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-tous-alexander-zverev",
+      "indices": [
+        "2026",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    }
+  ],
+  "sous_categorie": "numeros-1"
+}

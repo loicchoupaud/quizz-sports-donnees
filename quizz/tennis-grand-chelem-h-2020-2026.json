@@ -1,0 +1,346 @@
+{
+  "version": "fd796b22b880",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-grand-chelem-h-2020-2026",
+  "categorie": "grand-chelem",
+  "titre": "Grand Chelem Messieurs - 2020-2026",
+  "type_indice": "Tournoi, pays",
+  "question": "Cite les vainqueurs des quatre tournois du Grand Chelem (simple messieurs), année par année, de 2020 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2020-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2020-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2020-us-open-dominic-thiem",
+      "indices": [
+        "US Open",
+        "AUT"
+      ],
+      "affichee": "Dominic Thiem",
+      "alias": [
+        "Thiem"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2021-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2021-roland-garros-novak-djokovic",
+      "indices": [
+        "Roland-Garros",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2021-wimbledon-novak-djokovic",
+      "indices": [
+        "Wimbledon",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2021-us-open-daniil-medvedev",
+      "indices": [
+        "US Open",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2022-australie-rafael-nadal",
+      "indices": [
+        "Open d’Australie",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2022-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2022-wimbledon-novak-djokovic",
+      "indices": [
+        "Wimbledon",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2022-us-open-carlos-alcaraz",
+      "indices": [
+        "US Open",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2023-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2023-roland-garros-novak-djokovic",
+      "indices": [
+        "Roland-Garros",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2023-wimbledon-carlos-alcaraz",
+      "indices": [
+        "Wimbledon",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2023-us-open-novak-djokovic",
+      "indices": [
+        "US Open",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2024-australie-jannik-sinner",
+      "indices": [
+        "Open d’Australie",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2024-roland-garros-carlos-alcaraz",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2024-wimbledon-carlos-alcaraz",
+      "indices": [
+        "Wimbledon",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2024-us-open-jannik-sinner",
+      "indices": [
+        "US Open",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2025-australie-jannik-sinner",
+      "indices": [
+        "Open d’Australie",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2025-roland-garros-carlos-alcaraz",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2025-wimbledon-jannik-sinner",
+      "indices": [
+        "Wimbledon",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2025-us-open-carlos-alcaraz",
+      "indices": [
+        "US Open",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2026-australie-carlos-alcaraz",
+      "indices": [
+        "Open d’Australie",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2026-roland-garros-alexander-zverev",
+      "indices": [
+        "Roland-Garros",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2026-wimbledon-jannik-sinner",
+      "indices": [
+        "Wimbledon",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026-2026-us-open-alexander-zverev",
+      "indices": [
+        "US Open",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "les-quatre-tournois"
+}

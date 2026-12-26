@@ -1,0 +1,665 @@
+{
+  "version": "89d9cb19a32e",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-wimbledon-f-vainqueurs",
+  "categorie": "grand-chelem",
+  "titre": "Wimbledon Dames - Vainqueures",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueures du simple dames de Wimbledon, édition par édition, de 1968 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du simple dames de Wimbledon)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1968-billie-jean-king",
+      "indices": [
+        "1968",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1969-ann-haydon-jones",
+      "indices": [
+        "1969",
+        "GBR"
+      ],
+      "affichee": "Ann Haydon-Jones",
+      "alias": [
+        "Jones",
+        "Haydon-Jones",
+        "Haydon"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1970-margaret-smith-court",
+      "indices": [
+        "1970",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1971-evonne-goolagong",
+      "indices": [
+        "1971",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1972-billie-jean-king",
+      "indices": [
+        "1972",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1973-billie-jean-king",
+      "indices": [
+        "1973",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1974-chris-evert",
+      "indices": [
+        "1974",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1975-billie-jean-king",
+      "indices": [
+        "1975",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1976-chris-evert",
+      "indices": [
+        "1976",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1977-virginia-wade",
+      "indices": [
+        "1977",
+        "GBR"
+      ],
+      "affichee": "Virginia Wade",
+      "alias": [
+        "Wade"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1978-martina-navratilova",
+      "indices": [
+        "1978",
+        "TCH"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1979-martina-navratilova",
+      "indices": [
+        "1979",
+        "TCH"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1980-evonne-goolagong",
+      "indices": [
+        "1980",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1981-chris-evert",
+      "indices": [
+        "1981",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1982-martina-navratilova",
+      "indices": [
+        "1982",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1983-martina-navratilova",
+      "indices": [
+        "1983",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1984-martina-navratilova",
+      "indices": [
+        "1984",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1985-martina-navratilova",
+      "indices": [
+        "1985",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1986-martina-navratilova",
+      "indices": [
+        "1986",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1987-martina-navratilova",
+      "indices": [
+        "1987",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1988-steffi-graf",
+      "indices": [
+        "1988",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1989-steffi-graf",
+      "indices": [
+        "1989",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1990-martina-navratilova",
+      "indices": [
+        "1990",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1991-steffi-graf",
+      "indices": [
+        "1991",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1992-steffi-graf",
+      "indices": [
+        "1992",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1993-steffi-graf",
+      "indices": [
+        "1993",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1994-conchita-martinez",
+      "indices": [
+        "1994",
+        "ESP"
+      ],
+      "affichee": "Conchita Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1995-steffi-graf",
+      "indices": [
+        "1995",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1996-steffi-graf",
+      "indices": [
+        "1996",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1997-martina-hingis",
+      "indices": [
+        "1997",
+        "SUI"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1998-jana-novotna",
+      "indices": [
+        "1998",
+        "CZE"
+      ],
+      "affichee": "Jana Novotná",
+      "alias": [
+        "Novotná"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-1999-lindsay-davenport",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2000-venus-williams",
+      "indices": [
+        "2000",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2001-venus-williams",
+      "indices": [
+        "2001",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2002-serena-williams",
+      "indices": [
+        "2002",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2003-serena-williams",
+      "indices": [
+        "2003",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2004-maria-sharapova",
+      "indices": [
+        "2004",
+        "RUS"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2005-venus-williams",
+      "indices": [
+        "2005",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2006-amelie-mauresmo",
+      "indices": [
+        "2006",
+        "FRA"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2007-venus-williams",
+      "indices": [
+        "2007",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2008-venus-williams",
+      "indices": [
+        "2008",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2009-serena-williams",
+      "indices": [
+        "2009",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2010-serena-williams",
+      "indices": [
+        "2010",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2011-petra-kvitova",
+      "indices": [
+        "2011",
+        "CZE"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2012-serena-williams",
+      "indices": [
+        "2012",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2013-marion-bartoli",
+      "indices": [
+        "2013",
+        "FRA"
+      ],
+      "affichee": "Marion Bartoli",
+      "alias": [
+        "Bartoli"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2014-petra-kvitova",
+      "indices": [
+        "2014",
+        "CZE"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2015-serena-williams",
+      "indices": [
+        "2015",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2016-serena-williams",
+      "indices": [
+        "2016",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2017-garbine-muguruza",
+      "indices": [
+        "2017",
+        "ESP"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2018-angelique-kerber",
+      "indices": [
+        "2018",
+        "GER"
+      ],
+      "affichee": "Angelique Kerber",
+      "alias": [
+        "Kerber"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2019-simona-halep",
+      "indices": [
+        "2019",
+        "ROU"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2021-ashleigh-barty",
+      "indices": [
+        "2021",
+        "AUS"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2022-elena-rybakina",
+      "indices": [
+        "2022",
+        "KAZ"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2023-marketa-vondrousova",
+      "indices": [
+        "2023",
+        "CZE"
+      ],
+      "affichee": "Markéta Vondroušová",
+      "alias": [
+        "Vondroušová"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2024-barbora-krejcikova",
+      "indices": [
+        "2024",
+        "CZE"
+      ],
+      "affichee": "Barbora Krejčíková",
+      "alias": [
+        "Krejčíková"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2025-iga-swiatek",
+      "indices": [
+        "2025",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs-2026-linda-noskova",
+      "indices": [
+        "2026",
+        "CZE"
+      ],
+      "affichee": "Linda Nosková",
+      "alias": [
+        "Nosková"
+      ]
+    }
+  ],
+  "sous_categorie": "wimbledon"
+}

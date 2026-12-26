@@ -1,0 +1,618 @@
+{
+  "version": "50ddcd65a799",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-grand-chelem-f-1968-1979",
+  "categorie": "grand-chelem",
+  "titre": "Grand Chelem Dames - 1968-1979",
+  "type_indice": "Tournoi, pays",
+  "question": "Cite les vainqueures des quatre tournois du Grand Chelem (simple dames), année par année, de 1968 à 1979",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1968-roland-garros-nancy-richey",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Nancy Richey",
+      "alias": [
+        "Richey"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1968-wimbledon-billie-jean-king",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1968-us-open-virginia-wade",
+      "indices": [
+        "US Open",
+        "GBR"
+      ],
+      "affichee": "Virginia Wade",
+      "alias": [
+        "Wade"
+      ],
+      "section": "1968"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1969-australie-margaret-smith-court",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1969-roland-garros-margaret-smith-court",
+      "indices": [
+        "Roland-Garros",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1969-wimbledon-ann-haydon-jones",
+      "indices": [
+        "Wimbledon",
+        "GBR"
+      ],
+      "affichee": "Ann Haydon-Jones",
+      "alias": [
+        "Jones",
+        "Haydon-Jones",
+        "Haydon"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1969-us-open-margaret-smith-court",
+      "indices": [
+        "US Open",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1969"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1970-australie-margaret-smith-court",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1970-roland-garros-margaret-smith-court",
+      "indices": [
+        "Roland-Garros",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1970-wimbledon-margaret-smith-court",
+      "indices": [
+        "Wimbledon",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1970-us-open-margaret-smith-court",
+      "indices": [
+        "US Open",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1970"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1971-australie-margaret-smith-court",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1971-roland-garros-evonne-goolagong",
+      "indices": [
+        "Roland-Garros",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1971-wimbledon-evonne-goolagong",
+      "indices": [
+        "Wimbledon",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1971-us-open-billie-jean-king",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ],
+      "section": "1971"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1972-australie-virginia-wade",
+      "indices": [
+        "Open d’Australie",
+        "GBR"
+      ],
+      "affichee": "Virginia Wade",
+      "alias": [
+        "Wade"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1972-roland-garros-billie-jean-king",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1972-wimbledon-billie-jean-king",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1972-us-open-billie-jean-king",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ],
+      "section": "1972"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1973-australie-margaret-smith-court",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1973-roland-garros-margaret-smith-court",
+      "indices": [
+        "Roland-Garros",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1973-wimbledon-billie-jean-king",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1973-us-open-margaret-smith-court",
+      "indices": [
+        "US Open",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ],
+      "section": "1973"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1974-australie-evonne-goolagong",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1974-roland-garros-chris-evert",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1974-wimbledon-chris-evert",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1974-us-open-billie-jean-king",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ],
+      "section": "1974"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1975-australie-evonne-goolagong",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1975-roland-garros-chris-evert",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1975-wimbledon-billie-jean-king",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1975-us-open-chris-evert",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1975"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1976-australie-evonne-goolagong",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1976-roland-garros-sue-barker",
+      "indices": [
+        "Roland-Garros",
+        "GBR"
+      ],
+      "affichee": "Sue Barker",
+      "alias": [
+        "Barker"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1976-wimbledon-chris-evert",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1976-us-open-chris-evert",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1976"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1977-janvier-australie-kerry-melville",
+      "indices": [
+        "Open d’Australie (janvier)",
+        "AUS"
+      ],
+      "affichee": "Kerry Melville",
+      "alias": [
+        "Melville",
+        "Reid"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1977-decembre-australie-evonne-goolagong",
+      "indices": [
+        "Open d’Australie (décembre)",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1977-roland-garros-mima-jausovec",
+      "indices": [
+        "Roland-Garros",
+        "YUG"
+      ],
+      "affichee": "Mima Jaušovec",
+      "alias": [
+        "Jaušovec"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1977-wimbledon-virginia-wade",
+      "indices": [
+        "Wimbledon",
+        "GBR"
+      ],
+      "affichee": "Virginia Wade",
+      "alias": [
+        "Wade"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1977-us-open-chris-evert",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1977"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1978-australie-chris-o-neil",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Chris O'Neil",
+      "alias": [
+        "O'Neil"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1978-roland-garros-virginia-ruzici",
+      "indices": [
+        "Roland-Garros",
+        "ROU"
+      ],
+      "affichee": "Virginia Ruzici",
+      "alias": [
+        "Ruzici"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1978-wimbledon-martina-navratilova",
+      "indices": [
+        "Wimbledon",
+        "TCH"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1978-us-open-chris-evert",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1978"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1979-australie-barbara-jordan",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Barbara Jordan",
+      "alias": [
+        "Jordan"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1979-roland-garros-chris-evert",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1979-wimbledon-martina-navratilova",
+      "indices": [
+        "Wimbledon",
+        "TCH"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1979"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979-1979-us-open-tracy-austin",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Tracy Austin",
+      "alias": [
+        "Austin"
+      ],
+      "section": "1979"
+    }
+  ],
+  "sous_categorie": "les-quatre-tournois"
+}

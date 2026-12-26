@@ -1,0 +1,503 @@
+{
+  "version": "60844e33de79",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-grand-chelem-h-2000-2009",
+  "categorie": "grand-chelem",
+  "titre": "Grand Chelem Messieurs - 2000-2009",
+  "type_indice": "Tournoi, pays",
+  "question": "Cite les vainqueurs des quatre tournois du Grand Chelem (simple messieurs), année par année, de 2000 à 2009",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2000-australie-andre-agassi",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2000-roland-garros-gustavo-kuerten",
+      "indices": [
+        "Roland-Garros",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2000-wimbledon-pete-sampras",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2000-us-open-marat-safin",
+      "indices": [
+        "US Open",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2001-australie-andre-agassi",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2001-roland-garros-gustavo-kuerten",
+      "indices": [
+        "Roland-Garros",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2001-wimbledon-goran-ivanisevic",
+      "indices": [
+        "Wimbledon",
+        "CRO"
+      ],
+      "affichee": "Goran Ivanišević",
+      "alias": [
+        "Ivanišević"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2001-us-open-lleyton-hewitt",
+      "indices": [
+        "US Open",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2002-australie-thomas-johansson",
+      "indices": [
+        "Open d’Australie",
+        "SWE"
+      ],
+      "affichee": "Thomas Johansson",
+      "alias": [
+        "Johansson"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2002-roland-garros-albert-costa",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Albert Costa",
+      "alias": [
+        "Costa"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2002-wimbledon-lleyton-hewitt",
+      "indices": [
+        "Wimbledon",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2002-us-open-pete-sampras",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2003-australie-andre-agassi",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2003-roland-garros-juan-carlos-ferrero",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Juan Carlos Ferrero",
+      "alias": [
+        "Ferrero"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2003-wimbledon-roger-federer",
+      "indices": [
+        "Wimbledon",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2003-us-open-andy-roddick",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2004-australie-roger-federer",
+      "indices": [
+        "Open d’Australie",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2004-roland-garros-gaston-gaudio",
+      "indices": [
+        "Roland-Garros",
+        "ARG"
+      ],
+      "affichee": "Gastón Gaudio",
+      "alias": [
+        "Gaudio"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2004-wimbledon-roger-federer",
+      "indices": [
+        "Wimbledon",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2004-us-open-roger-federer",
+      "indices": [
+        "US Open",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2005-australie-marat-safin",
+      "indices": [
+        "Open d’Australie",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2005-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2005-wimbledon-roger-federer",
+      "indices": [
+        "Wimbledon",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2005-us-open-roger-federer",
+      "indices": [
+        "US Open",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2006-australie-roger-federer",
+      "indices": [
+        "Open d’Australie",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2006-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2006-wimbledon-roger-federer",
+      "indices": [
+        "Wimbledon",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2006-us-open-roger-federer",
+      "indices": [
+        "US Open",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2007-australie-roger-federer",
+      "indices": [
+        "Open d’Australie",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2007-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2007-wimbledon-roger-federer",
+      "indices": [
+        "Wimbledon",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2007-us-open-roger-federer",
+      "indices": [
+        "US Open",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2008-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2008-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2008-wimbledon-rafael-nadal",
+      "indices": [
+        "Wimbledon",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2008-us-open-roger-federer",
+      "indices": [
+        "US Open",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2009-australie-rafael-nadal",
+      "indices": [
+        "Open d’Australie",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2009-roland-garros-roger-federer",
+      "indices": [
+        "Roland-Garros",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2009-wimbledon-roger-federer",
+      "indices": [
+        "Wimbledon",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009-2009-us-open-juan-martin-del-potro",
+      "indices": [
+        "US Open",
+        "ARG"
+      ],
+      "affichee": "Juan Martín del Potro",
+      "alias": [
+        "del Potro",
+        "Potro"
+      ],
+      "section": "2009"
+    }
+  ],
+  "sous_categorie": "les-quatre-tournois"
+}

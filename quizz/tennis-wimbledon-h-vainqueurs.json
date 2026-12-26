@@ -1,0 +1,660 @@
+{
+  "version": "18c6be2926f1",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-wimbledon-h-vainqueurs",
+  "categorie": "grand-chelem",
+  "titre": "Wimbledon Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs de Wimbledon, édition par édition, de 1968 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du simple messieurs de Wimbledon)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1968-rod-laver",
+      "indices": [
+        "1968",
+        "AUS"
+      ],
+      "affichee": "Rod Laver",
+      "alias": [
+        "Laver"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1969-rod-laver",
+      "indices": [
+        "1969",
+        "AUS"
+      ],
+      "affichee": "Rod Laver",
+      "alias": [
+        "Laver"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1970-john-newcombe",
+      "indices": [
+        "1970",
+        "AUS"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1971-john-newcombe",
+      "indices": [
+        "1971",
+        "AUS"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1972-stan-smith",
+      "indices": [
+        "1972",
+        "USA"
+      ],
+      "affichee": "Stan Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1973-jan-kodes",
+      "indices": [
+        "1973",
+        "TCH"
+      ],
+      "affichee": "Jan Kodeš",
+      "alias": [
+        "Kodeš"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1974-jimmy-connors",
+      "indices": [
+        "1974",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1975-arthur-ashe",
+      "indices": [
+        "1975",
+        "USA"
+      ],
+      "affichee": "Arthur Ashe",
+      "alias": [
+        "Ashe"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1976-bjorn-borg",
+      "indices": [
+        "1976",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1977-bjorn-borg",
+      "indices": [
+        "1977",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1978-bjorn-borg",
+      "indices": [
+        "1978",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1979-bjorn-borg",
+      "indices": [
+        "1979",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1980-bjorn-borg",
+      "indices": [
+        "1980",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1981-john-mcenroe",
+      "indices": [
+        "1981",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1982-jimmy-connors",
+      "indices": [
+        "1982",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1983-john-mcenroe",
+      "indices": [
+        "1983",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1984-john-mcenroe",
+      "indices": [
+        "1984",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1985-boris-becker",
+      "indices": [
+        "1985",
+        "FRG"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1986-boris-becker",
+      "indices": [
+        "1986",
+        "FRG"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1987-pat-cash",
+      "indices": [
+        "1987",
+        "AUS"
+      ],
+      "affichee": "Pat Cash",
+      "alias": [
+        "Cash"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1988-stefan-edberg",
+      "indices": [
+        "1988",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1989-boris-becker",
+      "indices": [
+        "1989",
+        "FRG"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1990-stefan-edberg",
+      "indices": [
+        "1990",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1991-michael-stich",
+      "indices": [
+        "1991",
+        "GER"
+      ],
+      "affichee": "Michael Stich",
+      "alias": [
+        "Stich"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1992-andre-agassi",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1993-pete-sampras",
+      "indices": [
+        "1993",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1994-pete-sampras",
+      "indices": [
+        "1994",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1995-pete-sampras",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1996-richard-krajicek",
+      "indices": [
+        "1996",
+        "NED"
+      ],
+      "affichee": "Richard Krajicek",
+      "alias": [
+        "Krajicek"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1997-pete-sampras",
+      "indices": [
+        "1997",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1998-pete-sampras",
+      "indices": [
+        "1998",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-1999-pete-sampras",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2000-pete-sampras",
+      "indices": [
+        "2000",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2001-goran-ivanisevic",
+      "indices": [
+        "2001",
+        "CRO"
+      ],
+      "affichee": "Goran Ivanišević",
+      "alias": [
+        "Ivanišević"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2002-lleyton-hewitt",
+      "indices": [
+        "2002",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2003-roger-federer",
+      "indices": [
+        "2003",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2004-roger-federer",
+      "indices": [
+        "2004",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2005-roger-federer",
+      "indices": [
+        "2005",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2006-roger-federer",
+      "indices": [
+        "2006",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2007-roger-federer",
+      "indices": [
+        "2007",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2008-rafael-nadal",
+      "indices": [
+        "2008",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2009-roger-federer",
+      "indices": [
+        "2009",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2010-rafael-nadal",
+      "indices": [
+        "2010",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2011-novak-djokovic",
+      "indices": [
+        "2011",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2012-roger-federer",
+      "indices": [
+        "2012",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2013-andy-murray",
+      "indices": [
+        "2013",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2014-novak-djokovic",
+      "indices": [
+        "2014",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2015-novak-djokovic",
+      "indices": [
+        "2015",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2016-andy-murray",
+      "indices": [
+        "2016",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2017-roger-federer",
+      "indices": [
+        "2017",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2018-novak-djokovic",
+      "indices": [
+        "2018",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2019-novak-djokovic",
+      "indices": [
+        "2019",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2021-novak-djokovic",
+      "indices": [
+        "2021",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2022-novak-djokovic",
+      "indices": [
+        "2022",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2023-carlos-alcaraz",
+      "indices": [
+        "2023",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2024-carlos-alcaraz",
+      "indices": [
+        "2024",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2025-jannik-sinner",
+      "indices": [
+        "2025",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs-2026-jannik-sinner",
+      "indices": [
+        "2026",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    }
+  ],
+  "sous_categorie": "wimbledon"
+}

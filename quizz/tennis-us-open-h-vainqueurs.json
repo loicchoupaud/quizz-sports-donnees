@@ -1,0 +1,672 @@
+{
+  "version": "270e27f7a68d",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-us-open-h-vainqueurs",
+  "categorie": "grand-chelem",
+  "titre": "US Open Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs de l’US Open, édition par édition, de 1968 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du simple messieurs de l’US Open)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-us-open-h-vainqueurs-1968-arthur-ashe",
+      "indices": [
+        "1968",
+        "USA"
+      ],
+      "affichee": "Arthur Ashe",
+      "alias": [
+        "Ashe"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1969-rod-laver",
+      "indices": [
+        "1969",
+        "AUS"
+      ],
+      "affichee": "Rod Laver",
+      "alias": [
+        "Laver"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1970-ken-rosewall",
+      "indices": [
+        "1970",
+        "AUS"
+      ],
+      "affichee": "Ken Rosewall",
+      "alias": [
+        "Rosewall"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1971-stan-smith",
+      "indices": [
+        "1971",
+        "USA"
+      ],
+      "affichee": "Stan Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1972-ilie-nastase",
+      "indices": [
+        "1972",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1973-john-newcombe",
+      "indices": [
+        "1973",
+        "AUS"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1974-jimmy-connors",
+      "indices": [
+        "1974",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1975-manuel-orantes",
+      "indices": [
+        "1975",
+        "ESP"
+      ],
+      "affichee": "Manuel Orantes",
+      "alias": [
+        "Orantes"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1976-jimmy-connors",
+      "indices": [
+        "1976",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1977-guillermo-vilas",
+      "indices": [
+        "1977",
+        "ARG"
+      ],
+      "affichee": "Guillermo Vilas",
+      "alias": [
+        "Vilas"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1978-jimmy-connors",
+      "indices": [
+        "1978",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1979-john-mcenroe",
+      "indices": [
+        "1979",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1980-john-mcenroe",
+      "indices": [
+        "1980",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1981-john-mcenroe",
+      "indices": [
+        "1981",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1982-jimmy-connors",
+      "indices": [
+        "1982",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1983-jimmy-connors",
+      "indices": [
+        "1983",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1984-john-mcenroe",
+      "indices": [
+        "1984",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1985-ivan-lendl",
+      "indices": [
+        "1985",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1986-ivan-lendl",
+      "indices": [
+        "1986",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1987-ivan-lendl",
+      "indices": [
+        "1987",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1988-mats-wilander",
+      "indices": [
+        "1988",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1989-boris-becker",
+      "indices": [
+        "1989",
+        "FRG"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1990-pete-sampras",
+      "indices": [
+        "1990",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1991-stefan-edberg",
+      "indices": [
+        "1991",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1992-stefan-edberg",
+      "indices": [
+        "1992",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1993-pete-sampras",
+      "indices": [
+        "1993",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1994-andre-agassi",
+      "indices": [
+        "1994",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1995-pete-sampras",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1996-pete-sampras",
+      "indices": [
+        "1996",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1997-patrick-rafter",
+      "indices": [
+        "1997",
+        "AUS"
+      ],
+      "affichee": "Patrick Rafter",
+      "alias": [
+        "Rafter"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1998-patrick-rafter",
+      "indices": [
+        "1998",
+        "AUS"
+      ],
+      "affichee": "Patrick Rafter",
+      "alias": [
+        "Rafter"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-1999-andre-agassi",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2000-marat-safin",
+      "indices": [
+        "2000",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2001-lleyton-hewitt",
+      "indices": [
+        "2001",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2002-pete-sampras",
+      "indices": [
+        "2002",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2003-andy-roddick",
+      "indices": [
+        "2003",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2004-roger-federer",
+      "indices": [
+        "2004",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2005-roger-federer",
+      "indices": [
+        "2005",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2006-roger-federer",
+      "indices": [
+        "2006",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2007-roger-federer",
+      "indices": [
+        "2007",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2008-roger-federer",
+      "indices": [
+        "2008",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2009-juan-martin-del-potro",
+      "indices": [
+        "2009",
+        "ARG"
+      ],
+      "affichee": "Juan Martín del Potro",
+      "alias": [
+        "del Potro",
+        "Potro"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2010-rafael-nadal",
+      "indices": [
+        "2010",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2011-novak-djokovic",
+      "indices": [
+        "2011",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2012-andy-murray",
+      "indices": [
+        "2012",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2013-rafael-nadal",
+      "indices": [
+        "2013",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2014-marin-cilic",
+      "indices": [
+        "2014",
+        "CRO"
+      ],
+      "affichee": "Marin Čilić",
+      "alias": [
+        "Čilić"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2015-novak-djokovic",
+      "indices": [
+        "2015",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2016-stanislas-wawrinka",
+      "indices": [
+        "2016",
+        "SUI"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2017-rafael-nadal",
+      "indices": [
+        "2017",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2018-novak-djokovic",
+      "indices": [
+        "2018",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2019-rafael-nadal",
+      "indices": [
+        "2019",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2020-dominic-thiem",
+      "indices": [
+        "2020",
+        "AUT"
+      ],
+      "affichee": "Dominic Thiem",
+      "alias": [
+        "Thiem"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2021-daniil-medvedev",
+      "indices": [
+        "2021",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2022-carlos-alcaraz",
+      "indices": [
+        "2022",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2023-novak-djokovic",
+      "indices": [
+        "2023",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2024-jannik-sinner",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2025-carlos-alcaraz",
+      "indices": [
+        "2025",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs-2026-alexander-zverev",
+      "indices": [
+        "2026",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    }
+  ],
+  "sous_categorie": "us-open"
+}

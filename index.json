@@ -747,6 +747,97 @@
           ]
         }
       ]
+    },
+    {
+      "id": "tennis",
+      "nom": "Tennis",
+      "icone": "🎾",
+      "categories": [
+        {
+          "id": "grand-chelem",
+          "nom": "Grand Chelem",
+          "sous_titre": "Vainqueurs et finales des 4 tournois",
+          "sous_categories": [
+            {
+              "id": "australie",
+              "nom": "Open d’Australie"
+            },
+            {
+              "id": "roland-garros",
+              "nom": "Roland-Garros"
+            },
+            {
+              "id": "wimbledon",
+              "nom": "Wimbledon"
+            },
+            {
+              "id": "us-open",
+              "nom": "US Open"
+            },
+            {
+              "id": "les-quatre-tournois",
+              "nom": "Les 4 tournois réunis"
+            }
+          ]
+        },
+        {
+          "id": "classements",
+          "nom": "Classements",
+          "sous_titre": "Numéros 1 et top 10 ATP et WTA",
+          "sous_categories": [
+            {
+              "id": "numeros-1",
+              "nom": "Numéros 1 mondiaux"
+            },
+            {
+              "id": "top-10",
+              "nom": "Top 10 en fin d’année"
+            },
+            {
+              "id": "francais",
+              "nom": "Français et Françaises"
+            }
+          ]
+        },
+        {
+          "id": "tournois",
+          "nom": "Tournois",
+          "sous_titre": "Masters 1000, Masters, Jeux olympiques",
+          "sous_categories": [
+            {
+              "id": "masters-1000",
+              "nom": "Masters 1000"
+            },
+            {
+              "id": "wta-1000",
+              "nom": "WTA 1000"
+            },
+            {
+              "id": "masters",
+              "nom": "Masters de fin d’année"
+            },
+            {
+              "id": "jeux-olympiques",
+              "nom": "Jeux olympiques"
+            }
+          ]
+        },
+        {
+          "id": "equipes",
+          "nom": "Équipes",
+          "sous_titre": "Coupe Davis et Billie Jean King",
+          "sous_categories": [
+            {
+              "id": "coupe-davis",
+              "nom": "Coupe Davis"
+            },
+            {
+              "id": "coupe-billie-jean-king",
+              "nom": "Coupe Billie Jean King"
+            }
+          ]
+        }
+      ]
     }
   ],
   "pour_commencer": [
@@ -4584,6 +4675,826 @@
       "sous_categorie": "trophee-yachine",
       "titre": "Trophée Yachine - Tous les vainqueurs",
       "duree_secondes": 300
+    },
+    {
+      "id": "tennis-australie-f-finales-1969-1999",
+      "version": "2f910f90d832",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie Dames - Finales 1969-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-f-finales-2000-2026",
+      "version": "d88196c1ed42",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie Dames - Finales 2000-2026",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-f-vainqueurs",
+      "version": "81afeb632d0a",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie Dames - Vainqueures",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-finales-1969-1999",
+      "version": "620a215d8906",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie Messieurs - Finales 1969-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-finales-2000-2026",
+      "version": "4f9b62af4ec2",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie Messieurs - Finales 2000-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs",
+      "version": "bad7e3048b7c",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "australie",
+      "titre": "Open d’Australie Messieurs - Vainqueurs",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-canada-f-vainqueurs",
+      "version": "400d43512113",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Canada Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs",
+      "version": "5b9639f9f299",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Canada Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-cincinnati-f-vainqueurs",
+      "version": "b623a24973b0",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Cincinnati Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs",
+      "version": "ac0b516936b9",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Cincinnati Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-bjk-vainqueurs",
+      "version": "0256c5f46bd3",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-billie-jean-king",
+      "titre": "Coupe Billie Jean King - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-davis-1900-1971",
+      "version": "ce8141e1d4c4",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-davis",
+      "titre": "Coupe Davis - Vainqueurs 1900-1971",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-coupe-davis-1972-2026",
+      "version": "e376803fd3aa",
+      "sport": "tennis",
+      "categorie": "equipes",
+      "sous_categorie": "coupe-davis",
+      "titre": "Coupe Davis - Vainqueurs 1972-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs",
+      "version": "68c9f374f878",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Doha Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs",
+      "version": "a1707080fba1",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Dubaï Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-francais-f",
+      "version": "18c0d6d72e21",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "francais",
+      "titre": "Françaises dans le top 20 WTA",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-francais-h",
+      "version": "d2b9e8851df3",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "francais",
+      "titre": "Français dans le top 20 ATP",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1968-1979",
+      "version": "50ddcd65a799",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Dames - 1968-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989",
+      "version": "16ca940bf696",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Dames - 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1990-1999",
+      "version": "3b61747bac13",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Dames - 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2000-2009",
+      "version": "6d16f8f4df85",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Dames - 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2010-2019",
+      "version": "43b56db5f24c",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Dames - 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026",
+      "version": "66d0a35f2e29",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Dames - 2020-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-f-plus-titres",
+      "version": "59deb1b9ee7c",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Dames - Les plus titrés",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-h-1968-1979",
+      "version": "cf6a48e19933",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Messieurs - 1968-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-h-1980-1989",
+      "version": "1f156a13a8ec",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Messieurs - 1980-1989",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-h-1990-1999",
+      "version": "2a6e3daef5b8",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Messieurs - 1990-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2000-2009",
+      "version": "60844e33de79",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Messieurs - 2000-2009",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019",
+      "version": "0835443da7b1",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Messieurs - 2010-2019",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2020-2026",
+      "version": "fd796b22b880",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Messieurs - 2020-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-grand-chelem-h-plus-titres",
+      "version": "347f5bd6a2e8",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "les-quatre-tournois",
+      "titre": "Grand Chelem Messieurs - Les plus titrés",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-indian-wells-f-vainqueurs",
+      "version": "2905bd0957f0",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Indian Wells Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-indian-wells-h-vainqueurs",
+      "version": "17bc681585c4",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Indian Wells Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-jo-f-vainqueurs",
+      "version": "b3c04732767b",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "jeux-olympiques",
+      "titre": "JO Dames - Championnes olympiques",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs",
+      "version": "243f66fe0b6c",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "jeux-olympiques",
+      "titre": "JO Messieurs - Champions olympiques",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-madrid-f-vainqueurs",
+      "version": "a24cdfdc4fc0",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Madrid Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs",
+      "version": "2a1aafba7796",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Madrid Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs",
+      "version": "0c35a4e2d2ca",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters",
+      "titre": "Masters WTA - Vainqueures",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs",
+      "version": "8e01568077e7",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters",
+      "titre": "Masters ATP - Vainqueurs",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-miami-f-vainqueurs",
+      "version": "9f8dab8751a1",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Miami Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-miami-h-vainqueurs",
+      "version": "3ce3f8831751",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Miami Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs",
+      "version": "cdf4423551bb",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Monte-Carlo Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-numeros1-f-fin-annee",
+      "version": "b78cf5598a01",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "numeros-1",
+      "titre": "Numéros 1 WTA en fin d’année",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-numeros1-f-tous",
+      "version": "5bbd6c28ad5a",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "numeros-1",
+      "titre": "Tous les numéros 1 WTA",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee",
+      "version": "e2eae4d372c9",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "numeros-1",
+      "titre": "Numéros 1 ATP en fin d’année",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-numeros1-h-tous",
+      "version": "76b36b4a2103",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "numeros-1",
+      "titre": "Tous les numéros 1 ATP",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-paris-h-vainqueurs",
+      "version": "c9952db993a4",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Paris Messieurs - Vainqueurs",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs",
+      "version": "b5e25bb487b1",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Pékin Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-finales-1968-1999",
+      "version": "9a349a6f5c59",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros Dames - Finales 1968-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-finales-2000-2026",
+      "version": "bb60bcdd444d",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros Dames - Finales 2000-2026",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-f-vainqueurs",
+      "version": "c59e76b16397",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros Dames - Vainqueures",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-finales-1968-1999",
+      "version": "3121eb744221",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros Messieurs - Finales 1968-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-finales-2000-2026",
+      "version": "a84f707021dc",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros Messieurs - Finales 2000-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-roland-garros-h-vainqueurs",
+      "version": "47e962acd787",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "roland-garros",
+      "titre": "Roland-Garros Messieurs - Vainqueurs",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-rome-f-vainqueurs",
+      "version": "d4ef6391014d",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Rome Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-rome-h-vainqueurs",
+      "version": "cd87b32620e1",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Rome Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs",
+      "version": "7d2b2c97957a",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "masters-1000",
+      "titre": "Shanghai Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-f-1975-1979",
+      "version": "c7a65a4164fe",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 WTA en fin d’année 1975-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-f-1980-1989",
+      "version": "5bcee957804a",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 WTA en fin d’année 1980-1989",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-f-1990-1999",
+      "version": "29ef46ff868c",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 WTA en fin d’année 1990-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-f-2000-2009",
+      "version": "1908e54b8674",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 WTA en fin d’année 2000-2009",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-f-2010-2019",
+      "version": "2ed80f640374",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 WTA en fin d’année 2010-2019",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-f-2020-2026",
+      "version": "b89d6717737a",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 WTA en fin d’année 2020-2026",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-h-1973-1979",
+      "version": "dbdd51653f1d",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 ATP en fin d’année 1973-1979",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-h-1980-1989",
+      "version": "81b62a20972f",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 ATP en fin d’année 1980-1989",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-h-1990-1999",
+      "version": "a7cdabc81272",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 ATP en fin d’année 1990-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-h-2000-2009",
+      "version": "cee50c89f58d",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 ATP en fin d’année 2000-2009",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-h-2010-2019",
+      "version": "adf4d1a4f465",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 ATP en fin d’année 2010-2019",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026",
+      "version": "6b17da7ace63",
+      "sport": "tennis",
+      "categorie": "classements",
+      "sous_categorie": "top-10",
+      "titre": "Top 10 ATP en fin d’année 2020-2026",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-f-finales-1968-1999",
+      "version": "51fa1efef1be",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open Dames - Finales 1968-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-f-finales-2000-2026",
+      "version": "4b6d0ca65e1b",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open Dames - Finales 2000-2026",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs",
+      "version": "539a5382818b",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open Dames - Vainqueures",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-finales-1968-1999",
+      "version": "07fbe183b15d",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open Messieurs - Finales 1968-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-finales-2000-2026",
+      "version": "fe3d5f0e5786",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open Messieurs - Finales 2000-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-us-open-h-vainqueurs",
+      "version": "270e27f7a68d",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "us-open",
+      "titre": "US Open Messieurs - Vainqueurs",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-1968-1999",
+      "version": "8d0654d39fe7",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon Dames - Finales 1968-1999",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026",
+      "version": "29da4a3f7dcd",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon Dames - Finales 2000-2026",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-f-vainqueurs",
+      "version": "89d9cb19a32e",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon Dames - Vainqueures",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-finales-1968-1999",
+      "version": "7448787d452b",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon Messieurs - Finales 1968-1999",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-finales-2000-2026",
+      "version": "2fefba5d8cae",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon Messieurs - Finales 2000-2026",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wimbledon-h-vainqueurs",
+      "version": "18c6be2926f1",
+      "sport": "tennis",
+      "categorie": "grand-chelem",
+      "sous_categorie": "wimbledon",
+      "titre": "Wimbledon Messieurs - Vainqueurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "tennis-wuhan-f-vainqueurs",
+      "version": "69dcb05b39b6",
+      "sport": "tennis",
+      "categorie": "tournois",
+      "sous_categorie": "wta-1000",
+      "titre": "Wuhan Dames - Vainqueures",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "velo-amstel-gold-race-podiums-1966-1979",

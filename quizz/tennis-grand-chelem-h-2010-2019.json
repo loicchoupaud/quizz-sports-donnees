@@ -1,0 +1,502 @@
+{
+  "version": "0835443da7b1",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-grand-chelem-h-2010-2019",
+  "categorie": "grand-chelem",
+  "titre": "Grand Chelem Messieurs - 2010-2019",
+  "type_indice": "Tournoi, pays",
+  "question": "Cite les vainqueurs des quatre tournois du Grand Chelem (simple messieurs), année par année, de 2010 à 2019",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2010-australie-roger-federer",
+      "indices": [
+        "Open d’Australie",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2010-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2010-wimbledon-rafael-nadal",
+      "indices": [
+        "Wimbledon",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2010-us-open-rafael-nadal",
+      "indices": [
+        "US Open",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2011-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2011-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2011-wimbledon-novak-djokovic",
+      "indices": [
+        "Wimbledon",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2011-us-open-novak-djokovic",
+      "indices": [
+        "US Open",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2012-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2012-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2012-wimbledon-roger-federer",
+      "indices": [
+        "Wimbledon",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2012-us-open-andy-murray",
+      "indices": [
+        "US Open",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2013-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2013-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2013-wimbledon-andy-murray",
+      "indices": [
+        "Wimbledon",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2013-us-open-rafael-nadal",
+      "indices": [
+        "US Open",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2014-australie-stanislas-wawrinka",
+      "indices": [
+        "Open d’Australie",
+        "SUI"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2014-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2014-wimbledon-novak-djokovic",
+      "indices": [
+        "Wimbledon",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2014-us-open-marin-cilic",
+      "indices": [
+        "US Open",
+        "CRO"
+      ],
+      "affichee": "Marin Čilić",
+      "alias": [
+        "Čilić"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2015-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2015-roland-garros-stanislas-wawrinka",
+      "indices": [
+        "Roland-Garros",
+        "SUI"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2015-wimbledon-novak-djokovic",
+      "indices": [
+        "Wimbledon",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2015-us-open-novak-djokovic",
+      "indices": [
+        "US Open",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2016-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2016-roland-garros-novak-djokovic",
+      "indices": [
+        "Roland-Garros",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2016-wimbledon-andy-murray",
+      "indices": [
+        "Wimbledon",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2016-us-open-stanislas-wawrinka",
+      "indices": [
+        "US Open",
+        "SUI"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2017-australie-roger-federer",
+      "indices": [
+        "Open d’Australie",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2017-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2017-wimbledon-roger-federer",
+      "indices": [
+        "Wimbledon",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2017-us-open-rafael-nadal",
+      "indices": [
+        "US Open",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2018-australie-roger-federer",
+      "indices": [
+        "Open d’Australie",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2018-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2018-wimbledon-novak-djokovic",
+      "indices": [
+        "Wimbledon",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2018-us-open-novak-djokovic",
+      "indices": [
+        "US Open",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2019-australie-novak-djokovic",
+      "indices": [
+        "Open d’Australie",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2019-roland-garros-rafael-nadal",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2019-wimbledon-novak-djokovic",
+      "indices": [
+        "Wimbledon",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "tennis-grand-chelem-h-2010-2019-2019-us-open-rafael-nadal",
+      "indices": [
+        "US Open",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2019"
+    }
+  ],
+  "sous_categorie": "les-quatre-tournois"
+}

@@ -1,0 +1,660 @@
+{
+  "version": "bad7e3048b7c",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-australie-h-vainqueurs",
+  "categorie": "grand-chelem",
+  "titre": "Open d’Australie Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs de l’Open d’Australie, édition par édition, de 1969 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du simple messieurs de l’Open d’Australie)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-australie-h-vainqueurs-1969-rod-laver",
+      "indices": [
+        "1969",
+        "AUS"
+      ],
+      "affichee": "Rod Laver",
+      "alias": [
+        "Laver"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1970-arthur-ashe",
+      "indices": [
+        "1970",
+        "USA"
+      ],
+      "affichee": "Arthur Ashe",
+      "alias": [
+        "Ashe"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1971-ken-rosewall",
+      "indices": [
+        "1971",
+        "AUS"
+      ],
+      "affichee": "Ken Rosewall",
+      "alias": [
+        "Rosewall"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1972-ken-rosewall",
+      "indices": [
+        "1972",
+        "AUS"
+      ],
+      "affichee": "Ken Rosewall",
+      "alias": [
+        "Rosewall"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1973-john-newcombe",
+      "indices": [
+        "1973",
+        "AUS"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1974-jimmy-connors",
+      "indices": [
+        "1974",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1975-john-newcombe",
+      "indices": [
+        "1975",
+        "AUS"
+      ],
+      "affichee": "John Newcombe",
+      "alias": [
+        "Newcombe"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1976-mark-edmondson",
+      "indices": [
+        "1976",
+        "AUS"
+      ],
+      "affichee": "Mark Edmondson",
+      "alias": [
+        "Edmondson"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1977-janvier-roscoe-tanner",
+      "indices": [
+        "1977 (janvier)",
+        "USA"
+      ],
+      "affichee": "Roscoe Tanner",
+      "alias": [
+        "Tanner"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1977-decembre-vitas-gerulaitis",
+      "indices": [
+        "1977 (décembre)",
+        "USA"
+      ],
+      "affichee": "Vitas Gerulaitis",
+      "alias": [
+        "Gerulaitis"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1978-guillermo-vilas",
+      "indices": [
+        "1978",
+        "ARG"
+      ],
+      "affichee": "Guillermo Vilas",
+      "alias": [
+        "Vilas"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1979-guillermo-vilas",
+      "indices": [
+        "1979",
+        "ARG"
+      ],
+      "affichee": "Guillermo Vilas",
+      "alias": [
+        "Vilas"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1980-brian-teacher",
+      "indices": [
+        "1980",
+        "USA"
+      ],
+      "affichee": "Brian Teacher",
+      "alias": [
+        "Teacher"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1981-johan-kriek",
+      "indices": [
+        "1981",
+        "RSA"
+      ],
+      "affichee": "Johan Kriek",
+      "alias": [
+        "Kriek"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1982-johan-kriek",
+      "indices": [
+        "1982",
+        "USA"
+      ],
+      "affichee": "Johan Kriek",
+      "alias": [
+        "Kriek"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1983-mats-wilander",
+      "indices": [
+        "1983",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1984-mats-wilander",
+      "indices": [
+        "1984",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1985-stefan-edberg",
+      "indices": [
+        "1985",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1987-stefan-edberg",
+      "indices": [
+        "1987",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1988-mats-wilander",
+      "indices": [
+        "1988",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1989-ivan-lendl",
+      "indices": [
+        "1989",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1990-ivan-lendl",
+      "indices": [
+        "1990",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1991-boris-becker",
+      "indices": [
+        "1991",
+        "GER"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1992-jim-courier",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1993-jim-courier",
+      "indices": [
+        "1993",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1994-pete-sampras",
+      "indices": [
+        "1994",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1995-andre-agassi",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1996-boris-becker",
+      "indices": [
+        "1996",
+        "GER"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1997-pete-sampras",
+      "indices": [
+        "1997",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1998-petr-korda",
+      "indices": [
+        "1998",
+        "CZE"
+      ],
+      "affichee": "Petr Korda",
+      "alias": [
+        "Korda"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-1999-ievgueni-kafelnikov",
+      "indices": [
+        "1999",
+        "RUS"
+      ],
+      "affichee": "Ievgueni Kafelnikov",
+      "alias": [
+        "Kafelnikov"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2000-andre-agassi",
+      "indices": [
+        "2000",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2001-andre-agassi",
+      "indices": [
+        "2001",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2002-thomas-johansson",
+      "indices": [
+        "2002",
+        "SWE"
+      ],
+      "affichee": "Thomas Johansson",
+      "alias": [
+        "Johansson"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2003-andre-agassi",
+      "indices": [
+        "2003",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2004-roger-federer",
+      "indices": [
+        "2004",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2005-marat-safin",
+      "indices": [
+        "2005",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2006-roger-federer",
+      "indices": [
+        "2006",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2007-roger-federer",
+      "indices": [
+        "2007",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2008-novak-djokovic",
+      "indices": [
+        "2008",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2009-rafael-nadal",
+      "indices": [
+        "2009",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2010-roger-federer",
+      "indices": [
+        "2010",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2011-novak-djokovic",
+      "indices": [
+        "2011",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2012-novak-djokovic",
+      "indices": [
+        "2012",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2013-novak-djokovic",
+      "indices": [
+        "2013",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2014-stanislas-wawrinka",
+      "indices": [
+        "2014",
+        "SUI"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2015-novak-djokovic",
+      "indices": [
+        "2015",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2016-novak-djokovic",
+      "indices": [
+        "2016",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2017-roger-federer",
+      "indices": [
+        "2017",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2018-roger-federer",
+      "indices": [
+        "2018",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2019-novak-djokovic",
+      "indices": [
+        "2019",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2020-novak-djokovic",
+      "indices": [
+        "2020",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2021-novak-djokovic",
+      "indices": [
+        "2021",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2022-rafael-nadal",
+      "indices": [
+        "2022",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2023-novak-djokovic",
+      "indices": [
+        "2023",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2024-jannik-sinner",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2025-jannik-sinner",
+      "indices": [
+        "2025",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-australie-h-vainqueurs-2026-carlos-alcaraz",
+      "indices": [
+        "2026",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    }
+  ],
+  "sous_categorie": "australie"
+}

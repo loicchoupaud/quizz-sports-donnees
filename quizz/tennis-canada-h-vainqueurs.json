@@ -1,0 +1,420 @@
+{
+  "version": "5b9639f9f299",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-canada-h-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Canada Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs du tournoi du Canada depuis 1990, quand il était classé Masters 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi du Canada)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-canada-h-vainqueurs-1990-0-michael-chang",
+      "indices": [
+        "1990",
+        "USA"
+      ],
+      "affichee": "Michael Chang",
+      "alias": [
+        "Chang"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1991-1-andrei-chesnokov",
+      "indices": [
+        "1991",
+        "URS"
+      ],
+      "affichee": "Andrei Chesnokov",
+      "alias": [
+        "Chesnokov"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1992-2-andre-agassi",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1993-3-mikael-pernfors",
+      "indices": [
+        "1993",
+        "SWE"
+      ],
+      "affichee": "Mikael Pernfors",
+      "alias": [
+        "Pernfors"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1994-4-andre-agassi",
+      "indices": [
+        "1994",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1995-5-andre-agassi",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1996-6-wayne-ferreira",
+      "indices": [
+        "1996",
+        "RSA"
+      ],
+      "affichee": "Wayne Ferreira",
+      "alias": [
+        "Ferreira"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1997-7-chris-woodruff",
+      "indices": [
+        "1997",
+        "USA"
+      ],
+      "affichee": "Chris Woodruff",
+      "alias": [
+        "Woodruff"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1998-8-patrick-rafter",
+      "indices": [
+        "1998",
+        "AUS"
+      ],
+      "affichee": "Patrick Rafter",
+      "alias": [
+        "Rafter"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-1999-9-thomas-johansson",
+      "indices": [
+        "1999",
+        "SWE"
+      ],
+      "affichee": "Thomas Johansson",
+      "alias": [
+        "Johansson"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2000-10-marat-safin",
+      "indices": [
+        "2000",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2001-11-andrei-pavel",
+      "indices": [
+        "2001",
+        "ROU"
+      ],
+      "affichee": "Andrei Pavel",
+      "alias": [
+        "Pavel"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2002-12-guillermo-canas",
+      "indices": [
+        "2002",
+        "ARG"
+      ],
+      "affichee": "Guillermo Cañas",
+      "alias": [
+        "Cañas"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2003-13-andy-roddick",
+      "indices": [
+        "2003",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2004-14-roger-federer",
+      "indices": [
+        "2004",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2005-15-rafael-nadal",
+      "indices": [
+        "2005",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2006-16-roger-federer",
+      "indices": [
+        "2006",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2007-17-novak-djokovic",
+      "indices": [
+        "2007",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2008-18-rafael-nadal",
+      "indices": [
+        "2008",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2009-19-andy-murray",
+      "indices": [
+        "2009",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2010-20-andy-murray",
+      "indices": [
+        "2010",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2011-21-novak-djokovic",
+      "indices": [
+        "2011",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2012-22-novak-djokovic",
+      "indices": [
+        "2012",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2013-23-rafael-nadal",
+      "indices": [
+        "2013",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2014-24-jo-wilfried-tsonga",
+      "indices": [
+        "2014",
+        "FRA"
+      ],
+      "affichee": "Jo-Wilfried Tsonga",
+      "alias": [
+        "Tsonga"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2015-25-andy-murray",
+      "indices": [
+        "2015",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2016-26-novak-djokovic",
+      "indices": [
+        "2016",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2017-27-alexander-zverev",
+      "indices": [
+        "2017",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2018-28-rafael-nadal",
+      "indices": [
+        "2018",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2019-29-rafael-nadal",
+      "indices": [
+        "2019",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2021-30-daniil-medvedev",
+      "indices": [
+        "2021",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2022-31-pablo-carreno-busta",
+      "indices": [
+        "2022",
+        "ESP"
+      ],
+      "affichee": "Pablo Carreño Busta",
+      "alias": [
+        "Carreño",
+        "Busta",
+        "Carreño Busta"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2023-32-jannik-sinner",
+      "indices": [
+        "2023",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2024-33-alexei-popyrin",
+      "indices": [
+        "2024",
+        "AUS"
+      ],
+      "affichee": "Alexei Popyrin",
+      "alias": [
+        "Popyrin"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2025-34-ben-shelton",
+      "indices": [
+        "2025",
+        "USA"
+      ],
+      "affichee": "Ben Shelton",
+      "alias": [
+        "Shelton"
+      ]
+    },
+    {
+      "id": "tennis-canada-h-vainqueurs-2026-35-ben-shelton",
+      "indices": [
+        "2026",
+        "USA"
+      ],
+      "affichee": "Ben Shelton",
+      "alias": [
+        "Shelton"
+      ]
+    }
+  ],
+  "sous_categorie": "masters-1000"
+}

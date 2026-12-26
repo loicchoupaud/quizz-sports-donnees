@@ -1,0 +1,143 @@
+{
+  "version": "68c9f374f878",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-doha-f-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Doha Dames - Vainqueures",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueures du simple dames du tournoi de Doha depuis 2008, quand il était classé WTA 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Doha)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-doha-f-vainqueurs-2008-0-maria-sharapova",
+      "indices": [
+        "2008",
+        "RUS"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2012-1-victoria-azarenka",
+      "indices": [
+        "2012",
+        "BLR"
+      ],
+      "affichee": "Victoria Azarenka",
+      "alias": [
+        "Azarenka"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2013-2-victoria-azarenka",
+      "indices": [
+        "2013",
+        "BLR"
+      ],
+      "affichee": "Victoria Azarenka",
+      "alias": [
+        "Azarenka"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2014-3-simona-halep",
+      "indices": [
+        "2014",
+        "ROU"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2016-4-carla-suarez-navarro",
+      "indices": [
+        "2016",
+        "ESP"
+      ],
+      "affichee": "Carla Suárez Navarro",
+      "alias": [
+        "Navarro"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2018-5-petra-kvitova",
+      "indices": [
+        "2018",
+        "CZE"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2020-6-aryna-sabalenka",
+      "indices": [
+        "2020",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2022-7-iga-swiatek",
+      "indices": [
+        "2022",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2024-8-iga-swiatek",
+      "indices": [
+        "2024",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2025-9-amanda-anisimova",
+      "indices": [
+        "2025",
+        "USA"
+      ],
+      "affichee": "Amanda Anisimova",
+      "alias": [
+        "Anisimova"
+      ]
+    },
+    {
+      "id": "tennis-doha-f-vainqueurs-2026-10-karolina-muchova",
+      "indices": [
+        "2026",
+        "CZE"
+      ],
+      "affichee": "Karolína Muchová",
+      "alias": [
+        "Muchová"
+      ]
+    }
+  ],
+  "sous_categorie": "wta-1000"
+}

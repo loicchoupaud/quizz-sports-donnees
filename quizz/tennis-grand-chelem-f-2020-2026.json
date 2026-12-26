@@ -1,0 +1,346 @@
+{
+  "version": "66d0a35f2e29",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-grand-chelem-f-2020-2026",
+  "categorie": "grand-chelem",
+  "titre": "Grand Chelem Dames - 2020-2026",
+  "type_indice": "Tournoi, pays",
+  "question": "Cite les vainqueures des quatre tournois du Grand Chelem (simple dames), année par année, de 2020 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2020-australie-sofia-kenin",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Sofia Kenin",
+      "alias": [
+        "Kenin"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2020-roland-garros-iga-swiatek",
+      "indices": [
+        "Roland-Garros",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2020-us-open-naomi-osaka",
+      "indices": [
+        "US Open",
+        "JPN"
+      ],
+      "affichee": "Naomi Osaka",
+      "alias": [
+        "Osaka"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2021-australie-naomi-osaka",
+      "indices": [
+        "Open d’Australie",
+        "JPN"
+      ],
+      "affichee": "Naomi Osaka",
+      "alias": [
+        "Osaka"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2021-roland-garros-barbora-krejcikova",
+      "indices": [
+        "Roland-Garros",
+        "CZE"
+      ],
+      "affichee": "Barbora Krejčíková",
+      "alias": [
+        "Krejčíková"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2021-wimbledon-ashleigh-barty",
+      "indices": [
+        "Wimbledon",
+        "AUS"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2021-us-open-emma-raducanu",
+      "indices": [
+        "US Open",
+        "GBR"
+      ],
+      "affichee": "Emma Raducanu",
+      "alias": [
+        "Raducanu"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2022-australie-ashleigh-barty",
+      "indices": [
+        "Open d’Australie",
+        "AUS"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2022-roland-garros-iga-swiatek",
+      "indices": [
+        "Roland-Garros",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2022-wimbledon-elena-rybakina",
+      "indices": [
+        "Wimbledon",
+        "KAZ"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2022-us-open-iga-swiatek",
+      "indices": [
+        "US Open",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2023-australie-aryna-sabalenka",
+      "indices": [
+        "Open d’Australie",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2023-roland-garros-iga-swiatek",
+      "indices": [
+        "Roland-Garros",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2023-wimbledon-marketa-vondrousova",
+      "indices": [
+        "Wimbledon",
+        "CZE"
+      ],
+      "affichee": "Markéta Vondroušová",
+      "alias": [
+        "Vondroušová"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2023-us-open-coco-gauff",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2024-australie-aryna-sabalenka",
+      "indices": [
+        "Open d’Australie",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2024-roland-garros-iga-swiatek",
+      "indices": [
+        "Roland-Garros",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2024-wimbledon-barbora-krejcikova",
+      "indices": [
+        "Wimbledon",
+        "CZE"
+      ],
+      "affichee": "Barbora Krejčíková",
+      "alias": [
+        "Krejčíková"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2024-us-open-aryna-sabalenka",
+      "indices": [
+        "US Open",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2025-australie-madison-keys",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Madison Keys",
+      "alias": [
+        "Keys"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2025-roland-garros-coco-gauff",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2025-wimbledon-iga-swiatek",
+      "indices": [
+        "Wimbledon",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2025-us-open-aryna-sabalenka",
+      "indices": [
+        "US Open",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2026-australie-elena-rybakina",
+      "indices": [
+        "Open d’Australie",
+        "KAZ"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2026-roland-garros-mirra-andreeva",
+      "indices": [
+        "Roland-Garros",
+        "RUS"
+      ],
+      "affichee": "Mirra Andreeva",
+      "alias": [
+        "Andreeva"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2026-wimbledon-linda-noskova",
+      "indices": [
+        "Wimbledon",
+        "CZE"
+      ],
+      "affichee": "Linda Nosková",
+      "alias": [
+        "Nosková"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-grand-chelem-f-2020-2026-2026-us-open-elena-rybakina",
+      "indices": [
+        "US Open",
+        "KAZ"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "les-quatre-tournois"
+}

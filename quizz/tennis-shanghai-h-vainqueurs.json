@@ -1,0 +1,187 @@
+{
+  "version": "7d2b2c97957a",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-shanghai-h-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Shanghai Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs du tournoi de Shanghai depuis 2009, quand il était classé Masters 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Shanghai)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2009-0-nikolay-davydenko",
+      "indices": [
+        "2009",
+        "RUS"
+      ],
+      "affichee": "Nikolay Davydenko",
+      "alias": [
+        "Davydenko"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2010-1-andy-murray",
+      "indices": [
+        "2010",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2011-2-andy-murray",
+      "indices": [
+        "2011",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2012-3-novak-djokovic",
+      "indices": [
+        "2012",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2013-4-novak-djokovic",
+      "indices": [
+        "2013",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2014-5-roger-federer",
+      "indices": [
+        "2014",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2015-6-novak-djokovic",
+      "indices": [
+        "2015",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2016-7-andy-murray",
+      "indices": [
+        "2016",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2017-8-roger-federer",
+      "indices": [
+        "2017",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2018-9-novak-djokovic",
+      "indices": [
+        "2018",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2019-10-daniil-medvedev",
+      "indices": [
+        "2019",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2023-11-hubert-hurkacz",
+      "indices": [
+        "2023",
+        "POL"
+      ],
+      "affichee": "Hubert Hurkacz",
+      "alias": [
+        "Hurkacz"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2024-12-jannik-sinner",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2025-13-valentin-vacherot",
+      "indices": [
+        "2025",
+        "MON"
+      ],
+      "affichee": "Valentin Vacherot",
+      "alias": [
+        "Vacherot"
+      ]
+    },
+    {
+      "id": "tennis-shanghai-h-vainqueurs-2026-14-alejandro-davidovich-fokina",
+      "indices": [
+        "2026",
+        "ESP"
+      ],
+      "affichee": "Alejandro Davidovich Fokina",
+      "alias": [
+        "Fokina"
+      ]
+    }
+  ],
+  "sous_categorie": "masters-1000"
+}

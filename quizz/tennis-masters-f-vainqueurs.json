@@ -1,0 +1,629 @@
+{
+  "version": "0c35a4e2d2ca",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-masters-f-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Masters WTA - Vainqueures",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueures du simple du Masters WTA (tournoi de fin d’année) depuis 1972 ; l’indice donne l’année où il a été joué",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Masters de tennis féminin)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-masters-f-vainqueurs-1972-0-chris-evert",
+      "indices": [
+        "1972",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1973-1-chris-evert",
+      "indices": [
+        "1973",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1974-2-evonne-goolagong",
+      "indices": [
+        "1974",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1975-3-chris-evert",
+      "indices": [
+        "1975",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1976-4-evonne-goolagong",
+      "indices": [
+        "1976",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1977-5-chris-evert",
+      "indices": [
+        "1977",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1978-6-martina-navratilova",
+      "indices": [
+        "1978",
+        "TCH"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1979-7-martina-navratilova",
+      "indices": [
+        "1979",
+        "TCH"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1980-8-tracy-austin",
+      "indices": [
+        "1980",
+        "USA"
+      ],
+      "affichee": "Tracy Austin",
+      "alias": [
+        "Austin"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1981-9-martina-navratilova",
+      "indices": [
+        "1981",
+        "TCH"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1982-10-sylvia-hanika",
+      "indices": [
+        "1982",
+        "FRG"
+      ],
+      "affichee": "Sylvia Hanika",
+      "alias": [
+        "Hanika"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1983-11-martina-navratilova",
+      "indices": [
+        "1983",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1984-12-martina-navratilova",
+      "indices": [
+        "1984",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1985-13-martina-navratilova",
+      "indices": [
+        "1985",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1986-14-martina-navratilova",
+      "indices": [
+        "1986",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1986-15-martina-navratilova",
+      "indices": [
+        "1986",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1987-16-steffi-graf",
+      "indices": [
+        "1987",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1988-17-gabriela-sabatini",
+      "indices": [
+        "1988",
+        "ARG"
+      ],
+      "affichee": "Gabriela Sabatini",
+      "alias": [
+        "Sabatini"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1989-18-steffi-graf",
+      "indices": [
+        "1989",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1990-19-monica-seles",
+      "indices": [
+        "1990",
+        "YUG"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1991-20-monica-seles",
+      "indices": [
+        "1991",
+        "YUG"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1992-21-monica-seles",
+      "indices": [
+        "1992",
+        "YUG"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1993-22-steffi-graf",
+      "indices": [
+        "1993",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1994-23-gabriela-sabatini",
+      "indices": [
+        "1994",
+        "ARG"
+      ],
+      "affichee": "Gabriela Sabatini",
+      "alias": [
+        "Sabatini"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1995-24-steffi-graf",
+      "indices": [
+        "1995",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1996-25-steffi-graf",
+      "indices": [
+        "1996",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1997-26-jana-novotna",
+      "indices": [
+        "1997",
+        "CZE"
+      ],
+      "affichee": "Jana Novotná",
+      "alias": [
+        "Novotná"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1998-27-martina-hingis",
+      "indices": [
+        "1998",
+        "SUI"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-1999-28-lindsay-davenport",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2000-29-martina-hingis",
+      "indices": [
+        "2000",
+        "SUI"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2001-30-serena-williams",
+      "indices": [
+        "2001",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2002-31-kim-clijsters",
+      "indices": [
+        "2002",
+        "BEL"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2003-32-kim-clijsters",
+      "indices": [
+        "2003",
+        "BEL"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2004-33-maria-sharapova",
+      "indices": [
+        "2004",
+        "RUS"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2005-34-amelie-mauresmo",
+      "indices": [
+        "2005",
+        "FRA"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2006-35-justine-henin",
+      "indices": [
+        "2006",
+        "BEL"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2007-36-justine-henin",
+      "indices": [
+        "2007",
+        "BEL"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2008-37-venus-williams",
+      "indices": [
+        "2008",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2009-38-serena-williams",
+      "indices": [
+        "2009",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2010-39-kim-clijsters",
+      "indices": [
+        "2010",
+        "BEL"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2011-40-petra-kvitova",
+      "indices": [
+        "2011",
+        "CZE"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2012-41-serena-williams",
+      "indices": [
+        "2012",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2013-42-serena-williams",
+      "indices": [
+        "2013",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2014-43-serena-williams",
+      "indices": [
+        "2014",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2015-44-agnieszka-radwanska",
+      "indices": [
+        "2015",
+        "POL"
+      ],
+      "affichee": "Agnieszka Radwańska",
+      "alias": [
+        "Radwańska"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2016-45-dominika-cibulkova",
+      "indices": [
+        "2016",
+        "SVK"
+      ],
+      "affichee": "Dominika Cibulková",
+      "alias": [
+        "Cibulková"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2017-46-caroline-wozniacki",
+      "indices": [
+        "2017",
+        "DEN"
+      ],
+      "affichee": "Caroline Wozniacki",
+      "alias": [
+        "Wozniacki"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2018-47-elina-svitolina",
+      "indices": [
+        "2018",
+        "UKR"
+      ],
+      "affichee": "Elina Svitolina",
+      "alias": [
+        "Svitolina"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2019-48-ashleigh-barty",
+      "indices": [
+        "2019",
+        "AUS"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2021-49-garbine-muguruza",
+      "indices": [
+        "2021",
+        "ESP"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2022-50-caroline-garcia",
+      "indices": [
+        "2022",
+        "FRA"
+      ],
+      "affichee": "Caroline Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2023-51-iga-swiatek",
+      "indices": [
+        "2023",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2024-52-coco-gauff",
+      "indices": [
+        "2024",
+        "USA"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2025-53-elena-rybakina",
+      "indices": [
+        "2025",
+        "KAZ"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ]
+    },
+    {
+      "id": "tennis-masters-f-vainqueurs-2026-54-mirra-andreeva",
+      "indices": [
+        "2026",
+        "RUS"
+      ],
+      "affichee": "Mirra Andreeva",
+      "alias": [
+        "Andreeva"
+      ]
+    }
+  ],
+  "sous_categorie": "masters"
+}

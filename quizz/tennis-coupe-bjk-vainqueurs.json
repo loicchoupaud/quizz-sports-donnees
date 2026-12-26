@@ -1,0 +1,631 @@
+{
+  "version": "0256c5f46bd3",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": false,
+  "id": "tennis-coupe-bjk-vainqueurs",
+  "categorie": "equipes",
+  "titre": "Coupe Billie Jean King - Vainqueurs",
+  "type_indice": "Année",
+  "question": "Cite les pays vainqueurs de la Coupe Billie Jean King (ex-Fed Cup), édition par édition, depuis 1963 (une ligne par titre)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Coupe Billie Jean King)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-coupe-bjk-1963",
+      "indices": [
+        "1963"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1964",
+      "indices": [
+        "1964"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1965",
+      "indices": [
+        "1965"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1966",
+      "indices": [
+        "1966"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1967",
+      "indices": [
+        "1967"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1968",
+      "indices": [
+        "1968"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1969",
+      "indices": [
+        "1969"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1970",
+      "indices": [
+        "1970"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1971",
+      "indices": [
+        "1971"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1972",
+      "indices": [
+        "1972"
+      ],
+      "affichee": "Afrique du Sud",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1973",
+      "indices": [
+        "1973"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1974",
+      "indices": [
+        "1974"
+      ],
+      "affichee": "Australie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1975",
+      "indices": [
+        "1975"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1976",
+      "indices": [
+        "1976"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1977",
+      "indices": [
+        "1977"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1978",
+      "indices": [
+        "1978"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1979",
+      "indices": [
+        "1979"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1980",
+      "indices": [
+        "1980"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1981",
+      "indices": [
+        "1981"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1982",
+      "indices": [
+        "1982"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1983",
+      "indices": [
+        "1983"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1984",
+      "indices": [
+        "1984"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1985",
+      "indices": [
+        "1985"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1986",
+      "indices": [
+        "1986"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1987",
+      "indices": [
+        "1987"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1988",
+      "indices": [
+        "1988"
+      ],
+      "affichee": "Tchécoslovaquie",
+      "alias": [
+        "République tchécoslovaque",
+        "République fédérale tchèque et slovaque",
+        "République socialiste tchécoslovaque",
+        "Tchéco-Slovaquie",
+        "Tchecoslovaquie"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1989",
+      "indices": [
+        "1989"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1990",
+      "indices": [
+        "1990"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1991",
+      "indices": [
+        "1991"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1992",
+      "indices": [
+        "1992"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1993",
+      "indices": [
+        "1993"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1994",
+      "indices": [
+        "1994"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1995",
+      "indices": [
+        "1995"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1996",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-1997",
+      "indices": [
+        "1997"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1998",
+      "indices": [
+        "1998"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-1999",
+      "indices": [
+        "1999"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2000",
+      "indices": [
+        "2000"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2001",
+      "indices": [
+        "2001"
+      ],
+      "affichee": "Belgique",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2002",
+      "indices": [
+        "2002"
+      ],
+      "affichee": "Slovaquie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2003",
+      "indices": [
+        "2003"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2004",
+      "indices": [
+        "2004"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2005",
+      "indices": [
+        "2005"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2006",
+      "indices": [
+        "2006"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2007",
+      "indices": [
+        "2007"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2008",
+      "indices": [
+        "2008"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2009",
+      "indices": [
+        "2009"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2010",
+      "indices": [
+        "2010"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2011",
+      "indices": [
+        "2011"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2012",
+      "indices": [
+        "2012"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2013",
+      "indices": [
+        "2013"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2014",
+      "indices": [
+        "2014"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2015",
+      "indices": [
+        "2015"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2016",
+      "indices": [
+        "2016"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2017",
+      "indices": [
+        "2017"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2018",
+      "indices": [
+        "2018"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    },
+    {
+      "id": "tennis-coupe-bjk-2019",
+      "indices": [
+        "2019"
+      ],
+      "affichee": "France",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2021",
+      "indices": [
+        "2021"
+      ],
+      "affichee": "Russie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2022",
+      "indices": [
+        "2022"
+      ],
+      "affichee": "Suisse",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2023",
+      "indices": [
+        "2023"
+      ],
+      "affichee": "Canada",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2024",
+      "indices": [
+        "2024"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2025",
+      "indices": [
+        "2025"
+      ],
+      "affichee": "Italie",
+      "alias": []
+    },
+    {
+      "id": "tennis-coupe-bjk-2026",
+      "indices": [
+        "2026"
+      ],
+      "affichee": "Tchéquie",
+      "alias": [
+        "République tchèque"
+      ]
+    }
+  ],
+  "sous_categorie": "coupe-billie-jean-king"
+}

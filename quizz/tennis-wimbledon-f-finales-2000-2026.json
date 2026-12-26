@@ -1,0 +1,646 @@
+{
+  "version": "29da4a3f7dcd",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-wimbledon-f-finales-2000-2026",
+  "categorie": "grand-chelem",
+  "titre": "Wimbledon Dames - Finales 2000-2026",
+  "type_indice": "Pays, résultat",
+  "question": "Cite les vainqueures et les finalistes du simple dames de Wimbledon, finale par finale, de 2000 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du simple dames de Wimbledon)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2000-v-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2000-f-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "2000"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2001-v-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2001-f-justine-henin",
+      "indices": [
+        "BEL",
+        "Finaliste"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ],
+      "section": "2001"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2002-v-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2002-f-venus-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2002"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2003-v-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2003-f-venus-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2003"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2004-v-maria-sharapova",
+      "indices": [
+        "RUS",
+        "Vainqueure"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2004-f-serena-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2004"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2005-v-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2005-f-lindsay-davenport",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ],
+      "section": "2005"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2006-v-amelie-mauresmo",
+      "indices": [
+        "FRA",
+        "Vainqueure"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2006-f-justine-henin",
+      "indices": [
+        "BEL",
+        "Finaliste"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ],
+      "section": "2006"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2007-v-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2007-f-marion-bartoli",
+      "indices": [
+        "FRA",
+        "Finaliste"
+      ],
+      "affichee": "Marion Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "2007"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2008-v-venus-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2008-f-serena-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2008"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2009-v-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2009-f-venus-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2009"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2010-v-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2010-f-vera-zvonareva",
+      "indices": [
+        "RUS",
+        "Finaliste"
+      ],
+      "affichee": "Vera Zvonareva",
+      "alias": [
+        "Zvonareva"
+      ],
+      "section": "2010"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2011-v-petra-kvitova",
+      "indices": [
+        "CZE",
+        "Vainqueure"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2011-f-maria-sharapova",
+      "indices": [
+        "RUS",
+        "Finaliste"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ],
+      "section": "2011"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2012-v-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2012-f-agnieszka-radwanska",
+      "indices": [
+        "POL",
+        "Finaliste"
+      ],
+      "affichee": "Agnieszka Radwańska",
+      "alias": [
+        "Radwańska"
+      ],
+      "section": "2012"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2013-v-marion-bartoli",
+      "indices": [
+        "FRA",
+        "Vainqueure"
+      ],
+      "affichee": "Marion Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2013-f-sabine-lisicki",
+      "indices": [
+        "GER",
+        "Finaliste"
+      ],
+      "affichee": "Sabine Lisicki",
+      "alias": [
+        "Lisicki"
+      ],
+      "section": "2013"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2014-v-petra-kvitova",
+      "indices": [
+        "CZE",
+        "Vainqueure"
+      ],
+      "affichee": "Petra Kvitová",
+      "alias": [
+        "Kvitová"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2014-f-eugenie-bouchard",
+      "indices": [
+        "CAN",
+        "Finaliste"
+      ],
+      "affichee": "Eugenie Bouchard",
+      "alias": [
+        "Bouchard"
+      ],
+      "section": "2014"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2015-v-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2015-f-garbine-muguruza",
+      "indices": [
+        "ESP",
+        "Finaliste"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ],
+      "section": "2015"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2016-v-serena-williams",
+      "indices": [
+        "USA",
+        "Vainqueure"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2016-f-angelique-kerber",
+      "indices": [
+        "GER",
+        "Finaliste"
+      ],
+      "affichee": "Angelique Kerber",
+      "alias": [
+        "Kerber"
+      ],
+      "section": "2016"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2017-v-garbine-muguruza",
+      "indices": [
+        "ESP",
+        "Vainqueure"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2017-f-venus-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2017"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2018-v-angelique-kerber",
+      "indices": [
+        "GER",
+        "Vainqueure"
+      ],
+      "affichee": "Angelique Kerber",
+      "alias": [
+        "Kerber"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2018-f-serena-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2018"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2019-v-simona-halep",
+      "indices": [
+        "ROU",
+        "Vainqueure"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2019-f-serena-williams",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "2019"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2021-v-ashleigh-barty",
+      "indices": [
+        "AUS",
+        "Vainqueure"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2021-f-karolina-pliskova",
+      "indices": [
+        "CZE",
+        "Finaliste"
+      ],
+      "affichee": "Karolína Plíšková",
+      "alias": [
+        "Plíšková"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2022-v-elena-rybakina",
+      "indices": [
+        "KAZ",
+        "Vainqueure"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2022-f-ons-jabeur",
+      "indices": [
+        "TUN",
+        "Finaliste"
+      ],
+      "affichee": "Ons Jabeur",
+      "alias": [
+        "Jabeur"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2023-v-marketa-vondrousova",
+      "indices": [
+        "CZE",
+        "Vainqueure"
+      ],
+      "affichee": "Markéta Vondroušová",
+      "alias": [
+        "Vondroušová"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2023-f-ons-jabeur",
+      "indices": [
+        "TUN",
+        "Finaliste"
+      ],
+      "affichee": "Ons Jabeur",
+      "alias": [
+        "Jabeur"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2024-v-barbora-krejcikova",
+      "indices": [
+        "CZE",
+        "Vainqueure"
+      ],
+      "affichee": "Barbora Krejčíková",
+      "alias": [
+        "Krejčíková"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2024-f-jasmine-paolini",
+      "indices": [
+        "ITA",
+        "Finaliste"
+      ],
+      "affichee": "Jasmine Paolini",
+      "alias": [
+        "Paolini"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2025-v-iga-swiatek",
+      "indices": [
+        "POL",
+        "Vainqueure"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2025-f-amanda-anisimova",
+      "indices": [
+        "USA",
+        "Finaliste"
+      ],
+      "affichee": "Amanda Anisimova",
+      "alias": [
+        "Anisimova"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2026-v-linda-noskova",
+      "indices": [
+        "CZE",
+        "Vainqueure"
+      ],
+      "affichee": "Linda Nosková",
+      "alias": [
+        "Nosková"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-wimbledon-f-finales-2000-2026-2026-f-karolina-muchova",
+      "indices": [
+        "CZE",
+        "Finaliste"
+      ],
+      "affichee": "Karolína Muchová",
+      "alias": [
+        "Muchová"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "wimbledon"
+}

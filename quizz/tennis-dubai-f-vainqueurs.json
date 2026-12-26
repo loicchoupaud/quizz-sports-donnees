@@ -1,0 +1,143 @@
+{
+  "version": "a1707080fba1",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-dubai-f-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Dubaï Dames - Vainqueures",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueures du simple dames du tournoi de Dubaï depuis 2009, quand il était classé WTA 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Dubaï)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-dubai-f-vainqueurs-2009-0-venus-williams",
+      "indices": [
+        "2009",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2010-1-venus-williams",
+      "indices": [
+        "2010",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2011-2-caroline-wozniacki",
+      "indices": [
+        "2011",
+        "DEN"
+      ],
+      "affichee": "Caroline Wozniacki",
+      "alias": [
+        "Wozniacki"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2015-3-simona-halep",
+      "indices": [
+        "2015",
+        "ROU"
+      ],
+      "affichee": "Simona Halep",
+      "alias": [
+        "Halep"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2017-4-elina-svitolina",
+      "indices": [
+        "2017",
+        "UKR"
+      ],
+      "affichee": "Elina Svitolina",
+      "alias": [
+        "Svitolina"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2019-5-belinda-bencic",
+      "indices": [
+        "2019",
+        "SUI"
+      ],
+      "affichee": "Belinda Bencic",
+      "alias": [
+        "Bencic"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2021-6-garbine-muguruza",
+      "indices": [
+        "2021",
+        "ESP"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2023-7-barbora-krejcikova",
+      "indices": [
+        "2023",
+        "CZE"
+      ],
+      "affichee": "Barbora Krejčíková",
+      "alias": [
+        "Krejčíková"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2024-8-jasmine-paolini",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jasmine Paolini",
+      "alias": [
+        "Paolini"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2025-9-mirra-andreeva",
+      "indices": [
+        "2025",
+        "RUS"
+      ],
+      "affichee": "Mirra Andreeva",
+      "alias": [
+        "Andreeva"
+      ]
+    },
+    {
+      "id": "tennis-dubai-f-vainqueurs-2026-10-jessica-pegula",
+      "indices": [
+        "2026",
+        "USA"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ]
+    }
+  ],
+  "sous_categorie": "wta-1000"
+}

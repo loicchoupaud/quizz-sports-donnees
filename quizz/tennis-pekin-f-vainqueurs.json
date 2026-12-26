@@ -1,0 +1,187 @@
+{
+  "version": "b5e25bb487b1",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pekin-f-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Pékin Dames - Vainqueures",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueures du simple dames du tournoi de Pékin depuis 2009, quand il était classé WTA 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Pékin)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pekin-f-vainqueurs-2009-0-svetlana-kuznetsova",
+      "indices": [
+        "2009",
+        "RUS"
+      ],
+      "affichee": "Svetlana Kuznetsova",
+      "alias": [
+        "Kuznetsova"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2010-1-caroline-wozniacki",
+      "indices": [
+        "2010",
+        "DEN"
+      ],
+      "affichee": "Caroline Wozniacki",
+      "alias": [
+        "Wozniacki"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2011-2-agnieszka-radwanska",
+      "indices": [
+        "2011",
+        "POL"
+      ],
+      "affichee": "Agnieszka Radwańska",
+      "alias": [
+        "Radwańska"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2012-3-victoria-azarenka",
+      "indices": [
+        "2012",
+        "BLR"
+      ],
+      "affichee": "Victoria Azarenka",
+      "alias": [
+        "Azarenka"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2013-4-serena-williams",
+      "indices": [
+        "2013",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2014-5-maria-sharapova",
+      "indices": [
+        "2014",
+        "RUS"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2015-6-garbine-muguruza",
+      "indices": [
+        "2015",
+        "ESP"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2016-7-agnieszka-radwanska",
+      "indices": [
+        "2016",
+        "POL"
+      ],
+      "affichee": "Agnieszka Radwańska",
+      "alias": [
+        "Radwańska"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2017-8-caroline-garcia",
+      "indices": [
+        "2017",
+        "FRA"
+      ],
+      "affichee": "Caroline Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2018-9-caroline-wozniacki",
+      "indices": [
+        "2018",
+        "DEN"
+      ],
+      "affichee": "Caroline Wozniacki",
+      "alias": [
+        "Wozniacki"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2019-10-naomi-osaka",
+      "indices": [
+        "2019",
+        "JPN"
+      ],
+      "affichee": "Naomi Osaka",
+      "alias": [
+        "Osaka"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2023-11-iga-swiatek",
+      "indices": [
+        "2023",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2024-12-coco-gauff",
+      "indices": [
+        "2024",
+        "USA"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2025-13-amanda-anisimova",
+      "indices": [
+        "2025",
+        "USA"
+      ],
+      "affichee": "Amanda Anisimova",
+      "alias": [
+        "Anisimova"
+      ]
+    },
+    {
+      "id": "tennis-pekin-f-vainqueurs-2026-14-zheng-qinwen",
+      "indices": [
+        "2026",
+        "CHN"
+      ],
+      "affichee": "Zheng Qinwen",
+      "alias": [
+        "Zheng"
+      ]
+    }
+  ],
+  "sous_categorie": "wta-1000"
+}

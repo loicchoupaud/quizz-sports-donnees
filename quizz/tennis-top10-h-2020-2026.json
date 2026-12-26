@@ -1,0 +1,864 @@
+{
+  "version": "6b17da7ace63",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-top10-h-2020-2026",
+  "categorie": "classements",
+  "titre": "Top 10 ATP en fin d’année 2020-2026",
+  "type_indice": "Pays, rang",
+  "question": "Cite les joueurs du top 10 ATP en fin d’année, saison par saison, de 2020 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia (pages « Top ten ranked male tennis players » et « Saison 2026 de l’ATP »)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-top10-h-2020-2026-2020-novak-djokovic",
+      "indices": [
+        "SRB",
+        "1er"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-rafael-nadal",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-dominic-thiem",
+      "indices": [
+        "AUT",
+        "3e"
+      ],
+      "affichee": "Dominic Thiem",
+      "alias": [
+        "Thiem"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "4e"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-roger-federer",
+      "indices": [
+        "SUI",
+        "5e"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-stefanos-tsitsipas",
+      "indices": [
+        "GRE",
+        "6e"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-alexander-zverev",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-andrey-rublev",
+      "indices": [
+        "RUS",
+        "8e"
+      ],
+      "affichee": "Andrey Rublev",
+      "alias": [
+        "Rublev"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-diego-schwartzman",
+      "indices": [
+        "ARG",
+        "9e"
+      ],
+      "affichee": "Diego Schwartzman",
+      "alias": [
+        "Schwartzman"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2020-matteo-berrettini",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Matteo Berrettini",
+      "alias": [
+        "Berrettini"
+      ],
+      "section": "2020"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-novak-djokovic",
+      "indices": [
+        "SRB",
+        "1er"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "2e"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-alexander-zverev",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-stefanos-tsitsipas",
+      "indices": [
+        "GRE",
+        "4e"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-andrey-rublev",
+      "indices": [
+        "RUS",
+        "5e"
+      ],
+      "affichee": "Andrey Rublev",
+      "alias": [
+        "Rublev"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-rafael-nadal",
+      "indices": [
+        "ESP",
+        "6e"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-matteo-berrettini",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Matteo Berrettini",
+      "alias": [
+        "Berrettini"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-casper-ruud",
+      "indices": [
+        "NOR",
+        "8e"
+      ],
+      "affichee": "Casper Ruud",
+      "alias": [
+        "Ruud"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-hubert-hurkacz",
+      "indices": [
+        "POL",
+        "9e"
+      ],
+      "affichee": "Hubert Hurkacz",
+      "alias": [
+        "Hurkacz"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2021-jannik-sinner",
+      "indices": [
+        "ITA",
+        "10e"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2021"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-carlos-alcaraz",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-rafael-nadal",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-casper-ruud",
+      "indices": [
+        "NOR",
+        "3e"
+      ],
+      "affichee": "Casper Ruud",
+      "alias": [
+        "Ruud"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-stefanos-tsitsipas",
+      "indices": [
+        "GRE",
+        "4e"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-novak-djokovic",
+      "indices": [
+        "SRB",
+        "5e"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-felix-auger-aliassime",
+      "indices": [
+        "CAN",
+        "6e"
+      ],
+      "affichee": "Félix Auger-Aliassime",
+      "alias": [
+        "Auger-Aliassime"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "7e"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-andrey-rublev",
+      "indices": [
+        "RUS",
+        "8e"
+      ],
+      "affichee": "Andrey Rublev",
+      "alias": [
+        "Rublev"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-taylor-fritz",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Taylor Fritz",
+      "alias": [
+        "Fritz"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2022-hubert-hurkacz",
+      "indices": [
+        "POL",
+        "10e"
+      ],
+      "affichee": "Hubert Hurkacz",
+      "alias": [
+        "Hurkacz"
+      ],
+      "section": "2022"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-novak-djokovic",
+      "indices": [
+        "SRB",
+        "1er"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-carlos-alcaraz",
+      "indices": [
+        "ESP",
+        "2e"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "3e"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-jannik-sinner",
+      "indices": [
+        "ITA",
+        "4e"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-andrey-rublev",
+      "indices": [
+        "RUS",
+        "5e"
+      ],
+      "affichee": "Andrey Rublev",
+      "alias": [
+        "Rublev"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-stefanos-tsitsipas",
+      "indices": [
+        "GRE",
+        "6e"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-alexander-zverev",
+      "indices": [
+        "GER",
+        "7e"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-holger-rune",
+      "indices": [
+        "DEN",
+        "8e"
+      ],
+      "affichee": "Holger Rune",
+      "alias": [
+        "Rune"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-hubert-hurkacz",
+      "indices": [
+        "POL",
+        "9e"
+      ],
+      "affichee": "Hubert Hurkacz",
+      "alias": [
+        "Hurkacz"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2023-taylor-fritz",
+      "indices": [
+        "USA",
+        "10e"
+      ],
+      "affichee": "Taylor Fritz",
+      "alias": [
+        "Fritz"
+      ],
+      "section": "2023"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-jannik-sinner",
+      "indices": [
+        "ITA",
+        "1er"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-alexander-zverev",
+      "indices": [
+        "GER",
+        "2e"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-carlos-alcaraz",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-taylor-fritz",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Taylor Fritz",
+      "alias": [
+        "Fritz"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "5e"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-casper-ruud",
+      "indices": [
+        "NOR",
+        "6e"
+      ],
+      "affichee": "Casper Ruud",
+      "alias": [
+        "Ruud"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-novak-djokovic",
+      "indices": [
+        "SRB",
+        "7e"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-andrey-rublev",
+      "indices": [
+        "RUS",
+        "8e"
+      ],
+      "affichee": "Andrey Rublev",
+      "alias": [
+        "Rublev"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-alex-de-minaur",
+      "indices": [
+        "AUS",
+        "9e"
+      ],
+      "affichee": "Alex de Minaur",
+      "alias": [
+        "Minaur",
+        "de Minaur"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2024-grigor-dimitrov",
+      "indices": [
+        "BUL",
+        "10e"
+      ],
+      "affichee": "Grigor Dimitrov",
+      "alias": [
+        "Dimitrov"
+      ],
+      "section": "2024"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-carlos-alcaraz",
+      "indices": [
+        "ESP",
+        "1er"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-jannik-sinner",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-alexander-zverev",
+      "indices": [
+        "GER",
+        "3e"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-novak-djokovic",
+      "indices": [
+        "SRB",
+        "4e"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-felix-auger-aliassime",
+      "indices": [
+        "CAN",
+        "5e"
+      ],
+      "affichee": "Félix Auger-Aliassime",
+      "alias": [
+        "Auger-Aliassime"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-taylor-fritz",
+      "indices": [
+        "USA",
+        "6e"
+      ],
+      "affichee": "Taylor Fritz",
+      "alias": [
+        "Fritz"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-alex-de-minaur",
+      "indices": [
+        "AUS",
+        "7e"
+      ],
+      "affichee": "Alex de Minaur",
+      "alias": [
+        "Minaur",
+        "de Minaur"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-lorenzo-musetti",
+      "indices": [
+        "ITA",
+        "8e"
+      ],
+      "affichee": "Lorenzo Musetti",
+      "alias": [
+        "Musetti"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-ben-shelton",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Ben Shelton",
+      "alias": [
+        "Shelton"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2025-jack-draper",
+      "indices": [
+        "GBR",
+        "10e"
+      ],
+      "affichee": "Jack Draper",
+      "alias": [
+        "Draper"
+      ],
+      "section": "2025"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-alexander-zverev",
+      "indices": [
+        "GER",
+        "1er"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-jannik-sinner",
+      "indices": [
+        "ITA",
+        "2e"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-carlos-alcaraz",
+      "indices": [
+        "ESP",
+        "3e"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-ben-shelton",
+      "indices": [
+        "USA",
+        "4e"
+      ],
+      "affichee": "Ben Shelton",
+      "alias": [
+        "Shelton"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-daniil-medvedev",
+      "indices": [
+        "RUS",
+        "5e"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-arthur-fils",
+      "indices": [
+        "FRA",
+        "6e"
+      ],
+      "affichee": "Arthur Fils",
+      "alias": [
+        "Fils"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-flavio-cobolli",
+      "indices": [
+        "ITA",
+        "7e"
+      ],
+      "affichee": "Flavio Cobolli",
+      "alias": [
+        "Cobolli"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-frances-tiafoe",
+      "indices": [
+        "USA",
+        "8e"
+      ],
+      "affichee": "Frances Tiafoe",
+      "alias": [
+        "Tiafoe"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-taylor-fritz",
+      "indices": [
+        "USA",
+        "9e"
+      ],
+      "affichee": "Taylor Fritz",
+      "alias": [
+        "Fritz"
+      ],
+      "section": "2026"
+    },
+    {
+      "id": "tennis-top10-h-2020-2026-2026-rafael-jodar",
+      "indices": [
+        "ESP",
+        "10e"
+      ],
+      "affichee": "Rafael Jódar",
+      "alias": [
+        "Jódar"
+      ],
+      "section": "2026"
+    }
+  ],
+  "sous_categorie": "top-10"
+}

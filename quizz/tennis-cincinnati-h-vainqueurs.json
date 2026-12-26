@@ -1,0 +1,429 @@
+{
+  "version": "ac0b516936b9",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-cincinnati-h-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Cincinnati Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs du tournoi de Cincinnati depuis 1990, quand il était classé Masters 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Cincinnati)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1990-0-stefan-edberg",
+      "indices": [
+        "1990",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1991-1-guy-forget",
+      "indices": [
+        "1991",
+        "FRA"
+      ],
+      "affichee": "Guy Forget",
+      "alias": [
+        "Forget"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1992-2-pete-sampras",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1993-3-michael-chang",
+      "indices": [
+        "1993",
+        "USA"
+      ],
+      "affichee": "Michael Chang",
+      "alias": [
+        "Chang"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1994-4-michael-chang",
+      "indices": [
+        "1994",
+        "USA"
+      ],
+      "affichee": "Michael Chang",
+      "alias": [
+        "Chang"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1995-5-andre-agassi",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1996-6-andre-agassi",
+      "indices": [
+        "1996",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1997-7-pete-sampras",
+      "indices": [
+        "1997",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1998-8-patrick-rafter",
+      "indices": [
+        "1998",
+        "AUS"
+      ],
+      "affichee": "Patrick Rafter",
+      "alias": [
+        "Rafter"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-1999-9-pete-sampras",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2000-10-thomas-enqvist",
+      "indices": [
+        "2000",
+        "SWE"
+      ],
+      "affichee": "Thomas Enqvist",
+      "alias": [
+        "Enqvist"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2001-11-gustavo-kuerten",
+      "indices": [
+        "2001",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2002-12-carlos-moya",
+      "indices": [
+        "2002",
+        "ESP"
+      ],
+      "affichee": "Carlos Moyà",
+      "alias": [
+        "Moyà"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2003-13-andy-roddick",
+      "indices": [
+        "2003",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2004-14-andre-agassi",
+      "indices": [
+        "2004",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2005-15-roger-federer",
+      "indices": [
+        "2005",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2006-16-andy-roddick",
+      "indices": [
+        "2006",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2007-17-roger-federer",
+      "indices": [
+        "2007",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2008-18-andy-murray",
+      "indices": [
+        "2008",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2009-19-roger-federer",
+      "indices": [
+        "2009",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2010-20-roger-federer",
+      "indices": [
+        "2010",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2011-21-andy-murray",
+      "indices": [
+        "2011",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2012-22-roger-federer",
+      "indices": [
+        "2012",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2013-23-rafael-nadal",
+      "indices": [
+        "2013",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2014-24-roger-federer",
+      "indices": [
+        "2014",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2015-25-roger-federer",
+      "indices": [
+        "2015",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2016-26-marin-cilic",
+      "indices": [
+        "2016",
+        "CRO"
+      ],
+      "affichee": "Marin Čilić",
+      "alias": [
+        "Čilić"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2017-27-grigor-dimitrov",
+      "indices": [
+        "2017",
+        "BUL"
+      ],
+      "affichee": "Grigor Dimitrov",
+      "alias": [
+        "Dimitrov"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2018-28-novak-djokovic",
+      "indices": [
+        "2018",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2019-29-daniil-medvedev",
+      "indices": [
+        "2019",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2020-30-novak-djokovic",
+      "indices": [
+        "2020",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2021-31-alexander-zverev",
+      "indices": [
+        "2021",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2022-32-borna-coric",
+      "indices": [
+        "2022",
+        "CRO"
+      ],
+      "affichee": "Borna Ćorić",
+      "alias": [
+        "Ćorić"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2023-33-novak-djokovic",
+      "indices": [
+        "2023",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2024-34-jannik-sinner",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2025-35-carlos-alcaraz",
+      "indices": [
+        "2025",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-cincinnati-h-vainqueurs-2026-36-arthur-fils",
+      "indices": [
+        "2026",
+        "FRA"
+      ],
+      "affichee": "Arthur Fils",
+      "alias": [
+        "Fils"
+      ]
+    }
+  ],
+  "sous_categorie": "masters-1000"
+}

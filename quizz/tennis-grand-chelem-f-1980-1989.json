@@ -1,0 +1,493 @@
+{
+  "version": "16ca940bf696",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-grand-chelem-f-1980-1989",
+  "categorie": "grand-chelem",
+  "titre": "Grand Chelem Dames - 1980-1989",
+  "type_indice": "Tournoi, pays",
+  "question": "Cite les vainqueures des quatre tournois du Grand Chelem (simple dames), année par année, de 1980 à 1989",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (palmarès des quatre tournois du Grand Chelem)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1980-australie-hana-mandlikova",
+      "indices": [
+        "Open d’Australie",
+        "TCH"
+      ],
+      "affichee": "Hana Mandlíková",
+      "alias": [
+        "Mandlíková"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1980-roland-garros-chris-evert",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1980-wimbledon-evonne-goolagong",
+      "indices": [
+        "Wimbledon",
+        "AUS"
+      ],
+      "affichee": "Evonne Goolagong",
+      "alias": [
+        "Goolagong",
+        "Cawley"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1980-us-open-chris-evert",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1980"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1981-australie-martina-navratilova",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1981-roland-garros-hana-mandlikova",
+      "indices": [
+        "Roland-Garros",
+        "TCH"
+      ],
+      "affichee": "Hana Mandlíková",
+      "alias": [
+        "Mandlíková"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1981-wimbledon-chris-evert",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1981-us-open-tracy-austin",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Tracy Austin",
+      "alias": [
+        "Austin"
+      ],
+      "section": "1981"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1982-australie-chris-evert",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1982-roland-garros-martina-navratilova",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1982-wimbledon-martina-navratilova",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1982-us-open-chris-evert",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1982"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1983-australie-martina-navratilova",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1983-roland-garros-chris-evert",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1983-wimbledon-martina-navratilova",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1983-us-open-martina-navratilova",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1983"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1984-australie-chris-evert",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1984-roland-garros-martina-navratilova",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1984-wimbledon-martina-navratilova",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1984-us-open-martina-navratilova",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1984"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1985-australie-martina-navratilova",
+      "indices": [
+        "Open d’Australie",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1985-roland-garros-chris-evert",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1985-wimbledon-martina-navratilova",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1985-us-open-hana-mandlikova",
+      "indices": [
+        "US Open",
+        "TCH"
+      ],
+      "affichee": "Hana Mandlíková",
+      "alias": [
+        "Mandlíková"
+      ],
+      "section": "1985"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1986-roland-garros-chris-evert",
+      "indices": [
+        "Roland-Garros",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1986-wimbledon-martina-navratilova",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1986-us-open-martina-navratilova",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1986"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1987-australie-hana-mandlikova",
+      "indices": [
+        "Open d’Australie",
+        "TCH"
+      ],
+      "affichee": "Hana Mandlíková",
+      "alias": [
+        "Mandlíková"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1987-roland-garros-steffi-graf",
+      "indices": [
+        "Roland-Garros",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1987-wimbledon-martina-navratilova",
+      "indices": [
+        "Wimbledon",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1987-us-open-martina-navratilova",
+      "indices": [
+        "US Open",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ],
+      "section": "1987"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1988-australie-steffi-graf",
+      "indices": [
+        "Open d’Australie",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1988-roland-garros-steffi-graf",
+      "indices": [
+        "Roland-Garros",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1988-wimbledon-steffi-graf",
+      "indices": [
+        "Wimbledon",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1988-us-open-steffi-graf",
+      "indices": [
+        "US Open",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1988"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1989-australie-steffi-graf",
+      "indices": [
+        "Open d’Australie",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1989-roland-garros-arantxa-sanchez",
+      "indices": [
+        "Roland-Garros",
+        "ESP"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1989-wimbledon-steffi-graf",
+      "indices": [
+        "Wimbledon",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1989"
+    },
+    {
+      "id": "tennis-grand-chelem-f-1980-1989-1989-us-open-steffi-graf",
+      "indices": [
+        "US Open",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ],
+      "section": "1989"
+    }
+  ],
+  "sous_categorie": "les-quatre-tournois"
+}

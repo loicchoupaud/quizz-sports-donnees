@@ -1,0 +1,286 @@
+{
+  "version": "2a1aafba7796",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-madrid-h-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Madrid Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs du tournoi de Madrid depuis 2002, quand il était classé Masters 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Madrid)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-madrid-h-vainqueurs-2002-0-andre-agassi",
+      "indices": [
+        "2002",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2003-1-juan-carlos-ferrero",
+      "indices": [
+        "2003",
+        "ESP"
+      ],
+      "affichee": "Juan Carlos Ferrero",
+      "alias": [
+        "Ferrero"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2004-2-marat-safin",
+      "indices": [
+        "2004",
+        "RUS"
+      ],
+      "affichee": "Marat Safin",
+      "alias": [
+        "Safin"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2005-3-rafael-nadal",
+      "indices": [
+        "2005",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2006-4-roger-federer",
+      "indices": [
+        "2006",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2007-5-david-nalbandian",
+      "indices": [
+        "2007",
+        "ARG"
+      ],
+      "affichee": "David Nalbandian",
+      "alias": [
+        "Nalbandian"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2008-6-andy-murray",
+      "indices": [
+        "2008",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2009-7-roger-federer",
+      "indices": [
+        "2009",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2010-8-rafael-nadal",
+      "indices": [
+        "2010",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2011-9-novak-djokovic",
+      "indices": [
+        "2011",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2012-10-roger-federer",
+      "indices": [
+        "2012",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2013-11-rafael-nadal",
+      "indices": [
+        "2013",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2014-12-rafael-nadal",
+      "indices": [
+        "2014",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2015-13-andy-murray",
+      "indices": [
+        "2015",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2016-14-novak-djokovic",
+      "indices": [
+        "2016",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2017-15-rafael-nadal",
+      "indices": [
+        "2017",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2018-16-alexander-zverev",
+      "indices": [
+        "2018",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2019-17-novak-djokovic",
+      "indices": [
+        "2019",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2021-18-alexander-zverev",
+      "indices": [
+        "2021",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2022-19-carlos-alcaraz",
+      "indices": [
+        "2022",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2023-20-carlos-alcaraz",
+      "indices": [
+        "2023",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2024-21-andrey-rublev",
+      "indices": [
+        "2024",
+        "RUS"
+      ],
+      "affichee": "Andrey Rublev",
+      "alias": [
+        "Rublev"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2025-22-casper-ruud",
+      "indices": [
+        "2025",
+        "NOR"
+      ],
+      "affichee": "Casper Ruud",
+      "alias": [
+        "Ruud"
+      ]
+    },
+    {
+      "id": "tennis-madrid-h-vainqueurs-2026-23-jannik-sinner",
+      "indices": [
+        "2026",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    }
+  ],
+  "sous_categorie": "masters-1000"
+}

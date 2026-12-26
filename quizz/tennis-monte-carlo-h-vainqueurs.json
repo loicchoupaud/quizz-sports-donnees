@@ -1,0 +1,418 @@
+{
+  "version": "cdf4423551bb",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-monte-carlo-h-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Monte-Carlo Messieurs - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple messieurs du tournoi de Monte-Carlo depuis 1990, quand il était classé Masters 1000 ou équivalent (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Tournoi de Monte-Carlo)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1990-0-andrei-chesnokov",
+      "indices": [
+        "1990",
+        "URS"
+      ],
+      "affichee": "Andrei Chesnokov",
+      "alias": [
+        "Chesnokov"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1991-1-sergi-bruguera",
+      "indices": [
+        "1991",
+        "ESP"
+      ],
+      "affichee": "Sergi Bruguera",
+      "alias": [
+        "Bruguera"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1992-2-thomas-muster",
+      "indices": [
+        "1992",
+        "AUT"
+      ],
+      "affichee": "Thomas Muster",
+      "alias": [
+        "Muster"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1993-3-sergi-bruguera",
+      "indices": [
+        "1993",
+        "ESP"
+      ],
+      "affichee": "Sergi Bruguera",
+      "alias": [
+        "Bruguera"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1994-4-andrei-medvedev",
+      "indices": [
+        "1994",
+        "UKR"
+      ],
+      "affichee": "Andreï Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1995-5-thomas-muster",
+      "indices": [
+        "1995",
+        "AUT"
+      ],
+      "affichee": "Thomas Muster",
+      "alias": [
+        "Muster"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1996-6-thomas-muster",
+      "indices": [
+        "1996",
+        "AUT"
+      ],
+      "affichee": "Thomas Muster",
+      "alias": [
+        "Muster"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1997-7-marcelo-rios",
+      "indices": [
+        "1997",
+        "CHI"
+      ],
+      "affichee": "Marcelo Ríos",
+      "alias": [
+        "Ríos"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1998-8-carlos-moya",
+      "indices": [
+        "1998",
+        "ESP"
+      ],
+      "affichee": "Carlos Moyà",
+      "alias": [
+        "Moyà"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-1999-9-gustavo-kuerten",
+      "indices": [
+        "1999",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2000-10-cedric-pioline",
+      "indices": [
+        "2000",
+        "FRA"
+      ],
+      "affichee": "Cédric Pioline",
+      "alias": [
+        "Pioline"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2001-11-gustavo-kuerten",
+      "indices": [
+        "2001",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2002-12-juan-carlos-ferrero",
+      "indices": [
+        "2002",
+        "ESP"
+      ],
+      "affichee": "Juan Carlos Ferrero",
+      "alias": [
+        "Ferrero"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2003-13-juan-carlos-ferrero",
+      "indices": [
+        "2003",
+        "ESP"
+      ],
+      "affichee": "Juan Carlos Ferrero",
+      "alias": [
+        "Ferrero"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2004-14-guillermo-coria",
+      "indices": [
+        "2004",
+        "ARG"
+      ],
+      "affichee": "Guillermo Coria",
+      "alias": [
+        "Coria"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2005-15-rafael-nadal",
+      "indices": [
+        "2005",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2006-16-rafael-nadal",
+      "indices": [
+        "2006",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2007-17-rafael-nadal",
+      "indices": [
+        "2007",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2008-18-rafael-nadal",
+      "indices": [
+        "2008",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2009-19-rafael-nadal",
+      "indices": [
+        "2009",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2010-20-rafael-nadal",
+      "indices": [
+        "2010",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2011-21-rafael-nadal",
+      "indices": [
+        "2011",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2012-22-rafael-nadal",
+      "indices": [
+        "2012",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2013-23-novak-djokovic",
+      "indices": [
+        "2013",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2014-24-stanislas-wawrinka",
+      "indices": [
+        "2014",
+        "SUI"
+      ],
+      "affichee": "Stanislas Wawrinka",
+      "alias": [
+        "Wawrinka"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2015-25-novak-djokovic",
+      "indices": [
+        "2015",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2016-26-rafael-nadal",
+      "indices": [
+        "2016",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2017-27-rafael-nadal",
+      "indices": [
+        "2017",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2018-28-rafael-nadal",
+      "indices": [
+        "2018",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2019-29-fabio-fognini",
+      "indices": [
+        "2019",
+        "ITA"
+      ],
+      "affichee": "Fabio Fognini",
+      "alias": [
+        "Fognini"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2021-30-stefanos-tsitsipas",
+      "indices": [
+        "2021",
+        "GRE"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2022-31-stefanos-tsitsipas",
+      "indices": [
+        "2022",
+        "GRE"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2023-32-andrey-rublev",
+      "indices": [
+        "2023",
+        "RUS"
+      ],
+      "affichee": "Andrey Rublev",
+      "alias": [
+        "Rublev"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2024-33-stefanos-tsitsipas",
+      "indices": [
+        "2024",
+        "GRE"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2025-34-carlos-alcaraz",
+      "indices": [
+        "2025",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-monte-carlo-h-vainqueurs-2026-35-jannik-sinner",
+      "indices": [
+        "2026",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    }
+  ],
+  "sous_categorie": "masters-1000"
+}

@@ -1,0 +1,209 @@
+{
+  "version": "243f66fe0b6c",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-jo-h-vainqueurs",
+  "categorie": "tournois",
+  "titre": "JO Messieurs - Champions olympiques",
+  "type_indice": "Année, pays",
+  "question": "Cite les champions olympiques de tennis en simple messieurs, de 1896 à 2024 (tournois en salle de 1908 et 1912 non compris)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (Liste des médaillés olympiques en tennis)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-jo-h-vainqueurs-1896-0-john-pius-boland",
+      "indices": [
+        "1896",
+        "GBR"
+      ],
+      "affichee": "John Pius Boland",
+      "alias": [
+        "Boland"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1900-1-lawrence-doherty",
+      "indices": [
+        "1900",
+        "GBR"
+      ],
+      "affichee": "Lawrence Doherty",
+      "alias": [
+        "Doherty"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1904-2-beals-wright",
+      "indices": [
+        "1904",
+        "USA"
+      ],
+      "affichee": "Beals Wright",
+      "alias": [
+        "Wright"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1908-3-josiah-ritchie",
+      "indices": [
+        "1908",
+        "GBR"
+      ],
+      "affichee": "Josiah Ritchie",
+      "alias": [
+        "Ritchie"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1912-4-charles-winslow",
+      "indices": [
+        "1912",
+        "RSA"
+      ],
+      "affichee": "Charles Winslow",
+      "alias": [
+        "Winslow"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1920-5-louis-raymond",
+      "indices": [
+        "1920",
+        "RSA"
+      ],
+      "affichee": "Louis Raymond",
+      "alias": [
+        "Raymond"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1924-6-vincent-richards",
+      "indices": [
+        "1924",
+        "USA"
+      ],
+      "affichee": "Vincent Richards",
+      "alias": [
+        "Richards"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1988-7-miloslav-mecir",
+      "indices": [
+        "1988",
+        "TCH"
+      ],
+      "affichee": "Miloslav Mečíř",
+      "alias": [
+        "Mečíř"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1992-8-marc-rosset",
+      "indices": [
+        "1992",
+        "SUI"
+      ],
+      "affichee": "Marc Rosset",
+      "alias": [
+        "Rosset"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-1996-9-andre-agassi",
+      "indices": [
+        "1996",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-2000-10-ievgueni-kafelnikov",
+      "indices": [
+        "2000",
+        "RUS"
+      ],
+      "affichee": "Ievgueni Kafelnikov",
+      "alias": [
+        "Kafelnikov"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-2004-11-nicolas-massu",
+      "indices": [
+        "2004",
+        "CHI"
+      ],
+      "affichee": "Nicolás Massú",
+      "alias": [
+        "Massú"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-2008-12-rafael-nadal",
+      "indices": [
+        "2008",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-2012-13-andy-murray",
+      "indices": [
+        "2012",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-2016-14-andy-murray",
+      "indices": [
+        "2016",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-2020-15-alexander-zverev",
+      "indices": [
+        "2020",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    },
+    {
+      "id": "tennis-jo-h-vainqueurs-2024-16-novak-djokovic",
+      "indices": [
+        "2024",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    }
+  ],
+  "sous_categorie": "jeux-olympiques"
+}

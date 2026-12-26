@@ -1,0 +1,649 @@
+{
+  "version": "8e01568077e7",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-masters-h-vainqueurs",
+  "categorie": "tournois",
+  "titre": "Masters ATP - Vainqueurs",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueurs du simple du Masters ATP (tournoi de fin d’année) depuis 1970 ; l’indice donne l’année où il a été joué",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (Masters de tennis masculin)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-masters-h-vainqueurs-1970-0-stan-smith",
+      "indices": [
+        "1970",
+        "USA"
+      ],
+      "affichee": "Stan Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1971-1-ilie-nastase",
+      "indices": [
+        "1971",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1972-2-ilie-nastase",
+      "indices": [
+        "1972",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1973-3-ilie-nastase",
+      "indices": [
+        "1973",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1974-4-guillermo-vilas",
+      "indices": [
+        "1974",
+        "ARG"
+      ],
+      "affichee": "Guillermo Vilas",
+      "alias": [
+        "Vilas"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1975-5-ilie-nastase",
+      "indices": [
+        "1975",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1976-6-manuel-orantes",
+      "indices": [
+        "1976",
+        "ESP"
+      ],
+      "affichee": "Manuel Orantes",
+      "alias": [
+        "Orantes"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1978-7-jimmy-connors",
+      "indices": [
+        "1978",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1979-8-john-mcenroe",
+      "indices": [
+        "1979",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1980-9-bjorn-borg",
+      "indices": [
+        "1980",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1981-10-bjorn-borg",
+      "indices": [
+        "1981",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1982-11-ivan-lendl",
+      "indices": [
+        "1982",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1983-12-ivan-lendl",
+      "indices": [
+        "1983",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1984-13-john-mcenroe",
+      "indices": [
+        "1984",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1985-14-john-mcenroe",
+      "indices": [
+        "1985",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1986-15-ivan-lendl",
+      "indices": [
+        "1986",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1986-16-ivan-lendl",
+      "indices": [
+        "1986",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1987-17-ivan-lendl",
+      "indices": [
+        "1987",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1988-18-boris-becker",
+      "indices": [
+        "1988",
+        "FRG"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1989-19-stefan-edberg",
+      "indices": [
+        "1989",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1990-20-andre-agassi",
+      "indices": [
+        "1990",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1991-21-pete-sampras",
+      "indices": [
+        "1991",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1992-22-boris-becker",
+      "indices": [
+        "1992",
+        "GER"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1993-23-michael-stich",
+      "indices": [
+        "1993",
+        "GER"
+      ],
+      "affichee": "Michael Stich",
+      "alias": [
+        "Stich"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1994-24-pete-sampras",
+      "indices": [
+        "1994",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1995-25-boris-becker",
+      "indices": [
+        "1995",
+        "GER"
+      ],
+      "affichee": "Boris Becker",
+      "alias": [
+        "Becker"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1996-26-pete-sampras",
+      "indices": [
+        "1996",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1997-27-pete-sampras",
+      "indices": [
+        "1997",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1998-28-alex-corretja",
+      "indices": [
+        "1998",
+        "ESP"
+      ],
+      "affichee": "Àlex Corretja",
+      "alias": [
+        "Corretja"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-1999-29-pete-sampras",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2000-30-gustavo-kuerten",
+      "indices": [
+        "2000",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2001-31-lleyton-hewitt",
+      "indices": [
+        "2001",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2002-32-lleyton-hewitt",
+      "indices": [
+        "2002",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2003-33-roger-federer",
+      "indices": [
+        "2003",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2004-34-roger-federer",
+      "indices": [
+        "2004",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2005-35-david-nalbandian",
+      "indices": [
+        "2005",
+        "ARG"
+      ],
+      "affichee": "David Nalbandian",
+      "alias": [
+        "Nalbandian"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2006-36-roger-federer",
+      "indices": [
+        "2006",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2007-37-roger-federer",
+      "indices": [
+        "2007",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2008-38-novak-djokovic",
+      "indices": [
+        "2008",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2009-39-nikolay-davydenko",
+      "indices": [
+        "2009",
+        "RUS"
+      ],
+      "affichee": "Nikolay Davydenko",
+      "alias": [
+        "Davydenko"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2010-40-roger-federer",
+      "indices": [
+        "2010",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2011-41-roger-federer",
+      "indices": [
+        "2011",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2012-42-novak-djokovic",
+      "indices": [
+        "2012",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2013-43-novak-djokovic",
+      "indices": [
+        "2013",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2014-44-novak-djokovic",
+      "indices": [
+        "2014",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2015-45-novak-djokovic",
+      "indices": [
+        "2015",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2016-46-andy-murray",
+      "indices": [
+        "2016",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2017-47-grigor-dimitrov",
+      "indices": [
+        "2017",
+        "BUL"
+      ],
+      "affichee": "Grigor Dimitrov",
+      "alias": [
+        "Dimitrov"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2018-48-alexander-zverev",
+      "indices": [
+        "2018",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2019-49-stefanos-tsitsipas",
+      "indices": [
+        "2019",
+        "GRE"
+      ],
+      "affichee": "Stéfanos Tsitsipás",
+      "alias": [
+        "Tsitsipás"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2020-50-daniil-medvedev",
+      "indices": [
+        "2020",
+        "RUS"
+      ],
+      "affichee": "Daniil Medvedev",
+      "alias": [
+        "Medvedev"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2021-51-alexander-zverev",
+      "indices": [
+        "2021",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2022-52-novak-djokovic",
+      "indices": [
+        "2022",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2023-53-novak-djokovic",
+      "indices": [
+        "2023",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2024-54-jannik-sinner",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2025-55-jannik-sinner",
+      "indices": [
+        "2025",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-masters-h-vainqueurs-2026-56-carlos-alcaraz",
+      "indices": [
+        "2026",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    }
+  ],
+  "sous_categorie": "masters"
+}

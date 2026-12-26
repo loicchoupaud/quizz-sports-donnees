@@ -1,0 +1,676 @@
+{
+  "version": "539a5382818b",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-us-open-f-vainqueurs",
+  "categorie": "grand-chelem",
+  "titre": "US Open Dames - Vainqueures",
+  "type_indice": "Année, pays",
+  "question": "Cite les vainqueures du simple dames de l’US Open, édition par édition, de 1968 à 2026 (une ligne par victoire)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (palmarès du simple dames de l’US Open)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-us-open-f-vainqueurs-1968-virginia-wade",
+      "indices": [
+        "1968",
+        "GBR"
+      ],
+      "affichee": "Virginia Wade",
+      "alias": [
+        "Wade"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1969-margaret-smith-court",
+      "indices": [
+        "1969",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1970-margaret-smith-court",
+      "indices": [
+        "1970",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1971-billie-jean-king",
+      "indices": [
+        "1971",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1972-billie-jean-king",
+      "indices": [
+        "1972",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1973-margaret-smith-court",
+      "indices": [
+        "1973",
+        "AUS"
+      ],
+      "affichee": "Margaret Smith Court",
+      "alias": [
+        "Court",
+        "Smith Court"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1974-billie-jean-king",
+      "indices": [
+        "1974",
+        "USA"
+      ],
+      "affichee": "Billie Jean King",
+      "alias": [
+        "King"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1975-chris-evert",
+      "indices": [
+        "1975",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1976-chris-evert",
+      "indices": [
+        "1976",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1977-chris-evert",
+      "indices": [
+        "1977",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1978-chris-evert",
+      "indices": [
+        "1978",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1979-tracy-austin",
+      "indices": [
+        "1979",
+        "USA"
+      ],
+      "affichee": "Tracy Austin",
+      "alias": [
+        "Austin"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1980-chris-evert",
+      "indices": [
+        "1980",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1981-tracy-austin",
+      "indices": [
+        "1981",
+        "USA"
+      ],
+      "affichee": "Tracy Austin",
+      "alias": [
+        "Austin"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1982-chris-evert",
+      "indices": [
+        "1982",
+        "USA"
+      ],
+      "affichee": "Chris Evert",
+      "alias": [
+        "Evert"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1983-martina-navratilova",
+      "indices": [
+        "1983",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1984-martina-navratilova",
+      "indices": [
+        "1984",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1985-hana-mandlikova",
+      "indices": [
+        "1985",
+        "TCH"
+      ],
+      "affichee": "Hana Mandlíková",
+      "alias": [
+        "Mandlíková"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1986-martina-navratilova",
+      "indices": [
+        "1986",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1987-martina-navratilova",
+      "indices": [
+        "1987",
+        "USA"
+      ],
+      "affichee": "Martina Navrátilová",
+      "alias": [
+        "Navrátilová"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1988-steffi-graf",
+      "indices": [
+        "1988",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1989-steffi-graf",
+      "indices": [
+        "1989",
+        "FRG"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1990-gabriela-sabatini",
+      "indices": [
+        "1990",
+        "ARG"
+      ],
+      "affichee": "Gabriela Sabatini",
+      "alias": [
+        "Sabatini"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1991-monica-seles",
+      "indices": [
+        "1991",
+        "YUG"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1992-monica-seles",
+      "indices": [
+        "1992",
+        "YUG"
+      ],
+      "affichee": "Monica Seles",
+      "alias": [
+        "Seles"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1993-steffi-graf",
+      "indices": [
+        "1993",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1994-arantxa-sanchez",
+      "indices": [
+        "1994",
+        "ESP"
+      ],
+      "affichee": "Arantxa Sánchez",
+      "alias": [
+        "Sánchez",
+        "Vicario",
+        "Sánchez Vicario"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1995-steffi-graf",
+      "indices": [
+        "1995",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1996-steffi-graf",
+      "indices": [
+        "1996",
+        "GER"
+      ],
+      "affichee": "Steffi Graf",
+      "alias": [
+        "Graf"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1997-martina-hingis",
+      "indices": [
+        "1997",
+        "SUI"
+      ],
+      "affichee": "Martina Hingis",
+      "alias": [
+        "Hingis"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1998-lindsay-davenport",
+      "indices": [
+        "1998",
+        "USA"
+      ],
+      "affichee": "Lindsay Davenport",
+      "alias": [
+        "Davenport"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-1999-serena-williams",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2000-venus-williams",
+      "indices": [
+        "2000",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2001-venus-williams",
+      "indices": [
+        "2001",
+        "USA"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2002-serena-williams",
+      "indices": [
+        "2002",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2003-justine-henin",
+      "indices": [
+        "2003",
+        "BEL"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2004-svetlana-kuznetsova",
+      "indices": [
+        "2004",
+        "RUS"
+      ],
+      "affichee": "Svetlana Kuznetsova",
+      "alias": [
+        "Kuznetsova"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2005-kim-clijsters",
+      "indices": [
+        "2005",
+        "BEL"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2006-maria-sharapova",
+      "indices": [
+        "2006",
+        "RUS"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2007-justine-henin",
+      "indices": [
+        "2007",
+        "BEL"
+      ],
+      "affichee": "Justine Henin",
+      "alias": [
+        "Henin"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2008-serena-williams",
+      "indices": [
+        "2008",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2009-kim-clijsters",
+      "indices": [
+        "2009",
+        "BEL"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2010-kim-clijsters",
+      "indices": [
+        "2010",
+        "BEL"
+      ],
+      "affichee": "Kim Clijsters",
+      "alias": [
+        "Clijsters"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2011-samantha-stosur",
+      "indices": [
+        "2011",
+        "AUS"
+      ],
+      "affichee": "Samantha Stosur",
+      "alias": [
+        "Stosur"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2012-serena-williams",
+      "indices": [
+        "2012",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2013-serena-williams",
+      "indices": [
+        "2013",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2014-serena-williams",
+      "indices": [
+        "2014",
+        "USA"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2015-flavia-pennetta",
+      "indices": [
+        "2015",
+        "ITA"
+      ],
+      "affichee": "Flavia Pennetta",
+      "alias": [
+        "Pennetta"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2016-angelique-kerber",
+      "indices": [
+        "2016",
+        "GER"
+      ],
+      "affichee": "Angelique Kerber",
+      "alias": [
+        "Kerber"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2017-sloane-stephens",
+      "indices": [
+        "2017",
+        "USA"
+      ],
+      "affichee": "Sloane Stephens",
+      "alias": [
+        "Stephens"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2018-naomi-osaka",
+      "indices": [
+        "2018",
+        "JPN"
+      ],
+      "affichee": "Naomi Osaka",
+      "alias": [
+        "Osaka"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2019-bianca-andreescu",
+      "indices": [
+        "2019",
+        "CAN"
+      ],
+      "affichee": "Bianca Andreescu",
+      "alias": [
+        "Andreescu"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2020-naomi-osaka",
+      "indices": [
+        "2020",
+        "JPN"
+      ],
+      "affichee": "Naomi Osaka",
+      "alias": [
+        "Osaka"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2021-emma-raducanu",
+      "indices": [
+        "2021",
+        "GBR"
+      ],
+      "affichee": "Emma Raducanu",
+      "alias": [
+        "Raducanu"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2022-iga-swiatek",
+      "indices": [
+        "2022",
+        "POL"
+      ],
+      "affichee": "Iga Świątek",
+      "alias": [
+        "Świątek"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2023-coco-gauff",
+      "indices": [
+        "2023",
+        "USA"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2024-aryna-sabalenka",
+      "indices": [
+        "2024",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2025-aryna-sabalenka",
+      "indices": [
+        "2025",
+        "BLR"
+      ],
+      "affichee": "Aryna Sabalenka",
+      "alias": [
+        "Sabalenka"
+      ]
+    },
+    {
+      "id": "tennis-us-open-f-vainqueurs-2026-elena-rybakina",
+      "indices": [
+        "2026",
+        "KAZ"
+      ],
+      "affichee": "Elena Rybakina",
+      "alias": [
+        "Rybakina"
+      ]
+    }
+  ],
+  "sous_categorie": "us-open"
+}

@@ -1,0 +1,616 @@
+{
+  "version": "e2eae4d372c9",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-numeros1-h-fin-annee",
+  "categorie": "classements",
+  "titre": "Numéros 1 ATP en fin d’année",
+  "type_indice": "Année, pays",
+  "question": "Cite le numéro 1 mondial à la fin de chaque saison, de 1973 à 2026",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages « Top ten ranked male tennis players » et « Saison 2026 de l’ATP »)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-numeros1-h-fin-annee-1973-ilie-nastase",
+      "indices": [
+        "1973",
+        "ROU"
+      ],
+      "affichee": "Ilie Năstase",
+      "alias": [
+        "Năstase"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1974-jimmy-connors",
+      "indices": [
+        "1974",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1975-jimmy-connors",
+      "indices": [
+        "1975",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1976-jimmy-connors",
+      "indices": [
+        "1976",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1977-jimmy-connors",
+      "indices": [
+        "1977",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1978-jimmy-connors",
+      "indices": [
+        "1978",
+        "USA"
+      ],
+      "affichee": "Jimmy Connors",
+      "alias": [
+        "Connors"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1979-bjorn-borg",
+      "indices": [
+        "1979",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1980-bjorn-borg",
+      "indices": [
+        "1980",
+        "SWE"
+      ],
+      "affichee": "Björn Borg",
+      "alias": [
+        "Borg"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1981-john-mcenroe",
+      "indices": [
+        "1981",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1982-john-mcenroe",
+      "indices": [
+        "1982",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1983-john-mcenroe",
+      "indices": [
+        "1983",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1984-john-mcenroe",
+      "indices": [
+        "1984",
+        "USA"
+      ],
+      "affichee": "John McEnroe",
+      "alias": [
+        "McEnroe"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1985-ivan-lendl",
+      "indices": [
+        "1985",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1986-ivan-lendl",
+      "indices": [
+        "1986",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1987-ivan-lendl",
+      "indices": [
+        "1987",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1988-mats-wilander",
+      "indices": [
+        "1988",
+        "SWE"
+      ],
+      "affichee": "Mats Wilander",
+      "alias": [
+        "Wilander"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1989-ivan-lendl",
+      "indices": [
+        "1989",
+        "TCH"
+      ],
+      "affichee": "Ivan Lendl",
+      "alias": [
+        "Lendl"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1990-stefan-edberg",
+      "indices": [
+        "1990",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1991-stefan-edberg",
+      "indices": [
+        "1991",
+        "SWE"
+      ],
+      "affichee": "Stefan Edberg",
+      "alias": [
+        "Edberg"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1992-jim-courier",
+      "indices": [
+        "1992",
+        "USA"
+      ],
+      "affichee": "Jim Courier",
+      "alias": [
+        "Courier"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1993-pete-sampras",
+      "indices": [
+        "1993",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1994-pete-sampras",
+      "indices": [
+        "1994",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1995-pete-sampras",
+      "indices": [
+        "1995",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1996-pete-sampras",
+      "indices": [
+        "1996",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1997-pete-sampras",
+      "indices": [
+        "1997",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1998-pete-sampras",
+      "indices": [
+        "1998",
+        "USA"
+      ],
+      "affichee": "Pete Sampras",
+      "alias": [
+        "Sampras"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-1999-andre-agassi",
+      "indices": [
+        "1999",
+        "USA"
+      ],
+      "affichee": "Andre Agassi",
+      "alias": [
+        "Agassi"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2000-gustavo-kuerten",
+      "indices": [
+        "2000",
+        "BRA"
+      ],
+      "affichee": "Gustavo Kuerten",
+      "alias": [
+        "Kuerten"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2001-lleyton-hewitt",
+      "indices": [
+        "2001",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2002-lleyton-hewitt",
+      "indices": [
+        "2002",
+        "AUS"
+      ],
+      "affichee": "Lleyton Hewitt",
+      "alias": [
+        "Hewitt"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2003-andy-roddick",
+      "indices": [
+        "2003",
+        "USA"
+      ],
+      "affichee": "Andy Roddick",
+      "alias": [
+        "Roddick"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2004-roger-federer",
+      "indices": [
+        "2004",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2005-roger-federer",
+      "indices": [
+        "2005",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2006-roger-federer",
+      "indices": [
+        "2006",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2007-roger-federer",
+      "indices": [
+        "2007",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2008-rafael-nadal",
+      "indices": [
+        "2008",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2009-roger-federer",
+      "indices": [
+        "2009",
+        "SUI"
+      ],
+      "affichee": "Roger Federer",
+      "alias": [
+        "Federer"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2010-rafael-nadal",
+      "indices": [
+        "2010",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2011-novak-djokovic",
+      "indices": [
+        "2011",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2012-novak-djokovic",
+      "indices": [
+        "2012",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2013-rafael-nadal",
+      "indices": [
+        "2013",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2014-novak-djokovic",
+      "indices": [
+        "2014",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2015-novak-djokovic",
+      "indices": [
+        "2015",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2016-andy-murray",
+      "indices": [
+        "2016",
+        "GBR"
+      ],
+      "affichee": "Andy Murray",
+      "alias": [
+        "Murray"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2017-rafael-nadal",
+      "indices": [
+        "2017",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2018-novak-djokovic",
+      "indices": [
+        "2018",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2019-rafael-nadal",
+      "indices": [
+        "2019",
+        "ESP"
+      ],
+      "affichee": "Rafael Nadal",
+      "alias": [
+        "Nadal"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2020-novak-djokovic",
+      "indices": [
+        "2020",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2021-novak-djokovic",
+      "indices": [
+        "2021",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2022-carlos-alcaraz",
+      "indices": [
+        "2022",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2023-novak-djokovic",
+      "indices": [
+        "2023",
+        "SRB"
+      ],
+      "affichee": "Novak Djokovic",
+      "alias": [
+        "Djokovic"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2024-jannik-sinner",
+      "indices": [
+        "2024",
+        "ITA"
+      ],
+      "affichee": "Jannik Sinner",
+      "alias": [
+        "Sinner"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2025-carlos-alcaraz",
+      "indices": [
+        "2025",
+        "ESP"
+      ],
+      "affichee": "Carlos Alcaraz",
+      "alias": [
+        "Alcaraz"
+      ]
+    },
+    {
+      "id": "tennis-numeros1-h-fin-annee-2026-alexander-zverev",
+      "indices": [
+        "2026",
+        "GER"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ]
+    }
+  ],
+  "sous_categorie": "numeros-1"
+}
