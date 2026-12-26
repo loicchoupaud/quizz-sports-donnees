@@ -1,0 +1,216 @@
+{
+  "id": "foot-cdm-effectif-1958",
+  "version": "18da0d860ef7",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 1958 : Brésil",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 1958 (Brésil)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc1958-effectif-castilho",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Castilho",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-gilmar",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Gilmar",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-hilderaldo-bellini",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Hilderaldo Bellini",
+      "alias": [
+        "Bellini"
+      ]
+    },
+    {
+      "id": "wc1958-effectif-oreco",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Oreco",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-orlando",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Orlando",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-mauro-ramos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Mauro Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "wc1958-effectif-djalma-santos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Djalma Santos",
+      "alias": [
+        "Santos"
+      ]
+    },
+    {
+      "id": "wc1958-effectif-nilton-santos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Nílton Santos",
+      "alias": [
+        "Santos"
+      ]
+    },
+    {
+      "id": "wc1958-effectif-de-sordi",
+      "indices": [
+        "D"
+      ],
+      "affichee": "De Sordi",
+      "alias": [
+        "Sordi"
+      ]
+    },
+    {
+      "id": "wc1958-effectif-zozimo",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Zózimo",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-didi",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Didi",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-moacir",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Moacir",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-dino-sani",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Dino Sani",
+      "alias": [
+        "Sani"
+      ]
+    },
+    {
+      "id": "wc1958-effectif-zito",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Zito",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-jose-altafini",
+      "indices": [
+        "A"
+      ],
+      "affichee": "José Altafini",
+      "alias": [
+        "Altafini"
+      ]
+    },
+    {
+      "id": "wc1958-effectif-dida",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Dida",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-garrincha",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Garrincha",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-joel-antonio-martins",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Joel Antônio Martins",
+      "alias": [
+        "Martins"
+      ]
+    },
+    {
+      "id": "wc1958-effectif-pele",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pelé",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-pepe",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pepe",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-vava",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Vavá",
+      "alias": []
+    },
+    {
+      "id": "wc1958-effectif-mario-zagallo",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Mário Zagallo",
+      "alias": [
+        "Zagallo"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

@@ -1,0 +1,242 @@
+{
+  "id": "foot-cdm-effectif-1930",
+  "version": "f80d472a7d48",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 1930 : Uruguay",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 1930 (Uruguay)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc1930-effectif-enrique-ballestrero",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Enrique Ballestrero",
+      "alias": [
+        "Ballestrero"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-miguel-capuccini",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Miguel Capuccini",
+      "alias": [
+        "Capuccini"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-ernesto-mascheroni",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Ernesto Mascheroni",
+      "alias": [
+        "Mascheroni"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-jose-nasazzi",
+      "indices": [
+        "D"
+      ],
+      "affichee": "José Nasazzi",
+      "alias": [
+        "Nasazzi"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-emilio-recoba",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Emilio Recoba",
+      "alias": [
+        "Recoba"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-domingo-tejera",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Domingo Tejera",
+      "alias": [
+        "Tejera"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-jose-leandro-andrade",
+      "indices": [
+        "M"
+      ],
+      "affichee": "José Leandro Andrade",
+      "alias": [
+        "Andrade"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-lorenzo-fernandez",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Lorenzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-alvaro-gestido",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Álvaro Gestido",
+      "alias": [
+        "Gestido"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-angel-melogno",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Ángel Melogno",
+      "alias": [
+        "Melogno"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-conduelo-piriz",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Conduelo Píriz",
+      "alias": [
+        "Píriz"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-carlos-riolfo",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Carlos Riolfo",
+      "alias": [
+        "Riolfo"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-peregrino-anselmo",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Peregrino Anselmo",
+      "alias": [
+        "Anselmo"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-juan-carlos-calvo",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Juan Carlos Calvo",
+      "alias": [
+        "Calvo"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-hector-castro",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Héctor Castro",
+      "alias": [
+        "Castro"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-pedro-cea",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pedro Cea",
+      "alias": [
+        "Cea"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-pablo-dorado",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pablo Dorado",
+      "alias": [
+        "Dorado"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-santos-iriarte",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Santos Iriarte",
+      "alias": [
+        "Iriarte"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-pedro-petrone",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pedro Petrone",
+      "alias": [
+        "Petrone"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-zoilo-saldombide",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Zoilo Saldombide",
+      "alias": [
+        "Saldombide"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-hector-scarone",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Héctor Scarone",
+      "alias": [
+        "Scarone"
+      ]
+    },
+    {
+      "id": "wc1930-effectif-santos-urdinaran",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Santos Urdinarán",
+      "alias": [
+        "Urdinarán"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

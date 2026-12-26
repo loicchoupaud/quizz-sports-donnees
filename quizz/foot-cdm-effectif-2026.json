@@ -1,0 +1,276 @@
+{
+  "id": "foot-cdm-effectif-2026",
+  "version": "326d3d6386ba",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 2026 : Espagne",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 2026 (Espagne)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "football-data.org",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc2026-effectif-joan-garcia",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Joan Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-david-raya",
+      "indices": [
+        "G"
+      ],
+      "affichee": "David Raya",
+      "alias": [
+        "Raya"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-unai-simon",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Unai Simón",
+      "alias": [
+        "Simón"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-pau-cubarsi",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Pau Cubarsí",
+      "alias": [
+        "Cubarsí"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-marc-cucurella",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-eric-garcia",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Eric García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-alex-grimaldo",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Álex Grimaldo",
+      "alias": [
+        "Grimaldo"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-aymeric-laporte",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-marcos-llorente",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Marcos Llorente",
+      "alias": [
+        "Llorente"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-pedro-porro",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Pedro Porro",
+      "alias": [
+        "Porro"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-marc-pubill",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Marc Pubill",
+      "alias": [
+        "Pubill"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-alex-baena",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Álex Baena",
+      "alias": [
+        "Baena"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-gavi",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Gavi",
+      "alias": []
+    },
+    {
+      "id": "wc2026-effectif-mikel-merino",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mikel Merino",
+      "alias": [
+        "Merino"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-pedri",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Pedri",
+      "alias": []
+    },
+    {
+      "id": "wc2026-effectif-rodri",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "id": "wc2026-effectif-fabian-ruiz",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-martin-zubimendi",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Martín Zubimendi",
+      "alias": [
+        "Zubimendi"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-borja-iglesias",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Borja Iglesias",
+      "alias": [
+        "Iglesias"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-victor-munoz",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Víctor Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-dani-olmo",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Dani Olmo",
+      "alias": [
+        "Olmo"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-mikel-oyarzabal",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Mikel Oyarzabal",
+      "alias": [
+        "Oyarzabal"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-yeremy-pino",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Yéremy Pino",
+      "alias": [
+        "Pino"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-ferran-torres",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-nico-williams",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Nico Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "id": "wc2026-effectif-lamine-yamal",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Lamine Yamal",
+      "alias": [
+        "Yamal"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

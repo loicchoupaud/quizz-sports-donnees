@@ -1,0 +1,127 @@
+{
+  "id": "foot-derby-clasico-buteurs",
+  "version": "2527da27ff76",
+  "sport": "football",
+  "categorie": "derbys",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Clasico - Meilleurs buteurs",
+  "type_indice": "Buts, club",
+  "question": "Cite les meilleurs buteurs du Clasico (FC Barcelone - Real Madrid) (classement au 26 décembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "foot-derby-clasico-buteurs-lionel-messi",
+      "indices": [
+        "26",
+        "Barcelona"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-cristiano-ronaldo",
+      "indices": [
+        "18",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-alfredo-di-stefano",
+      "indices": [
+        "18",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-karim-benzema",
+      "indices": [
+        "16",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-raul",
+      "indices": [
+        "15",
+        "Real Madrid"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-cesar",
+      "indices": [
+        "14",
+        "Barcelona"
+      ],
+      "affichee": "César",
+      "alias": []
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-paco-gento",
+      "indices": [
+        "14",
+        "Real Madrid"
+      ],
+      "affichee": "Paco Gento",
+      "alias": [
+        "Gento"
+      ]
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-ferenc-puskas",
+      "indices": [
+        "14",
+        "Real Madrid"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-santillana",
+      "indices": [
+        "12",
+        "Real Madrid"
+      ],
+      "affichee": "Santillana",
+      "alias": []
+    },
+    {
+      "id": "foot-derby-clasico-buteurs-luis-suarez",
+      "indices": [
+        "11",
+        "Barcelona"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    }
+  ],
+  "sous_categorie": "derbys-buteurs"
+}

@@ -1,0 +1,912 @@
+{
+  "id": "foot-cec-finales-buteurs",
+  "version": "e295a532a731",
+  "sport": "football",
+  "categorie": "ligue-des-champions",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Ligue des champions - Buteurs en finale (1956-1992)",
+  "type_indice": "Année, équipe",
+  "jusqu_a_edition": "1992",
+  "question": "Cite les joueurs qui ont marqué en finale de la Coupe d’Europe des clubs champions, de 1956 à 1992, (buts contre son camp exclus)",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia EN (feuilles de match)",
+    "repli": null,
+    "recoupement": "Wikipédia FR et score du match",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "foot-cec-finales-buteurs-1956-alfredo-di-stefano",
+      "indices": [
+        "1956",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1956-hector-rial",
+      "indices": [
+        "1956",
+        "Real Madrid"
+      ],
+      "affichee": "Héctor Rial",
+      "alias": [
+        "Rial"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1956-marquitos",
+      "indices": [
+        "1956",
+        "Real Madrid"
+      ],
+      "affichee": "Marquitos",
+      "alias": []
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1956-michel-leblond",
+      "indices": [
+        "1956",
+        "Stade de Reims"
+      ],
+      "affichee": "Michel Leblond",
+      "alias": [
+        "Leblond"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1956-jean-templin",
+      "indices": [
+        "1956",
+        "Stade de Reims"
+      ],
+      "affichee": "Jean Templin",
+      "alias": [
+        "Templin"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1956-michel-hidalgo",
+      "indices": [
+        "1956",
+        "Stade de Reims"
+      ],
+      "affichee": "Michel Hidalgo",
+      "alias": [
+        "Hidalgo"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1957-alfredo-di-stefano",
+      "indices": [
+        "1957",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1957-paco-gento",
+      "indices": [
+        "1957",
+        "Real Madrid"
+      ],
+      "affichee": "Paco Gento",
+      "alias": [
+        "Gento"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1958-alfredo-di-stefano",
+      "indices": [
+        "1958",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1958-hector-rial",
+      "indices": [
+        "1958",
+        "Real Madrid"
+      ],
+      "affichee": "Héctor Rial",
+      "alias": [
+        "Rial"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1958-paco-gento",
+      "indices": [
+        "1958",
+        "Real Madrid"
+      ],
+      "affichee": "Paco Gento",
+      "alias": [
+        "Gento"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1958-juan-alberto-schiaffino",
+      "indices": [
+        "1958",
+        "AC Milan"
+      ],
+      "affichee": "Juan Alberto Schiaffino",
+      "alias": [
+        "Schiaffino"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1958-ernesto-grillo",
+      "indices": [
+        "1958",
+        "AC Milan"
+      ],
+      "affichee": "Ernesto Grillo",
+      "alias": [
+        "Grillo"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1959-enrique-mateos",
+      "indices": [
+        "1959",
+        "Real Madrid"
+      ],
+      "affichee": "Enrique Mateos",
+      "alias": [
+        "Mateos"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1959-alfredo-di-stefano",
+      "indices": [
+        "1959",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1960-richard-kress",
+      "indices": [
+        "1960",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Richard Kress",
+      "alias": [
+        "Kress"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1960-erwin-stein",
+      "indices": [
+        "1960",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Erwin Stein",
+      "alias": [
+        "Stein"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1960-alfredo-di-stefano",
+      "indices": [
+        "1960",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1960-ferenc-puskas",
+      "indices": [
+        "1960",
+        "Real Madrid"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1961-sandor-kocsis",
+      "indices": [
+        "1961",
+        "FC Barcelone"
+      ],
+      "affichee": "Sándor Kocsis",
+      "alias": [
+        "Kocsis"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1961-zoltan-czibor",
+      "indices": [
+        "1961",
+        "FC Barcelone"
+      ],
+      "affichee": "Zoltán Czibor",
+      "alias": [
+        "Czibor"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1961-jose-aguas",
+      "indices": [
+        "1961",
+        "Benfica"
+      ],
+      "affichee": "José Águas",
+      "alias": [
+        "Águas"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1961-mario-coluna",
+      "indices": [
+        "1961",
+        "Benfica"
+      ],
+      "affichee": "Mário Coluna",
+      "alias": [
+        "Coluna"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1962-jose-aguas",
+      "indices": [
+        "1962",
+        "Benfica"
+      ],
+      "affichee": "José Águas",
+      "alias": [
+        "Águas"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1962-domiciano-cavem",
+      "indices": [
+        "1962",
+        "Benfica"
+      ],
+      "affichee": "Domiciano Cavém",
+      "alias": [
+        "Cavém"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1962-mario-coluna",
+      "indices": [
+        "1962",
+        "Benfica"
+      ],
+      "affichee": "Mário Coluna",
+      "alias": [
+        "Coluna"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1962-eusebio",
+      "indices": [
+        "1962",
+        "Benfica"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1962-ferenc-puskas",
+      "indices": [
+        "1962",
+        "Real Madrid"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1963-eusebio",
+      "indices": [
+        "1963",
+        "Benfica"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1963-jose-altafini",
+      "indices": [
+        "1963",
+        "AC Milan"
+      ],
+      "affichee": "José Altafini",
+      "alias": [
+        "Altafini"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1964-sandro-mazzola",
+      "indices": [
+        "1964",
+        "Inter Milan"
+      ],
+      "affichee": "Sandro Mazzola",
+      "alias": [
+        "Mazzola"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1964-aurelio-milani",
+      "indices": [
+        "1964",
+        "Inter Milan"
+      ],
+      "affichee": "Aurelio Milani",
+      "alias": [
+        "Milani"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1964-felo",
+      "indices": [
+        "1964",
+        "Real Madrid"
+      ],
+      "affichee": "Felo",
+      "alias": []
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1965-jair",
+      "indices": [
+        "1965",
+        "Inter Milan"
+      ],
+      "affichee": "Jair",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1966-amancio",
+      "indices": [
+        "1966",
+        "Real Madrid"
+      ],
+      "affichee": "Amancio",
+      "alias": [
+        "Amaro"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1966-fernando-serena",
+      "indices": [
+        "1966",
+        "Real Madrid"
+      ],
+      "affichee": "Fernando Serena",
+      "alias": [
+        "Serena"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1966-velibor-vasovic",
+      "indices": [
+        "1966",
+        "Partizan Belgrade"
+      ],
+      "affichee": "Velibor Vasović",
+      "alias": [
+        "Vasović"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1967-sandro-mazzola",
+      "indices": [
+        "1967",
+        "Inter Milan"
+      ],
+      "affichee": "Sandro Mazzola",
+      "alias": [
+        "Mazzola"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1967-tommy-gemmell",
+      "indices": [
+        "1967",
+        "Celtic"
+      ],
+      "affichee": "Tommy Gemmell",
+      "alias": [
+        "Gemmell"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1967-stevie-chalmers",
+      "indices": [
+        "1967",
+        "Celtic"
+      ],
+      "affichee": "Stevie Chalmers",
+      "alias": [
+        "Chalmers"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1968-jaime-graca",
+      "indices": [
+        "1968",
+        "Benfica"
+      ],
+      "affichee": "Jaime Graça",
+      "alias": [
+        "Graça"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1968-bobby-charlton",
+      "indices": [
+        "1968",
+        "Manchester United"
+      ],
+      "affichee": "Bobby Charlton",
+      "alias": [
+        "Charlton"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1968-george-best",
+      "indices": [
+        "1968",
+        "Manchester United"
+      ],
+      "affichee": "George Best",
+      "alias": [
+        "Best"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1968-brian-kidd",
+      "indices": [
+        "1968",
+        "Manchester United"
+      ],
+      "affichee": "Brian Kidd",
+      "alias": [
+        "Kidd"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1969-velibor-vasovic",
+      "indices": [
+        "1969",
+        "Ajax"
+      ],
+      "affichee": "Velibor Vasović",
+      "alias": [
+        "Vasović"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1969-pierino-prati",
+      "indices": [
+        "1969",
+        "AC Milan"
+      ],
+      "affichee": "Pierino Prati",
+      "alias": [
+        "Prati"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1969-angelo-sormani",
+      "indices": [
+        "1969",
+        "AC Milan"
+      ],
+      "affichee": "Angelo Sormani",
+      "alias": [
+        "Sormani"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1970-rinus-israel",
+      "indices": [
+        "1970",
+        "Feyenoord"
+      ],
+      "affichee": "Rinus Israël",
+      "alias": [
+        "Israël"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1970-ove-kindvall",
+      "indices": [
+        "1970",
+        "Feyenoord"
+      ],
+      "affichee": "Ove Kindvall",
+      "alias": [
+        "Kindvall"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1970-tommy-gemmell",
+      "indices": [
+        "1970",
+        "Celtic"
+      ],
+      "affichee": "Tommy Gemmell",
+      "alias": [
+        "Gemmell"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1971-dick-van-dijk",
+      "indices": [
+        "1971",
+        "Ajax"
+      ],
+      "affichee": "Dick van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1971-arie-haan",
+      "indices": [
+        "1971",
+        "Ajax"
+      ],
+      "affichee": "Arie Haan",
+      "alias": [
+        "Haan"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1972-johan-cruyff",
+      "indices": [
+        "1972",
+        "Ajax"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff",
+        "Cruijff"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1973-johnny-rep",
+      "indices": [
+        "1973",
+        "Ajax"
+      ],
+      "affichee": "Johnny Rep",
+      "alias": [
+        "Rep"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1974r-uli-hoeness",
+      "indices": [
+        "1974",
+        "Bayern Munich"
+      ],
+      "affichee": "Uli Hoeneß",
+      "alias": [
+        "Hoeneß"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1974r-gerd-muller",
+      "indices": [
+        "1974",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1974-luis-aragones",
+      "indices": [
+        "1974",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Luis Aragonés",
+      "alias": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1974-hans-georg-schwarzenbeck",
+      "indices": [
+        "1974",
+        "Bayern Munich"
+      ],
+      "affichee": "Hans-Georg Schwarzenbeck",
+      "alias": [
+        "Schwarzenbeck"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1975-franz-roth",
+      "indices": [
+        "1975",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Roth",
+      "alias": [
+        "Roth"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1975-gerd-muller",
+      "indices": [
+        "1975",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1976-franz-roth",
+      "indices": [
+        "1976",
+        "Bayern Munich"
+      ],
+      "affichee": "Franz Roth",
+      "alias": [
+        "Roth"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1977-allan-simonsen",
+      "indices": [
+        "1977",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Allan Simonsen",
+      "alias": [
+        "Simonsen"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1977-terry-mcdermott",
+      "indices": [
+        "1977",
+        "Liverpool"
+      ],
+      "affichee": "Terry McDermott",
+      "alias": [
+        "McDermott"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1977-tommy-smith",
+      "indices": [
+        "1977",
+        "Liverpool"
+      ],
+      "affichee": "Tommy Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1977-phil-neal",
+      "indices": [
+        "1977",
+        "Liverpool"
+      ],
+      "affichee": "Phil Neal",
+      "alias": [
+        "Neal"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1978-kenny-dalglish",
+      "indices": [
+        "1978",
+        "Liverpool"
+      ],
+      "affichee": "Kenny Dalglish",
+      "alias": [
+        "Dalglish"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1979-trevor-francis",
+      "indices": [
+        "1979",
+        "Nottingham Forest"
+      ],
+      "affichee": "Trevor Francis",
+      "alias": [
+        "Francis"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1980-john-robertson",
+      "indices": [
+        "1980",
+        "Nottingham Forest"
+      ],
+      "affichee": "John Robertson",
+      "alias": [
+        "Robertson"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1981-alan-kennedy",
+      "indices": [
+        "1981",
+        "Liverpool"
+      ],
+      "affichee": "Alan Kennedy",
+      "alias": [
+        "Kennedy"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1982-peter-withe",
+      "indices": [
+        "1982",
+        "Aston Villa"
+      ],
+      "affichee": "Peter Withe",
+      "alias": [
+        "Withe"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1983-felix-magath",
+      "indices": [
+        "1983",
+        "Hambourg SV"
+      ],
+      "affichee": "Felix Magath",
+      "alias": [
+        "Magath"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1984-phil-neal",
+      "indices": [
+        "1984",
+        "Liverpool"
+      ],
+      "affichee": "Phil Neal",
+      "alias": [
+        "Neal"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1984-roberto-pruzzo",
+      "indices": [
+        "1984",
+        "AS Rome"
+      ],
+      "affichee": "Roberto Pruzzo",
+      "alias": [
+        "Pruzzo"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1985-michel-platini",
+      "indices": [
+        "1985",
+        "Juventus"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1987-ludwig-kogl",
+      "indices": [
+        "1987",
+        "Bayern Munich"
+      ],
+      "affichee": "Ludwig Kögl",
+      "alias": [
+        "Kögl"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1987-rabah-madjer",
+      "indices": [
+        "1987",
+        "FC Porto"
+      ],
+      "affichee": "Rabah Madjer",
+      "alias": [
+        "Madjer"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1987-juary",
+      "indices": [
+        "1987",
+        "FC Porto"
+      ],
+      "affichee": "Juary",
+      "alias": []
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1989-ruud-gullit",
+      "indices": [
+        "1989",
+        "AC Milan"
+      ],
+      "affichee": "Ruud Gullit",
+      "alias": [
+        "Gullit"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1989-marco-van-basten",
+      "indices": [
+        "1989",
+        "AC Milan"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Basten",
+        "van Basten"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1990-frank-rijkaard",
+      "indices": [
+        "1990",
+        "AC Milan"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard"
+      ]
+    },
+    {
+      "id": "foot-cec-finales-buteurs-1992-ronald-koeman",
+      "indices": [
+        "1992",
+        "FC Barcelone"
+      ],
+      "affichee": "Ronald Koeman",
+      "alias": [
+        "Koeman"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs"
+}

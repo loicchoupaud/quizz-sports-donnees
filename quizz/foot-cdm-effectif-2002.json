@@ -1,0 +1,220 @@
+{
+  "id": "foot-cdm-effectif-2002",
+  "version": "0c6c1084d458",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 2002 : Brésil",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 2002 (Brésil)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc2002-effectif-rogerio-ceni",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Rogério Ceni",
+      "alias": [
+        "Ceni"
+      ]
+    },
+    {
+      "id": "wc2002-effectif-dida",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Dida",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-marcos",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Marcos",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-juliano-belletti",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Juliano Belletti",
+      "alias": [
+        "Belletti"
+      ]
+    },
+    {
+      "id": "wc2002-effectif-cafu",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Cafu",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-roberto-carlos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Roberto Carlos",
+      "alias": [
+        "Carlos"
+      ]
+    },
+    {
+      "id": "wc2002-effectif-edmilson",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Edmílson",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-roque-junior",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Roque Júnior",
+      "alias": [
+        "Júnior"
+      ]
+    },
+    {
+      "id": "wc2002-effectif-junior",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Júnior",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-lucio",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Lúcio",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-anderson-polga",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Ânderson Polga",
+      "alias": [
+        "Polga"
+      ]
+    },
+    {
+      "id": "wc2002-effectif-kaka",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-kleberson",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Kléberson",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-juninho-paulista",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Juninho Paulista",
+      "alias": [
+        "Paulista"
+      ]
+    },
+    {
+      "id": "wc2002-effectif-ricardinho",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Ricardinho",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-rivaldo",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Rivaldo",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-ronaldinho",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Ronaldinho",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-gilberto-silva",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Gilberto Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "wc2002-effectif-vampeta",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Vampeta",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-denilson",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Denílson",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-edilson",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Edílson",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-luizao",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Luizão",
+      "alias": []
+    },
+    {
+      "id": "wc2002-effectif-ronaldo",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

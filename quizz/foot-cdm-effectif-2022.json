@@ -1,0 +1,285 @@
+{
+  "id": "foot-cdm-effectif-2022",
+  "version": "1bfab0db7b3a",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 2022 : Argentine",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 2022 (Argentine)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc2022-effectif-franco-armani",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Franco Armani",
+      "alias": [
+        "Armani"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-emiliano-martinez",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-geronimo-rulli",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Gerónimo Rulli",
+      "alias": [
+        "Rulli"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-marcos-acuna",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Marcos Acuña",
+      "alias": [
+        "Acuña"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-juan-foyth",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Juan Foyth",
+      "alias": [
+        "Foyth"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-lisandro-martinez",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Lisandro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-nahuel-molina",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Nahuel Molina",
+      "alias": [
+        "Molina"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-gonzalo-montiel",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Gonzalo Montiel",
+      "alias": [
+        "Montiel"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-nicolas-otamendi",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Nicolás Otamendi",
+      "alias": [
+        "Otamendi"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-german-pezzella",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Germán Pezzella",
+      "alias": [
+        "Pezzella"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-cristian-romero",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Cristian Romero",
+      "alias": [
+        "Romero"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-nicolas-tagliafico",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Nicolás Tagliafico",
+      "alias": [
+        "Tagliafico"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-alexis-mac-allister",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Alexis Mac Allister",
+      "alias": [
+        "Allister",
+        "Mac Allister"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-thiago-almada",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Thiago Almada",
+      "alias": [
+        "Almada"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-enzo-fernandez",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-papu-gomez",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Papu Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-exequiel-palacios",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Exequiel Palacios",
+      "alias": [
+        "Palacios"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-leandro-paredes",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Leandro Paredes",
+      "alias": [
+        "Paredes"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-rodrigo-de-paul",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Rodrigo De Paul",
+      "alias": [
+        "Paul",
+        "De Paul"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-guido-rodriguez",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Guido Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-julian-alvarez",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Julián Alvarez",
+      "alias": [
+        "Alvarez"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-angel-correa",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Ángel Correa",
+      "alias": [
+        "Correa"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-paulo-dybala",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-angel-di-maria",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-lautaro-martinez",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "wc2022-effectif-lionel-messi",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

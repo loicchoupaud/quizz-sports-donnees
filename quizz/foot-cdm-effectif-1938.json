@@ -1,0 +1,242 @@
+{
+  "id": "foot-cdm-effectif-1938",
+  "version": "3aa5c4450b57",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 1938 : Italie",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 1938 (Italie)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc1938-effectif-carlo-ceresoli",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Carlo Ceresoli",
+      "alias": [
+        "Ceresoli"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-guido-masetti",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Guido Masetti",
+      "alias": [
+        "Masetti"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-aldo-olivieri",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Aldo Olivieri",
+      "alias": [
+        "Olivieri"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-alfredo-foni",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Alfredo Foni",
+      "alias": [
+        "Foni"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-eraldo-monzeglio",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Eraldo Monzeglio",
+      "alias": [
+        "Monzeglio"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-pietro-rava",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Pietro Rava",
+      "alias": [
+        "Rava"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-michele-andreolo",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Michele Andreolo",
+      "alias": [
+        "Andreolo"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-bruno-chizzo",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Bruno Chizzo",
+      "alias": [
+        "Chizzo"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-aldo-donati",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Aldo Donati",
+      "alias": [
+        "Donati"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-mario-genta",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mario Genta",
+      "alias": [
+        "Genta"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-ugo-locatelli",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Ugo Locatelli",
+      "alias": [
+        "Locatelli"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-giuseppe-meazza",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Giuseppe Meazza",
+      "alias": [
+        "Meazza"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-renato-olmi",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Renato Olmi",
+      "alias": [
+        "Olmi"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-mario-perazzolo",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mario Perazzolo",
+      "alias": [
+        "Perazzolo"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-pietro-serantoni",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Pietro Serantoni",
+      "alias": [
+        "Serantoni"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-sergio-bertoni",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Sergio Bertoni",
+      "alias": [
+        "Bertoni"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-amedeo-biavati",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Amedeo Biavati",
+      "alias": [
+        "Biavati"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-gino-colaussi",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Gino Colaussi",
+      "alias": [
+        "Colaussi"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-giovanni-ferrari",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Giovanni Ferrari",
+      "alias": [
+        "Ferrari"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-pietro-ferraris",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pietro Ferraris",
+      "alias": [
+        "Ferraris"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-piero-pasinati",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Piero Pasinati",
+      "alias": [
+        "Pasinati"
+      ]
+    },
+    {
+      "id": "wc1938-effectif-silvio-piola",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Silvio Piola",
+      "alias": [
+        "Piola"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

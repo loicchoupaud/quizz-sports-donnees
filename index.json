@@ -21,6 +21,10 @@
             {
               "id": "compositions-finales",
               "nom": "Compositions des finales"
+            },
+            {
+              "id": "effectifs-champions",
+              "nom": "Effectifs champions"
             }
           ]
         },
@@ -46,22 +50,30 @@
         {
           "id": "copa-america",
           "nom": "Copa América",
-          "sous_titre": "Vainqueurs",
+          "sous_titre": "Vainqueurs, buteurs",
           "sous_categories": [
             {
               "id": "palmares",
               "nom": "Palmarès et pays"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et entraîneurs"
             }
           ]
         },
         {
           "id": "can",
           "nom": "CAN",
-          "sous_titre": "Coupe d’Afrique des nations : vainqueurs",
+          "sous_titre": "Coupe d’Afrique des nations : vainqueurs, buteurs",
           "sous_categories": [
             {
               "id": "palmares",
               "nom": "Palmarès et pays"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et entraîneurs"
             }
           ]
         },
@@ -77,6 +89,53 @@
             {
               "id": "coupe-de-france",
               "nom": "Coupe de France"
+            }
+          ]
+        },
+        {
+          "id": "selections",
+          "nom": "Sélections",
+          "sous_titre": "Joueurs les plus capés et meilleurs buteurs",
+          "sous_categories": [
+            {
+              "id": "sel-allemagne",
+              "nom": "Allemagne"
+            },
+            {
+              "id": "sel-angleterre",
+              "nom": "Angleterre"
+            },
+            {
+              "id": "sel-argentine",
+              "nom": "Argentine"
+            },
+            {
+              "id": "sel-belgique",
+              "nom": "Belgique"
+            },
+            {
+              "id": "sel-bresil",
+              "nom": "Brésil"
+            },
+            {
+              "id": "sel-espagne",
+              "nom": "Espagne"
+            },
+            {
+              "id": "sel-italie",
+              "nom": "Italie"
+            },
+            {
+              "id": "sel-pays-bas",
+              "nom": "Pays-Bas"
+            },
+            {
+              "id": "sel-portugal",
+              "nom": "Portugal"
+            },
+            {
+              "id": "sel-uruguay",
+              "nom": "Uruguay"
             }
           ]
         },
@@ -111,6 +170,10 @@
             {
               "id": "palmares",
               "nom": "Palmarès et clubs"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Joueurs et entraîneurs"
             },
             {
               "id": "compositions-finales-europa",
@@ -351,6 +414,21 @@
                   "nom": "Athletic Bilbao"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "derbys",
+          "nom": "Derbys",
+          "sous_titre": "Les grands duels entre clubs",
+          "sous_categories": [
+            {
+              "id": "derbys-buteurs",
+              "nom": "Meilleurs buteurs"
+            },
+            {
+              "id": "derbys-deux-clubs",
+              "nom": "Passés par les deux clubs"
             }
           ]
         },
@@ -3125,6 +3203,16 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-can-buteurs",
+      "version": "1253671ab03f",
+      "sport": "football",
+      "categorie": "can",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Coupe d’Afrique des nations - Meilleurs buteurs de l’histoire (10)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "foot-can-vainqueurs",
       "version": "7129c39084ea",
       "sport": "football",
@@ -3168,6 +3256,236 @@
       "sous_categorie": "palmares",
       "titre": "Coupe du monde - Pays dans le dernier carré au moins une fois",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-cdm-effectif-1930",
+      "version": "f80d472a7d48",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1930 : Uruguay",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1934",
+      "version": "339d78f1d9eb",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1934 : Italie",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1938",
+      "version": "3aa5c4450b57",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1938 : Italie",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1950",
+      "version": "07baf12ccdab",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1950 : Uruguay",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1954",
+      "version": "93c6aefcc90f",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1954 : Allemagne de l'Ouest",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1958",
+      "version": "18da0d860ef7",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1958 : Brésil",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1962",
+      "version": "0bd1896c6b20",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1962 : Brésil",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1966",
+      "version": "548568e3513f",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1966 : Angleterre",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1970",
+      "version": "ac6aa509099f",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1970 : Brésil",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1974",
+      "version": "2b34add4529e",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1974 : Allemagne de l'Ouest",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1978",
+      "version": "5e61739ef14f",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1978 : Argentine",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1982",
+      "version": "6f13faefd8e4",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1982 : Italie",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1986",
+      "version": "7a6014038a4b",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1986 : Argentine",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1990",
+      "version": "d5ebf7da7e89",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1990 : Allemagne de l'Ouest",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1994",
+      "version": "25878a38579e",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1994 : Brésil",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-1998",
+      "version": "94f5a24c75c6",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 1998 : France",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-2002",
+      "version": "0c6c1084d458",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 2002 : Brésil",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-2006",
+      "version": "f0a46f21b560",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 2006 : Italie",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-2010",
+      "version": "4600aeb8b444",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 2010 : Espagne",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-2014",
+      "version": "c7bd75778b35",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 2014 : Allemagne",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-2018",
+      "version": "496c2926ecac",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 2018 : France",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-2022",
+      "version": "1bfab0db7b3a",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 2022 : Argentine",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-cdm-effectif-2026",
+      "version": "326d3d6386ba",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "effectifs-champions",
+      "titre": "Champions du monde 2026 : Espagne",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-cdm-finale-1930",
@@ -3429,6 +3747,16 @@
       "sous_categorie": "palmares",
       "titre": "Coupe du monde - Vainqueur de chaque édition",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-cec-finales-buteurs",
+      "version": "e295a532a731",
+      "sport": "football",
+      "categorie": "ligue-des-champions",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Ligue des champions - Buteurs en finale (1956-1992)",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-club-arsenal-buteurs-20",
@@ -3908,6 +4236,16 @@
       "duree_secondes": 600
     },
     {
+      "id": "foot-copa-buteurs",
+      "version": "f3b9ceb90ae7",
+      "sport": "football",
+      "categorie": "copa-america",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Copa América - Meilleurs buteurs de l’histoire (10)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "foot-copa-vainqueurs",
       "version": "d9fde2b7fdbe",
       "sport": "football",
@@ -3917,6 +4255,66 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-derby-clasico-buteurs",
+      "version": "2527da27ff76",
+      "sport": "football",
+      "categorie": "derbys",
+      "sous_categorie": "derbys-buteurs",
+      "titre": "Clasico - Meilleurs buteurs",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-deux-clubs-arsenal-chelsea",
+      "version": "fc9db50b4965",
+      "sport": "football",
+      "categorie": "derbys",
+      "sous_categorie": "derbys-deux-clubs",
+      "titre": "Arsenal et Chelsea - Ils ont joué pour les deux",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan",
+      "version": "d10860911355",
+      "sport": "football",
+      "categorie": "derbys",
+      "sous_categorie": "derbys-deux-clubs",
+      "titre": "Inter et Milan - Ils ont joué pour les deux",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-deux-clubs-ol-om",
+      "version": "ea8b9257c1e6",
+      "sport": "football",
+      "categorie": "derbys",
+      "sous_categorie": "derbys-deux-clubs",
+      "titre": "OL et OM - Ils ont joué pour les deux",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-deux-clubs-psg-om",
+      "version": "6b465e67b16e",
+      "sport": "football",
+      "categorie": "derbys",
+      "sous_categorie": "derbys-deux-clubs",
+      "titre": "PSG et OM - Ils ont joué pour les deux",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-deux-clubs-real-barca",
+      "version": "9e3a8d485409",
+      "sport": "football",
+      "categorie": "derbys",
+      "sous_categorie": "derbys-deux-clubs",
+      "titre": "Real et Barça - Ils ont joué pour les deux",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "foot-euro-2024-buteurs",
       "version": "b836f94062b4",
       "sport": "football",
@@ -3924,6 +4322,16 @@
       "sous_categorie": "joueurs-buteurs",
       "titre": "Euro - Tous les buteurs de 2024",
       "duree_secondes": 1200
+    },
+    {
+      "id": "foot-euro-buteurs-histoire",
+      "version": "cfd233f27c00",
+      "sport": "football",
+      "categorie": "euro",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Euro - Meilleurs buteurs de l’histoire (10)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-euro-finale-1960",
@@ -4086,6 +4494,16 @@
       "sous_categorie": "compositions-finales-euro",
       "titre": "Finale 2024 : Angleterre - Espagne",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-euro-finales-buteurs",
+      "version": "a0b2efc98aec",
+      "sport": "football",
+      "categorie": "euro",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Euro - Buteurs en finale",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-euro-participants",
@@ -4365,6 +4783,16 @@
       "sous_categorie": "compositions-finales-europa",
       "titre": "Finale 2026 : Aston Villa - SC Fribourg",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-europa-finales-buteurs",
+      "version": "70378da75a09",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Ligue Europa - Buteurs en finale (depuis 1998)",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-europa-vainqueurs",
@@ -5294,6 +5722,16 @@
       "duree_secondes": 600
     },
     {
+      "id": "foot-ldc-finales-buteurs",
+      "version": "b3ce45c8741d",
+      "sport": "football",
+      "categorie": "ligue-des-champions",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Ligue des champions - Buteurs en finale (depuis 1993)",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "foot-ldc-vainqueurs",
       "version": "ffb9b00caf3a",
       "sport": "football",
@@ -5589,6 +6027,216 @@
       "sous_categorie": "palmares",
       "titre": "Premier League - Palmarès par club depuis 1888-89",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-sel-allemagne-buteurs",
+      "version": "bb1dbaef37af",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-allemagne",
+      "titre": "Allemagne - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-allemagne-capes",
+      "version": "4f319f42bdc7",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-allemagne",
+      "titre": "Allemagne - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-angleterre-buteurs",
+      "version": "f856d8aaf0c9",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-angleterre",
+      "titre": "Angleterre - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-angleterre-capes",
+      "version": "5786bb5feaa5",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-angleterre",
+      "titre": "Angleterre - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-argentine-buteurs",
+      "version": "ebce66b64a66",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-argentine",
+      "titre": "Argentine - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-argentine-capes",
+      "version": "dc9949309435",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-argentine",
+      "titre": "Argentine - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-belgique-buteurs",
+      "version": "d48718d5f2e5",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-belgique",
+      "titre": "Belgique - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-belgique-capes",
+      "version": "1401dc5b7af4",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-belgique",
+      "titre": "Belgique - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-bresil-buteurs",
+      "version": "0d4fb6937dec",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-bresil",
+      "titre": "Brésil - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-bresil-capes",
+      "version": "41c7a5bfec88",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-bresil",
+      "titre": "Brésil - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-espagne-buteurs",
+      "version": "cab30b04caea",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-espagne",
+      "titre": "Espagne - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-espagne-capes",
+      "version": "521a6dd0d233",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-espagne",
+      "titre": "Espagne - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-france-buteurs",
+      "version": "9ddc4c1ad69f",
+      "sport": "football",
+      "categorie": "france",
+      "sous_categorie": "equipe-de-france",
+      "titre": "France - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-italie-buteurs",
+      "version": "21d96bd2da3f",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-italie",
+      "titre": "Italie - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-italie-capes",
+      "version": "2fe54ea5a1c2",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-italie",
+      "titre": "Italie - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-pays-bas-buteurs",
+      "version": "fc120cd01e4a",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-pays-bas",
+      "titre": "Pays-Bas - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-pays-bas-capes",
+      "version": "26cf789e264b",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-pays-bas",
+      "titre": "Pays-Bas - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-portugal-buteurs",
+      "version": "fee4b372e488",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-portugal",
+      "titre": "Portugal - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-portugal-capes",
+      "version": "0218358412da",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-portugal",
+      "titre": "Portugal - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-uruguay-buteurs",
+      "version": "65b768905f4e",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-uruguay",
+      "titre": "Uruguay - Meilleurs buteurs (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-sel-uruguay-capes",
+      "version": "c3e2185adc60",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-uruguay",
+      "titre": "Uruguay - Joueurs les plus capés (20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-seriea-apparitions-50",

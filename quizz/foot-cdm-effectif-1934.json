@@ -1,0 +1,242 @@
+{
+  "id": "foot-cdm-effectif-1934",
+  "version": "339d78f1d9eb",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 1934 : Italie",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 1934 (Italie)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc1934-effectif-giuseppe-cavanna",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Giuseppe Cavanna",
+      "alias": [
+        "Cavanna"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-gianpiero-combi",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Gianpiero Combi",
+      "alias": [
+        "Combi"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-guido-masetti",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Guido Masetti",
+      "alias": [
+        "Masetti"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-luigi-allemandi",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Luigi Allemandi",
+      "alias": [
+        "Allemandi"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-umberto-caligaris",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Umberto Caligaris",
+      "alias": [
+        "Caligaris"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-eraldo-monzeglio",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Eraldo Monzeglio",
+      "alias": [
+        "Monzeglio"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-virginio-rosetta",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Virginio Rosetta",
+      "alias": [
+        "Rosetta"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-luigi-bertolini",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Luigi Bertolini",
+      "alias": [
+        "Bertolini"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-armando-castellazzi",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Armando Castellazzi",
+      "alias": [
+        "Castellazzi"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-attilio-ferraris",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Attilio Ferraris",
+      "alias": [
+        "Ferraris"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-giuseppe-meazza",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Giuseppe Meazza",
+      "alias": [
+        "Meazza"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-luis-monti",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Luis Monti",
+      "alias": [
+        "Monti"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-mario-pizziolo",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mario Pizziolo",
+      "alias": [
+        "Pizziolo"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-mario-varglien",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mario Varglien",
+      "alias": [
+        "Varglien"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-pietro-arcari",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pietro Arcari",
+      "alias": [
+        "Arcari"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-felice-borel",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Felice Borel",
+      "alias": [
+        "Borel"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-attilio-demaria",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Attilio Demaria",
+      "alias": [
+        "Demaria"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-giovanni-ferrari",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Giovanni Ferrari",
+      "alias": [
+        "Ferrari"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-enrique-guaita",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Enrique Guaita",
+      "alias": [
+        "Guaita"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-anfilogino-guarisi",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Anfilogino Guarisi",
+      "alias": [
+        "Guarisi"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-raimundo-orsi",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Raimundo Orsi",
+      "alias": [
+        "Orsi"
+      ]
+    },
+    {
+      "id": "wc1934-effectif-angelo-schiavio",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Angelo Schiavio",
+      "alias": [
+        "Schiavio"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

@@ -1,0 +1,210 @@
+{
+  "id": "foot-cdm-effectif-1994",
+  "version": "25878a38579e",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 1994 : Brésil",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 1994 (Brésil)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc1994-effectif-gilmar-rinaldi",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Gilmar Rinaldi",
+      "alias": [
+        "Rinaldi"
+      ]
+    },
+    {
+      "id": "wc1994-effectif-claudio-taffarel",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Cláudio Taffarel",
+      "alias": [
+        "Taffarel"
+      ]
+    },
+    {
+      "id": "wc1994-effectif-zetti",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Zetti",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-aldair",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Aldair",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-branco",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Branco",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-cafu",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Cafu",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-jorginho",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-ricardo-rocha",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Ricardo Rocha",
+      "alias": [
+        "Rocha"
+      ]
+    },
+    {
+      "id": "wc1994-effectif-ronaldao",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Ronaldão",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-marcio-santos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Márcio Santos",
+      "alias": [
+        "Santos"
+      ]
+    },
+    {
+      "id": "wc1994-effectif-dunga",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Dunga",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-leonardo",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Leonardo",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-mazinho",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mazinho",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-rai",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Raí",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-mauro-silva",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mauro Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "wc1994-effectif-zinho",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Zinho",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-bebeto",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Bebeto",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-muller",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Müller",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-romario",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Romário",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-ronaldo",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "wc1994-effectif-paulo-sergio",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Paulo Sérgio",
+      "alias": [
+        "Sérgio"
+      ]
+    },
+    {
+      "id": "wc1994-effectif-viola",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Viola",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

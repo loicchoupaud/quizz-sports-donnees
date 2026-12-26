@@ -1,0 +1,213 @@
+{
+  "id": "foot-cdm-effectif-1962",
+  "version": "0bd1896c6b20",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 1962 : Brésil",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 1962 (Brésil)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc1962-effectif-castilho",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Castilho",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-gilmar",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Gilmar",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-altair",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Altair",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-hilderaldo-bellini",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Hilderaldo Bellini",
+      "alias": [
+        "Bellini"
+      ]
+    },
+    {
+      "id": "wc1962-effectif-jurandir",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Jurandir",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-jair-marinho",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Jair Marinho",
+      "alias": [
+        "Marinho"
+      ]
+    },
+    {
+      "id": "wc1962-effectif-mauro-ramos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Mauro Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "wc1962-effectif-djalma-santos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Djalma Santos",
+      "alias": [
+        "Santos"
+      ]
+    },
+    {
+      "id": "wc1962-effectif-nilton-santos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Nílton Santos",
+      "alias": [
+        "Santos"
+      ]
+    },
+    {
+      "id": "wc1962-effectif-zozimo",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Zózimo",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-didi",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Didi",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-mengalvio",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mengálvio",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-zequinha",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Zequinha",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-zito",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Zito",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-amarildo",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Amarildo",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-jair-da-costa",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Jair da Costa",
+      "alias": [
+        "Costa",
+        "da Costa"
+      ]
+    },
+    {
+      "id": "wc1962-effectif-coutinho",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Coutinho",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-garrincha",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Garrincha",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-pele",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pelé",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-pepe",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pepe",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-vava",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Vavá",
+      "alias": []
+    },
+    {
+      "id": "wc1962-effectif-mario-zagallo",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Mário Zagallo",
+      "alias": [
+        "Zagallo"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

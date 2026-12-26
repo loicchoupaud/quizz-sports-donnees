@@ -1,0 +1,148 @@
+{
+  "id": "foot-copa-buteurs",
+  "version": "f3b9ceb90ae7",
+  "sport": "football",
+  "categorie": "copa-america",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Copa América - Meilleurs buteurs de l’histoire (10)",
+  "type_indice": "Buts, pays",
+  "question": "Cite les 10 meilleurs buteurs de l’histoire de la Copa América (classement au 26 décembre 2026)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "foot-copa-buteurs-norberto-mendez",
+      "indices": [
+        "17",
+        "ARG"
+      ],
+      "affichee": "Norberto Méndez",
+      "alias": [
+        "Méndez"
+      ]
+    },
+    {
+      "id": "foot-copa-buteurs-zizinho",
+      "indices": [
+        "17",
+        "BRA"
+      ],
+      "affichee": "Zizinho",
+      "alias": []
+    },
+    {
+      "id": "foot-copa-buteurs-teodoro-fernandez",
+      "indices": [
+        "15",
+        "PER"
+      ],
+      "affichee": "Teodoro Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "foot-copa-buteurs-severino-varela",
+      "indices": [
+        "15",
+        "URU"
+      ],
+      "affichee": "Severino Varela",
+      "alias": [
+        "Varela"
+      ]
+    },
+    {
+      "id": "foot-copa-buteurs-paolo-guerrero",
+      "indices": [
+        "14",
+        "PER"
+      ],
+      "affichee": "Paolo Guerrero",
+      "alias": [
+        "Guerrero"
+      ]
+    },
+    {
+      "id": "foot-copa-buteurs-lionel-messi",
+      "indices": [
+        "14",
+        "ARG"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-copa-buteurs-eduardo-vargas",
+      "indices": [
+        "14",
+        "CHI"
+      ],
+      "affichee": "Eduardo Vargas",
+      "alias": [
+        "Vargas"
+      ]
+    },
+    {
+      "id": "foot-copa-buteurs-ademir",
+      "indices": [
+        "13",
+        "BRA"
+      ],
+      "affichee": "Ademir",
+      "alias": []
+    },
+    {
+      "id": "foot-copa-buteurs-gabriel-batistuta",
+      "indices": [
+        "13",
+        "ARG"
+      ],
+      "affichee": "Gabriel Batistuta",
+      "alias": [
+        "Batistuta"
+      ]
+    },
+    {
+      "id": "foot-copa-buteurs-jair",
+      "indices": [
+        "13",
+        "BRA"
+      ],
+      "affichee": "Jair",
+      "alias": []
+    },
+    {
+      "id": "foot-copa-buteurs-jose-manuel-moreno",
+      "indices": [
+        "13",
+        "ARG"
+      ],
+      "affichee": "José Manuel Moreno",
+      "alias": [
+        "Moreno"
+      ]
+    },
+    {
+      "id": "foot-copa-buteurs-hector-scarone",
+      "indices": [
+        "13",
+        "URU"
+      ],
+      "affichee": "Héctor Scarone",
+      "alias": [
+        "Scarone"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs"
+}

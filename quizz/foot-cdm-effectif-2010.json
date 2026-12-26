@@ -1,0 +1,248 @@
+{
+  "id": "foot-cdm-effectif-2010",
+  "version": "4600aeb8b444",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 2010 : Espagne",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 2010 (Espagne)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc2010-effectif-iker-casillas",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-pepe-reina",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Pepe Reina",
+      "alias": [
+        "Reina"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-victor-valdes",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Víctor Valdés",
+      "alias": [
+        "Valdés"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-raul-albiol",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Raúl Albiol",
+      "alias": [
+        "Albiol"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-alvaro-arbeloa",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Álvaro Arbeloa",
+      "alias": [
+        "Arbeloa"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-joan-capdevila",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Joan Capdevila",
+      "alias": [
+        "Capdevila"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-carlos-marchena",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Carlos Marchena",
+      "alias": [
+        "Marchena"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-gerard-pique",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Gerard Piqué",
+      "alias": [
+        "Piqué"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-carles-puyol",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Carles Puyol",
+      "alias": [
+        "Puyol"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-sergio-ramos",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-xabi-alonso",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-sergio-busquets",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Sergio Busquets",
+      "alias": [
+        "Busquets"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-cesc-fabregas",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-andres-iniesta",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Andrés Iniesta",
+      "alias": [
+        "Iniesta"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-javi-martinez",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Javi Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-juan-mata",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Juan Mata",
+      "alias": [
+        "Mata"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-jesus-navas",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Jesús Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-david-silva",
+      "indices": [
+        "M"
+      ],
+      "affichee": "David Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-xavi",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "wc2010-effectif-fernando-llorente",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Fernando Llorente",
+      "alias": [
+        "Llorente"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-pedro",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "id": "wc2010-effectif-fernando-torres",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "wc2010-effectif-david-villa",
+      "indices": [
+        "A"
+      ],
+      "affichee": "David Villa",
+      "alias": [
+        "Villa"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

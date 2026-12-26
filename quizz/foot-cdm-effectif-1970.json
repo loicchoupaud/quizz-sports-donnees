@@ -1,0 +1,210 @@
+{
+  "id": "foot-cdm-effectif-1970",
+  "version": "ac6aa509099f",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 1970 : Brésil",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 1970 (Brésil)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc1970-effectif-ado",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Ado",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-felix",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Félix",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-leao",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Leão",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-carlos-alberto",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Carlos Alberto",
+      "alias": [
+        "Carlos Alberto Torres"
+      ]
+    },
+    {
+      "id": "wc1970-effectif-marco-antonio",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Marco Antônio",
+      "alias": [
+        "Antônio"
+      ]
+    },
+    {
+      "id": "wc1970-effectif-baldocchi",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Baldocchi",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-brito",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Brito",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-joel-camargo",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Joel Camargo",
+      "alias": [
+        "Camargo"
+      ]
+    },
+    {
+      "id": "wc1970-effectif-everaldo",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Everaldo",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-fontana",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Fontana",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-ze-maria",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Zé Maria",
+      "alias": [
+        "Maria"
+      ]
+    },
+    {
+      "id": "wc1970-effectif-paulo-cezar-caju",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Paulo Cézar Caju",
+      "alias": [
+        "Caju"
+      ]
+    },
+    {
+      "id": "wc1970-effectif-clodoaldo",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Clodoaldo",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-gerson",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Gérson",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-piazza",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Piazza",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-rivellino",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Rivellino",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-dario",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Dario",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-edu",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Edu",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-jairzinho",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Jairzinho",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-roberto-miranda",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Roberto Miranda",
+      "alias": [
+        "Miranda"
+      ]
+    },
+    {
+      "id": "wc1970-effectif-pele",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Pelé",
+      "alias": []
+    },
+    {
+      "id": "wc1970-effectif-tostao",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Tostão",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}

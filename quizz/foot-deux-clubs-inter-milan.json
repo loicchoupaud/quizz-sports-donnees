@@ -1,0 +1,678 @@
+{
+  "id": "foot-deux-clubs-inter-milan",
+  "version": "d10860911355",
+  "sport": "football",
+  "categorie": "derbys",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Inter et Milan - Ils ont joué pour les deux",
+  "type_indice": "Années : Inter, Milan",
+  "question": "Cite les joueurs passés par l’Inter et l’AC Milan (au moins un match de championnat pour chacun ; liste au 26 décembre 2026)",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia EN (infobox des joueurs)",
+    "repli": null,
+    "recoupement": "Wikipédia FR (IT ou ES sans page FR)",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "foot-deux-clubs-inter-milan-francesco-acerbi",
+      "indices": [
+        "Inter 2022-2026",
+        "Milan 2012-2013"
+      ],
+      "affichee": "Francesco Acerbi",
+      "alias": [
+        "Acerbi"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-hakan-calhanoglu",
+      "indices": [
+        "Inter depuis 2021",
+        "Milan 2017-2021"
+      ],
+      "affichee": "Hakan Çalhanoğlu",
+      "alias": [
+        "Çalhanoğlu"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-matteo-darmian",
+      "indices": [
+        "Inter 2020-2026",
+        "Milan 2006-2010"
+      ],
+      "affichee": "Matteo Darmian",
+      "alias": [
+        "Darmian"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-zlatan-ibrahimovic",
+      "indices": [
+        "Inter 2006-2009",
+        "Milan 2010-2012, 2019-2023"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-leonardo-bonucci",
+      "indices": [
+        "Inter 2005-2006",
+        "Milan 2017-2018"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-mario-balotelli",
+      "indices": [
+        "Inter 2007-2010",
+        "Milan 2013-2014, 2015-2016"
+      ],
+      "affichee": "Mario Balotelli",
+      "alias": [
+        "Balotelli"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-andrea-poli",
+      "indices": [
+        "Inter 2011-2012",
+        "Milan 2013-2017"
+      ],
+      "affichee": "Andrea Poli",
+      "alias": [
+        "Poli"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-matias-silvestre",
+      "indices": [
+        "Inter 2012-2014",
+        "Milan 2013-2014"
+      ],
+      "affichee": "Matías Silvestre",
+      "alias": [
+        "Silvestre"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-antonio-cassano",
+      "indices": [
+        "Inter 2012-2013",
+        "Milan 2011-2012"
+      ],
+      "affichee": "Antonio Cassano",
+      "alias": [
+        "Cassano"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-sulley-muntari",
+      "indices": [
+        "Inter 2008-2012",
+        "Milan 2012-2015"
+      ],
+      "affichee": "Sulley Muntari",
+      "alias": [
+        "Muntari"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-giampaolo-pazzini",
+      "indices": [
+        "Inter 2011-2012",
+        "Milan 2012-2015"
+      ],
+      "affichee": "Giampaolo Pazzini",
+      "alias": [
+        "Pazzini"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-mancini",
+      "indices": [
+        "Inter 2008-2011",
+        "Milan 2010"
+      ],
+      "affichee": "Mancini",
+      "alias": []
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-ronaldo",
+      "indices": [
+        "Inter 1997-2002",
+        "Milan 2007-2008"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-hernan-crespo",
+      "indices": [
+        "Inter 2002-2003, 2006-2009",
+        "Milan 2004-2005"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-giuseppe-favalli",
+      "indices": [
+        "Inter 2004-2006",
+        "Milan 2006-2010"
+      ],
+      "affichee": "Giuseppe Favalli",
+      "alias": [
+        "Favalli"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-patrick-vieira",
+      "indices": [
+        "Inter 2006-2010",
+        "Milan 1995-1996"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-christian-vieri",
+      "indices": [
+        "Inter 1999-2005",
+        "Milan 2005-2006"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-edgar-davids",
+      "indices": [
+        "Inter 2004-2005",
+        "Milan 1996-1997"
+      ],
+      "affichee": "Edgar Davids",
+      "alias": [
+        "Davids"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-thomas-helveg",
+      "indices": [
+        "Inter 2003-2004",
+        "Milan 1998-2003"
+      ],
+      "affichee": "Thomas Helveg",
+      "alias": [
+        "Helveg"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-francesco-coco",
+      "indices": [
+        "Inter 2002-2007",
+        "Milan 1995-2002"
+      ],
+      "affichee": "Francesco Coco",
+      "alias": [
+        "Coco"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-domenico-morfeo",
+      "indices": [
+        "Inter 2002-2003",
+        "Milan 1998-1999"
+      ],
+      "affichee": "Domenico Morfeo",
+      "alias": [
+        "Morfeo"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-clarence-seedorf",
+      "indices": [
+        "Inter 2000-2002",
+        "Milan 2002-2012"
+      ],
+      "affichee": "Clarence Seedorf",
+      "alias": [
+        "Seedorf"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-dario-simic",
+      "indices": [
+        "Inter 1999-2002",
+        "Milan 2002-2008"
+      ],
+      "affichee": "Dario Šimić",
+      "alias": [
+        "Šimić"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-cristian-brocchi",
+      "indices": [
+        "Inter 2000-2001",
+        "Milan 2001-2008"
+      ],
+      "affichee": "Cristian Brocchi",
+      "alias": [
+        "Brocchi"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-andres-guglielminpietro",
+      "indices": [
+        "Inter 2001-2004",
+        "Milan 1998-2001"
+      ],
+      "affichee": "Andrés Guglielminpietro",
+      "alias": [
+        "Guglielminpietro"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-andrea-pirlo",
+      "indices": [
+        "Inter 1998-2001",
+        "Milan 2001-2011"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-pierluigi-orlandini",
+      "indices": [
+        "Inter 1994-1996",
+        "Milan 2000"
+      ],
+      "affichee": "Pierluigi Orlandini",
+      "alias": [
+        "Orlandini"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-taribo-west",
+      "indices": [
+        "Inter 1997-1999",
+        "Milan 2000-2001"
+      ],
+      "affichee": "Taribo West",
+      "alias": [
+        "West"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-christian-panucci",
+      "indices": [
+        "Inter 1999-2001",
+        "Milan 1993-1996"
+      ],
+      "affichee": "Christian Panucci",
+      "alias": [
+        "Panucci"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-roberto-baggio",
+      "indices": [
+        "Inter 1998-2000",
+        "Milan 1995-1997"
+      ],
+      "affichee": "Roberto Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-maurizio-ganz",
+      "indices": [
+        "Inter 1995-1997",
+        "Milan 1998-2001"
+      ],
+      "affichee": "Maurizio Ganz",
+      "alias": [
+        "Ganz"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-aldo-serena",
+      "indices": [
+        "Inter 1978-1985, 1987-1991",
+        "Milan 1982-1983, 1991-1993"
+      ],
+      "affichee": "Aldo Serena",
+      "alias": [
+        "Serena"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-sergio-battistini",
+      "indices": [
+        "Inter 1990-1994",
+        "Milan 1980-1985"
+      ],
+      "affichee": "Sergio Battistini",
+      "alias": [
+        "Battistini"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-giancarlo-pasinato",
+      "indices": [
+        "Inter 1978-1982, 1983-1985",
+        "Milan 1982-1983"
+      ],
+      "affichee": "Giancarlo Pasinato",
+      "alias": [
+        "Pasinato"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-nazzareno-canuti",
+      "indices": [
+        "Inter 1974-1982",
+        "Milan 1982-1983"
+      ],
+      "affichee": "Nazzareno Canuti",
+      "alias": [
+        "Canuti"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-fulvio-collovati",
+      "indices": [
+        "Inter 1982-1986",
+        "Milan 1976-1982"
+      ],
+      "affichee": "Fulvio Collovati",
+      "alias": [
+        "Collovati"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-adelio-moro",
+      "indices": [
+        "Inter 1972-1975",
+        "Milan 1981-1982"
+      ],
+      "affichee": "Adelio Moro",
+      "alias": [
+        "Moro"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-nevio-scala",
+      "indices": [
+        "Inter 1973-1975",
+        "Milan 1965-1969, 1975-1976"
+      ],
+      "affichee": "Nevio Scala",
+      "alias": [
+        "Scala"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-aldo-bet",
+      "indices": [
+        "Inter 1967-1968",
+        "Milan 1974-1981"
+      ],
+      "affichee": "Aldo Bet",
+      "alias": [
+        "Bet"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-antonio-angelillo",
+      "indices": [
+        "Inter 1957-1961",
+        "Milan 1965-1966, 1967-1968"
+      ],
+      "affichee": "Antonio Angelillo",
+      "alias": [
+        "Angelillo"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-victor-benitez",
+      "indices": [
+        "Inter 1967-1968",
+        "Milan 1962-1963, 1964-1965"
+      ],
+      "affichee": "Víctor Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-saul-malatrasi",
+      "indices": [
+        "Inter 1964-1966",
+        "Milan 1967-1970"
+      ],
+      "affichee": "Saul Malatrasi",
+      "alias": [
+        "Malatrasi"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-lorenzo-buffon",
+      "indices": [
+        "Inter 1960-1963",
+        "Milan 1949-1959"
+      ],
+      "affichee": "Lorenzo Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-giorgio-ghezzi",
+      "indices": [
+        "Inter 1951-1958",
+        "Milan 1959-1965"
+      ],
+      "affichee": "Giorgio Ghezzi",
+      "alias": [
+        "Ghezzi"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-narciso-soldan",
+      "indices": [
+        "Inter 1949-1951",
+        "Milan 1956-1959"
+      ],
+      "affichee": "Narciso Soldan",
+      "alias": [
+        "Soldan"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-celestino-celio",
+      "indices": [
+        "Inter 1955-1956",
+        "Milan 1952-1953"
+      ],
+      "affichee": "Celestino Celio",
+      "alias": [
+        "Celio"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-lino-grava",
+      "indices": [
+        "Inter 1952-1953",
+        "Milan 1947-1949"
+      ],
+      "affichee": "Lino Grava",
+      "alias": [
+        "Grava"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-bruno-mazza",
+      "indices": [
+        "Inter 1952-1955",
+        "Milan 1942-1943"
+      ],
+      "affichee": "Bruno Mazza",
+      "alias": [
+        "Mazza"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-enrico-candiani",
+      "indices": [
+        "Inter 1937-1946",
+        "Milan 1949-1950"
+      ],
+      "affichee": "Enrico Candiani",
+      "alias": [
+        "Candiani"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-giuseppe-meazza",
+      "indices": [
+        "Inter 1927-1940, 1946-1947",
+        "Milan 1940-1942"
+      ],
+      "affichee": "Giuseppe Meazza",
+      "alias": [
+        "Meazza"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-elpidio-coppa",
+      "indices": [
+        "Inter 1932-1934",
+        "Milan 1938-1939"
+      ],
+      "affichee": "Elpidio Coppa",
+      "alias": [
+        "Coppa"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-alessandro-savelli",
+      "indices": [
+        "Inter 1927-1928",
+        "Milan 1923-1927"
+      ],
+      "affichee": "Alessandro Savelli",
+      "alias": [
+        "Savelli"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-cesare-cevenini",
+      "indices": [
+        "Inter 1919-1923, 1926-1927",
+        "Milan 1917-1918"
+      ],
+      "affichee": "Cesare Cevenini",
+      "alias": [
+        "Cevenini"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-carlo-cevenini",
+      "indices": [
+        "Inter 1920-1921",
+        "Milan 1917-1920, 1924-1927"
+      ],
+      "affichee": "Carlo Cevenini",
+      "alias": [
+        "Cevenini"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-aldo-cevenini",
+      "indices": [
+        "Inter 1912-1915, 1919-1921, 1922-1923",
+        "Milan 1909-1912"
+      ],
+      "affichee": "Aldo Cevenini",
+      "alias": [
+        "Cevenini"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-luigi-cevenini",
+      "indices": [
+        "Inter 1912-1915, 1919-1921, 1922-1927",
+        "Milan 1911-1912"
+      ],
+      "affichee": "Luigi Cevenini",
+      "alias": [
+        "Cevenini"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-mario-cevenini",
+      "indices": [
+        "Inter 1915-1916, 1919-1921",
+        "Milan 1916-1919"
+      ],
+      "affichee": "Mario Cevenini",
+      "alias": [
+        "Cevenini"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-giuseppe-rizzi",
+      "indices": [
+        "Inter 1913-1915",
+        "Milan 1904-1907, 1910-1913"
+      ],
+      "affichee": "Giuseppe Rizzi",
+      "alias": [
+        "Rizzi"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-gustavo-carrer",
+      "indices": [
+        "Inter 1912-1913",
+        "Milan 1904-1907, 1908-1912"
+      ],
+      "affichee": "Gustavo Carrer",
+      "alias": [
+        "Carrer"
+      ]
+    },
+    {
+      "id": "foot-deux-clubs-inter-milan-franco-bontadini",
+      "indices": [
+        "Inter 1911-1920",
+        "Milan 1910-1911"
+      ],
+      "affichee": "Franco Bontadini",
+      "alias": [
+        "Bontadini"
+      ]
+    }
+  ],
+  "sous_categorie": "derbys-deux-clubs"
+}

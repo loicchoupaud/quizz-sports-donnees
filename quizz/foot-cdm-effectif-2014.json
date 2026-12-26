@@ -1,0 +1,252 @@
+{
+  "id": "foot-cdm-effectif-2014",
+  "version": "c7bd75778b35",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Champions du monde 2014 : Allemagne",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs du groupe champion du monde 2014 (Allemagne)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (effectifs de la Coupe du monde)",
+    "repli": null,
+    "recoupement": "Fjelstul",
+    "date_import": "2026-12-26"
+  },
+  "reponses": [
+    {
+      "id": "wc2014-effectif-manuel-neuer",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-roman-weidenfeller",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Roman Weidenfeller",
+      "alias": [
+        "Weidenfeller"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-ron-robert-zieler",
+      "indices": [
+        "G"
+      ],
+      "affichee": "Ron-Robert Zieler",
+      "alias": [
+        "Zieler"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-jerome-boateng",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Jérôme Boateng",
+      "alias": [
+        "Boateng"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-erik-durm",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Erik Durm",
+      "alias": [
+        "Durm"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-matthias-ginter",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Matthias Ginter",
+      "alias": [
+        "Ginter"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-kevin-grosskreutz",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Kevin Großkreutz",
+      "alias": [
+        "Großkreutz"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-benedikt-howedes",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Benedikt Höwedes",
+      "alias": [
+        "Höwedes"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-mats-hummels",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-philipp-lahm",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Philipp Lahm",
+      "alias": [
+        "Lahm"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-per-mertesacker",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Per Mertesacker",
+      "alias": [
+        "Mertesacker"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-shkodran-mustafi",
+      "indices": [
+        "D"
+      ],
+      "affichee": "Shkodran Mustafi",
+      "alias": [
+        "Mustafi"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-julian-draxler",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Julian Draxler",
+      "alias": [
+        "Draxler"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-mario-gotze",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mario Götze",
+      "alias": [
+        "Götze"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-sami-khedira",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Sami Khedira",
+      "alias": [
+        "Khedira"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-christoph-kramer",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Christoph Kramer",
+      "alias": [
+        "Kramer"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-toni-kroos",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-mesut-ozil",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-bastian-schweinsteiger",
+      "indices": [
+        "M"
+      ],
+      "affichee": "Bastian Schweinsteiger",
+      "alias": [
+        "Schweinsteiger"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-miroslav-klose",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-thomas-muller",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-lukas-podolski",
+      "indices": [
+        "A"
+      ],
+      "affichee": "Lukas Podolski",
+      "alias": [
+        "Podolski"
+      ]
+    },
+    {
+      "id": "wc2014-effectif-andre-schurrle",
+      "indices": [
+        "A"
+      ],
+      "affichee": "André Schürrle",
+      "alias": [
+        "Schürrle"
+      ]
+    }
+  ],
+  "sous_categorie": "effectifs-champions"
+}
