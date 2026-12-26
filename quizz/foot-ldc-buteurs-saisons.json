@@ -1,0 +1,1214 @@
+{
+  "id": "foot-ldc-buteurs-saisons",
+  "version": "8b4a6579bc46",
+  "sport": "football",
+  "categorie": "ligue-des-champions",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Ligue des champions - Meilleur buteur de chaque saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur buteur de chaque saison de la Coupe des clubs champions puis de la Ligue des champions (ex æquo compris, tours préliminaires exclus)",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia EN (meilleurs buteurs par saison)",
+    "repli": null,
+    "recoupement": "Wikipédia FR, saison par saison",
+    "date_import": "2026-12-27"
+  },
+  "reponses": [
+    {
+      "id": "foot-ldc-buteurs-saisons-2025-kylian-mbappe",
+      "indices": [
+        "2025-26",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2024-serhou-guirassy",
+      "indices": [
+        "2024-25",
+        "GUI",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Serhou Guirassy",
+      "alias": [
+        "Guirassy"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2024-raphinha",
+      "indices": [
+        "2024-25",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Raphinha",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2023-harry-kane",
+      "indices": [
+        "2023-24",
+        "ENG",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2023-kylian-mbappe",
+      "indices": [
+        "2023-24",
+        "FRA",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2022-erling-haaland",
+      "indices": [
+        "2022-23",
+        "NOR",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2021-karim-benzema",
+      "indices": [
+        "2021-22",
+        "FRA",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2020-erling-haaland",
+      "indices": [
+        "2020-21",
+        "NOR",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2019-robert-lewandowski",
+      "indices": [
+        "2019-20",
+        "POL",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2018-lionel-messi",
+      "indices": [
+        "2018-19",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2017-cristiano-ronaldo",
+      "indices": [
+        "2017-18",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2016-cristiano-ronaldo",
+      "indices": [
+        "2016-17",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2015-cristiano-ronaldo",
+      "indices": [
+        "2015-16",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2014-neymar",
+      "indices": [
+        "2014-15",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2014-cristiano-ronaldo",
+      "indices": [
+        "2014-15",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2014-lionel-messi",
+      "indices": [
+        "2014-15",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2013-cristiano-ronaldo",
+      "indices": [
+        "2013-14",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2012-cristiano-ronaldo",
+      "indices": [
+        "2012-13",
+        "POR",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2011-lionel-messi",
+      "indices": [
+        "2011-12",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2010-lionel-messi",
+      "indices": [
+        "2010-11",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2009-lionel-messi",
+      "indices": [
+        "2009-10",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2008-lionel-messi",
+      "indices": [
+        "2008-09",
+        "ARG",
+        "FC Barcelone"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2007-cristiano-ronaldo",
+      "indices": [
+        "2007-08",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2006-kaka",
+      "indices": [
+        "2006-07",
+        "BRA",
+        "AC Milan"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2005-andriy-shevchenko",
+      "indices": [
+        "2005-06",
+        "UKR",
+        "AC Milan"
+      ],
+      "affichee": "Andriy Shevchenko",
+      "alias": [
+        "Shevchenko",
+        "Chevtchenko",
+        "Sheva"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2004-ruud-van-nistelrooy",
+      "indices": [
+        "2004-05",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2003-fernando-morientes",
+      "indices": [
+        "2003-04",
+        "ESP",
+        "AS Monaco"
+      ],
+      "affichee": "Fernando Morientes",
+      "alias": [
+        "Morientes"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2002-ruud-van-nistelrooy",
+      "indices": [
+        "2002-03",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2001-ruud-van-nistelrooy",
+      "indices": [
+        "2001-02",
+        "NED",
+        "Manchester United"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-2000-raul",
+      "indices": [
+        "2000-01",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1999-mario-jardel",
+      "indices": [
+        "1999-00",
+        "BRA",
+        "FC Porto"
+      ],
+      "affichee": "Mário Jardel",
+      "alias": [
+        "Jardel"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1999-rivaldo",
+      "indices": [
+        "1999-00",
+        "BRA",
+        "FC Barcelone"
+      ],
+      "affichee": "Rivaldo",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1999-raul",
+      "indices": [
+        "1999-00",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1998-andriy-shevchenko",
+      "indices": [
+        "1998-99",
+        "UKR",
+        "Dynamo Kiev"
+      ],
+      "affichee": "Andriy Shevchenko",
+      "alias": [
+        "Shevchenko",
+        "Chevtchenko",
+        "Sheva"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1998-dwight-yorke",
+      "indices": [
+        "1998-99",
+        "TRI",
+        "Manchester United"
+      ],
+      "affichee": "Dwight Yorke",
+      "alias": [
+        "Yorke"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1997-alessandro-del-piero",
+      "indices": [
+        "1997-98",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Alessandro Del Piero",
+      "alias": [
+        "Piero",
+        "Del Piero"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1996-milinko-pantic",
+      "indices": [
+        "1996-97",
+        "YUG",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Milinko Pantić",
+      "alias": [
+        "Pantić"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1995-jari-litmanen",
+      "indices": [
+        "1995-96",
+        "FIN",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Jari Litmanen",
+      "alias": [
+        "Litmanen"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1994-george-weah",
+      "indices": [
+        "1994-95",
+        "LBR",
+        "Paris Saint Germain"
+      ],
+      "affichee": "George Weah",
+      "alias": [
+        "Weah"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1993-ronald-koeman",
+      "indices": [
+        "1993-94",
+        "NED",
+        "FC Barcelone"
+      ],
+      "affichee": "Ronald Koeman",
+      "alias": [
+        "Koeman"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1993-wynton-rufer",
+      "indices": [
+        "1993-94",
+        "NZL",
+        "Werder Brême"
+      ],
+      "affichee": "Wynton Rufer",
+      "alias": [
+        "Rufer"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1992-romario",
+      "indices": [
+        "1992-93",
+        "BRA",
+        "PSV Eindhoven"
+      ],
+      "affichee": "Romário",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1991-sergei-yuran",
+      "indices": [
+        "1991-92",
+        "UKR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Sergei Yuran",
+      "alias": [
+        "Yuran"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1991-jean-pierre-papin",
+      "indices": [
+        "1991-92",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1990-peter-pacult",
+      "indices": [
+        "1990-91",
+        "AUT",
+        "FC Tirol Innsbruck"
+      ],
+      "affichee": "Peter Pacult",
+      "alias": [
+        "Pacult"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1990-jean-pierre-papin",
+      "indices": [
+        "1990-91",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1989-romario",
+      "indices": [
+        "1989-90",
+        "BRA",
+        "PSV Eindhoven"
+      ],
+      "affichee": "Romário",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1989-jean-pierre-papin",
+      "indices": [
+        "1989-90",
+        "FRA",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1988-marco-van-basten",
+      "indices": [
+        "1988-89",
+        "NED",
+        "AC Milan"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Basten",
+        "van Basten"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1987-gheorghe-hagi",
+      "indices": [
+        "1987-88",
+        "ROU",
+        "Steaua Bucarest"
+      ],
+      "affichee": "Gheorghe Hagi",
+      "alias": [
+        "Hagi"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1987-petar-novak",
+      "indices": [
+        "1987-88",
+        "TCH",
+        "Sparta Prague"
+      ],
+      "affichee": "Petar Novák",
+      "alias": [
+        "Novák"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1987-rene-van-der-gijp",
+      "indices": [
+        "1987-88",
+        "NED",
+        "Neuchâtel Xamax"
+      ],
+      "affichee": "René van der Gijp",
+      "alias": [
+        "Gijp",
+        "van der Gijp"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1987-rabah-madjer",
+      "indices": [
+        "1987-88",
+        "ALG",
+        "FC Porto"
+      ],
+      "affichee": "Rabah Madjer",
+      "alias": [
+        "Madjer"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1987-ally-mccoist",
+      "indices": [
+        "1987-88",
+        "SCO",
+        "Glasgow Rangers"
+      ],
+      "affichee": "Ally McCoist",
+      "alias": [
+        "McCoist"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1987-michel",
+      "indices": [
+        "1987-88",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Míchel",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1987-rui-aguas",
+      "indices": [
+        "1987-88",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Rui Águas",
+      "alias": [
+        "Águas"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1986-borislav-cvetkovic",
+      "indices": [
+        "1986-87",
+        "YUG",
+        "Étoile Rouge de Belgrade"
+      ],
+      "affichee": "Borislav Cvetković",
+      "alias": [
+        "Cvetković"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1985-torbjorn-nilsson",
+      "indices": [
+        "1985-86",
+        "SWE",
+        "IFK Göteborg"
+      ],
+      "affichee": "Torbjörn Nilsson",
+      "alias": [
+        "Nilsson"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1984-torbjorn-nilsson",
+      "indices": [
+        "1984-85",
+        "SWE",
+        "IFK Göteborg"
+      ],
+      "affichee": "Torbjörn Nilsson",
+      "alias": [
+        "Nilsson"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1984-michel-platini",
+      "indices": [
+        "1984-85",
+        "FRA",
+        "Juventus"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1983-viktor-sokol",
+      "indices": [
+        "1983-84",
+        "URS",
+        "Dinamo Minsk"
+      ],
+      "affichee": "Viktor Sokol",
+      "alias": [
+        "Sokol"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1982-paolo-rossi",
+      "indices": [
+        "1982-83",
+        "ITA",
+        "Juventus"
+      ],
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1981-dieter-hoeness",
+      "indices": [
+        "1981-82",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Dieter Hoeneß",
+      "alias": [
+        "Hoeneß"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1980-terry-mcdermott",
+      "indices": [
+        "1980-81",
+        "ENG",
+        "Liverpool FC"
+      ],
+      "affichee": "Terry McDermott",
+      "alias": [
+        "McDermott"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1980-graeme-souness",
+      "indices": [
+        "1980-81",
+        "SCO",
+        "Liverpool FC"
+      ],
+      "affichee": "Graeme Souness",
+      "alias": [
+        "Souness"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1980-karl-heinz-rummenigge",
+      "indices": [
+        "1980-81",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1979-soren-lerby",
+      "indices": [
+        "1979-80",
+        "DEN",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Søren Lerby",
+      "alias": [
+        "Lerby"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1978-claudio-sulser",
+      "indices": [
+        "1978-79",
+        "SUI",
+        "Grasshopper Club Zurich"
+      ],
+      "affichee": "Claudio Sulser",
+      "alias": [
+        "Sulser"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1977-allan-simonsen",
+      "indices": [
+        "1977-78",
+        "DEN",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Allan Simonsen",
+      "alias": [
+        "Simonsen"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1976-gerd-muller",
+      "indices": [
+        "1976-77",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1976-franco-cucinotta",
+      "indices": [
+        "1976-77",
+        "ITA",
+        "FC Zurich"
+      ],
+      "affichee": "Franco Cucinotta",
+      "alias": [
+        "Cucinotta"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1975-jupp-heynckes",
+      "indices": [
+        "1975-76",
+        "GER",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1974-gerd-muller",
+      "indices": [
+        "1974-75",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1974-eduard-markarov",
+      "indices": [
+        "1974-75",
+        "URS",
+        "Ararat Erevan"
+      ],
+      "affichee": "Eduard Markarov",
+      "alias": [
+        "Markarov"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1973-gerd-muller",
+      "indices": [
+        "1973-74",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1972-gerd-muller",
+      "indices": [
+        "1972-73",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1971-johan-cruyff",
+      "indices": [
+        "1971-72",
+        "NED",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Johan Cruyff",
+      "alias": [
+        "Cruyff"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1971-antal-dunai",
+      "indices": [
+        "1971-72",
+        "HUN",
+        "Újpest FC"
+      ],
+      "affichee": "Antal Dunai",
+      "alias": [
+        "Dunai"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1971-lou-macari",
+      "indices": [
+        "1971-72",
+        "SCO",
+        "Celtic Glasgow"
+      ],
+      "affichee": "Lou Macari",
+      "alias": [
+        "Macari"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1971-silvester-takac",
+      "indices": [
+        "1971-72",
+        "YUG",
+        "Standard de Liège"
+      ],
+      "affichee": "Silvester Takač",
+      "alias": [
+        "Takač"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1970-antonis-antoniadis",
+      "indices": [
+        "1970-71",
+        "GRE",
+        "Panathinaïkós"
+      ],
+      "affichee": "Antonis Antoniadis",
+      "alias": [
+        "Antoniadis"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1969-mick-jones",
+      "indices": [
+        "1969-70",
+        "ENG",
+        "Leeds United"
+      ],
+      "affichee": "Mick Jones",
+      "alias": [
+        "Jones"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1968-denis-law",
+      "indices": [
+        "1968-69",
+        "SCO",
+        "Manchester United"
+      ],
+      "affichee": "Denis Law",
+      "alias": [
+        "Law"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1967-eusebio",
+      "indices": [
+        "1967-68",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1966-paul-van-himst",
+      "indices": [
+        "1966-67",
+        "BEL",
+        "RSC Anderlecht"
+      ],
+      "affichee": "Paul Van Himst",
+      "alias": [
+        "Himst",
+        "Van Himst"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1965-florian-albert",
+      "indices": [
+        "1965-66",
+        "HUN",
+        "Ferencváros TC"
+      ],
+      "affichee": "Flórián Albert",
+      "alias": [
+        "Albert"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1965-eusebio",
+      "indices": [
+        "1965-66",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1964-jose-torres",
+      "indices": [
+        "1964-65",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "José Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1964-eusebio",
+      "indices": [
+        "1964-65",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1963-vladica-kovacevic",
+      "indices": [
+        "1963-64",
+        "YUG",
+        "FK Partizan Belgrade"
+      ],
+      "affichee": "Vladica Kovačević",
+      "alias": [
+        "Kovačević"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1963-sandro-mazzola",
+      "indices": [
+        "1963-64",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Sandro Mazzola",
+      "alias": [
+        "Mazzola"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1963-ferenc-puskas",
+      "indices": [
+        "1963-64",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1962-jose-altafini",
+      "indices": [
+        "1962-63",
+        "BRA",
+        "AC Milan"
+      ],
+      "affichee": "José Altafini",
+      "alias": [
+        "Altafini"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1961-heinz-strehl",
+      "indices": [
+        "1961-62",
+        "GER",
+        "1. FC Nuremberg"
+      ],
+      "affichee": "Heinz Strehl",
+      "alias": [
+        "Strehl"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1960-jose-aguas",
+      "indices": [
+        "1960-61",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "José Águas",
+      "alias": [
+        "Águas"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1959-ferenc-puskas",
+      "indices": [
+        "1959-60",
+        "HUN",
+        "Real Madrid"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1958-just-fontaine",
+      "indices": [
+        "1958-59",
+        "FRA",
+        "Stade de Reims"
+      ],
+      "affichee": "Just Fontaine",
+      "alias": [
+        "Fontaine"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1957-alfredo-di-stefano",
+      "indices": [
+        "1957-58",
+        "ESP",
+        "Real Madrid"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Stéfano",
+        "Di Stéfano"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1956-dennis-viollet",
+      "indices": [
+        "1956-57",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Dennis Viollet",
+      "alias": [
+        "Viollet"
+      ]
+    },
+    {
+      "id": "foot-ldc-buteurs-saisons-1955-milos-milutinovic",
+      "indices": [
+        "1955-56",
+        "YUG",
+        "FK Partizan Belgrade"
+      ],
+      "affichee": "Miloš Milutinović",
+      "alias": [
+        "Milutinović"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs"
+}

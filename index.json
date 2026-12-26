@@ -4552,6 +4552,16 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-europa-buteurs-saisons",
+      "version": "6fad9e3a3b37",
+      "sport": "football",
+      "categorie": "ligue-europa",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Ligue Europa - Meilleur buteur de chaque saison",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "foot-europa-finale-1998",
       "version": "8a7eb93ede0e",
       "sport": "football",
@@ -5084,6 +5094,16 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-ldc-buteurs-saisons",
+      "version": "8b4a6579bc46",
+      "sport": "football",
+      "categorie": "ligue-des-champions",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Ligue des champions - Meilleur buteur de chaque saison",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
+    },
+    {
       "id": "foot-ldc-clubs-2026-27",
       "version": "09dd638b8e7c",
       "sport": "football",
@@ -5091,6 +5111,16 @@
       "sous_categorie": "palmares",
       "titre": "Ligue des champions - Clubs de la saison en cours",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-demi-finalistes",
+      "version": "0441ca6a7928",
+      "sport": "football",
+      "categorie": "ligue-des-champions",
+      "sous_categorie": "palmares",
+      "titre": "Ligue des champions - Éliminés en demi-finale",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-ldc-entraineurs",

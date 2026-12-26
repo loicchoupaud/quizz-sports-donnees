@@ -1,0 +1,1675 @@
+{
+  "id": "foot-ldc-demi-finalistes",
+  "version": "0441ca6a7928",
+  "sport": "football",
+  "categorie": "ligue-des-champions",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "titre": "Ligue des champions - Éliminés en demi-finale",
+  "type_indice": "Pays",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite les clubs éliminés en demi-finale de la Coupe des clubs champions puis de la Ligue des champions, saison par saison (pas de demi-finales en 1991-92 et 1992-93)",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia EN (bilan des demi-finales)",
+    "repli": null,
+    "recoupement": "pages des saisons (demi-finales)",
+    "date_import": "2026-12-27"
+  },
+  "reponses": [
+    {
+      "id": "foot-ldc-demi-2026-atletico-madrid",
+      "section": "2025-26",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Atlético Madrid",
+      "alias": [
+        "Atlético",
+        "Atletico Madrid"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2026-bayern-munich",
+      "section": "2025-26",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2025-arsenal",
+      "section": "2024-25",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Arsenal",
+      "alias": [
+        "Arsenal FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2025-fc-barcelone",
+      "section": "2024-25",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2024-bayern-munich",
+      "section": "2023-24",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2024-paris-saint-germain",
+      "section": "2023-24",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2023-ac-milan",
+      "section": "2022-23",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2023-real-madrid",
+      "section": "2022-23",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2022-manchester-city",
+      "section": "2021-22",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2022-villarreal",
+      "section": "2021-22",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Villarreal",
+      "alias": [
+        "Villarreal CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2021-paris-saint-germain",
+      "section": "2020-21",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2021-real-madrid",
+      "section": "2020-21",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2020-lyon",
+      "section": "2019-20",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Lyon",
+      "alias": [
+        "Olympique Lyonnais",
+        "OL"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2020-rb-leipzig",
+      "section": "2019-20",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "RB Leipzig",
+      "alias": [
+        "Leipzig"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2019-ajax",
+      "section": "2018-19",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2019-fc-barcelone",
+      "section": "2018-19",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2018-as-rome",
+      "section": "2017-18",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "AS Rome",
+      "alias": [
+        "Roma",
+        "AS Roma"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2018-bayern-munich",
+      "section": "2017-18",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2017-as-monaco",
+      "section": "2016-17",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2017-atletico-madrid",
+      "section": "2016-17",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Atlético Madrid",
+      "alias": [
+        "Atlético",
+        "Atletico Madrid"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2016-bayern-munich",
+      "section": "2015-16",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2016-manchester-city",
+      "section": "2015-16",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester City",
+      "alias": [
+        "Man City"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2015-bayern-munich",
+      "section": "2014-15",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2015-real-madrid",
+      "section": "2014-15",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2014-bayern-munich",
+      "section": "2013-14",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2014-chelsea",
+      "section": "2013-14",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2013-fc-barcelone",
+      "section": "2012-13",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2013-real-madrid",
+      "section": "2012-13",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2012-fc-barcelone",
+      "section": "2011-12",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2012-real-madrid",
+      "section": "2011-12",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2011-real-madrid",
+      "section": "2010-11",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2011-schalke-04",
+      "section": "2010-11",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Schalke 04",
+      "alias": [
+        "Schalke",
+        "FC Schalke 04"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2010-fc-barcelone",
+      "section": "2009-10",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2010-lyon",
+      "section": "2009-10",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Lyon",
+      "alias": [
+        "Olympique Lyonnais",
+        "OL"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2009-arsenal",
+      "section": "2008-09",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Arsenal",
+      "alias": [
+        "Arsenal FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2009-chelsea",
+      "section": "2008-09",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2008-fc-barcelone",
+      "section": "2007-08",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2008-liverpool",
+      "section": "2007-08",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2007-chelsea",
+      "section": "2006-07",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2007-manchester-united",
+      "section": "2006-07",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2006-ac-milan",
+      "section": "2005-06",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2006-villarreal",
+      "section": "2005-06",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Villarreal",
+      "alias": [
+        "Villarreal CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2005-chelsea",
+      "section": "2004-05",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2005-psv-eindhoven",
+      "section": "2004-05",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "PSV Eindhoven",
+      "alias": [
+        "PSV"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2004-chelsea",
+      "section": "2003-04",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Chelsea",
+      "alias": [
+        "Chelsea FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2004-deportivo-la-corogne",
+      "section": "2003-04",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Deportivo La Corogne",
+      "alias": [
+        "Deportivo",
+        "La Corogne",
+        "Deportivo La Coruña"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2003-inter-milan",
+      "section": "2002-03",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2003-real-madrid",
+      "section": "2002-03",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2002-fc-barcelone",
+      "section": "2001-02",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2002-manchester-united",
+      "section": "2001-02",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2001-leeds-united",
+      "section": "2000-01",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Leeds United",
+      "alias": [
+        "Leeds"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2001-real-madrid",
+      "section": "2000-01",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2000-bayern-munich",
+      "section": "1999-00",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-2000-fc-barcelone",
+      "section": "1999-00",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1999-dynamo-kiev",
+      "section": "1998-99",
+      "indices": [
+        "UKR"
+      ],
+      "affichee": "Dynamo Kiev",
+      "alias": [
+        "Dynamo Kyiv"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1999-juventus",
+      "section": "1998-99",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1998-as-monaco",
+      "section": "1997-98",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1998-borussia-dortmund",
+      "section": "1997-98",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1997-ajax",
+      "section": "1996-97",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1997-manchester-united",
+      "section": "1996-97",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1996-nantes",
+      "section": "1995-96",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Nantes",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-demi-1996-panathinaikos",
+      "section": "1995-96",
+      "indices": [
+        "GRE"
+      ],
+      "affichee": "Panathinaïkos",
+      "alias": [
+        "Panathinaikos",
+        "Panathinaikos FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1995-bayern-munich",
+      "section": "1994-95",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1995-paris-saint-germain",
+      "section": "1994-95",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Paris Saint-Germain",
+      "alias": [
+        "PSG",
+        "Paris SG",
+        "Paris"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1994-as-monaco",
+      "section": "1993-94",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AS Monaco",
+      "alias": [
+        "Monaco",
+        "AS Monaco FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1994-fc-porto",
+      "section": "1993-94",
+      "indices": [
+        "POR"
+      ],
+      "affichee": "FC Porto",
+      "alias": [
+        "Porto",
+        "Futebol Clube do Porto"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1991-bayern-munich",
+      "section": "1990-91",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1991-spartak-moscou",
+      "section": "1990-91",
+      "indices": [
+        "RUS"
+      ],
+      "affichee": "Spartak Moscou",
+      "alias": [
+        "Spartak"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1990-bayern-munich",
+      "section": "1989-90",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1990-olympique-de-marseille",
+      "section": "1989-90",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Olympique de Marseille",
+      "alias": [
+        "Marseille",
+        "OM"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1989-galatasaray",
+      "section": "1988-89",
+      "indices": [
+        "TUR"
+      ],
+      "affichee": "Galatasaray",
+      "alias": [
+        "Galatasaray SK"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1989-real-madrid",
+      "section": "1988-89",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1988-fcsb",
+      "section": "1987-88",
+      "indices": [
+        "ROU"
+      ],
+      "affichee": "FCSB",
+      "alias": [
+        "Steaua Bucarest",
+        "Steaua București",
+        "Steaua"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1988-real-madrid",
+      "section": "1987-88",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1987-dynamo-kiev",
+      "section": "1986-87",
+      "indices": [
+        "UKR"
+      ],
+      "affichee": "Dynamo Kiev",
+      "alias": [
+        "Dynamo Kyiv"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1987-real-madrid",
+      "section": "1986-87",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1986-anderlecht",
+      "section": "1985-86",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Anderlecht",
+      "alias": [
+        "RSC Anderlecht"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1986-ifk-goteborg",
+      "section": "1985-86",
+      "indices": [
+        "SWE"
+      ],
+      "affichee": "IFK Göteborg",
+      "alias": [
+        "Göteborg",
+        "Gothenburg"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1985-bordeaux",
+      "section": "1984-85",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "Bordeaux",
+      "alias": [
+        "Girondins",
+        "Girondins de Bordeaux"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1985-panathinaikos",
+      "section": "1984-85",
+      "indices": [
+        "GRE"
+      ],
+      "affichee": "Panathinaïkos",
+      "alias": [
+        "Panathinaikos",
+        "Panathinaikos FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1984-dinamo-bucarest",
+      "section": "1983-84",
+      "indices": [
+        "ROU"
+      ],
+      "affichee": "Dinamo Bucarest",
+      "alias": [
+        "Dinamo"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1984-dundee-united",
+      "section": "1983-84",
+      "indices": [
+        "SCO"
+      ],
+      "affichee": "Dundee United",
+      "alias": []
+    },
+    {
+      "id": "foot-ldc-demi-1983-real-sociedad",
+      "section": "1982-83",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Sociedad",
+      "alias": [
+        "Sociedad"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1983-widzew-lodz",
+      "section": "1982-83",
+      "indices": [
+        "POL"
+      ],
+      "affichee": "Widzew Łódź",
+      "alias": [
+        "Widzew",
+        "Lodz"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1982-anderlecht",
+      "section": "1981-82",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Anderlecht",
+      "alias": [
+        "RSC Anderlecht"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1982-cska-sofia",
+      "section": "1981-82",
+      "indices": [
+        "BUL"
+      ],
+      "affichee": "CSKA Sofia",
+      "alias": [
+        "CSKA"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1981-bayern-munich",
+      "section": "1980-81",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Bayern Munich",
+      "alias": [
+        "Bayern",
+        "Bayern München",
+        "FC Bayern Munich",
+        "FC Bayern München"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1981-inter-milan",
+      "section": "1980-81",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1980-ajax",
+      "section": "1979-80",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Ajax",
+      "alias": [
+        "Ajax Amsterdam"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1980-real-madrid",
+      "section": "1979-80",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1979-austria-vienne",
+      "section": "1978-79",
+      "indices": [
+        "AUT"
+      ],
+      "affichee": "Austria Vienne",
+      "alias": [
+        "Austria Wien"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1979-cologne",
+      "section": "1978-79",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Cologne",
+      "alias": [
+        "FC Cologne",
+        "Köln"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1978-borussia-monchengladbach",
+      "section": "1977-78",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Borussia Mönchengladbach",
+      "alias": [
+        "Mönchengladbach",
+        "Gladbach",
+        "Borussia M'gladbach"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1978-juventus",
+      "section": "1977-78",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1977-dynamo-kiev",
+      "section": "1976-77",
+      "indices": [
+        "UKR"
+      ],
+      "affichee": "Dynamo Kiev",
+      "alias": [
+        "Dynamo Kyiv"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1977-fc-zurich",
+      "section": "1976-77",
+      "indices": [
+        "SUI"
+      ],
+      "affichee": "FC Zurich",
+      "alias": [
+        "Zurich"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1976-psv-eindhoven",
+      "section": "1975-76",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "PSV Eindhoven",
+      "alias": [
+        "PSV"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1976-real-madrid",
+      "section": "1975-76",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1975-as-saint-etienne",
+      "section": "1974-75",
+      "indices": [
+        "FRA"
+      ],
+      "affichee": "AS Saint-Étienne",
+      "alias": [
+        "Saint-Étienne",
+        "ASSE",
+        "Saint-Etienne"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1975-fc-barcelone",
+      "section": "1974-75",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1974-celtic",
+      "section": "1973-74",
+      "indices": [
+        "SCO"
+      ],
+      "affichee": "Celtic",
+      "alias": [
+        "Celtic Glasgow",
+        "Celtic FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1974-ujpest",
+      "section": "1973-74",
+      "indices": [
+        "HUN"
+      ],
+      "affichee": "Újpest",
+      "alias": [
+        "Ujpest Dozsa"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1973-derby-county",
+      "section": "1972-73",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Derby County",
+      "alias": [
+        "Derby"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1973-real-madrid",
+      "section": "1972-73",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1972-benfica",
+      "section": "1971-72",
+      "indices": [
+        "POR"
+      ],
+      "affichee": "Benfica",
+      "alias": [
+        "SL Benfica",
+        "Benfica Lisbonne"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1972-celtic",
+      "section": "1971-72",
+      "indices": [
+        "SCO"
+      ],
+      "affichee": "Celtic",
+      "alias": [
+        "Celtic Glasgow",
+        "Celtic FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1971-atletico-madrid",
+      "section": "1970-71",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Atlético Madrid",
+      "alias": [
+        "Atlético",
+        "Atletico Madrid"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1971-etoile-rouge-de-belgrade",
+      "section": "1970-71",
+      "indices": [
+        "SRB"
+      ],
+      "affichee": "Étoile rouge de Belgrade",
+      "alias": [
+        "Étoile rouge Belgrade",
+        "Crvena Zvezda",
+        "Red Star Belgrade"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1970-leeds-united",
+      "section": "1969-70",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Leeds United",
+      "alias": [
+        "Leeds"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1970-legia-varsovie",
+      "section": "1969-70",
+      "indices": [
+        "POL"
+      ],
+      "affichee": "Legia Varsovie",
+      "alias": [
+        "Legia"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1969-manchester-united",
+      "section": "1968-69",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1969-spartak-trnava",
+      "section": "1968-69",
+      "indices": [
+        "SVK"
+      ],
+      "affichee": "Spartak Trnava",
+      "alias": [
+        "Trnava"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1968-juventus",
+      "section": "1967-68",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "Juventus",
+      "alias": [
+        "Juve",
+        "Juventus Turin",
+        "Juventus FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1968-real-madrid",
+      "section": "1967-68",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Real Madrid",
+      "alias": [
+        "Real Madrid CF"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1967-cska-sofia",
+      "section": "1966-67",
+      "indices": [
+        "BUL"
+      ],
+      "affichee": "CSKA Sofia",
+      "alias": [
+        "CSKA"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1967-dukla-prague",
+      "section": "1966-67",
+      "indices": [
+        "CZE"
+      ],
+      "affichee": "Dukla Prague",
+      "alias": [
+        "Dukla"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1966-inter-milan",
+      "section": "1965-66",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "Inter Milan",
+      "alias": [
+        "Inter",
+        "Internazionale",
+        "FC Internazionale Milano"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1966-manchester-united",
+      "section": "1965-66",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1965-gyori-eto",
+      "section": "1964-65",
+      "indices": [
+        "HUN"
+      ],
+      "affichee": "Győri ETO",
+      "alias": [
+        "Gyor",
+        "Győr"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1965-liverpool",
+      "section": "1964-65",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Liverpool",
+      "alias": [
+        "Liverpool FC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1964-borussia-dortmund",
+      "section": "1963-64",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Borussia Dortmund",
+      "alias": [
+        "Dortmund",
+        "BVB"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1964-fc-zurich",
+      "section": "1963-64",
+      "indices": [
+        "SUI"
+      ],
+      "affichee": "FC Zurich",
+      "alias": [
+        "Zurich"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1963-dundee-fc",
+      "section": "1962-63",
+      "indices": [
+        "SCO"
+      ],
+      "affichee": "Dundee FC",
+      "alias": [
+        "Dundee"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1963-feyenoord",
+      "section": "1962-63",
+      "indices": [
+        "NED"
+      ],
+      "affichee": "Feyenoord",
+      "alias": [
+        "Feyenoord Rotterdam"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1962-standard-de-liege",
+      "section": "1961-62",
+      "indices": [
+        "BEL"
+      ],
+      "affichee": "Standard de Liège",
+      "alias": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1962-tottenham",
+      "section": "1961-62",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Tottenham",
+      "alias": [
+        "Tottenham Hotspur",
+        "Spurs"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1961-hambourg-sv",
+      "section": "1960-61",
+      "indices": [
+        "GER"
+      ],
+      "affichee": "Hambourg SV",
+      "alias": [
+        "Hambourg",
+        "Hamburg",
+        "Hamburger SV",
+        "HSV"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1961-rapid-vienne",
+      "section": "1960-61",
+      "indices": [
+        "AUT"
+      ],
+      "affichee": "Rapid Vienne",
+      "alias": [
+        "Rapid Wien",
+        "Rapid"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1960-fc-barcelone",
+      "section": "1959-60",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "FC Barcelone",
+      "alias": [
+        "Barcelone",
+        "Barça",
+        "FC Barcelona",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1960-rangers",
+      "section": "1959-60",
+      "indices": [
+        "SCO"
+      ],
+      "affichee": "Rangers",
+      "alias": [
+        "Glasgow Rangers",
+        "Rangers F.C."
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1959-atletico-madrid",
+      "section": "1958-59",
+      "indices": [
+        "ESP"
+      ],
+      "affichee": "Atlético Madrid",
+      "alias": [
+        "Atlético",
+        "Atletico Madrid"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1959-young-boys",
+      "section": "1958-59",
+      "indices": [
+        "SUI"
+      ],
+      "affichee": "Young Boys",
+      "alias": [
+        "Young Boys Berne",
+        "BSC Young Boys"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1958-manchester-united",
+      "section": "1957-58",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1958-vasas-budapest",
+      "section": "1957-58",
+      "indices": [
+        "HUN"
+      ],
+      "affichee": "Vasas Budapest",
+      "alias": [
+        "Vasas"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1957-etoile-rouge-de-belgrade",
+      "section": "1956-57",
+      "indices": [
+        "SRB"
+      ],
+      "affichee": "Étoile rouge de Belgrade",
+      "alias": [
+        "Étoile rouge Belgrade",
+        "Crvena Zvezda",
+        "Red Star Belgrade"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1957-manchester-united",
+      "section": "1956-57",
+      "indices": [
+        "ENG"
+      ],
+      "affichee": "Manchester United",
+      "alias": [
+        "Man United",
+        "Man Utd",
+        "Manchester Utd"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1956-ac-milan",
+      "section": "1955-56",
+      "indices": [
+        "ITA"
+      ],
+      "affichee": "AC Milan",
+      "alias": [
+        "Milan AC"
+      ]
+    },
+    {
+      "id": "foot-ldc-demi-1956-hibernian",
+      "section": "1955-56",
+      "indices": [
+        "SCO"
+      ],
+      "affichee": "Hibernian",
+      "alias": [
+        "Hibs"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

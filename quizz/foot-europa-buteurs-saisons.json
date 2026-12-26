@@ -1,0 +1,982 @@
+{
+  "id": "foot-europa-buteurs-saisons",
+  "version": "6fad9e3a3b37",
+  "sport": "football",
+  "categorie": "ligue-europa",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Ligue Europa - Meilleur buteur de chaque saison",
+  "type_indice": "Saison, pays, club",
+  "jusqu_a_edition": "2025-26",
+  "question": "Cite le meilleur buteur de chaque saison de la Coupe UEFA puis de la Ligue Europa (ex æquo compris, tours préliminaires exclus)",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia EN (meilleurs buteurs par saison)",
+    "repli": null,
+    "recoupement": "Wikipédia FR, saison par saison",
+    "date_import": "2026-12-27"
+  },
+  "reponses": [
+    {
+      "id": "foot-europa-buteurs-saisons-2025-igor-jesus",
+      "indices": [
+        "2025-26",
+        "BRA",
+        "Nottingham Forest"
+      ],
+      "affichee": "Igor Jesus",
+      "alias": [
+        "Jesus"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2025-petar-stanic",
+      "indices": [
+        "2025-26",
+        "SRB",
+        "PFK Ludogorets Razgrad"
+      ],
+      "affichee": "Petar Stanić",
+      "alias": [
+        "Stanić"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2024-kasper-hogh",
+      "indices": [
+        "2024-25",
+        "DEN",
+        "FK Bodø/Glimt"
+      ],
+      "affichee": "Kasper Høgh",
+      "alias": [
+        "Høgh"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2024-ayoub-el-kaabi",
+      "indices": [
+        "2024-25",
+        "MAR",
+        "Olympiakós"
+      ],
+      "affichee": "Ayoub El Kaabi",
+      "alias": [
+        "Kaabi",
+        "El Kaabi"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2024-bruno-fernandes",
+      "indices": [
+        "2024-25",
+        "POR",
+        "Manchester United"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2023-pierre-emerick-aubameyang",
+      "indices": [
+        "2023-24",
+        "GAB",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2022-victor-boniface",
+      "indices": [
+        "2022-23",
+        "NGA",
+        "Royale Union SG"
+      ],
+      "affichee": "Victor Boniface",
+      "alias": [
+        "Boniface"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2022-marcus-rashford",
+      "indices": [
+        "2022-23",
+        "ENG",
+        "Manchester United"
+      ],
+      "affichee": "Marcus Rashford",
+      "alias": [
+        "Rashford"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2021-james-tavernier",
+      "indices": [
+        "2021-22",
+        "ENG",
+        "Glasgow Rangers"
+      ],
+      "affichee": "James Tavernier",
+      "alias": [
+        "Tavernier"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2020-yusuf-yazici",
+      "indices": [
+        "2020-21",
+        "TUR",
+        "LOSC Lille"
+      ],
+      "affichee": "Yusuf Yazıcı",
+      "alias": [
+        "Yazıcı"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2020-borja-mayoral",
+      "indices": [
+        "2020-21",
+        "ESP",
+        "AS Rome"
+      ],
+      "affichee": "Borja Mayoral",
+      "alias": [
+        "Mayoral"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2020-pizzi",
+      "indices": [
+        "2020-21",
+        "POR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Pizzi",
+      "alias": []
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2020-gerard-moreno",
+      "indices": [
+        "2020-21",
+        "ESP",
+        "Villarreal CF"
+      ],
+      "affichee": "Gerard Moreno",
+      "alias": [
+        "Moreno"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2019-bruno-fernandes",
+      "indices": [
+        "2019-20",
+        "POR",
+        "Sporting Portugal"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2018-olivier-giroud",
+      "indices": [
+        "2018-19",
+        "FRA",
+        "Chelsea FC"
+      ],
+      "affichee": "Olivier Giroud",
+      "alias": [
+        "Giroud"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2017-aritz-aduriz",
+      "indices": [
+        "2017-18",
+        "ESP",
+        "Athletic Club"
+      ],
+      "affichee": "Aritz Aduriz",
+      "alias": [
+        "Aduriz"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2017-ciro-immobile",
+      "indices": [
+        "2017-18",
+        "ITA",
+        "SS Lazio"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2016-edin-dzeko",
+      "indices": [
+        "2016-17",
+        "BIH",
+        "AS Rome"
+      ],
+      "affichee": "Edin Džeko",
+      "alias": [
+        "Džeko"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2016-giuliano-de-paula",
+      "indices": [
+        "2016-17",
+        "BRA",
+        "Zénith Saint-Pétersbourg"
+      ],
+      "affichee": "Giuliano de Paula",
+      "alias": [
+        "Paula",
+        "de Paula"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2015-aritz-aduriz",
+      "indices": [
+        "2015-16",
+        "ESP",
+        "Athletic Club"
+      ],
+      "affichee": "Aritz Aduriz",
+      "alias": [
+        "Aduriz"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2014-alan",
+      "indices": [
+        "2014-15",
+        "BRA",
+        "Red Bull Salzbourg"
+      ],
+      "affichee": "Alan",
+      "alias": []
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2014-romelu-lukaku",
+      "indices": [
+        "2014-15",
+        "BEL",
+        "Everton FC"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2013-jonathan-soriano",
+      "indices": [
+        "2013-14",
+        "ESP",
+        "Red Bull Salzbourg"
+      ],
+      "affichee": "Jonathan Soriano",
+      "alias": [
+        "Soriano"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2012-libor-kozak",
+      "indices": [
+        "2012-13",
+        "CZE",
+        "SS Lazio"
+      ],
+      "affichee": "Libor Kozák",
+      "alias": [
+        "Kozák"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2011-radamel-falcao",
+      "indices": [
+        "2011-12",
+        "COL",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2010-radamel-falcao",
+      "indices": [
+        "2010-11",
+        "COL",
+        "FC Porto"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2009-claudio-pizarro",
+      "indices": [
+        "2009-10",
+        "PER",
+        "Werder Brême"
+      ],
+      "affichee": "Claudio Pizarro",
+      "alias": [
+        "Pizarro"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2009-oscar-cardozo",
+      "indices": [
+        "2009-10",
+        "PAR",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Óscar Cardozo",
+      "alias": [
+        "Cardozo"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2008-vagner-love",
+      "indices": [
+        "2008-09",
+        "BRA",
+        "CSKA Moscou"
+      ],
+      "affichee": "Vágner Love",
+      "alias": [
+        "Love"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2007-pavel-pogrebnyak",
+      "indices": [
+        "2007-08",
+        "RUS",
+        "Zénith Saint-Pétersbourg"
+      ],
+      "affichee": "Pavel Pogrebnyak",
+      "alias": [
+        "Pogrebnyak",
+        "Pogrebniak"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2007-luca-toni",
+      "indices": [
+        "2007-08",
+        "ITA",
+        "Bayern Munich"
+      ],
+      "affichee": "Luca Toni",
+      "alias": [
+        "Toni"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2006-walter-pandiani",
+      "indices": [
+        "2006-07",
+        "URU",
+        "Espanyol Barcelone"
+      ],
+      "affichee": "Walter Pandiani",
+      "alias": [
+        "Pandiani"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2005-matias-emilio-delgado",
+      "indices": [
+        "2005-06",
+        "ARG",
+        "FC Bâle"
+      ],
+      "affichee": "Matías Emilio Delgado",
+      "alias": [
+        "Delgado"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2004-alan-shearer",
+      "indices": [
+        "2004-05",
+        "ENG",
+        "Newcastle United"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2003-sonny-anderson",
+      "indices": [
+        "2003-04",
+        "BRA",
+        "Villarreal CF"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2002-derlei",
+      "indices": [
+        "2002-03",
+        "BRA",
+        "FC Porto"
+      ],
+      "affichee": "Derlei",
+      "alias": []
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2001-pierre-van-hooijdonk",
+      "indices": [
+        "2001-02",
+        "NED",
+        "Feyenoord Rotterdam"
+      ],
+      "affichee": "Pierre van Hooijdonk",
+      "alias": [
+        "Hooijdonk",
+        "van Hooijdonk"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2000-marcin-kuzba",
+      "indices": [
+        "2000-01",
+        "POL",
+        "FC Lausanne-Sport"
+      ],
+      "affichee": "Marcin Kuźba",
+      "alias": [
+        "Kuźba"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2000-goran-drulic",
+      "indices": [
+        "2000-01",
+        "YUG",
+        "Étoile rouge de Belgrade"
+      ],
+      "affichee": "Goran Drulić",
+      "alias": [
+        "Drulić"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2000-javi-moreno",
+      "indices": [
+        "2000-01",
+        "ESP",
+        "Deportivo Alavés"
+      ],
+      "affichee": "Javi Moreno",
+      "alias": [
+        "Moreno"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-2000-demis-nikolaidis",
+      "indices": [
+        "2000-01",
+        "GRE",
+        "AEK Athènes"
+      ],
+      "affichee": "Demis Nikolaidis",
+      "alias": [
+        "Nikolaidis"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1999-darko-kovacevic",
+      "indices": [
+        "1999-00",
+        "YUG",
+        "Juventus"
+      ],
+      "affichee": "Darko Kovačević",
+      "alias": [
+        "Kovačević"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1998-enrico-chiesa",
+      "indices": [
+        "1998-99",
+        "ITA",
+        "Parme FC"
+      ],
+      "affichee": "Enrico Chiesa",
+      "alias": [
+        "Chiesa"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1998-darko-kovacevic",
+      "indices": [
+        "1998-99",
+        "YUG",
+        "Real Sociedad"
+      ],
+      "affichee": "Darko Kovačević",
+      "alias": [
+        "Kovačević"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1997-stephane-guivarc-h",
+      "indices": [
+        "1997-98",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Stéphane Guivarc'h",
+      "alias": [
+        "Guivarc'h"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1996-maurizio-ganz",
+      "indices": [
+        "1996-97",
+        "ITA",
+        "Inter Milan"
+      ],
+      "affichee": "Maurizio Ganz",
+      "alias": [
+        "Ganz"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1995-jurgen-klinsmann",
+      "indices": [
+        "1995-96",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1994-ulf-kirsten",
+      "indices": [
+        "1994-95",
+        "GER",
+        "Bayer Leverkusen"
+      ],
+      "affichee": "Ulf Kirsten",
+      "alias": [
+        "Kirsten"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1993-dennis-bergkamp",
+      "indices": [
+        "1993-94",
+        "NED",
+        "Inter Milan"
+      ],
+      "affichee": "Dennis Bergkamp",
+      "alias": [
+        "Bergkamp"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1992-gerald-baticle",
+      "indices": [
+        "1992-93",
+        "FRA",
+        "AJ Auxerre"
+      ],
+      "affichee": "Gérald Baticle",
+      "alias": [
+        "Baticle"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1991-dean-saunders",
+      "indices": [
+        "1991-92",
+        "WAL",
+        "Liverpool FC"
+      ],
+      "affichee": "Dean Saunders",
+      "alias": [
+        "Saunders"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1990-rudi-voller",
+      "indices": [
+        "1990-91",
+        "GER",
+        "AS Rome"
+      ],
+      "affichee": "Rudi Völler",
+      "alias": [
+        "Völler"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1989-karl-heinz-riedle",
+      "indices": [
+        "1989-90",
+        "GER",
+        "Werder Brême"
+      ],
+      "affichee": "Karl-Heinz Riedle",
+      "alias": [
+        "Riedle"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1989-falko-gotz",
+      "indices": [
+        "1989-90",
+        "GER",
+        "FC Cologne"
+      ],
+      "affichee": "Falko Götz",
+      "alias": [
+        "Götz"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1988-torsten-gutschow",
+      "indices": [
+        "1988-89",
+        "GER",
+        "Dynamo Dresde"
+      ],
+      "affichee": "Torsten Gütschow",
+      "alias": [
+        "Gütschow"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1987-kalman-kovacs",
+      "indices": [
+        "1987-88",
+        "HUN",
+        "Budapest Honvéd"
+      ],
+      "affichee": "Kálmán Kovács",
+      "alias": [
+        "Kovács"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1987-kenneth-brylle",
+      "indices": [
+        "1987-88",
+        "DEN",
+        "Club Bruges"
+      ],
+      "affichee": "Kenneth Brylle",
+      "alias": [
+        "Brylle",
+        "Larsen"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1987-dimitris-saravakos",
+      "indices": [
+        "1987-88",
+        "GRE",
+        "Panathinaïkós"
+      ],
+      "affichee": "Dimitris Saravakos",
+      "alias": [
+        "Saravakos"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1986-jari-rantanen",
+      "indices": [
+        "1986-87",
+        "FIN",
+        "IFK Göteborg"
+      ],
+      "affichee": "Jari Rantanen",
+      "alias": [
+        "Rantanen"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1986-peter-houtman",
+      "indices": [
+        "1986-87",
+        "NED",
+        "FC Groningue"
+      ],
+      "affichee": "Peter Houtman",
+      "alias": [
+        "Houtman"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1986-paulinho-cascavel",
+      "indices": [
+        "1986-87",
+        "BRA",
+        "Vitória Guimarães"
+      ],
+      "affichee": "Paulinho Cascavel",
+      "alias": [
+        "Cascavel"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1985-klaus-allofs",
+      "indices": [
+        "1985-86",
+        "GER",
+        "FC Cologne"
+      ],
+      "affichee": "Klaus Allofs",
+      "alias": [
+        "Allofs"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1984-jozsef-szabo",
+      "indices": [
+        "1984-85",
+        "HUN",
+        "Videoton SC"
+      ],
+      "affichee": "József Szabó",
+      "alias": [
+        "Szabó"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1984-edin-bahtic",
+      "indices": [
+        "1984-85",
+        "YUG",
+        "FK Željezničar Sarajevo"
+      ],
+      "affichee": "Edin Bahtić",
+      "alias": [
+        "Bahtić"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1983-tibor-nyilasi",
+      "indices": [
+        "1983-84",
+        "HUN",
+        "Austria Vienne"
+      ],
+      "affichee": "Tibor Nyilasi",
+      "alias": [
+        "Nyilasi"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1982-zoran-filipovic",
+      "indices": [
+        "1982-83",
+        "YUG",
+        "Benfica Lisbonne"
+      ],
+      "affichee": "Zoran Filipović",
+      "alias": [
+        "Filipović"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1981-torbjorn-nilsson",
+      "indices": [
+        "1981-82",
+        "SWE",
+        "IFK Göteborg"
+      ],
+      "affichee": "Torbjörn Nilsson",
+      "alias": [
+        "Nilsson"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1980-john-wark",
+      "indices": [
+        "1980-81",
+        "SCO",
+        "Ipswich Town"
+      ],
+      "affichee": "John Wark",
+      "alias": [
+        "Wark"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1979-dieter-hoeness",
+      "indices": [
+        "1979-80",
+        "GER",
+        "Bayern Munich"
+      ],
+      "affichee": "Dieter Hoeneß",
+      "alias": [
+        "Hoeneß"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1979-harald-nickel",
+      "indices": [
+        "1979-80",
+        "GER",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Harald Nickel",
+      "alias": [
+        "Nickel"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1978-allan-simonsen",
+      "indices": [
+        "1978-79",
+        "DEN",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Allan Simonsen",
+      "alias": [
+        "Simonsen"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1977-gerrie-deijkers",
+      "indices": [
+        "1977-78",
+        "NED",
+        "PSV Eindhoven"
+      ],
+      "affichee": "Gerrie Deijkers",
+      "alias": [
+        "Deijkers"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1977-raimondo-ponte",
+      "indices": [
+        "1977-78",
+        "SUI",
+        "Grasshopper Club Zurich"
+      ],
+      "affichee": "Raimondo Ponte",
+      "alias": [
+        "Ponte"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1976-stan-bowles",
+      "indices": [
+        "1976-77",
+        "ENG",
+        "Queens Park Rangers"
+      ],
+      "affichee": "Stan Bowles",
+      "alias": [
+        "Bowles"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1975-ruud-geels",
+      "indices": [
+        "1975-76",
+        "NED",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Ruud Geels",
+      "alias": [
+        "Geels"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1974-jupp-heynckes",
+      "indices": [
+        "1974-75",
+        "GER",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1973-lex-schoenmaker",
+      "indices": [
+        "1973-74",
+        "NED",
+        "Feyenoord Rotterdam"
+      ],
+      "affichee": "Lex Schoenmaker",
+      "alias": [
+        "Schoenmaker"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1972-jan-jeuring",
+      "indices": [
+        "1972-73",
+        "NED",
+        "FC Twente"
+      ],
+      "affichee": "Jan Jeuring",
+      "alias": [
+        "Jeuring"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1972-jupp-heynckes",
+      "indices": [
+        "1972-73",
+        "GER",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "foot-europa-buteurs-saisons-1971-ludwig-brundl",
+      "indices": [
+        "1971-72",
+        "GER",
+        "Eintracht Brunswick"
+      ],
+      "affichee": "Ludwig Bründl",
+      "alias": [
+        "Bründl"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs"
+}
