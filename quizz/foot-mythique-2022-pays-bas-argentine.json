@@ -1,0 +1,391 @@
+{
+  "id": "foot-mythique-2022-pays-bas-argentine",
+  "version": "cf36af920165",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "sous_categorie": "matchs-mythiques",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Coupe du monde 2022 : Argentine - Pays-Bas",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Argentine et des Pays-Bas qui ont joué le quart de finale de la Coupe du monde 2022",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Fjelstul (effectifs et compositions)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (feuille de match), joueur par joueur",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "wc2022f-ARG-23",
+      "indices": [
+        "G"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Emiliano Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-8",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Marcos Acuña",
+      "alias": [
+        "Acuña"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-25",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Lisandro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-26",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nahuel Molina",
+      "alias": [
+        "Molina"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-19",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nicolás Otamendi",
+      "alias": [
+        "Otamendi"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-13",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Cristian Romero",
+      "alias": [
+        "Romero"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-20",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Alexis Mac Allister",
+      "alias": [
+        "Allister",
+        "Mac Allister"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-24",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-7",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Rodrigo De Paul",
+      "alias": [
+        "Paul",
+        "De Paul"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Julián Alvarez",
+      "alias": [
+        "Alvarez"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-10",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Gonzalo Montiel",
+      "alias": [
+        "Montiel"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Germán Pezzella",
+      "alias": [
+        "Pezzella"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Nicolás Tagliafico",
+      "alias": [
+        "Tagliafico"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-5",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Leandro Paredes",
+      "alias": [
+        "Paredes"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-11",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "wc2022f-ARG-22",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Lautaro Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-23",
+      "indices": [
+        "G"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Andries Noppert",
+      "alias": [
+        "Noppert"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Nathan Aké",
+      "alias": [
+        "Aké"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Jurriën Timber",
+      "alias": [
+        "Timber"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-17",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Daley Blind",
+      "alias": [
+        "Blind"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-22",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Denzel Dumfries",
+      "alias": [
+        "Dumfries"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Cody Gakpo",
+      "alias": [
+        "Gakpo"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-21",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Frenkie de Jong",
+      "alias": [
+        "Jong",
+        "de Jong"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-15",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Marten de Roon",
+      "alias": [
+        "Roon",
+        "de Roon"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Steven Bergwijn",
+      "alias": [
+        "Bergwijn"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-10",
+      "indices": [
+        "A"
+      ],
+      "section": "Pays-Bas · Titulaires",
+      "affichee": "Memphis Depay",
+      "alias": [
+        "Depay"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-11",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Remplaçants",
+      "affichee": "Steven Berghuis",
+      "alias": [
+        "Berghuis"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-20",
+      "indices": [
+        "M"
+      ],
+      "section": "Pays-Bas · Remplaçants",
+      "affichee": "Teun Koopmeiners",
+      "alias": [
+        "Koopmeiners"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Pays-Bas · Remplaçants",
+      "affichee": "Luuk de Jong",
+      "alias": [
+        "Jong",
+        "de Jong"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-12",
+      "indices": [
+        "A"
+      ],
+      "section": "Pays-Bas · Remplaçants",
+      "affichee": "Noa Lang",
+      "alias": [
+        "Lang"
+      ]
+    },
+    {
+      "id": "wc2022f-NED-19",
+      "indices": [
+        "A"
+      ],
+      "section": "Pays-Bas · Remplaçants",
+      "affichee": "Wout Weghorst",
+      "alias": [
+        "Weghorst"
+      ]
+    }
+  ]
+}

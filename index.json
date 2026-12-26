@@ -23,6 +23,10 @@
               "nom": "Compositions des finales"
             },
             {
+              "id": "matchs-mythiques",
+              "nom": "Matchs mythiques"
+            },
+            {
               "id": "effectifs-champions",
               "nom": "Effectifs champions"
             }
@@ -151,6 +155,10 @@
             {
               "id": "joueurs-buteurs",
               "nom": "Joueurs et entraîneurs"
+            },
+            {
+              "id": "matchs-mythiques",
+              "nom": "Matchs mythiques"
             },
             {
               "id": "compositions-finales-ldc",
@@ -5876,6 +5884,116 @@
       "sous_categorie": "trophees",
       "titre": "Liga - Trophée Zamora (meilleur gardien)",
       "duree_secondes": 900
+    },
+    {
+      "id": "foot-mythique-1970-italie-allemagne",
+      "version": "a8b741bd47fc",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 1970 : Allemagne de l'Ouest - Italie",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-1982-allemagne-france",
+      "version": "94faff007008",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 1982 : Allemagne de l'Ouest - France",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-1982-italie-bresil",
+      "version": "15e51a1a20b9",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 1982 : Brésil - Italie",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-1986-argentine-angleterre",
+      "version": "22cb9ac0983e",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 1986 : Angleterre - Argentine",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-1998-france-croatie",
+      "version": "c1bed8c9383b",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 1998 : Croatie - France",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-2006-bresil-france",
+      "version": "e9f1c087c366",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 2006 : Brésil - France",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-2010-uruguay-ghana",
+      "version": "612e2bcd467d",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 2010 : Ghana - Uruguay",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-2014-bresil-allemagne",
+      "version": "bdd8015f1b50",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 2014 : Allemagne - Brésil",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-2017-barcelone-psg",
+      "version": "4a8819c6f2f7",
+      "sport": "football",
+      "categorie": "ligue-des-champions",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "La remontada 2017 : FC Barcelone - Paris Saint-Germain",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-2018-france-argentine",
+      "version": "a0c688ede6e0",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 2018 : Argentine - France",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-mythique-2022-pays-bas-argentine",
+      "version": "cf36af920165",
+      "sport": "football",
+      "categorie": "coupe-du-monde",
+      "sous_categorie": "matchs-mythiques",
+      "titre": "Coupe du monde 2022 : Argentine - Pays-Bas",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-pl-apparitions-50",

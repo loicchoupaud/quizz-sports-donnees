@@ -1,0 +1,307 @@
+{
+  "id": "foot-mythique-2014-bresil-allemagne",
+  "version": "bdd8015f1b50",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "sous_categorie": "matchs-mythiques",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Coupe du monde 2014 : Allemagne - Brésil",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Allemagne et du Brésil qui ont joué la demi-finale de la Coupe du monde 2014",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Fjelstul (effectifs et compositions)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (feuille de match), joueur par joueur",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "wc2014f-GER-1",
+      "indices": [
+        "G"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-20",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Jérôme Boateng",
+      "alias": [
+        "Boateng"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Benedikt Höwedes",
+      "alias": [
+        "Höwedes"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-5",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-16",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Philipp Lahm",
+      "alias": [
+        "Lahm"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-6",
+      "indices": [
+        "M"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Sami Khedira",
+      "alias": [
+        "Khedira"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-18",
+      "indices": [
+        "M"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-7",
+      "indices": [
+        "M"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Bastian Schweinsteiger",
+      "alias": [
+        "Schweinsteiger"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-11",
+      "indices": [
+        "A"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-13",
+      "indices": [
+        "A"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-8",
+      "indices": [
+        "A"
+      ],
+      "section": "Allemagne · Titulaires",
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-17",
+      "indices": [
+        "D"
+      ],
+      "section": "Allemagne · Remplaçants",
+      "affichee": "Per Mertesacker",
+      "alias": [
+        "Mertesacker"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-14",
+      "indices": [
+        "M"
+      ],
+      "section": "Allemagne · Remplaçants",
+      "affichee": "Julian Draxler",
+      "alias": [
+        "Draxler"
+      ]
+    },
+    {
+      "id": "wc2014f-GER-9",
+      "indices": [
+        "M"
+      ],
+      "section": "Allemagne · Remplaçants",
+      "affichee": "André Schürrle",
+      "alias": [
+        "Schürrle"
+      ]
+    },
+    {
+      "id": "wc2014f-BRA-12",
+      "indices": [
+        "G"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Júlio César",
+      "alias": [
+        "César"
+      ]
+    },
+    {
+      "id": "wc2014f-BRA-13",
+      "indices": [
+        "D"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Dante",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-4",
+      "indices": [
+        "D"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "David Luiz",
+      "alias": [
+        "Luiz"
+      ]
+    },
+    {
+      "id": "wc2014f-BRA-23",
+      "indices": [
+        "D"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Maicon",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Marcelo",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-5",
+      "indices": [
+        "M"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Fernandinho",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-17",
+      "indices": [
+        "M"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Luiz Gustavo",
+      "alias": [
+        "Gustavo"
+      ]
+    },
+    {
+      "id": "wc2014f-BRA-11",
+      "indices": [
+        "M"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Oscar",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-20",
+      "indices": [
+        "A"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Bernard",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-9",
+      "indices": [
+        "A"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Fred",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-7",
+      "indices": [
+        "A"
+      ],
+      "section": "Brésil · Titulaires",
+      "affichee": "Hulk",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-8",
+      "indices": [
+        "M"
+      ],
+      "section": "Brésil · Remplaçants",
+      "affichee": "Paulinho",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-16",
+      "indices": [
+        "M"
+      ],
+      "section": "Brésil · Remplaçants",
+      "affichee": "Ramires",
+      "alias": []
+    },
+    {
+      "id": "wc2014f-BRA-19",
+      "indices": [
+        "M"
+      ],
+      "section": "Brésil · Remplaçants",
+      "affichee": "Willian",
+      "alias": []
+    }
+  ]
+}

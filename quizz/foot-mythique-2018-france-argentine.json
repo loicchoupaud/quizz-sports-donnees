@@ -1,0 +1,330 @@
+{
+  "id": "foot-mythique-2018-france-argentine",
+  "version": "a0c688ede6e0",
+  "sport": "football",
+  "categorie": "coupe-du-monde",
+  "sous_categorie": "matchs-mythiques",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "titre": "Coupe du monde 2018 : Argentine - France",
+  "type_indice": "Poste (G, D, M, A)",
+  "question": "Cite les joueurs de l'Argentine et de la France qui ont joué le huitième de finale de la Coupe du monde 2018",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Fjelstul (effectifs et compositions)",
+    "repli": null,
+    "recoupement": "Wikipédia EN (feuille de match), joueur par joueur",
+    "date_import": "2026-12-13"
+  },
+  "reponses": [
+    {
+      "id": "wc2018f-ARG-12",
+      "indices": [
+        "G"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Franco Armani",
+      "alias": [
+        "Armani"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-2",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Gabriel Mercado",
+      "alias": [
+        "Mercado"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-17",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nicolás Otamendi",
+      "alias": [
+        "Otamendi"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-16",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Marcos Rojo",
+      "alias": [
+        "Rojo"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-3",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Nicolás Tagliafico",
+      "alias": [
+        "Tagliafico"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-7",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Éver Banega",
+      "alias": [
+        "Banega"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-14",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Javier Mascherano",
+      "alias": [
+        "Mascherano"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-15",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Enzo Pérez",
+      "alias": [
+        "Pérez"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-11",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-10",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-22",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Titulaires",
+      "affichee": "Cristian Pavón",
+      "alias": [
+        "Pavón"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-6",
+      "indices": [
+        "D"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Federico Fazio",
+      "alias": [
+        "Fazio"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-13",
+      "indices": [
+        "M"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Maximiliano Meza",
+      "alias": [
+        "Meza"
+      ]
+    },
+    {
+      "id": "wc2018f-ARG-19",
+      "indices": [
+        "A"
+      ],
+      "section": "Argentine · Remplaçants",
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-1",
+      "indices": [
+        "G"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-21",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Lucas Hernandez",
+      "alias": [
+        "Hernandez"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-2",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Benjamin Pavard",
+      "alias": [
+        "Pavard"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-5",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Samuel Umtiti",
+      "alias": [
+        "Umtiti"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-4",
+      "indices": [
+        "D"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Raphaël Varane",
+      "alias": [
+        "Varane"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-7",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-13",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "N'Golo Kanté",
+      "alias": [
+        "Kanté"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-6",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-9",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Olivier Giroud",
+      "alias": [
+        "Giroud"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-14",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Blaise Matuidi",
+      "alias": [
+        "Matuidi"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-10",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Titulaires",
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-12",
+      "indices": [
+        "M"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Corentin Tolisso",
+      "alias": [
+        "Tolisso"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-18",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Nabil Fekir",
+      "alias": [
+        "Fekir"
+      ]
+    },
+    {
+      "id": "wc2018f-FRA-20",
+      "indices": [
+        "A"
+      ],
+      "section": "France · Remplaçants",
+      "affichee": "Florian Thauvin",
+      "alias": [
+        "Thauvin"
+      ]
+    }
+  ]
+}
