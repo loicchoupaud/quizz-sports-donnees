@@ -1,18 +1,18 @@
 {
-  "version": "3869fd1ee5de",
+  "version": "d1b9369f8172",
   "sport": "tennis",
   "type": "fixe",
   "tolerance_fautes": 0,
   "personnes": true,
   "id": "tennis-pays-russie-500",
   "categorie": "pays",
-  "titre": "Russie - Vainqueurs en ATP 500",
+  "titre": "Russie - Vainqueurs en ATP 500 et WTA 500",
   "type_indice": "Titres",
-  "question": "Cite les joueurs russes qui ont gagné un tournoi ATP 500 en simple depuis 2009",
+  "question": "Cite les joueurs et joueuses russes qui ont gagné un ATP 500 ou un WTA 500 (« Premier » jusqu’en 2020) en simple depuis 2009",
   "jusqu_a_edition": "2026",
   "duree_secondes": 300,
   "source": {
-    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "nom": "Wikipédia (pages des tournois et des saisons, Wikipédia FR)",
     "repli": null,
     "date_import": "2026-12-21"
   },
@@ -25,7 +25,8 @@
       "affichee": "Andrey Rublev",
       "alias": [
         "Rublev"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-russie-500-daniil-medvedev",
@@ -35,7 +36,8 @@
       "affichee": "Daniil Medvedev",
       "alias": [
         "Medvedev"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-russie-500-aslan-karatsev",
@@ -45,7 +47,8 @@
       "affichee": "Aslan Karatsev",
       "alias": [
         "Karatsev"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-russie-500-mikhail-youzhny",
@@ -55,7 +58,8 @@
       "affichee": "Mikhail Youzhny",
       "alias": [
         "Youzhny"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-russie-500-nikolay-davydenko",
@@ -65,7 +69,151 @@
       "affichee": "Nikolay Davydenko",
       "alias": [
         "Davydenko"
-      ]
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-russie-500-daria-kasatkina",
+      "indices": [
+        "6 titres"
+      ],
+      "affichee": "Daria Kasatkina",
+      "alias": [
+        "Kasatkina"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-svetlana-kuznetsova",
+      "indices": [
+        "5 titres"
+      ],
+      "affichee": "Svetlana Kuznetsova",
+      "alias": [
+        "Kuznetsova"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-maria-sharapova",
+      "indices": [
+        "4 titres"
+      ],
+      "affichee": "Maria Sharapova",
+      "alias": [
+        "Sharapova"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-diana-shnaider",
+      "indices": [
+        "3 titres"
+      ],
+      "affichee": "Diana Shnaider",
+      "alias": [
+        "Shnaider"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-elena-dementieva",
+      "indices": [
+        "3 titres"
+      ],
+      "affichee": "Elena Dementieva",
+      "alias": [
+        "Dementieva"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-anastasia-pavlyuchenkova",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Anastasia Pavlyuchenkova",
+      "alias": [
+        "Pavlyuchenkova"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-liudmila-samsonova",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Liudmila Samsonova",
+      "alias": [
+        "Samsonova"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-mirra-andreeva",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Mirra Andreeva",
+      "alias": [
+        "Andreeva"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-veronika-kudermetova",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Veronika Kudermetova",
+      "alias": [
+        "Kudermetova"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-ekaterina-alexandrova",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Ekaterina Alexandrova",
+      "alias": [
+        "Alexandrova"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-ekaterina-makarova",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Ekaterina Makarova",
+      "alias": [
+        "Makarova"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-elena-vesnina",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Elena Vesnina",
+      "alias": [
+        "Vesnina"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-russie-500-vera-zvonareva",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Vera Zvonareva",
+      "alias": [
+        "Zvonareva"
+      ],
+      "section": "Dames"
     }
   ],
   "sous_categorie": "tennis-russie"

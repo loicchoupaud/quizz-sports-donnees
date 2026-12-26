@@ -1,18 +1,18 @@
 {
-  "version": "6a06850dd913",
+  "version": "71ed2c907f7e",
   "sport": "tennis",
   "type": "fixe",
   "tolerance_fautes": 0,
   "personnes": true,
   "id": "tennis-pays-etats-unis-500",
   "categorie": "pays",
-  "titre": "États-Unis - Vainqueurs en ATP 500",
+  "titre": "États-Unis - Vainqueurs en ATP 500 et WTA 500",
   "type_indice": "Titres",
-  "question": "Cite les joueurs américains qui ont gagné un tournoi ATP 500 en simple depuis 2009",
+  "question": "Cite les joueurs et joueuses américains qui ont gagné un ATP 500 ou un WTA 500 (« Premier » jusqu’en 2020) en simple depuis 2009",
   "jusqu_a_edition": "2026",
   "duree_secondes": 300,
   "source": {
-    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "nom": "Wikipédia (pages des tournois et des saisons, Wikipédia FR)",
     "repli": null,
     "date_import": "2026-12-21"
   },
@@ -25,7 +25,8 @@
       "affichee": "Ben Shelton",
       "alias": [
         "Shelton"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-etats-unis-500-andy-roddick",
@@ -35,7 +36,8 @@
       "affichee": "Andy Roddick",
       "alias": [
         "Roddick"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-etats-unis-500-sam-querrey",
@@ -45,7 +47,8 @@
       "affichee": "Sam Querrey",
       "alias": [
         "Querrey"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-etats-unis-500-taylor-fritz",
@@ -55,7 +58,8 @@
       "affichee": "Taylor Fritz",
       "alias": [
         "Fritz"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-etats-unis-500-frances-tiafoe",
@@ -65,7 +69,8 @@
       "affichee": "Frances Tiafoe",
       "alias": [
         "Tiafoe"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-etats-unis-500-sebastian-korda",
@@ -75,7 +80,8 @@
       "affichee": "Sebastian Korda",
       "alias": [
         "Korda"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-etats-unis-500-tommy-paul",
@@ -85,7 +91,107 @@
       "affichee": "Tommy Paul",
       "alias": [
         "Paul"
-      ]
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-madison-keys",
+      "indices": [
+        "7 titres"
+      ],
+      "affichee": "Madison Keys",
+      "alias": [
+        "Keys"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-serena-williams",
+      "indices": [
+        "7 titres"
+      ],
+      "affichee": "Serena Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-jessica-pegula",
+      "indices": [
+        "4 titres"
+      ],
+      "affichee": "Jessica Pegula",
+      "alias": [
+        "Pegula"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-danielle-collins",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Danielle Collins",
+      "alias": [
+        "Collins"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-emma-navarro",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Emma Navarro",
+      "alias": [
+        "Navarro"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-iva-jovic",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Iva Jovic",
+      "alias": [
+        "Jovic"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-coco-gauff",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Coco Gauff",
+      "alias": [
+        "Gauff"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-sloane-stephens",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Sloane Stephens",
+      "alias": [
+        "Stephens"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-etats-unis-500-venus-williams",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Venus Williams",
+      "alias": [
+        "Williams"
+      ],
+      "section": "Dames"
     }
   ],
   "sous_categorie": "tennis-etats-unis"

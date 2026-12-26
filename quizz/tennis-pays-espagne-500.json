@@ -1,18 +1,18 @@
 {
-  "version": "9225c8c1fd7e",
+  "version": "9664a8abcd92",
   "sport": "tennis",
   "type": "fixe",
   "tolerance_fautes": 0,
   "personnes": true,
   "id": "tennis-pays-espagne-500",
   "categorie": "pays",
-  "titre": "Espagne - Vainqueurs en ATP 500",
+  "titre": "Espagne - Vainqueurs en ATP 500 et WTA 500",
   "type_indice": "Titres",
-  "question": "Cite les joueurs espagnols qui ont gagné un tournoi ATP 500 en simple depuis 2009",
+  "question": "Cite les joueurs et joueuses espagnols qui ont gagné un ATP 500 ou un WTA 500 (« Premier » jusqu’en 2020) en simple depuis 2009",
   "jusqu_a_edition": "2026",
   "duree_secondes": 300,
   "source": {
-    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "nom": "Wikipédia (pages des tournois et des saisons, Wikipédia FR)",
     "repli": null,
     "date_import": "2026-12-21"
   },
@@ -25,7 +25,8 @@
       "affichee": "Rafael Nadal",
       "alias": [
         "Nadal"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-espagne-500-carlos-alcaraz",
@@ -35,7 +36,8 @@
       "affichee": "Carlos Alcaraz",
       "alias": [
         "Alcaraz"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-espagne-500-david-ferrer",
@@ -45,7 +47,8 @@
       "affichee": "David Ferrer",
       "alias": [
         "Ferrer"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-espagne-500-feliciano-lopez",
@@ -55,7 +58,8 @@
       "affichee": "Feliciano López",
       "alias": [
         "López"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-espagne-500-fernando-verdasco",
@@ -65,7 +69,8 @@
       "affichee": "Fernando Verdasco",
       "alias": [
         "Verdasco"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-espagne-500-marcel-granollers",
@@ -75,7 +80,8 @@
       "affichee": "Marcel Granollers",
       "alias": [
         "Granollers"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-espagne-500-nicolas-almagro",
@@ -85,7 +91,8 @@
       "affichee": "Nicolás Almagro",
       "alias": [
         "Almagro"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-espagne-500-pablo-carreno-busta",
@@ -97,7 +104,8 @@
         "Carreño",
         "Busta",
         "Carreño Busta"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-espagne-500-roberto-bautista-agut",
@@ -107,7 +115,41 @@
       "affichee": "Roberto Bautista-Agut",
       "alias": [
         "Bautista-Agut"
-      ]
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-espagne-500-paula-badosa",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Paula Badosa",
+      "alias": [
+        "Badosa"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-espagne-500-cristina-bucsa",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Cristina Bucșa",
+      "alias": [
+        "Bucșa"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-espagne-500-garbine-muguruza",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Garbiñe Muguruza",
+      "alias": [
+        "Muguruza"
+      ],
+      "section": "Dames"
     }
   ],
   "sous_categorie": "tennis-espagne"

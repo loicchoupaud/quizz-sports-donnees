@@ -1,0 +1,78 @@
+{
+  "version": "b9b6168d02a7",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-australie-500",
+  "categorie": "pays",
+  "titre": "Australie - Vainqueurs en ATP 500 et WTA 500",
+  "type_indice": "Titres",
+  "question": "Cite les joueurs et joueuses australiens qui ont gagné un ATP 500 ou un WTA 500 (« Premier » jusqu’en 2020) en simple depuis 2009",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois et des saisons, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-australie-500-alex-de-minaur",
+      "indices": [
+        "4 titres"
+      ],
+      "affichee": "Alex de Minaur",
+      "alias": [
+        "Minaur",
+        "de Minaur"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-australie-500-nick-kyrgios",
+      "indices": [
+        "4 titres"
+      ],
+      "affichee": "Nick Kyrgios",
+      "alias": [
+        "Kyrgios"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-australie-500-ashleigh-barty",
+      "indices": [
+        "5 titres"
+      ],
+      "affichee": "Ashleigh Barty",
+      "alias": [
+        "Barty"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-australie-500-samantha-stosur",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Samantha Stosur",
+      "alias": [
+        "Stosur"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-australie-500-daria-gavrilova",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Daria Gavrilova",
+      "alias": [
+        "Gavrilova"
+      ],
+      "section": "Dames"
+    }
+  ],
+  "sous_categorie": "tennis-australie"
+}

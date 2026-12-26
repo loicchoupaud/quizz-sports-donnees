@@ -1,18 +1,18 @@
 {
-  "version": "d8a3b96fabec",
+  "version": "6657780d1a93",
   "sport": "tennis",
   "type": "fixe",
   "tolerance_fautes": 0,
   "personnes": true,
   "id": "tennis-pays-france-500",
   "categorie": "pays",
-  "titre": "France - Vainqueurs en ATP 500",
+  "titre": "France - Vainqueurs en ATP 500 et WTA 500",
   "type_indice": "Titres",
-  "question": "Cite les joueurs français qui ont gagné un tournoi ATP 500 en simple depuis 2009",
+  "question": "Cite les joueurs et joueuses français qui ont gagné un ATP 500 ou un WTA 500 (« Premier » jusqu’en 2020) en simple depuis 2009",
   "jusqu_a_edition": "2026",
   "duree_secondes": 300,
   "source": {
-    "nom": "Wikipédia (pages des tournois, Wikipédia FR)",
+    "nom": "Wikipédia (pages des tournois et des saisons, Wikipédia FR)",
     "repli": null,
     "date_import": "2026-12-21"
   },
@@ -25,7 +25,8 @@
       "affichee": "Arthur Fils",
       "alias": [
         "Fils"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-france-500-gael-monfils",
@@ -35,7 +36,8 @@
       "affichee": "Gaël Monfils",
       "alias": [
         "Monfils"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-france-500-jo-wilfried-tsonga",
@@ -45,7 +47,8 @@
       "affichee": "Jo-Wilfried Tsonga",
       "alias": [
         "Tsonga"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-france-500-ugo-humbert",
@@ -55,7 +58,8 @@
       "affichee": "Ugo Humbert",
       "alias": [
         "Humbert"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-france-500-gilles-simon",
@@ -65,7 +69,8 @@
       "affichee": "Gilles Simon",
       "alias": [
         "Simon"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-france-500-giovanni-mpetshi-perricard",
@@ -75,7 +80,8 @@
       "affichee": "Giovanni Mpetshi Perricard",
       "alias": [
         "Perricard"
-      ]
+      ],
+      "section": "Messieurs"
     },
     {
       "id": "tennis-pays-france-500-lucas-pouille",
@@ -85,7 +91,52 @@
       "affichee": "Lucas Pouille",
       "alias": [
         "Pouille"
-      ]
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-france-500-marion-bartoli",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Marion Bartoli",
+      "alias": [
+        "Bartoli"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-500-amelie-mauresmo",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Amélie Mauresmo",
+      "alias": [
+        "Mauresmo"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-500-diane-parry",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Diane Parry",
+      "alias": [
+        "Parry"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-france-500-kristina-mladenovic",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Kristina Mladenovic",
+      "alias": [
+        "Mladenovic"
+      ],
+      "section": "Dames"
     }
   ],
   "sous_categorie": "tennis-france"

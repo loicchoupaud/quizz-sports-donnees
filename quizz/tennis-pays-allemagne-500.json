@@ -1,0 +1,121 @@
+{
+  "version": "ec99a625243b",
+  "sport": "tennis",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "id": "tennis-pays-allemagne-500",
+  "categorie": "pays",
+  "titre": "Allemagne - Vainqueurs en ATP 500 et WTA 500",
+  "type_indice": "Titres",
+  "question": "Cite les joueurs et joueuses allemands qui ont gagné un ATP 500 ou un WTA 500 (« Premier » jusqu’en 2020) en simple depuis 2009",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia (pages des tournois et des saisons, Wikipédia FR)",
+    "repli": null,
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "tennis-pays-allemagne-500-alexander-zverev",
+      "indices": [
+        "6 titres"
+      ],
+      "affichee": "Alexander Zverev",
+      "alias": [
+        "Zverev"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-allemagne-500-florian-mayer",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Florian Mayer",
+      "alias": [
+        "Mayer"
+      ],
+      "section": "Messieurs"
+    },
+    {
+      "id": "tennis-pays-allemagne-500-angelique-kerber",
+      "indices": [
+        "7 titres"
+      ],
+      "affichee": "Angelique Kerber",
+      "alias": [
+        "Kerber"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-500-andrea-petkovic",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Andrea Petkovic",
+      "alias": [
+        "Petkovic"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-500-julia-gorges",
+      "indices": [
+        "2 titres"
+      ],
+      "affichee": "Julia Görges",
+      "alias": [
+        "Görges"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-500-laura-siegemund",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Laura Siegemund",
+      "alias": [
+        "Siegemund"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-500-mona-barthel",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Mona Barthel",
+      "alias": [
+        "Barthel"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-500-sabine-lisicki",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Sabine Lisicki",
+      "alias": [
+        "Lisicki"
+      ],
+      "section": "Dames"
+    },
+    {
+      "id": "tennis-pays-allemagne-500-tatjana-maria",
+      "indices": [
+        "1 titre"
+      ],
+      "affichee": "Tatjana Maria",
+      "alias": [
+        "Maria"
+      ],
+      "section": "Dames"
+    }
+  ],
+  "sous_categorie": "tennis-allemagne"
+}
