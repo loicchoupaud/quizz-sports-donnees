@@ -1,0 +1,101 @@
+{
+  "version": "9f4932c5b0e0",
+  "sport": "football",
+  "categorie": "foot-feminin",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-jo-f-vainqueurs",
+  "titre": "Jeux olympiques (femmes) - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les pays médaillés d’or du football féminin aux Jeux olympiques, édition par édition",
+  "jusqu_a_edition": "2024",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR (année par année)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "fjo1996",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "fjo2000",
+      "indices": [
+        "2000"
+      ],
+      "affichee": "Norvège",
+      "alias": []
+    },
+    {
+      "id": "fjo2004",
+      "indices": [
+        "2004"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "fjo2008",
+      "indices": [
+        "2008"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "fjo2012",
+      "indices": [
+        "2012"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "fjo2016",
+      "indices": [
+        "2016"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "fjo2020",
+      "indices": [
+        "2020"
+      ],
+      "affichee": "Canada",
+      "alias": []
+    },
+    {
+      "id": "fjo2024",
+      "indices": [
+        "2024"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    }
+  ],
+  "sous_categorie": "palmares"
+}

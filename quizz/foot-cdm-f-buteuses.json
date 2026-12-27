@@ -1,0 +1,129 @@
+{
+  "version": "59b67e17cd22",
+  "sport": "football",
+  "categorie": "foot-feminin",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-cdm-f-buteuses",
+  "titre": "Coupe du monde féminine - Meilleures buteuses",
+  "type_indice": "Pays, buts",
+  "question": "Cite les 10 meilleures buteuses de l’histoire de la Coupe du monde féminine",
+  "jusqu_a_edition": "2023",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR, base Fjelstul (1991-2019)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "fcdmbut0",
+      "indices": [
+        "Brésil",
+        "17 buts"
+      ],
+      "affichee": "Marta",
+      "alias": []
+    },
+    {
+      "id": "fcdmbut1",
+      "indices": [
+        "Allemagne",
+        "14 buts"
+      ],
+      "affichee": "Birgit Prinz",
+      "alias": [
+        "Prinz"
+      ]
+    },
+    {
+      "id": "fcdmbut2",
+      "indices": [
+        "États-Unis",
+        "14 buts"
+      ],
+      "affichee": "Abby Wambach",
+      "alias": [
+        "Wambach"
+      ]
+    },
+    {
+      "id": "fcdmbut3",
+      "indices": [
+        "États-Unis",
+        "12 buts"
+      ],
+      "affichee": "Michelle Akers",
+      "alias": [
+        "Akers"
+      ]
+    },
+    {
+      "id": "fcdmbut4",
+      "indices": [
+        "Brésil",
+        "11 buts"
+      ],
+      "affichee": "Cristiane",
+      "alias": []
+    },
+    {
+      "id": "fcdmbut5",
+      "indices": [
+        "Chine",
+        "11 buts"
+      ],
+      "affichee": "Sun Wen",
+      "alias": [
+        "Wen"
+      ]
+    },
+    {
+      "id": "fcdmbut6",
+      "indices": [
+        "Allemagne",
+        "11 buts"
+      ],
+      "affichee": "Bettina Wiegmann",
+      "alias": [
+        "Wiegmann"
+      ]
+    },
+    {
+      "id": "fcdmbut7",
+      "indices": [
+        "Canada",
+        "10 buts"
+      ],
+      "affichee": "Christine Sinclair",
+      "alias": [
+        "Sinclair"
+      ]
+    },
+    {
+      "id": "fcdmbut8",
+      "indices": [
+        "Norvège",
+        "10 buts"
+      ],
+      "affichee": "Ann Kristin Aarønes",
+      "alias": [
+        "Aarønes"
+      ]
+    },
+    {
+      "id": "fcdmbut9",
+      "indices": [
+        "États-Unis",
+        "10 buts"
+      ],
+      "affichee": "Carli Lloyd",
+      "alias": [
+        "Lloyd"
+      ]
+    }
+  ],
+  "sous_categorie": "joueurs-buteurs",
+  "personnes": true
+}

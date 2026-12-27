@@ -1,0 +1,143 @@
+{
+  "version": "11bd2ff16086",
+  "sport": "football",
+  "categorie": "foot-feminin",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-euro-f-vainqueurs",
+  "titre": "Euro féminin - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les pays vainqueurs de l’Euro féminin, édition par édition",
+  "jusqu_a_edition": "2025",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR (année par année)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "feuro1984",
+      "indices": [
+        "1984"
+      ],
+      "affichee": "Suède",
+      "alias": []
+    },
+    {
+      "id": "feuro1987",
+      "indices": [
+        "1987"
+      ],
+      "affichee": "Norvège",
+      "alias": []
+    },
+    {
+      "id": "feuro1989",
+      "indices": [
+        "1989"
+      ],
+      "affichee": "Allemagne de l'Ouest",
+      "alias": [
+        "République fédérale allemande",
+        "Allemagne de l’Ouest",
+        "Allemagne fédérale",
+        "Ouest-Allemand",
+        "République fédérale d’Allemagne",
+        "RFA"
+      ]
+    },
+    {
+      "id": "feuro1991",
+      "indices": [
+        "1991"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "feuro1993",
+      "indices": [
+        "1993"
+      ],
+      "affichee": "Norvège",
+      "alias": []
+    },
+    {
+      "id": "feuro1995",
+      "indices": [
+        "1995"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "feuro1997",
+      "indices": [
+        "1997"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "feuro2001",
+      "indices": [
+        "2001"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "feuro2005",
+      "indices": [
+        "2005"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "feuro2009",
+      "indices": [
+        "2009"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "feuro2013",
+      "indices": [
+        "2013"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "feuro2017",
+      "indices": [
+        "2017"
+      ],
+      "affichee": "Pays-Bas",
+      "alias": [
+        "Hollande"
+      ]
+    },
+    {
+      "id": "feuro2022",
+      "indices": [
+        "2022"
+      ],
+      "affichee": "Angleterre",
+      "alias": []
+    },
+    {
+      "id": "feuro2025",
+      "indices": [
+        "2025"
+      ],
+      "affichee": "Angleterre",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "palmares"
+}

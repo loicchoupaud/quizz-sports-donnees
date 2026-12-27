@@ -1,0 +1,106 @@
+{
+  "version": "a5469dc6a73d",
+  "sport": "football",
+  "categorie": "foot-feminin",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "id": "foot-cdm-f-vainqueurs",
+  "titre": "Coupe du monde féminine - Vainqueur de chaque édition",
+  "type_indice": "Année",
+  "question": "Cite les pays vainqueurs de la Coupe du monde féminine, édition par édition",
+  "jusqu_a_edition": "2023",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN",
+    "repli": null,
+    "recoupement": "Wikipédia FR (année par année)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "fcdm1991",
+      "indices": [
+        "1991"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "fcdm1995",
+      "indices": [
+        "1995"
+      ],
+      "affichee": "Norvège",
+      "alias": []
+    },
+    {
+      "id": "fcdm1999",
+      "indices": [
+        "1999"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "fcdm2003",
+      "indices": [
+        "2003"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "fcdm2007",
+      "indices": [
+        "2007"
+      ],
+      "affichee": "Allemagne",
+      "alias": []
+    },
+    {
+      "id": "fcdm2011",
+      "indices": [
+        "2011"
+      ],
+      "affichee": "Japon",
+      "alias": []
+    },
+    {
+      "id": "fcdm2015",
+      "indices": [
+        "2015"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "fcdm2019",
+      "indices": [
+        "2019"
+      ],
+      "affichee": "États-Unis",
+      "alias": [
+        "USA",
+        "Etats-Unis d'Amérique"
+      ]
+    },
+    {
+      "id": "fcdm2023",
+      "indices": [
+        "2023"
+      ],
+      "affichee": "Espagne",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "palmares"
+}

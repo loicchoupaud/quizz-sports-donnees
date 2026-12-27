@@ -285,6 +285,21 @@
           ]
         },
         {
+          "id": "foot-feminin",
+          "nom": "Foot féminin",
+          "sous_titre": "Coupe du monde, Euro, Ligue des champions, JO",
+          "sous_categories": [
+            {
+              "id": "palmares",
+              "nom": "Palmarès"
+            },
+            {
+              "id": "joueurs-buteurs",
+              "nom": "Buteuses"
+            }
+          ]
+        },
+        {
           "id": "clubs",
           "nom": "Clubs",
           "sous_titre": "Joueurs les plus capés et meilleurs buteurs, par pays",
@@ -3567,6 +3582,26 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "foot-cdm-f-buteuses",
+      "version": "59b67e17cd22",
+      "sport": "football",
+      "categorie": "foot-feminin",
+      "sous_categorie": "joueurs-buteurs",
+      "titre": "Coupe du monde féminine - Meilleures buteuses",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-cdm-f-vainqueurs",
+      "version": "a5469dc6a73d",
+      "sport": "football",
+      "categorie": "foot-feminin",
+      "sous_categorie": "palmares",
+      "titre": "Coupe du monde féminine - Vainqueur de chaque édition",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-27"
+    },
+    {
       "id": "foot-cdm-finale-1930",
       "version": "6043c3a28ae0",
       "sport": "football",
@@ -4713,6 +4748,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "foot-euro-f-vainqueurs",
+      "version": "11bd2ff16086",
+      "sport": "football",
+      "categorie": "foot-feminin",
+      "sous_categorie": "palmares",
+      "titre": "Euro féminin - Vainqueur de chaque édition",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-27"
+    },
+    {
       "id": "foot-euro-finale-1960",
       "version": "b857ea4d8d48",
       "sport": "football",
@@ -5268,6 +5313,16 @@
       "ajoute": "2026-12-27"
     },
     {
+      "id": "foot-jo-f-vainqueurs",
+      "version": "9f4932c5b0e0",
+      "sport": "football",
+      "categorie": "foot-feminin",
+      "sous_categorie": "palmares",
+      "titre": "Jeux olympiques (femmes) - Vainqueur de chaque édition",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-27"
+    },
+    {
       "id": "foot-kopa-classes-2018-2029",
       "version": "18901bb99eea",
       "sport": "football",
@@ -5511,6 +5566,16 @@
       "sous_categorie": "joueurs-buteurs",
       "titre": "Ligue des champions - Entraîneurs vainqueurs",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-ldc-f-vainqueurs",
+      "version": "22b5491f849a",
+      "sport": "football",
+      "categorie": "foot-feminin",
+      "sous_categorie": "palmares",
+      "titre": "Ligue des champions féminine - Vainqueur de chaque édition",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-27"
     },
     {
       "id": "foot-ldc-finale-1956",
