@@ -447,7 +447,7 @@
           "sous_categories": [
             {
               "id": "transferts-records",
-              "nom": "Records"
+              "nom": "Records et décennies"
             }
           ]
         },
@@ -2970,6 +2970,36 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "foot-allemagne-buteurs-cdm",
+      "version": "e83b420c61f6",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-allemagne",
+      "titre": "Allemagne - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 1200,
+      "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-angleterre-buteurs-cdm",
+      "version": "afc8ae34dca1",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-angleterre",
+      "titre": "Angleterre - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-argentine-buteurs-cdm",
+      "version": "2cd2714e39f0",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-argentine",
+      "titre": "Argentine - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-27"
+    },
+    {
       "id": "foot-ballon-dor-classes-1956-1969",
       "version": "2de3d0f8483f",
       "sport": "football",
@@ -3121,6 +3151,26 @@
       "sous_categorie": "ballon-dor",
       "titre": "Ballon d’or - Tous les vainqueurs",
       "duree_secondes": 600
+    },
+    {
+      "id": "foot-belgique-buteurs-cdm",
+      "version": "e89025781da3",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-belgique",
+      "titre": "Belgique - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-bresil-buteurs-cdm",
+      "version": "7529adbe8358",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-bresil",
+      "titre": "Brésil - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 1200,
+      "ajoute": "2026-12-27"
     },
     {
       "id": "foot-bundesliga-apparitions-50",
@@ -4404,6 +4454,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "foot-espagne-buteurs-cdm",
+      "version": "063b37f75f5d",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-espagne",
+      "titre": "Espagne - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-27"
+    },
+    {
       "id": "foot-euro-2024-buteurs",
       "version": "b836f94062b4",
       "sport": "football",
@@ -4913,6 +4973,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "foot-france-buteurs-cdm",
+      "version": "38cc3ebba10a",
+      "sport": "football",
+      "categorie": "france",
+      "sous_categorie": "equipe-de-france",
+      "titre": "France - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-27"
+    },
+    {
       "id": "foot-france-selectionneurs",
       "version": "78a0ddc5dadf",
       "sport": "football",
@@ -4956,6 +5026,16 @@
       "sous_categorie": "trophee-gerd-muller",
       "titre": "Trophée Gerd Müller - Tous les vainqueurs",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-italie-buteurs-cdm",
+      "version": "2542c04b1914",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-italie",
+      "titre": "Italie - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 900,
+      "ajoute": "2026-12-27"
     },
     {
       "id": "foot-kopa-classes-2018-2029",
@@ -6107,6 +6187,16 @@
       "ajoute": "2026-12-26"
     },
     {
+      "id": "foot-pays-bas-buteurs-cdm",
+      "version": "f539db52f042",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-pays-bas",
+      "titre": "Pays-Bas - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-27"
+    },
+    {
       "id": "foot-pl-apparitions-50",
       "version": "45765f69597f",
       "sport": "football",
@@ -6276,6 +6366,16 @@
       "sous_categorie": "palmares",
       "titre": "Premier League - Palmarès par club depuis 1888-89",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-portugal-buteurs-cdm",
+      "version": "e3e3e733bba9",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-portugal",
+      "titre": "Portugal - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-27"
     },
     {
       "id": "foot-sel-allemagne-buteurs",
@@ -6632,6 +6732,36 @@
       "duree_secondes": 300
     },
     {
+      "id": "foot-transferts-annees-2000",
+      "version": "01191d24000f",
+      "sport": "football",
+      "categorie": "transferts",
+      "sous_categorie": "transferts-records",
+      "titre": "Transferts les plus chers des années 2000 (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-transferts-annees-2010",
+      "version": "4064d3a62a37",
+      "sport": "football",
+      "categorie": "transferts",
+      "sous_categorie": "transferts-records",
+      "titre": "Transferts les plus chers des années 2010 (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-transferts-annees-2020",
+      "version": "8902ad8fb14b",
+      "sport": "football",
+      "categorie": "transferts",
+      "sous_categorie": "transferts-records",
+      "titre": "Transferts les plus chers des années 2020 (top 20)",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-27"
+    },
+    {
       "id": "foot-transferts-chers",
       "version": "736d9d3ef892",
       "sport": "football",
@@ -6650,6 +6780,16 @@
       "titre": "Records du monde des transferts depuis 1975",
       "duree_secondes": 300,
       "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-uruguay-buteurs-cdm",
+      "version": "4c98d480d80d",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-uruguay",
+      "titre": "Uruguay - Tous les buteurs en Coupe du monde",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-27"
     },
     {
       "id": "foot-yachine-classes-2019-2029",
