@@ -1,0 +1,299 @@
+{
+  "version": "4b8754d201be",
+  "sport": "football",
+  "categorie": "transferts",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "source": {
+    "nom": "Wikipédia EN (transferts les plus chers)",
+    "repli": null,
+    "recoupement": "Wikipédia IT (joueur et année)",
+    "date_import": "2026-12-21"
+  },
+  "id": "foot-transferts-records",
+  "type": "fixe",
+  "titre": "Records du monde des transferts depuis 1975",
+  "type_indice": "Année, montant, clubs",
+  "question": "Cite les joueurs qui ont battu le record du monde du montant d’un transfert, de 1975 à aujourd’hui (montants en livres sterling)",
+  "duree_secondes": 300,
+  "reponses": [
+    {
+      "id": "record-1975-giuseppe-savoldi",
+      "indices": [
+        "1975",
+        "1,2 M£",
+        "Bologne → Naples"
+      ],
+      "affichee": "Giuseppe Savoldi",
+      "alias": [
+        "Savoldi"
+      ]
+    },
+    {
+      "id": "record-1976-paolo-rossi",
+      "indices": [
+        "1976",
+        "1,75 M£",
+        "Juventus → Vicence"
+      ],
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "record-1982-diego-maradona",
+      "indices": [
+        "1982",
+        "3 M£",
+        "Boca Juniors → Barcelone"
+      ],
+      "affichee": "Diego Maradona",
+      "alias": [
+        "Maradona"
+      ]
+    },
+    {
+      "id": "record-1984-diego-maradona",
+      "indices": [
+        "1984",
+        "5 M£",
+        "Barcelone → Naples"
+      ],
+      "affichee": "Diego Maradona",
+      "alias": [
+        "Maradona"
+      ]
+    },
+    {
+      "id": "record-1987-ruud-gullit",
+      "indices": [
+        "1987",
+        "6 M£",
+        "PSV → AC Milan"
+      ],
+      "affichee": "Ruud Gullit",
+      "alias": [
+        "Gullit"
+      ]
+    },
+    {
+      "id": "record-1987-enzo-scifo",
+      "indices": [
+        "1987",
+        "7,6 M£",
+        "Anderlecht → Inter"
+      ],
+      "affichee": "Enzo Scifo",
+      "alias": [
+        "Scifo"
+      ]
+    },
+    {
+      "id": "record-1990-roberto-baggio",
+      "indices": [
+        "1990",
+        "8 M£",
+        "Fiorentina → Juventus"
+      ],
+      "affichee": "Roberto Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "record-1992-jean-pierre-papin",
+      "indices": [
+        "1992",
+        "10 M£",
+        "Marseille → AC Milan"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "record-1992-gianluca-vialli",
+      "indices": [
+        "1992",
+        "12 M£",
+        "Sampdoria → Juventus"
+      ],
+      "affichee": "Gianluca Vialli",
+      "alias": [
+        "Vialli"
+      ]
+    },
+    {
+      "id": "record-1992-gianluigi-lentini",
+      "indices": [
+        "1992",
+        "13 M£",
+        "Torino → AC Milan"
+      ],
+      "affichee": "Gianluigi Lentini",
+      "alias": [
+        "Lentini"
+      ]
+    },
+    {
+      "id": "record-1996-ronaldo",
+      "indices": [
+        "1996",
+        "13,2 M£",
+        "PSV → Barcelone"
+      ],
+      "affichee": "Ronaldo",
+      "alias": [
+        "Ronaldo Nazário",
+        "R9"
+      ]
+    },
+    {
+      "id": "record-1996-alan-shearer",
+      "indices": [
+        "1996",
+        "15 M£",
+        "Blackburn → Newcastle"
+      ],
+      "affichee": "Alan Shearer",
+      "alias": [
+        "Shearer"
+      ]
+    },
+    {
+      "id": "record-1997-ronaldo",
+      "indices": [
+        "1997",
+        "19,5 M£",
+        "Barcelone → Inter"
+      ],
+      "affichee": "Ronaldo",
+      "alias": [
+        "Ronaldo Nazário",
+        "R9"
+      ]
+    },
+    {
+      "id": "record-1998-denilson",
+      "indices": [
+        "1998",
+        "21,5 M£",
+        "São Paulo → Real Betis"
+      ],
+      "affichee": "Denílson",
+      "alias": []
+    },
+    {
+      "id": "record-1999-christian-vieri",
+      "indices": [
+        "1999",
+        "32 M£",
+        "Lazio → Inter"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "id": "record-2000-hernan-crespo",
+      "indices": [
+        "2000",
+        "35,5 M£",
+        "Parme → Lazio"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "id": "record-2000-luis-figo",
+      "indices": [
+        "2000",
+        "37 M£",
+        "Barcelone → Real Madrid"
+      ],
+      "affichee": "Luís Figo",
+      "alias": [
+        "Figo"
+      ]
+    },
+    {
+      "id": "record-2001-zinedine-zidane",
+      "indices": [
+        "2001",
+        "46,6 M£",
+        "Juventus → Real Madrid"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane",
+        "Zizou"
+      ]
+    },
+    {
+      "id": "record-2009-kaka",
+      "indices": [
+        "2009",
+        "56 M£",
+        "AC Milan → Real Madrid"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "record-2009-cristiano-ronaldo",
+      "indices": [
+        "2009",
+        "80 M£",
+        "Manchester United → Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ]
+    },
+    {
+      "id": "record-2013-gareth-bale",
+      "indices": [
+        "2013",
+        "86 M£",
+        "Tottenham → Real Madrid"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "record-2016-paul-pogba",
+      "indices": [
+        "2016",
+        "89 M£",
+        "Juventus → Manchester United"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ]
+    },
+    {
+      "id": "record-2017-neymar",
+      "indices": [
+        "2017",
+        "200 M£",
+        "Barcelone → Paris SG"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    }
+  ],
+  "sous_categorie": "transferts-records"
+}

@@ -441,6 +441,17 @@
           ]
         },
         {
+          "id": "transferts",
+          "nom": "Transferts",
+          "sous_titre": "Les plus chers et les records",
+          "sous_categories": [
+            {
+              "id": "transferts-records",
+              "nom": "Records"
+            }
+          ]
+        },
+        {
           "id": "ballon-dor",
           "nom": "Ballon d’or et trophées",
           "sous_titre": "Lauréats, classements, Soulier d’or, trophées",
@@ -6619,6 +6630,26 @@
       "sous_categorie": "fifa-the-best",
       "titre": "FIFA The Best - Joueuses vainqueures",
       "duree_secondes": 300
+    },
+    {
+      "id": "foot-transferts-chers",
+      "version": "736d9d3ef892",
+      "sport": "football",
+      "categorie": "transferts",
+      "sous_categorie": "transferts-records",
+      "titre": "Les 30 transferts les plus chers de l’histoire",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-26"
+    },
+    {
+      "id": "foot-transferts-records",
+      "version": "4b8754d201be",
+      "sport": "football",
+      "categorie": "transferts",
+      "sous_categorie": "transferts-records",
+      "titre": "Records du monde des transferts depuis 1975",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-26"
     },
     {
       "id": "foot-yachine-classes-2019-2029",

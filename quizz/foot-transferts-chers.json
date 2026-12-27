@@ -1,0 +1,408 @@
+{
+  "version": "736d9d3ef892",
+  "sport": "football",
+  "categorie": "transferts",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "source": {
+    "nom": "Wikipédia EN (transferts les plus chers)",
+    "repli": null,
+    "recoupement": "Wikipédia IT (joueur et année)",
+    "date_import": "2026-12-21"
+  },
+  "id": "foot-transferts-chers",
+  "type": "fixe",
+  "titre": "Les 30 transferts les plus chers de l’histoire",
+  "type_indice": "Année, montant, clubs",
+  "question": "Cite les joueurs des 30 transferts les plus chers de l’histoire, du plus cher au moins cher (montants annoncés, au 28 octobre 2026 ; ex æquo compris)",
+  "duree_secondes": 600,
+  "reponses": [
+    {
+      "id": "transfert-2017-neymar",
+      "indices": [
+        "2017",
+        "222 M€",
+        "Barcelone → Paris SG"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "transfert-2017-kylian-mbappe",
+      "indices": [
+        "2017",
+        "180 M€",
+        "Monaco → Paris SG"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "transfert-2026-enzo-fernandez",
+      "indices": [
+        "2026",
+        "145,8 M€",
+        "Chelsea → Manchester City"
+      ],
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "transfert-2025-alexander-isak",
+      "indices": [
+        "2025",
+        "144,5 M€",
+        "Newcastle → Liverpool"
+      ],
+      "affichee": "Alexander Isak",
+      "alias": [
+        "Isak"
+      ]
+    },
+    {
+      "id": "transfert-2026-morgan-rogers",
+      "indices": [
+        "2026",
+        "137,3 M€",
+        "Aston Villa → Chelsea"
+      ],
+      "affichee": "Morgan Rogers",
+      "alias": [
+        "Rogers"
+      ]
+    },
+    {
+      "id": "transfert-2026-elliot-anderson",
+      "indices": [
+        "2026",
+        "135,5 M€",
+        "Nottingham Forest → Manchester City"
+      ],
+      "affichee": "Elliot Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "id": "transfert-2019-joao-felix",
+      "indices": [
+        "2019",
+        "126 M€",
+        "Benfica → Atlético"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ]
+    },
+    {
+      "id": "transfert-2026-yan-diomande",
+      "indices": [
+        "2026",
+        "125 M€",
+        "RB Leipzig → Real Madrid"
+      ],
+      "affichee": "Yan Diomande",
+      "alias": [
+        "Diomande"
+      ]
+    },
+    {
+      "id": "transfert-2026-bradley-barcola",
+      "indices": [
+        "2026",
+        "125 M€",
+        "Paris SG → Liverpool"
+      ],
+      "affichee": "Bradley Barcola",
+      "alias": [
+        "Barcola"
+      ]
+    },
+    {
+      "id": "transfert-2023-enzo-fernandez",
+      "indices": [
+        "2023",
+        "121 M€",
+        "Benfica → Chelsea"
+      ],
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "transfert-2019-antoine-griezmann",
+      "indices": [
+        "2019",
+        "120 M€",
+        "Atlético → Barcelone"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "transfert-2018-philippe-coutinho",
+      "indices": [
+        "2018",
+        "118,4 M€",
+        "Liverpool → Barcelone"
+      ],
+      "affichee": "Philippe Coutinho",
+      "alias": [
+        "Coutinho"
+      ]
+    },
+    {
+      "id": "transfert-2021-jack-grealish",
+      "indices": [
+        "2021",
+        "117,7 M€",
+        "Aston Villa → Manchester City"
+      ],
+      "affichee": "Jack Grealish",
+      "alias": [
+        "Grealish"
+      ]
+    },
+    {
+      "id": "transfert-2025-florian-wirtz",
+      "indices": [
+        "2025",
+        "117,5 M€",
+        "Bayer Leverkusen → Liverpool"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ]
+    },
+    {
+      "id": "transfert-2023-declan-rice",
+      "indices": [
+        "2023",
+        "116,5 M€",
+        "West Ham → Arsenal"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "id": "transfert-2023-moises-caicedo",
+      "indices": [
+        "2023",
+        "116,3 M€",
+        "Brighton → Chelsea"
+      ],
+      "affichee": "Moisés Caicedo",
+      "alias": [
+        "Caicedo"
+      ]
+    },
+    {
+      "id": "transfert-2021-romelu-lukaku",
+      "indices": [
+        "2021",
+        "115 M€",
+        "Inter → Chelsea"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "id": "transfert-2026-sandro-tonali",
+      "indices": [
+        "2026",
+        "108,1 M€",
+        "Newcastle → Tottenham"
+      ],
+      "affichee": "Sandro Tonali",
+      "alias": [
+        "Tonali"
+      ]
+    },
+    {
+      "id": "transfert-2017-ousmane-dembele",
+      "indices": [
+        "2017",
+        "105 M€",
+        "Borussia Dortmund → Barcelone"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "transfert-2016-paul-pogba",
+      "indices": [
+        "2016",
+        "105 M€",
+        "Juventus → Manchester United"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ]
+    },
+    {
+      "id": "transfert-2023-jude-bellingham",
+      "indices": [
+        "2023",
+        "103 M€",
+        "Borussia Dortmund → Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "transfert-2019-eden-hazard",
+      "indices": [
+        "2019",
+        "100 M€",
+        "Chelsea → Real Madrid"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "transfert-2018-cristiano-ronaldo",
+      "indices": [
+        "2018",
+        "100 M€",
+        "Real Madrid → Juventus"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ]
+    },
+    {
+      "id": "transfert-2023-harry-kane",
+      "indices": [
+        "2023",
+        "100 M€",
+        "Tottenham → Bayern"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "transfert-2013-gareth-bale",
+      "indices": [
+        "2013",
+        "100 M€",
+        "Tottenham → Real Madrid"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "transfert-2026-mateus-fernandes",
+      "indices": [
+        "2026",
+        "99,3 M€",
+        "West Ham → Tottenham"
+      ],
+      "affichee": "Mateus Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "id": "transfert-2026-ayyoub-bouaddi",
+      "indices": [
+        "2026",
+        "95 M€",
+        "Lille → Manchester City"
+      ],
+      "affichee": "Ayyoub Bouaddi",
+      "alias": [
+        "Bouaddi"
+      ]
+    },
+    {
+      "id": "transfert-2022-antony",
+      "indices": [
+        "2022",
+        "95 M€",
+        "Ajax → Manchester United"
+      ],
+      "affichee": "Antony",
+      "alias": []
+    },
+    {
+      "id": "transfert-2009-cristiano-ronaldo",
+      "indices": [
+        "2009",
+        "94 M€",
+        "Manchester United → Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo",
+        "CR7"
+      ]
+    },
+    {
+      "id": "transfert-2023-neymar",
+      "indices": [
+        "2023",
+        "90 M€",
+        "Paris SG → Al-Hilal"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "transfert-2023-josko-gvardiol",
+      "indices": [
+        "2023",
+        "90 M€",
+        "RB Leipzig → Manchester City"
+      ],
+      "affichee": "Joško Gvardiol",
+      "alias": [
+        "Gvardiol"
+      ]
+    },
+    {
+      "id": "transfert-2016-gonzalo-higuain",
+      "indices": [
+        "2016",
+        "90 M€",
+        "Naples → Juventus"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ]
+    }
+  ],
+  "sous_categorie": "transferts-records"
+}
