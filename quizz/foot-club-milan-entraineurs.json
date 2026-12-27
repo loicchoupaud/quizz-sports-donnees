@@ -1,0 +1,200 @@
+{
+  "id": "foot-club-milan-entraineurs",
+  "version": "1fe391bb036f",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "AC Milan - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de l’AC Milan depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "milan-entraineur-ruben-amorim",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Ruben Amorim",
+      "alias": [
+        "Amorim"
+      ]
+    },
+    {
+      "id": "milan-entraineur-massimiliano-allegri",
+      "indices": [
+        "2010-2014, 2025-2026"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "milan-entraineur-paulo-fonseca",
+      "indices": [
+        "2024-2025"
+      ],
+      "affichee": "Paulo Fonseca",
+      "alias": [
+        "Fonseca"
+      ]
+    },
+    {
+      "id": "milan-entraineur-sergio-conceicao",
+      "indices": [
+        "2024-2025"
+      ],
+      "affichee": "Sérgio Conceição",
+      "alias": [
+        "Conceição"
+      ]
+    },
+    {
+      "id": "milan-entraineur-stefano-pioli",
+      "indices": [
+        "2019-2024"
+      ],
+      "affichee": "Stefano Pioli",
+      "alias": [
+        "Pioli"
+      ]
+    },
+    {
+      "id": "milan-entraineur-marco-giampaolo",
+      "indices": [
+        "2019-2020"
+      ],
+      "affichee": "Marco Giampaolo",
+      "alias": [
+        "Giampaolo"
+      ]
+    },
+    {
+      "id": "milan-entraineur-gennaro-gattuso",
+      "indices": [
+        "2017-2019"
+      ],
+      "affichee": "Gennaro Gattuso",
+      "alias": [
+        "Gattuso"
+      ]
+    },
+    {
+      "id": "milan-entraineur-vincenzo-montella",
+      "indices": [
+        "2016-2018"
+      ],
+      "affichee": "Vincenzo Montella",
+      "alias": [
+        "Montella"
+      ]
+    },
+    {
+      "id": "milan-entraineur-sinisa-mihajlovic",
+      "indices": [
+        "2015-2016"
+      ],
+      "affichee": "Siniša Mihajlović",
+      "alias": [
+        "Mihajlović"
+      ]
+    },
+    {
+      "id": "milan-entraineur-cristian-brocchi",
+      "indices": [
+        "2015-2016"
+      ],
+      "affichee": "Cristian Brocchi",
+      "alias": [
+        "Brocchi"
+      ]
+    },
+    {
+      "id": "milan-entraineur-filippo-inzaghi",
+      "indices": [
+        "2014-2015"
+      ],
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "milan-entraineur-mauro-tassotti",
+      "indices": [
+        "2013-2014"
+      ],
+      "affichee": "Mauro Tassotti",
+      "alias": [
+        "Tassotti"
+      ]
+    },
+    {
+      "id": "milan-entraineur-clarence-seedorf",
+      "indices": [
+        "2013-2014"
+      ],
+      "affichee": "Clarence Seedorf",
+      "alias": [
+        "Seedorf"
+      ]
+    },
+    {
+      "id": "milan-entraineur-leonardo",
+      "indices": [
+        "2009-2010"
+      ],
+      "affichee": "Leonardo",
+      "alias": []
+    },
+    {
+      "id": "milan-entraineur-carlo-ancelotti",
+      "indices": [
+        "2001-2009"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "milan-entraineur-fatih-terim",
+      "indices": [
+        "2001-2002"
+      ],
+      "affichee": "Fatih Terim",
+      "alias": [
+        "Terim"
+      ]
+    },
+    {
+      "id": "milan-entraineur-alberto-zaccheroni",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Alberto Zaccheroni",
+      "alias": [
+        "Zaccheroni"
+      ]
+    },
+    {
+      "id": "milan-entraineur-cesare-maldini",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Cesare Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    }
+  ],
+  "sous_categorie": "ac-milan"
+}

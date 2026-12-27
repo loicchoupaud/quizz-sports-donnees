@@ -1,0 +1,172 @@
+{
+  "id": "foot-club-barcelone-entraineurs",
+  "version": "e73eb0000f13",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "FC Barcelone - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs du FC Barcelone depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "barcelone-entraineur-hansi-flick",
+      "indices": [
+        "depuis 2024"
+      ],
+      "affichee": "Hansi Flick",
+      "alias": [
+        "Flick"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-sergi-barjuan",
+      "indices": [
+        "2021-2022"
+      ],
+      "affichee": "Sergi Barjuán",
+      "alias": [
+        "Barjuán"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-ronald-koeman",
+      "indices": [
+        "2020-2022"
+      ],
+      "affichee": "Ronald Koeman",
+      "alias": [
+        "Koeman"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-quique-setien",
+      "indices": [
+        "2019-2020"
+      ],
+      "affichee": "Quique Setién",
+      "alias": [
+        "Setién"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-ernesto-valverde",
+      "indices": [
+        "2017-2020"
+      ],
+      "affichee": "Ernesto Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-luis-enrique",
+      "indices": [
+        "2014-2017"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-gerardo-martino",
+      "indices": [
+        "2013-2014"
+      ],
+      "affichee": "Gerardo Martino",
+      "alias": [
+        "Martino"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-tito-vilanova",
+      "indices": [
+        "2012-2013"
+      ],
+      "affichee": "Tito Vilanova",
+      "alias": [
+        "Vilanova"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-pep-guardiola",
+      "indices": [
+        "2008-2012"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-frank-rijkaard",
+      "indices": [
+        "2003-2008"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-louis-van-gaal",
+      "indices": [
+        "2002-2003"
+      ],
+      "affichee": "Louis van Gaal",
+      "alias": [
+        "van Gaal"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-antonio-de-la-cruz",
+      "indices": [
+        "2002-2003"
+      ],
+      "affichee": "Antonio de la Cruz",
+      "alias": [
+        "de la Cruz"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-radomir-antic",
+      "indices": [
+        "2002-2003"
+      ],
+      "affichee": "Radomir Antić",
+      "alias": [
+        "Antić"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-carles-rexach",
+      "indices": [
+        "2000-2002"
+      ],
+      "affichee": "Carles Rexach",
+      "alias": [
+        "Rexach"
+      ]
+    },
+    {
+      "id": "barcelone-entraineur-lorenzo-serra-ferrer",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Lorenzo Serra Ferrer",
+      "alias": [
+        "Ferrer"
+      ]
+    }
+  ],
+  "sous_categorie": "fc-barcelone"
+}

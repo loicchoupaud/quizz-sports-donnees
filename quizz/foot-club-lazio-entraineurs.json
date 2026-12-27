@@ -1,0 +1,172 @@
+{
+  "id": "foot-club-lazio-entraineurs",
+  "version": "32e8f3ec8537",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Lazio - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de la Lazio depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "lazio-entraineur-gennaro-gattuso",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Gennaro Gattuso",
+      "alias": [
+        "Gattuso"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-maurizio-sarri",
+      "indices": [
+        "2021-2024, 2025-2026"
+      ],
+      "affichee": "Maurizio Sarri",
+      "alias": [
+        "Sarri"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-marco-baroni",
+      "indices": [
+        "2024-2025"
+      ],
+      "affichee": "Marco Baroni",
+      "alias": [
+        "Baroni"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-igor-tudor",
+      "indices": [
+        "2023-2024"
+      ],
+      "affichee": "Igor Tudor",
+      "alias": [
+        "Tudor"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-simone-inzaghi",
+      "indices": [
+        "2015-2021"
+      ],
+      "affichee": "Simone Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-stefano-pioli",
+      "indices": [
+        "2014-2016"
+      ],
+      "affichee": "Stefano Pioli",
+      "alias": [
+        "Pioli"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-vladimir-petkovic",
+      "indices": [
+        "2012-2014"
+      ],
+      "affichee": "Vladimir Petković",
+      "alias": [
+        "Petković"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-edoardo-reja",
+      "indices": [
+        "2009-2012, 2013-2014"
+      ],
+      "affichee": "Edoardo Reja",
+      "alias": [
+        "Reja"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-delio-rossi",
+      "indices": [
+        "2005-2009"
+      ],
+      "affichee": "Delio Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-domenico-caso",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "Domenico Caso",
+      "alias": [
+        "Caso"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-giuseppe-papadopulo",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "Giuseppe Papadopulo",
+      "alias": [
+        "Papadopulo"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-roberto-mancini",
+      "indices": [
+        "2002-2004"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-alberto-zaccheroni",
+      "indices": [
+        "2001-2002"
+      ],
+      "affichee": "Alberto Zaccheroni",
+      "alias": [
+        "Zaccheroni"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-dino-zoff",
+      "indices": [
+        "2000-2002"
+      ],
+      "affichee": "Dino Zoff",
+      "alias": [
+        "Zoff"
+      ]
+    },
+    {
+      "id": "lazio-entraineur-sven-goran-eriksson",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Sven-Göran Eriksson",
+      "alias": [
+        "Eriksson"
+      ]
+    }
+  ],
+  "sous_categorie": "lazio"
+}

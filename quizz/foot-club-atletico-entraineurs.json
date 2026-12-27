@@ -1,0 +1,142 @@
+{
+  "id": "foot-club-atletico-entraineurs",
+  "version": "1c1cb64374ab",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Atlético de Madrid - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de l’Atlético de Madrid depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "atletico-entraineur-diego-simeone",
+      "indices": [
+        "depuis 2011"
+      ],
+      "affichee": "Diego Simeone",
+      "alias": [
+        "Simeone"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-gregorio-manzano",
+      "indices": [
+        "2003-2004, 2011-2012"
+      ],
+      "affichee": "Gregorio Manzano",
+      "alias": [
+        "Manzano"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-quique-sanchez-flores",
+      "indices": [
+        "2009-2011"
+      ],
+      "affichee": "Quique Sánchez Flores",
+      "alias": [
+        "Flores"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-abel-resino",
+      "indices": [
+        "2008-2010"
+      ],
+      "affichee": "Abel Resino",
+      "alias": [
+        "Resino"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-javier-aguirre",
+      "indices": [
+        "2006-2009"
+      ],
+      "affichee": "Javier Aguirre",
+      "alias": [
+        "Aguirre"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-carlos-bianchi",
+      "indices": [
+        "2005-2006"
+      ],
+      "affichee": "Carlos Bianchi",
+      "alias": [
+        "Bianchi"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-jose-murcia",
+      "indices": [
+        "2005-2006"
+      ],
+      "affichee": "José Murcia",
+      "alias": [
+        "Murcia"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-cesar-ferrando",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "César Ferrando",
+      "alias": [
+        "Ferrando"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-luis-aragones",
+      "indices": [
+        "2001-2003"
+      ],
+      "affichee": "Luis Aragonés",
+      "alias": [
+        "Aragonés"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-fernando-zambrano",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Fernando Zambrano",
+      "alias": [
+        "Zambrano"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-marcos-alonso-pena",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Marcos Alonso Peña",
+      "alias": [
+        "Peña"
+      ]
+    },
+    {
+      "id": "atletico-entraineur-carlos-garcia-cantarero",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Carlos García Cantarero",
+      "alias": [
+        "Cantarero"
+      ]
+    }
+  ],
+  "sous_categorie": "atletico-madrid"
+}

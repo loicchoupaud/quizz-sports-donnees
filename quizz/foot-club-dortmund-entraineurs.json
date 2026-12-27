@@ -1,0 +1,152 @@
+{
+  "id": "foot-club-dortmund-entraineurs",
+  "version": "2080d3a082dc",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Borussia Dortmund - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs du Borussia Dortmund depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "dortmund-entraineur-niko-kovac",
+      "indices": [
+        "depuis 2024"
+      ],
+      "affichee": "Niko Kovač",
+      "alias": [
+        "Kovač"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-nuri-sahin",
+      "indices": [
+        "2024-2025"
+      ],
+      "affichee": "Nuri Şahin",
+      "alias": [
+        "Şahin"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-edin-terzic",
+      "indices": [
+        "2020-2021, 2022-2024"
+      ],
+      "affichee": "Edin Terzić",
+      "alias": [
+        "Terzić"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-marco-rose",
+      "indices": [
+        "2021-2022"
+      ],
+      "affichee": "Marco Rose",
+      "alias": [
+        "Rose"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-lucien-favre",
+      "indices": [
+        "2018-2021"
+      ],
+      "affichee": "Lucien Favre",
+      "alias": [
+        "Favre"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-peter-bosz",
+      "indices": [
+        "2017-2018"
+      ],
+      "affichee": "Peter Bosz",
+      "alias": [
+        "Bosz"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-peter-stoger",
+      "indices": [
+        "2017-2018"
+      ],
+      "affichee": "Peter Stöger",
+      "alias": [
+        "Stöger"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-thomas-tuchel",
+      "indices": [
+        "2015-2017"
+      ],
+      "affichee": "Thomas Tuchel",
+      "alias": [
+        "Tuchel"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-jurgen-klopp",
+      "indices": [
+        "2008-2015"
+      ],
+      "affichee": "Jürgen Klopp",
+      "alias": [
+        "Klopp"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-thomas-doll",
+      "indices": [
+        "2006-2008"
+      ],
+      "affichee": "Thomas Doll",
+      "alias": [
+        "Doll"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-jurgen-rober",
+      "indices": [
+        "2006-2007"
+      ],
+      "affichee": "Jürgen Röber",
+      "alias": [
+        "Röber"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-bert-van-marwijk",
+      "indices": [
+        "2004-2007"
+      ],
+      "affichee": "Bert van Marwijk",
+      "alias": [
+        "van Marwijk"
+      ]
+    },
+    {
+      "id": "dortmund-entraineur-matthias-sammer",
+      "indices": [
+        "2000-2004"
+      ],
+      "affichee": "Matthias Sammer",
+      "alias": [
+        "Sammer"
+      ]
+    }
+  ],
+  "sous_categorie": "borussia-dortmund"
+}

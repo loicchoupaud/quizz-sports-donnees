@@ -1,0 +1,210 @@
+{
+  "id": "foot-club-inter-entraineurs",
+  "version": "e1428eaf945b",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Inter Milan - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de l’Inter Milan depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "inter-entraineur-cristian-chivu",
+      "indices": [
+        "depuis 2024"
+      ],
+      "affichee": "Cristian Chivu",
+      "alias": [
+        "Chivu"
+      ]
+    },
+    {
+      "id": "inter-entraineur-simone-inzaghi",
+      "indices": [
+        "2021-2025"
+      ],
+      "affichee": "Simone Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "inter-entraineur-antonio-conte",
+      "indices": [
+        "2019-2021"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "inter-entraineur-luciano-spalletti",
+      "indices": [
+        "2017-2019"
+      ],
+      "affichee": "Luciano Spalletti",
+      "alias": [
+        "Spalletti"
+      ]
+    },
+    {
+      "id": "inter-entraineur-frank-de-boer",
+      "indices": [
+        "2016-2017"
+      ],
+      "affichee": "Frank de Boer",
+      "alias": [
+        "de Boer"
+      ]
+    },
+    {
+      "id": "inter-entraineur-stefano-vecchi",
+      "indices": [
+        "2016-2017"
+      ],
+      "affichee": "Stefano Vecchi",
+      "alias": [
+        "Vecchi"
+      ]
+    },
+    {
+      "id": "inter-entraineur-stefano-pioli",
+      "indices": [
+        "2016-2017"
+      ],
+      "affichee": "Stefano Pioli",
+      "alias": [
+        "Pioli"
+      ]
+    },
+    {
+      "id": "inter-entraineur-roberto-mancini",
+      "indices": [
+        "2004-2008, 2014-2016"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "inter-entraineur-walter-mazzarri",
+      "indices": [
+        "2013-2015"
+      ],
+      "affichee": "Walter Mazzarri",
+      "alias": [
+        "Mazzarri"
+      ]
+    },
+    {
+      "id": "inter-entraineur-andrea-stramaccioni",
+      "indices": [
+        "2011-2013"
+      ],
+      "affichee": "Andrea Stramaccioni",
+      "alias": [
+        "Stramaccioni"
+      ]
+    },
+    {
+      "id": "inter-entraineur-gian-piero-gasperini",
+      "indices": [
+        "2011-2012"
+      ],
+      "affichee": "Gian Piero Gasperini",
+      "alias": [
+        "Gasperini"
+      ]
+    },
+    {
+      "id": "inter-entraineur-claudio-ranieri",
+      "indices": [
+        "2011-2012"
+      ],
+      "affichee": "Claudio Ranieri",
+      "alias": [
+        "Ranieri"
+      ]
+    },
+    {
+      "id": "inter-entraineur-rafael-benitez",
+      "indices": [
+        "2010-2011"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "inter-entraineur-leonardo",
+      "indices": [
+        "2010-2011"
+      ],
+      "affichee": "Leonardo",
+      "alias": []
+    },
+    {
+      "id": "inter-entraineur-jose-mourinho",
+      "indices": [
+        "2008-2010"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "inter-entraineur-alberto-zaccheroni",
+      "indices": [
+        "2003-2004"
+      ],
+      "affichee": "Alberto Zaccheroni",
+      "alias": [
+        "Zaccheroni"
+      ]
+    },
+    {
+      "id": "inter-entraineur-hector-cuper",
+      "indices": [
+        "2001-2004"
+      ],
+      "affichee": "Héctor Cúper",
+      "alias": [
+        "Cúper"
+      ]
+    },
+    {
+      "id": "inter-entraineur-marcello-lippi",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Marcello Lippi",
+      "alias": [
+        "Lippi"
+      ]
+    },
+    {
+      "id": "inter-entraineur-marco-tardelli",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Marco Tardelli",
+      "alias": [
+        "Tardelli"
+      ]
+    }
+  ],
+  "sous_categorie": "inter"
+}

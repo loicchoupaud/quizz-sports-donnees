@@ -1,0 +1,182 @@
+{
+  "id": "foot-club-roma-entraineurs",
+  "version": "d0132c666683",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "AS Rome - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de l’AS Rome depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "roma-entraineur-gian-piero-gasperini",
+      "indices": [
+        "depuis 2025"
+      ],
+      "affichee": "Gian Piero Gasperini",
+      "alias": [
+        "Gasperini"
+      ]
+    },
+    {
+      "id": "roma-entraineur-ivan-juric",
+      "indices": [
+        "2024-2025"
+      ],
+      "affichee": "Ivan Jurić",
+      "alias": [
+        "Jurić"
+      ]
+    },
+    {
+      "id": "roma-entraineur-daniele-de-rossi",
+      "indices": [
+        "2023-2025"
+      ],
+      "affichee": "Daniele De Rossi",
+      "alias": [
+        "De Rossi"
+      ]
+    },
+    {
+      "id": "roma-entraineur-claudio-ranieri",
+      "indices": [
+        "2009-2011, 2018-2019, 2024-2025"
+      ],
+      "affichee": "Claudio Ranieri",
+      "alias": [
+        "Ranieri"
+      ]
+    },
+    {
+      "id": "roma-entraineur-jose-mourinho",
+      "indices": [
+        "2021-2024"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "roma-entraineur-paulo-fonseca",
+      "indices": [
+        "2019-2021"
+      ],
+      "affichee": "Paulo Fonseca",
+      "alias": [
+        "Fonseca"
+      ]
+    },
+    {
+      "id": "roma-entraineur-eusebio-di-francesco",
+      "indices": [
+        "2017-2019"
+      ],
+      "affichee": "Eusebio Di Francesco",
+      "alias": [
+        "Di Francesco"
+      ]
+    },
+    {
+      "id": "roma-entraineur-luciano-spalletti",
+      "indices": [
+        "2005-2010, 2015-2017"
+      ],
+      "affichee": "Luciano Spalletti",
+      "alias": [
+        "Spalletti"
+      ]
+    },
+    {
+      "id": "roma-entraineur-rudi-garcia",
+      "indices": [
+        "2013-2016"
+      ],
+      "affichee": "Rudi Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "roma-entraineur-zdenek-zeman",
+      "indices": [
+        "2012-2013"
+      ],
+      "affichee": "Zdeněk Zeman",
+      "alias": [
+        "Zeman"
+      ]
+    },
+    {
+      "id": "roma-entraineur-luis-enrique",
+      "indices": [
+        "2011-2012"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    },
+    {
+      "id": "roma-entraineur-cesare-prandelli",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "Cesare Prandelli",
+      "alias": [
+        "Prandelli"
+      ]
+    },
+    {
+      "id": "roma-entraineur-rudi-voller",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "Rudi Völler",
+      "alias": [
+        "Völler"
+      ]
+    },
+    {
+      "id": "roma-entraineur-luigi-delneri",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "Luigi Delneri",
+      "alias": [
+        "Delneri"
+      ]
+    },
+    {
+      "id": "roma-entraineur-bruno-conti",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "Bruno Conti",
+      "alias": [
+        "Conti"
+      ]
+    },
+    {
+      "id": "roma-entraineur-fabio-capello",
+      "indices": [
+        "2000-2004"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    }
+  ],
+  "sous_categorie": "roma"
+}

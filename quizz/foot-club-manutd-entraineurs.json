@@ -1,0 +1,144 @@
+{
+  "id": "foot-club-manutd-entraineurs",
+  "version": "1dd4ebd03c02",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Manchester United - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de Manchester United depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "manutd-entraineur-mauricio-pochettino",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Mauricio Pochettino",
+      "alias": [
+        "Pochettino"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-michael-carrick",
+      "indices": [
+        "depuis 2025"
+      ],
+      "affichee": "Michael Carrick",
+      "alias": [
+        "Carrick"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-ruben-amorim",
+      "indices": [
+        "2024-2026"
+      ],
+      "affichee": "Ruben Amorim",
+      "alias": [
+        "Amorim"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-ruud-van-nistelrooy",
+      "indices": [
+        "2024-2025"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-erik-ten-hag",
+      "indices": [
+        "2022-2025"
+      ],
+      "affichee": "Erik ten Hag",
+      "alias": [
+        "ten Hag"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-ralf-rangnick",
+      "indices": [
+        "2021-2022"
+      ],
+      "affichee": "Ralf Rangnick",
+      "alias": [
+        "Rangnick"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-ole-gunnar-solskjaer",
+      "indices": [
+        "2019-2022"
+      ],
+      "affichee": "Ole Gunnar Solskjær",
+      "alias": [
+        "Solskjaer",
+        "Solskjær"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-jose-mourinho",
+      "indices": [
+        "2016-2017, 2018-2019"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-louis-van-gaal",
+      "indices": [
+        "2014-2016"
+      ],
+      "affichee": "Louis van Gaal",
+      "alias": [
+        "van Gaal"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-david-moyes",
+      "indices": [
+        "2013-2014"
+      ],
+      "affichee": "David Moyes",
+      "alias": [
+        "Moyes"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-ryan-giggs",
+      "indices": [
+        "2013-2014"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ]
+    },
+    {
+      "id": "manutd-entraineur-sir-alex-ferguson",
+      "indices": [
+        "2000-2013"
+      ],
+      "affichee": "Sir Alex Ferguson",
+      "alias": [
+        "Ferguson",
+        "Alex Ferguson"
+      ]
+    }
+  ],
+  "sous_categorie": "manchester-united"
+}

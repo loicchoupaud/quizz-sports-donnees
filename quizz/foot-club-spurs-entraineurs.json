@@ -1,0 +1,203 @@
+{
+  "id": "foot-club-spurs-entraineurs",
+  "version": "a8d266723b9b",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Tottenham Hotspur - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de Tottenham depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "spurs-entraineur-roberto-de-zerbi",
+      "indices": [
+        "depuis 2025"
+      ],
+      "affichee": "Roberto De Zerbi",
+      "alias": [
+        "De Zerbi"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-thomas-frank",
+      "indices": [
+        "2025-2026"
+      ],
+      "affichee": "Thomas Frank",
+      "alias": [
+        "Frank"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-igor-tudor",
+      "indices": [
+        "2025-2026"
+      ],
+      "affichee": "Igor Tudor",
+      "alias": [
+        "Tudor"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-ange-postecoglou",
+      "indices": [
+        "2023-2025"
+      ],
+      "affichee": "Ange Postecoglou",
+      "alias": [
+        "Postecoglou"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-cristian-stellini",
+      "indices": [
+        "2022-2023"
+      ],
+      "affichee": "Cristian Stellini",
+      "alias": [
+        "Stellini"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-antonio-conte",
+      "indices": [
+        "2021-2023"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-ryan-mason",
+      "indices": [
+        "2020-2021, 2022-2023"
+      ],
+      "affichee": "Ryan Mason",
+      "alias": [
+        "Mason"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-nuno-espirito-santo",
+      "indices": [
+        "2021-2022"
+      ],
+      "affichee": "Nuno Espírito Santo",
+      "alias": [
+        "Nuno",
+        "Espirito Santo"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-jose-mourinho",
+      "indices": [
+        "2019-2021"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-mauricio-pochettino",
+      "indices": [
+        "2014-2020"
+      ],
+      "affichee": "Mauricio Pochettino",
+      "alias": [
+        "Pochettino"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-tim-sherwood",
+      "indices": [
+        "2013-2014"
+      ],
+      "affichee": "Tim Sherwood",
+      "alias": [
+        "Sherwood"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-andre-villas-boas",
+      "indices": [
+        "2012-2014"
+      ],
+      "affichee": "André Villas-Boas",
+      "alias": [
+        "Villas-Boas"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-harry-redknapp",
+      "indices": [
+        "2008-2012"
+      ],
+      "affichee": "Harry Redknapp",
+      "alias": [
+        "Redknapp"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-juande-ramos",
+      "indices": [
+        "2007-2009"
+      ],
+      "affichee": "Juande Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-martin-jol",
+      "indices": [
+        "2004-2008"
+      ],
+      "affichee": "Martin Jol",
+      "alias": [
+        "Jol"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-jacques-santini",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "Jacques Santini",
+      "alias": [
+        "Santini"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-david-pleat",
+      "indices": [
+        "2003-2004"
+      ],
+      "affichee": "David Pleat",
+      "alias": [
+        "Pleat"
+      ]
+    },
+    {
+      "id": "spurs-entraineur-glenn-hoddle",
+      "indices": [
+        "2000-2004"
+      ],
+      "affichee": "Glenn Hoddle",
+      "alias": [
+        "Hoddle"
+      ]
+    }
+  ],
+  "sous_categorie": "tottenham-hotspur"
+}

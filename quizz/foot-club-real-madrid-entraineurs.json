@@ -1,0 +1,202 @@
+{
+  "id": "foot-club-real-madrid-entraineurs",
+  "version": "fa393b85ca63",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Real Madrid - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs du Real Madrid depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "real-madrid-entraineur-jose-mourinho",
+      "indices": [
+        "2010-2013, depuis 2026"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-alvaro-arbeloa",
+      "indices": [
+        "2025-2026"
+      ],
+      "affichee": "Álvaro Arbeloa",
+      "alias": [
+        "Arbeloa"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-xabi-alonso",
+      "indices": [
+        "2024-2026"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-carlo-ancelotti",
+      "indices": [
+        "2013-2015, 2021-2025"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-zinedine-zidane",
+      "indices": [
+        "2015-2021"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-julen-lopetegui",
+      "indices": [
+        "2018-2019"
+      ],
+      "affichee": "Julen Lopetegui",
+      "alias": [
+        "Lopetegui"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-santiago-solari",
+      "indices": [
+        "2018-2019"
+      ],
+      "affichee": "Santiago Solari",
+      "alias": [
+        "Solari"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-rafael-benitez",
+      "indices": [
+        "2015-2016"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-manuel-pellegrini",
+      "indices": [
+        "2009-2010"
+      ],
+      "affichee": "Manuel Pellegrini",
+      "alias": [
+        "Pellegrini"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-juande-ramos",
+      "indices": [
+        "2008-2009"
+      ],
+      "affichee": "Juande Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-bernd-schuster",
+      "indices": [
+        "2007-2009"
+      ],
+      "affichee": "Bernd Schuster",
+      "alias": [
+        "Schuster"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-fabio-capello",
+      "indices": [
+        "2006-2007"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-juan-ramon-lopez-caro",
+      "indices": [
+        "2005-2006"
+      ],
+      "affichee": "Juan Ramón López Caro",
+      "alias": [
+        "Caro"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-vanderlei-luxemburgo",
+      "indices": [
+        "2004-2006"
+      ],
+      "affichee": "Vanderlei Luxemburgo",
+      "alias": [
+        "Luxemburgo"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-jose-antonio-camacho",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "José Antonio Camacho",
+      "alias": [
+        "Camacho"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-mariano-garcia-remon",
+      "indices": [
+        "2004-2005"
+      ],
+      "affichee": "Mariano García Remón",
+      "alias": [
+        "Remón"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-carlos-queiroz",
+      "indices": [
+        "2003-2004"
+      ],
+      "affichee": "Carlos Queiroz",
+      "alias": [
+        "Queiroz"
+      ]
+    },
+    {
+      "id": "real-madrid-entraineur-vicente-del-bosque",
+      "indices": [
+        "2000-2003"
+      ],
+      "affichee": "Vicente del Bosque",
+      "alias": [
+        "del Bosque"
+      ]
+    }
+  ],
+  "sous_categorie": "real-madrid"
+}

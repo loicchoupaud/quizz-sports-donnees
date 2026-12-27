@@ -1,0 +1,202 @@
+{
+  "id": "foot-club-chelsea-entraineurs",
+  "version": "d0ddcb068992",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Chelsea - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de Chelsea depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "chelsea-entraineur-xabi-alonso",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-liam-rosenior",
+      "indices": [
+        "2025-2026"
+      ],
+      "affichee": "Liam Rosenior",
+      "alias": [
+        "Rosenior"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-enzo-maresca",
+      "indices": [
+        "2024-2026"
+      ],
+      "affichee": "Enzo Maresca",
+      "alias": [
+        "Maresca"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-mauricio-pochettino",
+      "indices": [
+        "2023-2024"
+      ],
+      "affichee": "Mauricio Pochettino",
+      "alias": [
+        "Pochettino"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-thomas-tuchel",
+      "indices": [
+        "2020-2023"
+      ],
+      "affichee": "Thomas Tuchel",
+      "alias": [
+        "Tuchel"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-frank-lampard",
+      "indices": [
+        "2019-2021, 2022-2023"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-maurizio-sarri",
+      "indices": [
+        "2018-2019"
+      ],
+      "affichee": "Maurizio Sarri",
+      "alias": [
+        "Sarri"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-antonio-conte",
+      "indices": [
+        "2016-2018"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-guus-hiddink",
+      "indices": [
+        "2008-2009, 2015-2016"
+      ],
+      "affichee": "Guus Hiddink",
+      "alias": [
+        "Hiddink"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-jose-mourinho",
+      "indices": [
+        "2004-2008, 2013-2016"
+      ],
+      "affichee": "José Mourinho",
+      "alias": [
+        "Mourinho"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-roberto-di-matteo",
+      "indices": [
+        "2012-2013"
+      ],
+      "affichee": "Roberto Di Matteo",
+      "alias": [
+        "Di Matteo"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-rafael-benitez",
+      "indices": [
+        "2012-2013"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-andre-villas-boas",
+      "indices": [
+        "2011-2012"
+      ],
+      "affichee": "André Villas-Boas",
+      "alias": [
+        "Villas-Boas"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-carlo-ancelotti",
+      "indices": [
+        "2009-2011"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-luiz-felipe-scolari",
+      "indices": [
+        "2008-2009"
+      ],
+      "affichee": "Luiz Felipe Scolari",
+      "alias": [
+        "Scolari"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-avram-grant",
+      "indices": [
+        "2007-2008"
+      ],
+      "affichee": "Avram Grant",
+      "alias": [
+        "Grant"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-claudio-ranieri",
+      "indices": [
+        "2000-2004"
+      ],
+      "affichee": "Claudio Ranieri",
+      "alias": [
+        "Ranieri"
+      ]
+    },
+    {
+      "id": "chelsea-entraineur-gianluca-vialli",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Gianluca Vialli",
+      "alias": [
+        "Vialli"
+      ]
+    }
+  ],
+  "sous_categorie": "chelsea"
+}

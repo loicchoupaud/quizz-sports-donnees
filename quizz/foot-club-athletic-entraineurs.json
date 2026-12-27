@@ -1,0 +1,158 @@
+{
+  "id": "foot-club-athletic-entraineurs",
+  "version": "ff2e60ed1ecb",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Athletic Bilbao - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de l’Athletic Bilbao depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "athletic-entraineur-edin-terzic",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Edin Terzić",
+      "alias": [
+        "Terzić"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-ernesto-valverde",
+      "indices": [
+        "2003-2005, 2013-2017, 2022-2026"
+      ],
+      "affichee": "Ernesto Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-marcelino",
+      "indices": [
+        "2019-2022"
+      ],
+      "affichee": "Marcelino",
+      "alias": []
+    },
+    {
+      "id": "athletic-entraineur-gaizka-garitano",
+      "indices": [
+        "2018-2021"
+      ],
+      "affichee": "Gaizka Garitano",
+      "alias": [
+        "Garitano"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-eduardo-berizzo",
+      "indices": [
+        "2018-2019"
+      ],
+      "affichee": "Eduardo Berizzo",
+      "alias": [
+        "Berizzo"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-jose-angel-ziganda",
+      "indices": [
+        "2017-2018"
+      ],
+      "affichee": "José Ángel Ziganda",
+      "alias": [
+        "Ziganda"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-marcelo-bielsa",
+      "indices": [
+        "2011-2013"
+      ],
+      "affichee": "Marcelo Bielsa",
+      "alias": [
+        "Bielsa"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-joaquin-caparros",
+      "indices": [
+        "2007-2011"
+      ],
+      "affichee": "Joaquín Caparrós",
+      "alias": [
+        "Caparrós"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-felix-sarriugarte",
+      "indices": [
+        "2006-2007"
+      ],
+      "affichee": "Félix Sarriugarte",
+      "alias": [
+        "Sarriugarte"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-mane",
+      "indices": [
+        "2006-2007"
+      ],
+      "affichee": "Mané",
+      "alias": []
+    },
+    {
+      "id": "athletic-entraineur-jose-luis-mendilibar",
+      "indices": [
+        "2005-2006"
+      ],
+      "affichee": "José Luis Mendilibar",
+      "alias": [
+        "Mendilibar"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-javier-clemente",
+      "indices": [
+        "2005-2006"
+      ],
+      "affichee": "Javier Clemente",
+      "alias": [
+        "Clemente"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-jupp-heynckes",
+      "indices": [
+        "2001-2003"
+      ],
+      "affichee": "Jupp Heynckes",
+      "alias": [
+        "Heynckes"
+      ]
+    },
+    {
+      "id": "athletic-entraineur-txetxu-rojo",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Txetxu Rojo",
+      "alias": [
+        "Rojo"
+      ]
+    }
+  ],
+  "sous_categorie": "athletic-bilbao"
+}

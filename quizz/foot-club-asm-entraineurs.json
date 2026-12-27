@@ -1,0 +1,182 @@
+{
+  "id": "foot-club-asm-entraineurs",
+  "version": "664618a689a3",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "AS Monaco - Les entraîneurs depuis 2001",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de l’AS Monaco depuis la saison 2001-02, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "asm-entraineur-filipe-luis",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Filipe Luís",
+      "alias": [
+        "Luís"
+      ]
+    },
+    {
+      "id": "asm-entraineur-sebastien-pocognoli",
+      "indices": [
+        "2025-2026"
+      ],
+      "affichee": "Sébastien Pocognoli",
+      "alias": [
+        "Pocognoli"
+      ]
+    },
+    {
+      "id": "asm-entraineur-adi-hutter",
+      "indices": [
+        "2023-2026"
+      ],
+      "affichee": "Adi Hütter",
+      "alias": [
+        "Hütter"
+      ]
+    },
+    {
+      "id": "asm-entraineur-philippe-clement",
+      "indices": [
+        "2021-2023"
+      ],
+      "affichee": "Philippe Clement",
+      "alias": [
+        "Clement"
+      ]
+    },
+    {
+      "id": "asm-entraineur-niko-kovac",
+      "indices": [
+        "2020-2022"
+      ],
+      "affichee": "Niko Kovač",
+      "alias": [
+        "Kovač"
+      ]
+    },
+    {
+      "id": "asm-entraineur-robert-moreno",
+      "indices": [
+        "2019-2021"
+      ],
+      "affichee": "Robert Moreno",
+      "alias": [
+        "Moreno"
+      ]
+    },
+    {
+      "id": "asm-entraineur-leonardo-jardim",
+      "indices": [
+        "2014-2020"
+      ],
+      "affichee": "Leonardo Jardim",
+      "alias": [
+        "Jardim"
+      ]
+    },
+    {
+      "id": "asm-entraineur-thierry-henry",
+      "indices": [
+        "2018-2019"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "id": "asm-entraineur-claudio-ranieri",
+      "indices": [
+        "2012-2014"
+      ],
+      "affichee": "Claudio Ranieri",
+      "alias": [
+        "Ranieri"
+      ]
+    },
+    {
+      "id": "asm-entraineur-marco-simone",
+      "indices": [
+        "2011-2012"
+      ],
+      "affichee": "Marco Simone",
+      "alias": [
+        "Simone"
+      ]
+    },
+    {
+      "id": "asm-entraineur-guy-lacombe",
+      "indices": [
+        "2009-2011"
+      ],
+      "affichee": "Guy Lacombe",
+      "alias": [
+        "Lacombe"
+      ]
+    },
+    {
+      "id": "asm-entraineur-laurent-banide",
+      "indices": [
+        "2006-2007, 2010-2011"
+      ],
+      "affichee": "Laurent Banide",
+      "alias": [
+        "Banide"
+      ]
+    },
+    {
+      "id": "asm-entraineur-ricardo-gomes",
+      "indices": [
+        "2007-2009"
+      ],
+      "affichee": "Ricardo Gomes",
+      "alias": [
+        "Gomes"
+      ]
+    },
+    {
+      "id": "asm-entraineur-laszlo-boloni",
+      "indices": [
+        "2006-2007"
+      ],
+      "affichee": "László Bölöni",
+      "alias": [
+        "Bölöni"
+      ]
+    },
+    {
+      "id": "asm-entraineur-francesco-guidolin",
+      "indices": [
+        "2005-2006"
+      ],
+      "affichee": "Francesco Guidolin",
+      "alias": [
+        "Guidolin"
+      ]
+    },
+    {
+      "id": "asm-entraineur-didier-deschamps",
+      "indices": [
+        "2001-2005"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    }
+  ],
+  "sous_categorie": "as-monaco"
+}

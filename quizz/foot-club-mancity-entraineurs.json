@@ -1,0 +1,112 @@
+{
+  "id": "foot-club-mancity-entraineurs",
+  "version": "1b418429d824",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Manchester City - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de Manchester City depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "mancity-entraineur-enzo-maresca",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Enzo Maresca",
+      "alias": [
+        "Maresca"
+      ]
+    },
+    {
+      "id": "mancity-entraineur-pep-guardiola",
+      "indices": [
+        "2016-2026"
+      ],
+      "affichee": "Pep Guardiola",
+      "alias": [
+        "Guardiola"
+      ]
+    },
+    {
+      "id": "mancity-entraineur-manuel-pellegrini",
+      "indices": [
+        "2013-2016"
+      ],
+      "affichee": "Manuel Pellegrini",
+      "alias": [
+        "Pellegrini"
+      ]
+    },
+    {
+      "id": "mancity-entraineur-roberto-mancini",
+      "indices": [
+        "2009-2013"
+      ],
+      "affichee": "Roberto Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "id": "mancity-entraineur-mark-hughes",
+      "indices": [
+        "2008-2010"
+      ],
+      "affichee": "Mark Hughes",
+      "alias": [
+        "Hughes"
+      ]
+    },
+    {
+      "id": "mancity-entraineur-sven-goran-eriksson",
+      "indices": [
+        "2007-2008"
+      ],
+      "affichee": "Sven-Göran Eriksson",
+      "alias": [
+        "Eriksson"
+      ]
+    },
+    {
+      "id": "mancity-entraineur-stuart-pearce",
+      "indices": [
+        "2004-2007"
+      ],
+      "affichee": "Stuart Pearce",
+      "alias": [
+        "Pearce"
+      ]
+    },
+    {
+      "id": "mancity-entraineur-kevin-keegan",
+      "indices": [
+        "2001-2005"
+      ],
+      "affichee": "Kevin Keegan",
+      "alias": [
+        "Keegan"
+      ]
+    },
+    {
+      "id": "mancity-entraineur-joe-royle",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Joe Royle",
+      "alias": [
+        "Royle"
+      ]
+    }
+  ],
+  "sous_categorie": "manchester-city"
+}

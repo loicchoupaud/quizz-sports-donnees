@@ -1,0 +1,62 @@
+{
+  "id": "foot-club-arsenal-entraineurs",
+  "version": "77a77216b123",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Arsenal - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs d’Arsenal depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "arsenal-entraineur-mikel-arteta",
+      "indices": [
+        "depuis 2019"
+      ],
+      "affichee": "Mikel Arteta",
+      "alias": [
+        "Arteta"
+      ]
+    },
+    {
+      "id": "arsenal-entraineur-freddie-ljungberg",
+      "indices": [
+        "2019-2020"
+      ],
+      "affichee": "Freddie Ljungberg",
+      "alias": [
+        "Ljungberg"
+      ]
+    },
+    {
+      "id": "arsenal-entraineur-unai-emery",
+      "indices": [
+        "2018-2020"
+      ],
+      "affichee": "Unai Emery",
+      "alias": [
+        "Emery"
+      ]
+    },
+    {
+      "id": "arsenal-entraineur-arsene-wenger",
+      "indices": [
+        "2000-2018"
+      ],
+      "affichee": "Arsène Wenger",
+      "alias": [
+        "Wenger"
+      ]
+    }
+  ],
+  "sous_categorie": "arsenal"
+}

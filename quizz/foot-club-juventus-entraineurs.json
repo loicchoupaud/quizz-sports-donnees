@@ -1,0 +1,192 @@
+{
+  "id": "foot-club-juventus-entraineurs",
+  "version": "bb5fe6e5a60e",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Juventus - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de la Juventus depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "juventus-entraineur-luciano-spalletti",
+      "indices": [
+        "depuis 2025"
+      ],
+      "affichee": "Luciano Spalletti",
+      "alias": [
+        "Spalletti"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-massimo-brambilla",
+      "indices": [
+        "2025-2026"
+      ],
+      "affichee": "Massimo Brambilla",
+      "alias": [
+        "Brambilla"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-igor-tudor",
+      "indices": [
+        "2024-2026"
+      ],
+      "affichee": "Igor Tudor",
+      "alias": [
+        "Tudor"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-thiago-motta",
+      "indices": [
+        "2024-2025"
+      ],
+      "affichee": "Thiago Motta",
+      "alias": [
+        "Motta"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-paolo-montero",
+      "indices": [
+        "2023-2024"
+      ],
+      "affichee": "Paolo Montero",
+      "alias": [
+        "Montero"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-massimiliano-allegri",
+      "indices": [
+        "2014-2019, 2021-2024"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-andrea-pirlo",
+      "indices": [
+        "2020-2021"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-maurizio-sarri",
+      "indices": [
+        "2019-2020"
+      ],
+      "affichee": "Maurizio Sarri",
+      "alias": [
+        "Sarri"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-antonio-conte",
+      "indices": [
+        "2011-2014"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-luigi-delneri",
+      "indices": [
+        "2010-2011"
+      ],
+      "affichee": "Luigi Delneri",
+      "alias": [
+        "Delneri"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-ciro-ferrara",
+      "indices": [
+        "2009-2010"
+      ],
+      "affichee": "Ciro Ferrara",
+      "alias": [
+        "Ferrara"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-alberto-zaccheroni",
+      "indices": [
+        "2009-2010"
+      ],
+      "affichee": "Alberto Zaccheroni",
+      "alias": [
+        "Zaccheroni"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-claudio-ranieri",
+      "indices": [
+        "2007-2009"
+      ],
+      "affichee": "Claudio Ranieri",
+      "alias": [
+        "Ranieri"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-didier-deschamps",
+      "indices": [
+        "2006-2007"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-fabio-capello",
+      "indices": [
+        "2004-2006"
+      ],
+      "affichee": "Fabio Capello",
+      "alias": [
+        "Capello"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-marcello-lippi",
+      "indices": [
+        "2001-2004"
+      ],
+      "affichee": "Marcello Lippi",
+      "alias": [
+        "Lippi"
+      ]
+    },
+    {
+      "id": "juventus-entraineur-carlo-ancelotti",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    }
+  ],
+  "sous_categorie": "juventus"
+}

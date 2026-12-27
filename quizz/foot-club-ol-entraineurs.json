@@ -1,0 +1,181 @@
+{
+  "id": "foot-club-ol-entraineurs",
+  "version": "dc1acdc9c4a9",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Olympique lyonnais - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de l’Olympique lyonnais depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "ol-entraineur-carlos-vicens",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Carlos Vicens",
+      "alias": [
+        "Vicens"
+      ]
+    },
+    {
+      "id": "ol-entraineur-paulo-fonseca",
+      "indices": [
+        "depuis 2024"
+      ],
+      "affichee": "Paulo Fonseca",
+      "alias": [
+        "Fonseca"
+      ]
+    },
+    {
+      "id": "ol-entraineur-pierre-sage",
+      "indices": [
+        "2023-2025"
+      ],
+      "affichee": "Pierre Sage",
+      "alias": [
+        "Sage"
+      ]
+    },
+    {
+      "id": "ol-entraineur-fabio-grosso",
+      "indices": [
+        "2023-2024"
+      ],
+      "affichee": "Fabio Grosso",
+      "alias": [
+        "Grosso"
+      ]
+    },
+    {
+      "id": "ol-entraineur-laurent-blanc",
+      "indices": [
+        "2022-2024"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "ol-entraineur-peter-bosz",
+      "indices": [
+        "2021-2023"
+      ],
+      "affichee": "Peter Bosz",
+      "alias": [
+        "Bosz"
+      ]
+    },
+    {
+      "id": "ol-entraineur-rudi-garcia",
+      "indices": [
+        "2019-2021"
+      ],
+      "affichee": "Rudi Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "ol-entraineur-sylvinho",
+      "indices": [
+        "2019-2020"
+      ],
+      "affichee": "Sylvinho",
+      "alias": []
+    },
+    {
+      "id": "ol-entraineur-bruno-genesio",
+      "indices": [
+        "2015-2019"
+      ],
+      "affichee": "Bruno Génésio",
+      "alias": [
+        "Génésio"
+      ]
+    },
+    {
+      "id": "ol-entraineur-hubert-fournier",
+      "indices": [
+        "2014-2015"
+      ],
+      "affichee": "Hubert Fournier",
+      "alias": [
+        "Fournier"
+      ]
+    },
+    {
+      "id": "ol-entraineur-remi-garde",
+      "indices": [
+        "2011-2014"
+      ],
+      "affichee": "Rémi Garde",
+      "alias": [
+        "Garde"
+      ]
+    },
+    {
+      "id": "ol-entraineur-claude-puel",
+      "indices": [
+        "2008-2011"
+      ],
+      "affichee": "Claude Puel",
+      "alias": [
+        "Puel"
+      ]
+    },
+    {
+      "id": "ol-entraineur-alain-perrin",
+      "indices": [
+        "2007-2008"
+      ],
+      "affichee": "Alain Perrin",
+      "alias": [
+        "Perrin"
+      ]
+    },
+    {
+      "id": "ol-entraineur-gerard-houllier",
+      "indices": [
+        "2005-2007"
+      ],
+      "affichee": "Gérard Houllier",
+      "alias": [
+        "Houllier"
+      ]
+    },
+    {
+      "id": "ol-entraineur-paul-le-guen",
+      "indices": [
+        "2002-2005"
+      ],
+      "affichee": "Paul Le Guen",
+      "alias": [
+        "Guen",
+        "Le Guen"
+      ]
+    },
+    {
+      "id": "ol-entraineur-jacques-santini",
+      "indices": [
+        "2000-2002"
+      ],
+      "affichee": "Jacques Santini",
+      "alias": [
+        "Santini"
+      ]
+    }
+  ],
+  "sous_categorie": "olympique-lyonnais"
+}

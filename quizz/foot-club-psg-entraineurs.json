@@ -1,0 +1,163 @@
+{
+  "id": "foot-club-psg-entraineurs",
+  "version": "502972f448c5",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Paris Saint-Germain - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs du Paris Saint-Germain depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "psg-entraineur-luis-enrique",
+      "indices": [
+        "depuis 2023"
+      ],
+      "affichee": "Luis Enrique",
+      "alias": [
+        "Enrique"
+      ]
+    },
+    {
+      "id": "psg-entraineur-christophe-galtier",
+      "indices": [
+        "2022-2023"
+      ],
+      "affichee": "Christophe Galtier",
+      "alias": [
+        "Galtier"
+      ]
+    },
+    {
+      "id": "psg-entraineur-mauricio-pochettino",
+      "indices": [
+        "2020-2022"
+      ],
+      "affichee": "Mauricio Pochettino",
+      "alias": [
+        "Pochettino"
+      ]
+    },
+    {
+      "id": "psg-entraineur-thomas-tuchel",
+      "indices": [
+        "2018-2021"
+      ],
+      "affichee": "Thomas Tuchel",
+      "alias": [
+        "Tuchel"
+      ]
+    },
+    {
+      "id": "psg-entraineur-unai-emery",
+      "indices": [
+        "2016-2018"
+      ],
+      "affichee": "Unai Emery",
+      "alias": [
+        "Emery"
+      ]
+    },
+    {
+      "id": "psg-entraineur-laurent-blanc",
+      "indices": [
+        "2013-2016"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "psg-entraineur-carlo-ancelotti",
+      "indices": [
+        "2011-2013"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "psg-entraineur-antoine-kombouare",
+      "indices": [
+        "2009-2012"
+      ],
+      "affichee": "Antoine Kombouaré",
+      "alias": [
+        "Kombouaré"
+      ]
+    },
+    {
+      "id": "psg-entraineur-paul-le-guen",
+      "indices": [
+        "2006-2009"
+      ],
+      "affichee": "Paul Le Guen",
+      "alias": [
+        "Guen",
+        "Le Guen"
+      ]
+    },
+    {
+      "id": "psg-entraineur-guy-lacombe",
+      "indices": [
+        "2005-2007"
+      ],
+      "affichee": "Guy Lacombe",
+      "alias": [
+        "Lacombe"
+      ]
+    },
+    {
+      "id": "psg-entraineur-laurent-fournier",
+      "indices": [
+        "2004-2006"
+      ],
+      "affichee": "Laurent Fournier",
+      "alias": [
+        "Fournier"
+      ]
+    },
+    {
+      "id": "psg-entraineur-vahid-halilhodzic",
+      "indices": [
+        "2003-2005"
+      ],
+      "affichee": "Vahid Halilhodžić",
+      "alias": [
+        "Halilhodžić"
+      ]
+    },
+    {
+      "id": "psg-entraineur-luis-fernandez",
+      "indices": [
+        "2000-2003"
+      ],
+      "affichee": "Luis Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "psg-entraineur-philippe-bergeroo",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Philippe Bergeroo",
+      "alias": [
+        "Bergeroo"
+      ]
+    }
+  ],
+  "sous_categorie": "paris-saint-germain"
+}

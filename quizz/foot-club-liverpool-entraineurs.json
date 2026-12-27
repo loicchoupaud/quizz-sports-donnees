@@ -1,0 +1,112 @@
+{
+  "id": "foot-club-liverpool-entraineurs",
+  "version": "18be59f958ad",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Liverpool - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de Liverpool depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "liverpool-entraineur-andoni-iraola",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Andoni Iraola",
+      "alias": [
+        "Iraola"
+      ]
+    },
+    {
+      "id": "liverpool-entraineur-arne-slot",
+      "indices": [
+        "2024-2026"
+      ],
+      "affichee": "Arne Slot",
+      "alias": [
+        "Slot"
+      ]
+    },
+    {
+      "id": "liverpool-entraineur-jurgen-klopp",
+      "indices": [
+        "2015-2024"
+      ],
+      "affichee": "Jürgen Klopp",
+      "alias": [
+        "Klopp"
+      ]
+    },
+    {
+      "id": "liverpool-entraineur-brendan-rodgers",
+      "indices": [
+        "2012-2016"
+      ],
+      "affichee": "Brendan Rodgers",
+      "alias": [
+        "Rodgers"
+      ]
+    },
+    {
+      "id": "liverpool-entraineur-kenny-dalglish",
+      "indices": [
+        "2010-2012"
+      ],
+      "affichee": "Kenny Dalglish",
+      "alias": [
+        "Dalglish"
+      ]
+    },
+    {
+      "id": "liverpool-entraineur-roy-hodgson",
+      "indices": [
+        "2010-2011"
+      ],
+      "affichee": "Roy Hodgson",
+      "alias": [
+        "Hodgson"
+      ]
+    },
+    {
+      "id": "liverpool-entraineur-rafael-benitez",
+      "indices": [
+        "2004-2010"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "liverpool-entraineur-gerard-houllier",
+      "indices": [
+        "2000-2004"
+      ],
+      "affichee": "Gérard Houllier",
+      "alias": [
+        "Houllier"
+      ]
+    },
+    {
+      "id": "liverpool-entraineur-phil-thompson",
+      "indices": [
+        "2001-2002"
+      ],
+      "affichee": "Phil Thompson",
+      "alias": [
+        "Thompson"
+      ]
+    }
+  ],
+  "sous_categorie": "liverpool"
+}
