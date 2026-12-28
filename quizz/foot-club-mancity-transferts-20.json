@@ -1,0 +1,535 @@
+{
+  "id": "foot-club-mancity-transferts-20",
+  "version": "dbe766e49afa",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Manchester City - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de Manchester City (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2026-27-savio",
+      "indices": [
+        "2026-27",
+        "87,7 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Sávio",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2024-25-julian-alvarez",
+      "indices": [
+        "2024-25",
+        "75 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Julián Alvarez",
+      "alias": [
+        "Alvarez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2026-27-tijjani-reijnders",
+      "indices": [
+        "2026-27",
+        "61 M€",
+        "Al-Qadsiah FC"
+      ],
+      "affichee": "Tijjani Reijnders",
+      "alias": [
+        "Reijnders"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2026-27-rodri",
+      "indices": [
+        "2026-27",
+        "60 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2022-23-raheem-sterling",
+      "indices": [
+        "2022-23",
+        "56,2 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2026-27-nico-gonzalez",
+      "indices": [
+        "2026-27",
+        "56 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Nico González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2021-22-ferran-torres",
+      "indices": [
+        "2021-22",
+        "55 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2022-23-gabriel-jesus",
+      "indices": [
+        "2022-23",
+        "52 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Gabriel Jesus",
+      "alias": [
+        "Jesus"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2020-21-leroy-sane",
+      "indices": [
+        "2020-21",
+        "49 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Leroy Sané",
+      "alias": [
+        "Sané"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2023-24-cole-palmer",
+      "indices": [
+        "2023-24",
+        "47 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2026-27-james-trafford",
+      "indices": [
+        "2026-27",
+        "46,7 M€",
+        "Leeds United"
+      ],
+      "affichee": "James Trafford",
+      "alias": [
+        "Trafford"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2019-20-danilo",
+      "indices": [
+        "2019-20",
+        "37 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Danilo",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2022-23-oleksandr-zinchenko",
+      "indices": [
+        "2022-23",
+        "35 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Oleksandr Zinchenko",
+      "alias": [
+        "Zinchenko"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2023-24-riyad-mahrez",
+      "indices": [
+        "2023-24",
+        "35 M€",
+        "Al-Ahli SFC"
+      ],
+      "affichee": "Riyad Mahrez",
+      "alias": [
+        "Mahrez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2005-06-shaun-wright-phillips",
+      "indices": [
+        "2005-06",
+        "31,5 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Shaun Wright-Phillips",
+      "alias": [
+        "Wright-Phillips"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2025-26-oscar-bobb",
+      "indices": [
+        "2025-26",
+        "31,2 M€",
+        "FC Fulham"
+      ],
+      "affichee": "Oscar Bobb",
+      "alias": [
+        "Bobb"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2015-16-alvaro-negredo",
+      "indices": [
+        "2015-16",
+        "28 M€",
+        "FC Valencia"
+      ],
+      "affichee": "Álvaro Negredo",
+      "alias": [
+        "Negredo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2017-18-kelechi-iheanacho",
+      "indices": [
+        "2017-18",
+        "27,7 M€",
+        "Leicester City"
+      ],
+      "affichee": "Kelechi Iheanacho",
+      "alias": [
+        "Iheanacho"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2023-24-aymeric-laporte",
+      "indices": [
+        "2023-24",
+        "27,5 M€",
+        "Al-Nassr FC"
+      ],
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-mancity-transfert-depart-2025-26-james-mcatee",
+      "indices": [
+        "2025-26",
+        "25,5 M€",
+        "Nottingham Forest"
+      ],
+      "affichee": "James McAtee",
+      "alias": [
+        "McAtee"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2026-27-enzo-fernandez",
+      "indices": [
+        "2026-27",
+        "145 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2026-27-elliot-anderson",
+      "indices": [
+        "2026-27",
+        "135 M€",
+        "Nottingham Forest"
+      ],
+      "affichee": "Elliot Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2021-22-jack-grealish",
+      "indices": [
+        "2021-22",
+        "117,5 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Jack Grealish",
+      "alias": [
+        "Grealish"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2026-27-ayyoub-bouaddi",
+      "indices": [
+        "2026-27",
+        "95 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Ayyoub Bouaddi",
+      "alias": [
+        "Bouaddi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2023-24-josko-gvardiol",
+      "indices": [
+        "2023-24",
+        "90 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Joško Gvardiol",
+      "alias": [
+        "Gvardiol"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2015-16-kevin-de-bruyne",
+      "indices": [
+        "2015-16",
+        "76 M€",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Kevin De Bruyne",
+      "alias": [
+        "Bruyne",
+        "De Bruyne"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2024-25-omar-marmoush",
+      "indices": [
+        "2024-25",
+        "75 M€",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Omar Marmoush",
+      "alias": [
+        "Marmoush"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2025-26-antoine-semenyo",
+      "indices": [
+        "2025-26",
+        "72 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Antoine Semenyo",
+      "alias": [
+        "Semenyo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2020-21-ruben-dias",
+      "indices": [
+        "2020-21",
+        "71,6 M€",
+        "SL Benfica"
+      ],
+      "affichee": "Rúben Dias",
+      "alias": [
+        "Dias"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2019-20-rodri",
+      "indices": [
+        "2019-20",
+        "70 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2026-27-iliman-ndiaye",
+      "indices": [
+        "2026-27",
+        "70 M€",
+        "Everton FC"
+      ],
+      "affichee": "Iliman Ndiaye",
+      "alias": [
+        "Ndiaye"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2018-19-riyad-mahrez",
+      "indices": [
+        "2018-19",
+        "67,8 M€",
+        "Leicester City"
+      ],
+      "affichee": "Riyad Mahrez",
+      "alias": [
+        "Mahrez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2019-20-joao-cancelo",
+      "indices": [
+        "2019-20",
+        "65 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "João Cancelo",
+      "alias": [
+        "Cancelo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2017-18-aymeric-laporte",
+      "indices": [
+        "2017-18",
+        "65 M€",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2015-16-raheem-sterling",
+      "indices": [
+        "2015-16",
+        "63,7 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2023-24-matheus-nunes",
+      "indices": [
+        "2023-24",
+        "62 M€",
+        "Wolverhampton Wanderers"
+      ],
+      "affichee": "Matheus Nunes",
+      "alias": [
+        "Nunes"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2022-23-erling-haaland",
+      "indices": [
+        "2022-23",
+        "60 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2023-24-jeremy-doku",
+      "indices": [
+        "2023-24",
+        "60 M€",
+        "Stade Rennais FC"
+      ],
+      "affichee": "Jérémy Doku",
+      "alias": [
+        "Doku"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2024-25-nico-gonzalez",
+      "indices": [
+        "2024-25",
+        "60 M€",
+        "FC Porto"
+      ],
+      "affichee": "Nico González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-mancity-transfert-arrivee-2017-18-benjamin-mendy",
+      "indices": [
+        "2017-18",
+        "57,5 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Benjamin Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    }
+  ],
+  "sous_categorie": "manchester-city"
+}

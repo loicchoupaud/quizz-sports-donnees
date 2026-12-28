@@ -1,0 +1,540 @@
+{
+  "id": "foot-club-spurs-transferts-20",
+  "version": "e17f0a9a04c6",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Tottenham Hotspur - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de Tottenham (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2013-14-gareth-bale",
+      "indices": [
+        "2013-14",
+        "101 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2023-24-harry-kane",
+      "indices": [
+        "2023-24",
+        "95 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2026-27-luka-vuskovic",
+      "indices": [
+        "2026-27",
+        "54 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "Luka Vušković",
+      "alias": [
+        "Vušković"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2017-18-kyle-walker",
+      "indices": [
+        "2017-18",
+        "52,7 M€",
+        "Manchester City"
+      ],
+      "affichee": "Kyle Walker",
+      "alias": [
+        "Walker"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2025-26-brennan-johnson",
+      "indices": [
+        "2025-26",
+        "40 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Brennan Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2008-09-dimitar-berbatov",
+      "indices": [
+        "2008-09",
+        "38 M€",
+        "Manchester United"
+      ],
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2012-13-luka-modric",
+      "indices": [
+        "2012-13",
+        "35 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2026-27-cristian-romero",
+      "indices": [
+        "2026-27",
+        "33 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Cristian Romero",
+      "alias": [
+        "Romero"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2022-23-steven-bergwijn",
+      "indices": [
+        "2022-23",
+        "31,25 M€",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Steven Bergwijn",
+      "alias": [
+        "Bergwijn"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2026-27-djed-spence",
+      "indices": [
+        "2026-27",
+        "30,75 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Djed Spence",
+      "alias": [
+        "Spence"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2006-07-michael-carrick",
+      "indices": [
+        "2006-07",
+        "27,2 M€",
+        "Manchester United"
+      ],
+      "affichee": "Michael Carrick",
+      "alias": [
+        "Carrick"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2019-20-christian-eriksen",
+      "indices": [
+        "2019-20",
+        "27 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Christian Eriksen",
+      "alias": [
+        "Eriksen"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2008-09-robbie-keane",
+      "indices": [
+        "2008-09",
+        "24 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2024-25-oliver-skipp",
+      "indices": [
+        "2024-25",
+        "23,5 M€",
+        "Leicester City"
+      ],
+      "affichee": "Oliver Skipp",
+      "alias": [
+        "Skipp"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2019-20-kieran-trippier",
+      "indices": [
+        "2019-20",
+        "22 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Kieran Trippier",
+      "alias": [
+        "Trippier"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2025-26-heung-min-son",
+      "indices": [
+        "2025-26",
+        "22 M€",
+        "Los Angeles FC"
+      ],
+      "affichee": "Heung-min Son",
+      "alias": [
+        "Son"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2017-18-kevin-wimmer",
+      "indices": [
+        "2017-18",
+        "19,4 M€",
+        "Stoke City"
+      ],
+      "affichee": "Kevin Wimmer",
+      "alias": [
+        "Wimmer"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2017-18-nabil-bentaleb",
+      "indices": [
+        "2017-18",
+        "19 M€",
+        "FC Schalke 04"
+      ],
+      "affichee": "Nabil Bentaleb",
+      "alias": [
+        "Bentaleb"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2024-25-emerson-royal",
+      "indices": [
+        "2024-25",
+        "16 M€",
+        "AC Milan"
+      ],
+      "affichee": "Emerson Royal",
+      "alias": [
+        "Royal"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-spurs-transfert-depart-2015-16-roberto-soldado",
+      "indices": [
+        "2015-16",
+        "16 M€",
+        "Villarreal CF"
+      ],
+      "affichee": "Roberto Soldado",
+      "alias": [
+        "Soldado"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2026-27-sandro-tonali",
+      "indices": [
+        "2026-27",
+        "108 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Sandro Tonali",
+      "alias": [
+        "Tonali"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2026-27-mateus-fernandes",
+      "indices": [
+        "2026-27",
+        "99 M€",
+        "West Ham United"
+      ],
+      "affichee": "Mateus Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2026-27-savio",
+      "indices": [
+        "2026-27",
+        "87,7 M€",
+        "Manchester City"
+      ],
+      "affichee": "Sávio",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2025-26-xavi-simons",
+      "indices": [
+        "2025-26",
+        "65 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Xavi Simons",
+      "alias": [
+        "Simons"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2024-25-dominic-solanke",
+      "indices": [
+        "2024-25",
+        "64,3 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Dominic Solanke",
+      "alias": [
+        "Solanke"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2025-26-mohammed-kudus",
+      "indices": [
+        "2025-26",
+        "63,8 M€",
+        "West Ham United"
+      ],
+      "affichee": "Mohammed Kudus",
+      "alias": [
+        "Kudus"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2019-20-tanguy-ndombele",
+      "indices": [
+        "2019-20",
+        "62 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Tanguy Ndombélé",
+      "alias": [
+        "Ndombélé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2026-27-jan-paul-van-hecke",
+      "indices": [
+        "2026-27",
+        "60 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "Jan Paul van Hecke",
+      "alias": [
+        "Hecke",
+        "van Hecke"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2022-23-richarlison",
+      "indices": [
+        "2022-23",
+        "58 M€",
+        "Everton FC"
+      ],
+      "affichee": "Richarlison",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2023-24-brennan-johnson",
+      "indices": [
+        "2023-24",
+        "55 M€",
+        "Nottingham Forest"
+      ],
+      "affichee": "Brennan Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2022-23-cristian-romero",
+      "indices": [
+        "2022-23",
+        "53,8 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Cristian Romero",
+      "alias": [
+        "Romero"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2023-24-james-maddison",
+      "indices": [
+        "2023-24",
+        "46,3 M€",
+        "Leicester City"
+      ],
+      "affichee": "James Maddison",
+      "alias": [
+        "Maddison"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2017-18-davinson-sanchez",
+      "indices": [
+        "2017-18",
+        "42 M€",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Davinson Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2024-25-archie-gray",
+      "indices": [
+        "2024-25",
+        "41,25 M€",
+        "Leeds United"
+      ],
+      "affichee": "Archie Gray",
+      "alias": [
+        "Gray"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2023-24-pedro-porro",
+      "indices": [
+        "2023-24",
+        "40 M€",
+        "Sporting CP"
+      ],
+      "affichee": "Pedro Porro",
+      "alias": [
+        "Porro"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2025-26-conor-gallagher",
+      "indices": [
+        "2025-26",
+        "40 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Conor Gallagher",
+      "alias": [
+        "Gallagher"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2023-24-micky-van-de-ven",
+      "indices": [
+        "2023-24",
+        "40 M€",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Micky van de Ven",
+      "alias": [
+        "Ven",
+        "van de Ven"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2025-26-mathys-tel",
+      "indices": [
+        "2025-26",
+        "35 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Mathys Tel",
+      "alias": [
+        "Tel"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2016-17-moussa-sissoko",
+      "indices": [
+        "2016-17",
+        "35 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Moussa Sissoko",
+      "alias": [
+        "Sissoko"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-spurs-transfert-arrivee-2020-21-giovani-lo-celso",
+      "indices": [
+        "2020-21",
+        "32 M€",
+        "Real Betis Balompié"
+      ],
+      "affichee": "Giovani Lo Celso",
+      "alias": [
+        "Celso"
+      ]
+    }
+  ],
+  "sous_categorie": "tottenham-hotspur"
+}

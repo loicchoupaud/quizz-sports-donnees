@@ -1,0 +1,562 @@
+{
+  "id": "foot-club-om-transferts-20",
+  "version": "46555dd26233",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Olympique de Marseille - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’Olympique de Marseille (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2026-27-mason-greenwood",
+      "indices": [
+        "2026-27",
+        "39 M€",
+        "Fenerbahce"
+      ],
+      "affichee": "Mason Greenwood",
+      "alias": [
+        "Greenwood"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2016-17-michy-batshuayi",
+      "indices": [
+        "2016-17",
+        "39 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Michy Batshuayi",
+      "alias": [
+        "Batshuayi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2004-05-didier-drogba",
+      "indices": [
+        "2004-05",
+        "38,5 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2007-08-franck-ribery",
+      "indices": [
+        "2007-08",
+        "30 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2024-25-elye-wahi",
+      "indices": [
+        "2024-25",
+        "26 M€",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Elye Wahi",
+      "alias": [
+        "Wahi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2018-19-frank-anguissa",
+      "indices": [
+        "2018-19",
+        "24,85 M€",
+        "FC Fulham"
+      ],
+      "affichee": "Frank Anguissa",
+      "alias": [
+        "Anguissa"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2023-24-renan-lodi",
+      "indices": [
+        "2023-24",
+        "23 M€",
+        "Al-Hilal SFC"
+      ],
+      "affichee": "Renan Lodi",
+      "alias": [
+        "Lodi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2026-27-facundo-medina",
+      "indices": [
+        "2026-27",
+        "23 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Facundo Medina",
+      "alias": [
+        "Medina"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2025-26-luis-henrique",
+      "indices": [
+        "2025-26",
+        "22,8 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Luis Henrique",
+      "alias": [
+        "Henrique"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2025-26-robinio-vaz",
+      "indices": [
+        "2025-26",
+        "22 M€",
+        "AS Roma"
+      ],
+      "affichee": "Robinio Vaz",
+      "alias": [
+        "Vaz"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2026-27-quinten-timber",
+      "indices": [
+        "2026-27",
+        "20 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Quinten Timber",
+      "alias": [
+        "Timber"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2015-16-giannelli-imbula",
+      "indices": [
+        "2015-16",
+        "20 M€",
+        "FC Porto"
+      ],
+      "affichee": "Giannelli Imbula",
+      "alias": [
+        "Imbula"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2025-26-jonathan-rowe",
+      "indices": [
+        "2025-26",
+        "18,9 M€",
+        "FC Bologna"
+      ],
+      "affichee": "Jonathan Rowe",
+      "alias": [
+        "Rowe"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2015-16-florian-thauvin",
+      "indices": [
+        "2015-16",
+        "18,35 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Florian Thauvin",
+      "alias": [
+        "Thauvin"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2024-25-iliman-ndiaye",
+      "indices": [
+        "2024-25",
+        "18 M€",
+        "Everton FC"
+      ],
+      "affichee": "Iliman Ndiaye",
+      "alias": [
+        "Ndiaye"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2008-09-samir-nasri",
+      "indices": [
+        "2008-09",
+        "16 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Samir Nasri",
+      "alias": [
+        "Nasri"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2020-21-morgan-sanson",
+      "indices": [
+        "2020-21",
+        "15,8 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Morgan Sanson",
+      "alias": [
+        "Sanson"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2023-24-cengiz-under",
+      "indices": [
+        "2023-24",
+        "15 M€",
+        "Fenerbahce"
+      ],
+      "affichee": "Cengiz Ünder",
+      "alias": [
+        "Ünder"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2024-25-ismaila-sarr",
+      "indices": [
+        "2024-25",
+        "15 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Ismaïla Sarr",
+      "alias": [
+        "Sarr"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2022-23-gerson",
+      "indices": [
+        "2022-23",
+        "15 M€",
+        "Clube Regatas Flamengo"
+      ],
+      "affichee": "Gerson",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2019-20-lucas-ocampos",
+      "indices": [
+        "2019-20",
+        "15 M€",
+        "Séville FC"
+      ],
+      "affichee": "Lucas Ocampos",
+      "alias": [
+        "Ocampos"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-om-transfert-depart-2015-16-dimitri-payet",
+      "indices": [
+        "2015-16",
+        "15 M€",
+        "West Ham United"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2024-25-mason-greenwood",
+      "indices": [
+        "2024-25",
+        "38,4 M€",
+        "Manchester United"
+      ],
+      "affichee": "Mason Greenwood",
+      "alias": [
+        "Greenwood"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2022-23-vitinha",
+      "indices": [
+        "2022-23",
+        "32 M€",
+        "SC Braga"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2025-26-igor-paixao",
+      "indices": [
+        "2025-26",
+        "30 M€",
+        "Feyenoord Rotterdam"
+      ],
+      "affichee": "Igor Paixão",
+      "alias": [
+        "Paixão"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2016-17-dimitri-payet",
+      "indices": [
+        "2016-17",
+        "29,3 M€",
+        "West Ham United"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2024-25-elye-wahi",
+      "indices": [
+        "2024-25",
+        "27 M€",
+        "RC Lens"
+      ],
+      "affichee": "Elye Wahi",
+      "alias": [
+        "Wahi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2018-19-kevin-strootman",
+      "indices": [
+        "2018-19",
+        "25 M€",
+        "AS Roma"
+      ],
+      "affichee": "Kevin Strootman",
+      "alias": [
+        "Strootman"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2025-26-nayef-aguerd",
+      "indices": [
+        "2025-26",
+        "23 M€",
+        "West Ham United"
+      ],
+      "affichee": "Nayef Aguerd",
+      "alias": [
+        "Aguerd"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2023-24-renan-lodi",
+      "indices": [
+        "2023-24",
+        "20,6 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Renan Lodi",
+      "alias": [
+        "Lodi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2021-22-gerson",
+      "indices": [
+        "2021-22",
+        "20,5 M€",
+        "Clube Regatas Flamengo"
+      ],
+      "affichee": "Gerson",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2024-25-amine-gouiri",
+      "indices": [
+        "2024-25",
+        "19 M€",
+        "Stade Rennais FC"
+      ],
+      "affichee": "Amine Gouiri",
+      "alias": [
+        "Gouiri"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2009-10-lucho-gonzalez",
+      "indices": [
+        "2009-10",
+        "19 M€",
+        "FC Porto"
+      ],
+      "affichee": "Lucho González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2018-19-duje-caleta-car",
+      "indices": [
+        "2018-19",
+        "19 M€",
+        "Red Bull Salzbourg"
+      ],
+      "affichee": "Duje Ćaleta-Car",
+      "alias": [
+        "Ćaleta-Car"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2026-27-facundo-medina",
+      "indices": [
+        "2026-27",
+        "18 M€",
+        "RC Lens"
+      ],
+      "affichee": "Facundo Medina",
+      "alias": [
+        "Medina"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2023-24-iliman-ndiaye",
+      "indices": [
+        "2023-24",
+        "17 M€",
+        "Sheffield United"
+      ],
+      "affichee": "Iliman Ndiaye",
+      "alias": [
+        "Ndiaye"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2010-11-andre-pierre-gignac",
+      "indices": [
+        "2010-11",
+        "16 M€",
+        "Toulouse FC"
+      ],
+      "affichee": "André-Pierre Gignac",
+      "alias": [
+        "Gignac"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2010-11-loic-remy",
+      "indices": [
+        "2010-11",
+        "15,5 M€",
+        "OGC Nice"
+      ],
+      "affichee": "Loïc Rémy",
+      "alias": [
+        "Rémy"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2017-18-konstantinos-mitroglou",
+      "indices": [
+        "2017-18",
+        "15 M€",
+        "SL Benfica"
+      ],
+      "affichee": "Konstantinos Mitroglou",
+      "alias": [
+        "Mitroglou"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2025-26-jonathan-rowe",
+      "indices": [
+        "2025-26",
+        "14,5 M€",
+        "Norwich City"
+      ],
+      "affichee": "Jonathan Rowe",
+      "alias": [
+        "Rowe"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2026-27-timothy-weah",
+      "indices": [
+        "2026-27",
+        "14,4 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Timothy Weah",
+      "alias": [
+        "Weah"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-om-transfert-arrivee-2019-20-dario-benedetto",
+      "indices": [
+        "2019-20",
+        "14 M€",
+        "CA Boca Juniors"
+      ],
+      "affichee": "Darío Benedetto",
+      "alias": [
+        "Benedetto"
+      ]
+    }
+  ],
+  "sous_categorie": "olympique-de-marseille"
+}

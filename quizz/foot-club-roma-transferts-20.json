@@ -1,0 +1,536 @@
+{
+  "id": "foot-club-roma-transferts-20",
+  "version": "f6acf4760db6",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "AS Rome - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’AS Rome (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2018-19-alisson",
+      "indices": [
+        "2018-19",
+        "72,5 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2017-18-mohamed-salah",
+      "indices": [
+        "2017-18",
+        "42 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2018-19-radja-nainggolan",
+      "indices": [
+        "2018-19",
+        "38 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Radja Nainggolan",
+      "alias": [
+        "Nainggolan"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2019-20-konstantinos-manolas",
+      "indices": [
+        "2019-20",
+        "36 M€",
+        "SSC Napoli"
+      ],
+      "affichee": "Konstantinos Manolas",
+      "alias": [
+        "Manolas"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2017-18-antonio-rudiger",
+      "indices": [
+        "2017-18",
+        "35 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2016-17-miralem-pjanic",
+      "indices": [
+        "2016-17",
+        "32 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Miralem Pjanić",
+      "alias": [
+        "Pjanić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2013-14-marquinhos",
+      "indices": [
+        "2013-14",
+        "31,4 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2013-14-erik-lamela",
+      "indices": [
+        "2013-14",
+        "30 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Erik Lamela",
+      "alias": [
+        "Lamela"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2023-24-roger-ibanez",
+      "indices": [
+        "2023-24",
+        "28,5 M€",
+        "Al-Ahli SFC"
+      ],
+      "affichee": "Roger Ibañez",
+      "alias": [
+        "Ibañez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2001-02-hidetoshi-nakata",
+      "indices": [
+        "2001-02",
+        "28,4 M€",
+        "AC Parma"
+      ],
+      "affichee": "Hidetoshi Nakata",
+      "alias": [
+        "Nakata"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2014-15-medhi-benatia",
+      "indices": [
+        "2014-15",
+        "28 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Medhi Benatia",
+      "alias": [
+        "Benatia"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2004-05-emerson",
+      "indices": [
+        "2004-05",
+        "28 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Emerson",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2020-21-patrik-schick",
+      "indices": [
+        "2020-21",
+        "26,5 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Patrik Schick",
+      "alias": [
+        "Schick"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2018-19-kevin-strootman",
+      "indices": [
+        "2018-19",
+        "25 M€",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Kevin Strootman",
+      "alias": [
+        "Strootman"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2015-16-alessio-romagnoli",
+      "indices": [
+        "2015-16",
+        "25 M€",
+        "AC Milan"
+      ],
+      "affichee": "Alessio Romagnoli",
+      "alias": [
+        "Romagnoli"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2004-05-walter-samuel",
+      "indices": [
+        "2004-05",
+        "25 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Walter Samuel",
+      "alias": [
+        "Samuel"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2025-26-enzo-le-fee",
+      "indices": [
+        "2025-26",
+        "23,75 M€",
+        "AFC Sunderland"
+      ],
+      "affichee": "Enzo Le Fée",
+      "alias": [
+        "Fée",
+        "Le Fée"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2017-18-leandro-paredes",
+      "indices": [
+        "2017-18",
+        "23 M€",
+        "Zenit St. Pétersbourg"
+      ],
+      "affichee": "Leandro Paredes",
+      "alias": [
+        "Paredes"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2019-20-luca-pellegrini",
+      "indices": [
+        "2019-20",
+        "22,8 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Luca Pellegrini",
+      "alias": [
+        "Pellegrini"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-roma-transfert-depart-2015-16-andrea-bertolacci",
+      "indices": [
+        "2015-16",
+        "21 M€",
+        "AC Milan"
+      ],
+      "affichee": "Andrea Bertolacci",
+      "alias": [
+        "Bertolacci"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2018-19-patrik-schick",
+      "indices": [
+        "2018-19",
+        "42 M€",
+        "UC Sampdoria"
+      ],
+      "affichee": "Patrik Schick",
+      "alias": [
+        "Schick"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2024-25-artem-dovbyk",
+      "indices": [
+        "2024-25",
+        "41,1 M€",
+        "Girona FC"
+      ],
+      "affichee": "Artem Dovbyk",
+      "alias": [
+        "Dovbyk"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2021-22-tammy-abraham",
+      "indices": [
+        "2021-22",
+        "41 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Tammy Abraham",
+      "alias": [
+        "Abraham"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2000-01-gabriel-batistuta",
+      "indices": [
+        "2000-01",
+        "36,15 M€",
+        "AC Fiorentina"
+      ],
+      "affichee": "Gabriel Batistuta",
+      "alias": [
+        "Batistuta"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2026-27-santiago-castro",
+      "indices": [
+        "2026-27",
+        "36 M€",
+        "FC Bologna"
+      ],
+      "affichee": "Santiago Castro",
+      "alias": [
+        "Castro"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2001-02-antonio-cassano",
+      "indices": [
+        "2001-02",
+        "31 M€",
+        "AS Bari"
+      ],
+      "affichee": "Antonio Cassano",
+      "alias": [
+        "Cassano"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2019-20-leonardo-spinazzola",
+      "indices": [
+        "2019-20",
+        "29,5 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Leonardo Spinazzola",
+      "alias": [
+        "Spinazzola"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2024-25-matias-soule",
+      "indices": [
+        "2024-25",
+        "29,4 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Matías Soulé",
+      "alias": [
+        "Soulé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2018-19-steven-nzonzi",
+      "indices": [
+        "2018-19",
+        "26,65 M€",
+        "Séville FC"
+      ],
+      "affichee": "Steven Nzonzi",
+      "alias": [
+        "Nzonzi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2021-22-marash-kumbulla",
+      "indices": [
+        "2021-22",
+        "26,5 M€",
+        "Hellas Verona"
+      ],
+      "affichee": "Marash Kumbulla",
+      "alias": [
+        "Kumbulla"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-1999-00-vincenzo-montella",
+      "indices": [
+        "1999-00",
+        "25,82 M€",
+        "UC Sampdoria"
+      ],
+      "affichee": "Vincenzo Montella",
+      "alias": [
+        "Montella"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2019-20-bryan-cristante",
+      "indices": [
+        "2019-20",
+        "25,6 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Bryan Cristante",
+      "alias": [
+        "Cristante"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2026-27-donyell-malen",
+      "indices": [
+        "2026-27",
+        "25 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Donyell Malen",
+      "alias": [
+        "Malen"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2026-27-rodrigo-mora",
+      "indices": [
+        "2026-27",
+        "25 M€",
+        "FC Porto"
+      ],
+      "affichee": "Rodrigo Mora",
+      "alias": [
+        "Mora"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2025-26-wesley",
+      "indices": [
+        "2025-26",
+        "25 M€",
+        "Clube Regatas Flamengo"
+      ],
+      "affichee": "Wesley",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2018-19-javier-pastore",
+      "indices": [
+        "2018-19",
+        "24,7 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Javier Pastore",
+      "alias": [
+        "Pastore"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2014-15-juan-iturbe",
+      "indices": [
+        "2014-15",
+        "24,5 M€",
+        "Hellas Verona"
+      ],
+      "affichee": "Juan Iturbe",
+      "alias": [
+        "Iturbe"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2020-21-gianluca-mancini",
+      "indices": [
+        "2020-21",
+        "24 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Gianluca Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2019-20-pau-lopez",
+      "indices": [
+        "2019-20",
+        "23,5 M€",
+        "Real Betis Balompié"
+      ],
+      "affichee": "Pau López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-roma-transfert-arrivee-2025-26-neil-el-aynaoui",
+      "indices": [
+        "2025-26",
+        "23,5 M€",
+        "RC Lens"
+      ],
+      "affichee": "Neil El Aynaoui",
+      "alias": [
+        "Aynaoui",
+        "El Aynaoui"
+      ]
+    }
+  ],
+  "sous_categorie": "roma"
+}

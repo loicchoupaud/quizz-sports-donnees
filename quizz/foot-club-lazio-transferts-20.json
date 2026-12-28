@@ -1,0 +1,580 @@
+{
+  "id": "foot-club-lazio-transferts-20",
+  "version": "b185edc6afee",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Lazio - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de la Lazio (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-1999-00-christian-vieri",
+      "indices": [
+        "1999-00",
+        "46,48 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2001-02-pavel-nedved",
+      "indices": [
+        "2001-02",
+        "45 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Pavel Nedved",
+      "alias": [
+        "Nedved"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2001-02-juan-sebastian-veron",
+      "indices": [
+        "2001-02",
+        "42,6 M€",
+        "Manchester United"
+      ],
+      "affichee": "Juan Sebastián Verón",
+      "alias": [
+        "Verón"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2023-24-sergej-milinkovic-savic",
+      "indices": [
+        "2023-24",
+        "40 M€",
+        "Al-Hilal SFC"
+      ],
+      "affichee": "Sergej Milinković-Savić",
+      "alias": [
+        "Milinković-Savić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2002-03-hernan-crespo",
+      "indices": [
+        "2002-03",
+        "40 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2018-19-felipe-anderson",
+      "indices": [
+        "2018-19",
+        "38 M€",
+        "West Ham United"
+      ],
+      "affichee": "Felipe Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2002-03-alessandro-nesta",
+      "indices": [
+        "2002-03",
+        "31 M€",
+        "AC Milan"
+      ],
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2026-27-mario-gila",
+      "indices": [
+        "2026-27",
+        "30 M€",
+        "AC Milan"
+      ],
+      "affichee": "Mario Gila",
+      "alias": [
+        "Gila"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2017-18-keita-balde",
+      "indices": [
+        "2017-18",
+        "30 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Keita Baldé",
+      "alias": [
+        "Baldé"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2025-26-matteo-guendouzi",
+      "indices": [
+        "2025-26",
+        "27,3 M€",
+        "Fenerbahce"
+      ],
+      "affichee": "Mattéo Guendouzi",
+      "alias": [
+        "Guendouzi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2022-23-joaquin-correa",
+      "indices": [
+        "2022-23",
+        "27,3 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Joaquín Correa",
+      "alias": [
+        "Correa"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2001-02-marcelo-salas",
+      "indices": [
+        "2001-02",
+        "25 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Marcelo Salas",
+      "alias": [
+        "Salas"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2025-26-taty-castellanos",
+      "indices": [
+        "2025-26",
+        "23,95 M€",
+        "West Ham United"
+      ],
+      "affichee": "Taty Castellanos",
+      "alias": [
+        "Castellanos"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2010-11-aleksandar-kolarov",
+      "indices": [
+        "2010-11",
+        "23,86 M€",
+        "Manchester City"
+      ],
+      "affichee": "Aleksandar Kolarov",
+      "alias": [
+        "Kolarov"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2000-01-matias-almeyda",
+      "indices": [
+        "2000-01",
+        "23 M€",
+        "AC Parma"
+      ],
+      "affichee": "Matías Almeyda",
+      "alias": [
+        "Almeyda"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2016-17-antonio-candreva",
+      "indices": [
+        "2016-17",
+        "22 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Antonio Candreva",
+      "alias": [
+        "Candreva"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2017-18-lucas-biglia",
+      "indices": [
+        "2017-18",
+        "19,7 M€",
+        "AC Milan"
+      ],
+      "affichee": "Lucas Biglia",
+      "alias": [
+        "Biglia"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2013-14-hernanes",
+      "indices": [
+        "2013-14",
+        "18 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Hernanes",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2019-20-pedro-neto",
+      "indices": [
+        "2019-20",
+        "17,9 M€",
+        "Wolverhampton Wanderers"
+      ],
+      "affichee": "Pedro Neto",
+      "alias": [
+        "Neto"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2004-05-stefano-fiore",
+      "indices": [
+        "2004-05",
+        "17 M€",
+        "FC Valencia"
+      ],
+      "affichee": "Stefano Fiore",
+      "alias": [
+        "Fiore"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-lazio-transfert-depart-2000-01-sergio-conceicao",
+      "indices": [
+        "2000-01",
+        "17 M€",
+        "AC Parma"
+      ],
+      "affichee": "Sérgio Conceição",
+      "alias": [
+        "Conceição"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2000-01-hernan-crespo",
+      "indices": [
+        "2000-01",
+        "56,81 M€",
+        "AC Parma"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2001-02-gaizka-mendieta",
+      "indices": [
+        "2001-02",
+        "48 M€",
+        "FC Valencia"
+      ],
+      "affichee": "Gaizka Mendieta",
+      "alias": [
+        "Mendieta"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-1999-00-juan-sebastian-veron",
+      "indices": [
+        "1999-00",
+        "30 M€",
+        "AC Parma"
+      ],
+      "affichee": "Juan Sebastián Verón",
+      "alias": [
+        "Verón"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-1998-99-christian-vieri",
+      "indices": [
+        "1998-99",
+        "28,41 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2001-02-jaap-stam",
+      "indices": [
+        "2001-02",
+        "25,75 M€",
+        "Manchester United"
+      ],
+      "affichee": "Jaap Stam",
+      "alias": [
+        "Stam"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2001-02-stefano-fiore",
+      "indices": [
+        "2001-02",
+        "25 M€",
+        "Udinese Calcio"
+      ],
+      "affichee": "Stefano Fiore",
+      "alias": [
+        "Fiore"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2000-01-claudio-lopez",
+      "indices": [
+        "2000-01",
+        "23 M€",
+        "FC Valencia"
+      ],
+      "affichee": "Claudio López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2022-23-mario-gila",
+      "indices": [
+        "2022-23",
+        "21 M€",
+        "Real Madrid Castilla"
+      ],
+      "affichee": "Mario Gila",
+      "alias": [
+        "Gila"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2020-21-vedat-muriqi",
+      "indices": [
+        "2020-21",
+        "20,6 M€",
+        "Fenerbahce"
+      ],
+      "affichee": "Vedat Muriqi",
+      "alias": [
+        "Muriqi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2009-10-mauro-zarate",
+      "indices": [
+        "2009-10",
+        "20,2 M€",
+        "Al-Sadd SC"
+      ],
+      "affichee": "Mauro Zárate",
+      "alias": [
+        "Zárate"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2000-01-angelo-peruzzi",
+      "indices": [
+        "2000-01",
+        "17,9 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Angelo Peruzzi",
+      "alias": [
+        "Peruzzi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2018-19-joaquin-correa",
+      "indices": [
+        "2018-19",
+        "17,85 M€",
+        "Séville FC"
+      ],
+      "affichee": "Joaquín Correa",
+      "alias": [
+        "Correa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-1998-99-marcelo-salas",
+      "indices": [
+        "1998-99",
+        "17,5 M€",
+        "CA River Plate"
+      ],
+      "affichee": "Marcelo Salas",
+      "alias": [
+        "Salas"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2023-24-taty-castellanos",
+      "indices": [
+        "2023-24",
+        "17,4 M€",
+        "New York City FC"
+      ],
+      "affichee": "Taty Castellanos",
+      "alias": [
+        "Castellanos"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2025-26-kenneth-taylor",
+      "indices": [
+        "2025-26",
+        "17,25 M€",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Kenneth Taylor",
+      "alias": [
+        "Taylor"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2025-26-nicolo-rovella",
+      "indices": [
+        "2025-26",
+        "17 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Nicolò Rovella",
+      "alias": [
+        "Rovella"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-1998-99-sinisa-mihajlovic",
+      "indices": [
+        "1998-99",
+        "17 M€",
+        "UC Sampdoria"
+      ],
+      "affichee": "Sinisa Mihajlovic",
+      "alias": [
+        "Mihajlovic"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2024-25-tijjani-noslin",
+      "indices": [
+        "2024-25",
+        "16,8 M€",
+        "Hellas Verona"
+      ],
+      "affichee": "Tijjani Noslin",
+      "alias": [
+        "Noslin"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2019-20-manuel-lazzari",
+      "indices": [
+        "2019-20",
+        "15 M€",
+        "SPAL"
+      ],
+      "affichee": "Manuel Lazzari",
+      "alias": [
+        "Lazzari"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-2001-02-darko-kovacevic",
+      "indices": [
+        "2001-02",
+        "15 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Darko Kovacevic",
+      "alias": [
+        "Kovacevic"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-1999-00-simone-inzaghi",
+      "indices": [
+        "1999-00",
+        "15 M€",
+        "Piacenza FC"
+      ],
+      "affichee": "Simone Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-lazio-transfert-arrivee-1998-99-ivan-de-la-pena",
+      "indices": [
+        "1998-99",
+        "15 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Iván de la Peña",
+      "alias": [
+        "Peña",
+        "de la Peña"
+      ]
+    }
+  ],
+  "sous_categorie": "lazio"
+}

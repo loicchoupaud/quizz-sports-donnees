@@ -1,0 +1,569 @@
+{
+  "id": "foot-club-arsenal-transferts-20",
+  "version": "56a09f021536",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Arsenal - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants d’Arsenal (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2026-27-gabriel-martinelli",
+      "indices": [
+        "2026-27",
+        "70 M€",
+        "Al-Hilal SFC"
+      ],
+      "affichee": "Gabriel Martinelli",
+      "alias": [
+        "Martinelli"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2017-18-alex-oxlade-chamberlain",
+      "indices": [
+        "2017-18",
+        "38 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Alex Oxlade-Chamberlain",
+      "alias": [
+        "Oxlade-Chamberlain"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-1999-00-nicolas-anelka",
+      "indices": [
+        "1999-00",
+        "35 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Nicolas Anelka",
+      "alias": [
+        "Anelka"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2017-18-alexis-sanchez",
+      "indices": [
+        "2017-18",
+        "34 M€",
+        "Manchester United"
+      ],
+      "affichee": "Alexis Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2011-12-cesc-fabregas",
+      "indices": [
+        "2011-12",
+        "34 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2024-25-emile-smith-rowe",
+      "indices": [
+        "2024-25",
+        "31,8 M€",
+        "FC Fulham"
+      ],
+      "affichee": "Emile Smith Rowe",
+      "alias": [
+        "Rowe"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2012-13-robin-van-persie",
+      "indices": [
+        "2012-13",
+        "30,7 M€",
+        "Manchester United"
+      ],
+      "affichee": "Robin van Persie",
+      "alias": [
+        "Persie",
+        "van Persie"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2019-20-alex-iwobi",
+      "indices": [
+        "2019-20",
+        "30,4 M€",
+        "Everton FC"
+      ],
+      "affichee": "Alex Iwobi",
+      "alias": [
+        "Iwobi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2023-24-folarin-balogun",
+      "indices": [
+        "2023-24",
+        "30 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Folarin Balogun",
+      "alias": [
+        "Balogun"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2024-25-eddie-nketiah",
+      "indices": [
+        "2024-25",
+        "29,7 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Eddie Nketiah",
+      "alias": [
+        "Nketiah"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2021-22-joe-willock",
+      "indices": [
+        "2021-22",
+        "29,4 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Joe Willock",
+      "alias": [
+        "Willock"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2000-01-marc-overmars",
+      "indices": [
+        "2000-01",
+        "29,3 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Marc Overmars",
+      "alias": [
+        "Overmars"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2009-10-emmanuel-adebayor",
+      "indices": [
+        "2009-10",
+        "29 M€",
+        "Manchester City"
+      ],
+      "affichee": "Emmanuel Adebayor",
+      "alias": [
+        "Adebayor"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2011-12-samir-nasri",
+      "indices": [
+        "2011-12",
+        "27,5 M€",
+        "Manchester City"
+      ],
+      "affichee": "Samir Nasri",
+      "alias": [
+        "Nasri"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2007-08-thierry-henry",
+      "indices": [
+        "2007-08",
+        "24 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2017-18-theo-walcott",
+      "indices": [
+        "2017-18",
+        "22,5 M€",
+        "Everton FC"
+      ],
+      "affichee": "Theo Walcott",
+      "alias": [
+        "Walcott"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2024-25-aaron-ramsdale",
+      "indices": [
+        "2024-25",
+        "21,4 M€",
+        "FC Southampton"
+      ],
+      "affichee": "Aaron Ramsdale",
+      "alias": [
+        "Ramsdale"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2005-06-patrick-vieira",
+      "indices": [
+        "2005-06",
+        "20 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2012-13-alex-song",
+      "indices": [
+        "2012-13",
+        "19 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Alex Song",
+      "alias": [
+        "Song"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-arsenal-transfert-depart-2014-15-thomas-vermaelen",
+      "indices": [
+        "2014-15",
+        "19 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Thomas Vermaelen",
+      "alias": [
+        "Vermaelen"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2023-24-declan-rice",
+      "indices": [
+        "2023-24",
+        "116,6 M€",
+        "West Ham United"
+      ],
+      "affichee": "Declan Rice",
+      "alias": [
+        "Rice"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2026-27-bruno-guimaraes",
+      "indices": [
+        "2026-27",
+        "87,5 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Bruno Guimarães",
+      "alias": [
+        "Guimarães"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2019-20-nicolas-pepe",
+      "indices": [
+        "2019-20",
+        "80 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Nicolas Pépé",
+      "alias": [
+        "Pépé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2023-24-kai-havertz",
+      "indices": [
+        "2023-24",
+        "75 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Kai Havertz",
+      "alias": [
+        "Havertz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2025-26-martin-zubimendi",
+      "indices": [
+        "2025-26",
+        "70 M€",
+        "Real Sociedad"
+      ],
+      "affichee": "Martín Zubimendi",
+      "alias": [
+        "Zubimendi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2025-26-viktor-gyokeres",
+      "indices": [
+        "2025-26",
+        "69,87 M€",
+        "Sporting CP"
+      ],
+      "affichee": "Viktor Gyökeres",
+      "alias": [
+        "Gyökeres"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2025-26-eberechi-eze",
+      "indices": [
+        "2025-26",
+        "69,3 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Eberechi Eze",
+      "alias": [
+        "Eze"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2017-18-pierre-emerick-aubameyang",
+      "indices": [
+        "2017-18",
+        "63,75 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2026-27-ezri-konsa",
+      "indices": [
+        "2026-27",
+        "59,6 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Ezri Konsa",
+      "alias": [
+        "Konsa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2021-22-ben-white",
+      "indices": [
+        "2021-22",
+        "58,5 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "Ben White",
+      "alias": [
+        "White"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2025-26-noni-madueke",
+      "indices": [
+        "2025-26",
+        "56 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Noni Madueke",
+      "alias": [
+        "Madueke"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2017-18-alexandre-lacazette",
+      "indices": [
+        "2017-18",
+        "53 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2022-23-gabriel-jesus",
+      "indices": [
+        "2022-23",
+        "52 M€",
+        "Manchester City"
+      ],
+      "affichee": "Gabriel Jesus",
+      "alias": [
+        "Jesus"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2020-21-thomas-partey",
+      "indices": [
+        "2020-21",
+        "50 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Thomas Partey",
+      "alias": [
+        "Partey"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2013-14-mesut-ozil",
+      "indices": [
+        "2013-14",
+        "47 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2016-17-granit-xhaka",
+      "indices": [
+        "2016-17",
+        "45 M€",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Granit Xhaka",
+      "alias": [
+        "Xhaka"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2024-25-riccardo-calafiori",
+      "indices": [
+        "2024-25",
+        "43,7 M€",
+        "FC Bologna"
+      ],
+      "affichee": "Riccardo Calafiori",
+      "alias": [
+        "Calafiori"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2014-15-alexis-sanchez",
+      "indices": [
+        "2014-15",
+        "42,5 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Alexis Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2016-17-shkodran-mustafi",
+      "indices": [
+        "2016-17",
+        "41 M€",
+        "FC Valencia"
+      ],
+      "affichee": "Shkodran Mustafi",
+      "alias": [
+        "Mustafi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2026-27-piero-hincapie",
+      "indices": [
+        "2026-27",
+        "40 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Piero Hincapié",
+      "alias": [
+        "Hincapié"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2023-24-jurrien-timber",
+      "indices": [
+        "2023-24",
+        "40 M€",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Jurriën Timber",
+      "alias": [
+        "Timber"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-arsenal-transfert-arrivee-2026-27-christos-tzolis",
+      "indices": [
+        "2026-27",
+        "40 M€",
+        "Club Brugge KV"
+      ],
+      "affichee": "Christos Tzolis",
+      "alias": [
+        "Tzolis"
+      ]
+    }
+  ],
+  "sous_categorie": "arsenal"
+}

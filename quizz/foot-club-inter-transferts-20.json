@@ -1,0 +1,536 @@
+{
+  "id": "foot-club-inter-transferts-20",
+  "version": "b1bcc00665d7",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Inter Milan - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’Inter Milan (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2021-22-romelu-lukaku",
+      "indices": [
+        "2021-22",
+        "113 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2009-10-zlatan-ibrahimovic",
+      "indices": [
+        "2009-10",
+        "69,5 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2021-22-achraf-hakimi",
+      "indices": [
+        "2021-22",
+        "68 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2023-24-andre-onana",
+      "indices": [
+        "2023-24",
+        "50,2 M€",
+        "Manchester United"
+      ],
+      "affichee": "André Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2020-21-mauro-icardi",
+      "indices": [
+        "2020-21",
+        "50 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Mauro Icardi",
+      "alias": [
+        "Icardi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2002-03-ronaldo",
+      "indices": [
+        "2002-03",
+        "45 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2015-16-mateo-kovacic",
+      "indices": [
+        "2015-16",
+        "38 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Mateo Kovačić",
+      "alias": [
+        "Kovačić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2010-11-mario-balotelli",
+      "indices": [
+        "2010-11",
+        "29,5 M€",
+        "Manchester City"
+      ],
+      "affichee": "Mario Balotelli",
+      "alias": [
+        "Balotelli"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2011-12-samuel-eto-o",
+      "indices": [
+        "2011-12",
+        "27 M€",
+        "Anzhi Makhachkala"
+      ],
+      "affichee": "Samuel Eto'o",
+      "alias": [
+        "Eto'o"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2003-04-hernan-crespo",
+      "indices": [
+        "2003-04",
+        "26 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2002-03-clarence-seedorf",
+      "indices": [
+        "2002-03",
+        "22,5 M€",
+        "AC Milan"
+      ],
+      "affichee": "Clarence Seedorf",
+      "alias": [
+        "Seedorf"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2021-22-matteo-politano",
+      "indices": [
+        "2021-22",
+        "22,1 M€",
+        "SSC Napoli"
+      ],
+      "affichee": "Matteo Politano",
+      "alias": [
+        "Politano"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2018-19-geoffrey-kondogbia",
+      "indices": [
+        "2018-19",
+        "22 M€",
+        "FC Valencia"
+      ],
+      "affichee": "Geoffrey Kondogbia",
+      "alias": [
+        "Kondogbia"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2003-04-sebastien-frey",
+      "indices": [
+        "2003-04",
+        "21 M€",
+        "AC Parma"
+      ],
+      "affichee": "Sébastien Frey",
+      "alias": [
+        "Frey"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2026-27-denzel-dumfries",
+      "indices": [
+        "2026-27",
+        "20 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Denzel Dumfries",
+      "alias": [
+        "Dumfries"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2023-24-andrea-pinamonti",
+      "indices": [
+        "2023-24",
+        "20 M€",
+        "US Sassuolo"
+      ],
+      "affichee": "Andrea Pinamonti",
+      "alias": [
+        "Pinamonti"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2000-01-vampeta",
+      "indices": [
+        "2000-01",
+        "20 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Vampeta",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2020-21-andrea-pinamonti",
+      "indices": [
+        "2020-21",
+        "19,5 M€",
+        "Genoa CFC"
+      ],
+      "affichee": "Andrea Pinamonti",
+      "alias": [
+        "Pinamonti"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2000-01-robbie-keane",
+      "indices": [
+        "2000-01",
+        "18 M€",
+        "Leeds United"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-inter-transfert-depart-2000-01-angelo-peruzzi",
+      "indices": [
+        "2000-01",
+        "17,9 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Angelo Peruzzi",
+      "alias": [
+        "Peruzzi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2019-20-romelu-lukaku",
+      "indices": [
+        "2019-20",
+        "74 M€",
+        "Manchester United"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-1999-00-christian-vieri",
+      "indices": [
+        "1999-00",
+        "46,48 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2016-17-joao-mario",
+      "indices": [
+        "2016-17",
+        "44,78 M€",
+        "Sporting CP"
+      ],
+      "affichee": "João Mário",
+      "alias": [
+        "Mário"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2020-21-achraf-hakimi",
+      "indices": [
+        "2020-21",
+        "43 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2017-18-alessandro-bastoni",
+      "indices": [
+        "2017-18",
+        "40,7 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2002-03-hernan-crespo",
+      "indices": [
+        "2002-03",
+        "40 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2020-21-nicolo-barella",
+      "indices": [
+        "2020-21",
+        "38,5 M€",
+        "Cagliari Calcio"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2018-19-radja-nainggolan",
+      "indices": [
+        "2018-19",
+        "38 M€",
+        "AS Roma"
+      ],
+      "affichee": "Radja Nainggolan",
+      "alias": [
+        "Nainggolan"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2015-16-geoffrey-kondogbia",
+      "indices": [
+        "2015-16",
+        "36 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Geoffrey Kondogbia",
+      "alias": [
+        "Kondogbia"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2017-18-milan-skriniar",
+      "indices": [
+        "2017-18",
+        "34 M€",
+        "UC Sampdoria"
+      ],
+      "affichee": "Milan Škriniar",
+      "alias": [
+        "Škriniar"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2023-24-benjamin-pavard",
+      "indices": [
+        "2023-24",
+        "32,4 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Benjamin Pavard",
+      "alias": [
+        "Pavard"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2026-27-djed-spence",
+      "indices": [
+        "2026-27",
+        "30,75 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Djed Spence",
+      "alias": [
+        "Spence"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2026-27-curtis-jones",
+      "indices": [
+        "2026-27",
+        "30 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Curtis Jones",
+      "alias": [
+        "Jones"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2016-17-gabriel-barbosa",
+      "indices": [
+        "2016-17",
+        "29,5 M€",
+        "Santos FC"
+      ],
+      "affichee": "Gabriel Barbosa",
+      "alias": [
+        "Barbosa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2009-10-diego-milito",
+      "indices": [
+        "2009-10",
+        "28 M€",
+        "Genoa CFC"
+      ],
+      "affichee": "Diego Milito",
+      "alias": [
+        "Milito"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2022-23-robin-gosens",
+      "indices": [
+        "2022-23",
+        "27,4 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Robin Gosens",
+      "alias": [
+        "Gosens"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2022-23-joaquin-correa",
+      "indices": [
+        "2022-23",
+        "27,3 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Joaquín Correa",
+      "alias": [
+        "Correa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2019-20-christian-eriksen",
+      "indices": [
+        "2019-20",
+        "27 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Christian Eriksen",
+      "alias": [
+        "Eriksen"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-2001-02-francesco-toldo",
+      "indices": [
+        "2001-02",
+        "26,5 M€",
+        "AC Fiorentina"
+      ],
+      "affichee": "Francesco Toldo",
+      "alias": [
+        "Toldo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-inter-transfert-arrivee-1997-98-ronaldo",
+      "indices": [
+        "1997-98",
+        "26,5 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "inter"
+}

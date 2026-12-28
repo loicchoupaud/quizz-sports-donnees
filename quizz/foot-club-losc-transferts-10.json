@@ -1,13 +1,15 @@
 {
-  "version": "f1ce652a71d1",
+  "id": "foot-club-losc-transferts-10",
+  "version": "0a9544cca9c1",
   "sport": "football",
+  "categorie": "clubs",
   "type": "fixe",
   "tolerance_fautes": 0,
-  "id": "foot-club-losc-transferts-10",
-  "titre": "LOSC Lille - Top 10 des transferts (arrivées et départs)",
+  "personnes": true,
+  "titre": "LOSC Lille - Top 20 des transferts (arrivées et départs)",
   "type_indice": "Année, montant, club",
-  "question": "Cite les 10 plus gros transferts entrants et les 10 plus gros transferts sortants du LOSC Lille (montants annoncés, au 16 décembre 2026)",
-  "duree_secondes": 300,
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants du LOSC Lille (montants estimés, au 16 décembre 2026)",
+  "duree_secondes": 600,
   "source": {
     "nom": "Transfermarkt (transferts records du club)",
     "repli": null,
@@ -159,6 +161,121 @@
       ]
     },
     {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2023-24-carlos-baleba",
+      "indices": [
+        "2023-24",
+        "27 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "Carlos Baleba",
+      "alias": [
+        "Baleba"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2020-21-gabriel",
+      "indices": [
+        "2020-21",
+        "26 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Gabriel",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2019-20-thiago-mendes",
+      "indices": [
+        "2019-20",
+        "22 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Thiago Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2021-22-boubakary-soumare",
+      "indices": [
+        "2021-22",
+        "20 M€",
+        "Leicester City"
+      ],
+      "affichee": "Boubakary Soumaré",
+      "alias": [
+        "Soumaré"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2016-17-sofiane-boufal",
+      "indices": [
+        "2016-17",
+        "18,7 M€",
+        "FC Southampton"
+      ],
+      "affichee": "Sofiane Boufal",
+      "alias": [
+        "Boufal"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2009-10-michel-bastos",
+      "indices": [
+        "2009-10",
+        "18 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Michel Bastos",
+      "alias": [
+        "Bastos"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2007-08-abdul-kader-keita",
+      "indices": [
+        "2007-08",
+        "16,8 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Abdul Kader Keita",
+      "alias": [
+        "Keita"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2018-19-yves-bissouma",
+      "indices": [
+        "2018-19",
+        "16,8 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "Yves Bissouma",
+      "alias": [
+        "Bissouma"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-losc-transfert-depart-2021-22-mike-maignan",
+      "indices": [
+        "2021-22",
+        "16,4 M€",
+        "AC Milan"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
       "section": "Arrivées",
       "id": "club-losc-transfert-arrivee-2020-21-jonathan-david",
       "indices": [
@@ -287,9 +404,137 @@
       "alias": [
         "Maia"
       ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2021-22-amadou-onana",
+      "indices": [
+        "2021-22",
+        "13,57 M€",
+        "Hambourg SV"
+      ],
+      "affichee": "Amadou Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2026-27-basar-onal",
+      "indices": [
+        "2026-27",
+        "12,5 M€",
+        "NEC Nijmegen"
+      ],
+      "affichee": "Başar Önal",
+      "alias": [
+        "Önal"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2025-26-hamza-igamane",
+      "indices": [
+        "2025-26",
+        "11,5 M€",
+        "Glasgow Rangers"
+      ],
+      "affichee": "Hamza Igamane",
+      "alias": [
+        "Igamane"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2024-25-matias-fernandez-pardo",
+      "indices": [
+        "2024-25",
+        "11,5 M€",
+        "KAA La Gantoise"
+      ],
+      "affichee": "Matias Fernandez-Pardo",
+      "alias": [
+        "Fernandez-Pardo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2017-18-luiz-araujo",
+      "indices": [
+        "2017-18",
+        "10,5 M€",
+        "FC São Paulo"
+      ],
+      "affichee": "Luiz Araújo",
+      "alias": [
+        "Araújo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2012-13-marvin-martin",
+      "indices": [
+        "2012-13",
+        "10 M€",
+        "FC Sochaux-Montbéliard"
+      ],
+      "affichee": "Marvin Martin",
+      "alias": [
+        "Martin"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2019-20-timothy-weah",
+      "indices": [
+        "2019-20",
+        "10 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Timothy Weah",
+      "alias": [
+        "Weah"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2011-12-dimitri-payet",
+      "indices": [
+        "2011-12",
+        "9 M€",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2017-18-thiago-mendes",
+      "indices": [
+        "2017-18",
+        "9 M€",
+        "FC São Paulo"
+      ],
+      "affichee": "Thiago Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-losc-transfert-arrivee-2017-18-kevin-malcuit",
+      "indices": [
+        "2017-18",
+        "9 M€",
+        "AS Saint-Étienne"
+      ],
+      "affichee": "Kévin Malcuit",
+      "alias": [
+        "Malcuit"
+      ]
     }
   ],
-  "categorie": "clubs",
-  "sous_categorie": "losc-lille",
-  "personnes": true
+  "sous_categorie": "losc-lille"
 }

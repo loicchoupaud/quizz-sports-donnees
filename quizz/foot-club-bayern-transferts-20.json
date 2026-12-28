@@ -1,0 +1,596 @@
+{
+  "id": "foot-club-bayern-transferts-20",
+  "version": "87903926e5cb",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Bayern Munich - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants du Bayern Munich (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2024-25-matthijs-de-ligt",
+      "indices": [
+        "2024-25",
+        "45 M€",
+        "Manchester United"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2023-24-lucas-hernandez",
+      "indices": [
+        "2023-24",
+        "45 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Lucas Hernández",
+      "alias": [
+        "Hernández"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2022-23-robert-lewandowski",
+      "indices": [
+        "2022-23",
+        "45 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2018-19-douglas-costa",
+      "indices": [
+        "2018-19",
+        "40 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Douglas Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2023-24-ryan-gravenberch",
+      "indices": [
+        "2023-24",
+        "40 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Ryan Gravenberch",
+      "alias": [
+        "Gravenberch"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2025-26-mathys-tel",
+      "indices": [
+        "2025-26",
+        "35 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Mathys Tel",
+      "alias": [
+        "Tel"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2023-24-benjamin-pavard",
+      "indices": [
+        "2023-24",
+        "32,4 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Benjamin Pavard",
+      "alias": [
+        "Pavard"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2019-20-mats-hummels",
+      "indices": [
+        "2019-20",
+        "30,5 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2023-24-sadio-mane",
+      "indices": [
+        "2023-24",
+        "30 M€",
+        "Al-Nassr FC"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2022-23-joshua-zirkzee",
+      "indices": [
+        "2022-23",
+        "27,5 M€",
+        "FC Bologna"
+      ],
+      "affichee": "Joshua Zirkzee",
+      "alias": [
+        "Zirkzee"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2014-15-toni-kroos",
+      "indices": [
+        "2014-15",
+        "25 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2025-26-kingsley-coman",
+      "indices": [
+        "2025-26",
+        "25 M€",
+        "Al-Nassr FC"
+      ],
+      "affichee": "Kingsley Coman",
+      "alias": [
+        "Coman"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2007-08-owen-hargreaves",
+      "indices": [
+        "2007-08",
+        "25 M€",
+        "Manchester United"
+      ],
+      "affichee": "Owen Hargreaves",
+      "alias": [
+        "Hargreaves"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2020-21-thiago-alcantara",
+      "indices": [
+        "2020-21",
+        "22 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Thiago Alcántara",
+      "alias": [
+        "Alcántara"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2016-17-mario-gotze",
+      "indices": [
+        "2016-17",
+        "22 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mario Götze",
+      "alias": [
+        "Götze"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2014-15-mario-mandzukic",
+      "indices": [
+        "2014-15",
+        "22 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Mario Mandžukić",
+      "alias": [
+        "Mandžukić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2019-20-renato-sanches",
+      "indices": [
+        "2019-20",
+        "20 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Renato Sanches",
+      "alias": [
+        "Sanches"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2023-24-marcel-sabitzer",
+      "indices": [
+        "2023-24",
+        "19 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Marcel Sabitzer",
+      "alias": [
+        "Sabitzer"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2018-19-arturo-vidal",
+      "indices": [
+        "2018-19",
+        "18 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Arturo Vidal",
+      "alias": [
+        "Vidal"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-bayern-transfert-depart-2017-18-medhi-benatia",
+      "indices": [
+        "2017-18",
+        "16,7 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Medhi Benatia",
+      "alias": [
+        "Benatia"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2023-24-harry-kane",
+      "indices": [
+        "2023-24",
+        "95 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2019-20-lucas-hernandez",
+      "indices": [
+        "2019-20",
+        "80 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Lucas Hernández",
+      "alias": [
+        "Hernández"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2025-26-luis-diaz",
+      "indices": [
+        "2025-26",
+        "70 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2022-23-matthijs-de-ligt",
+      "indices": [
+        "2022-23",
+        "67 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2024-25-michael-olise",
+      "indices": [
+        "2024-25",
+        "53 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2024-25-joao-palhinha",
+      "indices": [
+        "2024-25",
+        "51 M€",
+        "FC Fulham"
+      ],
+      "affichee": "João Palhinha",
+      "alias": [
+        "Palhinha"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2023-24-min-jae-kim",
+      "indices": [
+        "2023-24",
+        "50 M€",
+        "SSC Napoli"
+      ],
+      "affichee": "Min-jae Kim",
+      "alias": [
+        "Kim"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2026-27-nathaniel-brown",
+      "indices": [
+        "2026-27",
+        "50 M€",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Nathaniel Brown",
+      "alias": [
+        "Brown"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2026-27-ismael-saibari",
+      "indices": [
+        "2026-27",
+        "50 M€",
+        "PSV Eindhoven"
+      ],
+      "affichee": "Ismael Saibari",
+      "alias": [
+        "Saibari"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2020-21-leroy-sane",
+      "indices": [
+        "2020-21",
+        "49 M€",
+        "Manchester City"
+      ],
+      "affichee": "Leroy Sané",
+      "alias": [
+        "Sané"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2021-22-dayot-upamecano",
+      "indices": [
+        "2021-22",
+        "42,5 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Dayot Upamecano",
+      "alias": [
+        "Upamecano"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2017-18-corentin-tolisso",
+      "indices": [
+        "2017-18",
+        "41,5 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Corentin Tolisso",
+      "alias": [
+        "Tolisso"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2012-13-javi-martinez",
+      "indices": [
+        "2012-13",
+        "40 M€",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Javi Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2015-16-arturo-vidal",
+      "indices": [
+        "2015-16",
+        "39,25 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Arturo Vidal",
+      "alias": [
+        "Vidal"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2013-14-mario-gotze",
+      "indices": [
+        "2013-14",
+        "37 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mario Götze",
+      "alias": [
+        "Götze"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2016-17-mats-hummels",
+      "indices": [
+        "2016-17",
+        "35 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2019-20-benjamin-pavard",
+      "indices": [
+        "2019-20",
+        "35 M€",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Benjamin Pavard",
+      "alias": [
+        "Pavard"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2016-17-renato-sanches",
+      "indices": [
+        "2016-17",
+        "35 M€",
+        "SL Benfica"
+      ],
+      "affichee": "Renato Sanches",
+      "alias": [
+        "Sanches"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2022-23-sadio-mane",
+      "indices": [
+        "2022-23",
+        "32 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2009-10-mario-gomez",
+      "indices": [
+        "2009-10",
+        "30 M€",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Mario Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2011-12-manuel-neuer",
+      "indices": [
+        "2011-12",
+        "30 M€",
+        "FC Schalke 04"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2015-16-douglas-costa",
+      "indices": [
+        "2015-16",
+        "30 M€",
+        "Shakhtar Donetsk"
+      ],
+      "affichee": "Douglas Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2023-24-sacha-boey",
+      "indices": [
+        "2023-24",
+        "30 M€",
+        "Galatasaray"
+      ],
+      "affichee": "Sacha Boey",
+      "alias": [
+        "Boey"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-bayern-transfert-arrivee-2007-08-franck-ribery",
+      "indices": [
+        "2007-08",
+        "30 M€",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    }
+  ],
+  "sous_categorie": "bayern-munich"
+}

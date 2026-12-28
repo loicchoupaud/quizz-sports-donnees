@@ -1,27 +1,29 @@
 {
-  "version": "ddf15f2e180e",
+  "id": "foot-club-psg-transferts-10",
+  "version": "fd9ae967ff7c",
   "sport": "football",
+  "categorie": "clubs",
   "type": "fixe",
   "tolerance_fautes": 0,
-  "id": "foot-club-psg-transferts-10",
-  "titre": "Paris Saint-Germain - Top 10 des transferts (arrivées et départs)",
+  "personnes": true,
+  "titre": "Paris Saint-Germain - Top 20 des transferts (arrivées et départs)",
   "type_indice": "Année, montant, club",
-  "question": "Cite les 10 plus gros transferts entrants et les 10 plus gros transferts sortants du Paris Saint-Germain (montants annoncés, au 13 décembre 2026)",
-  "duree_secondes": 300,
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants du Paris Saint-Germain (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
   "source": {
-    "nom": "Wikipédia FR (Statistiques et records du club, transferts les plus chers)",
+    "nom": "Transfermarkt (transferts records du club)",
     "repli": null,
-    "recoupement": "aucun (source unique ; montants annoncés par la presse, arrondis)",
-    "date_import": "2026-12-13"
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
   },
   "reponses": [
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2026-bradley-barcola",
+      "id": "club-psg-transfert-depart-2026-27-bradley-barcola",
       "indices": [
-        "2026",
-        "145 M€",
-        "Liverpool FC"
+        "2026-27",
+        "125 M€",
+        "FC Liverpool"
       ],
       "affichee": "Bradley Barcola",
       "alias": [
@@ -30,11 +32,11 @@
     },
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2023-neymar",
+      "id": "club-psg-transfert-depart-2023-24-neymar",
       "indices": [
-        "2023",
+        "2023-24",
         "90 M€",
-        "Al-Hilal FC"
+        "Al-Hilal SFC"
       ],
       "affichee": "Neymar",
       "alias": [
@@ -44,23 +46,10 @@
     },
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2025-xavi-simons",
+      "id": "club-psg-transfert-depart-2026-27-goncalo-ramos",
       "indices": [
-        "2025",
-        "81 M€",
-        "RB Leipzig"
-      ],
-      "affichee": "Xavi Simons",
-      "alias": [
-        "Simons"
-      ]
-    },
-    {
-      "section": "Départs",
-      "id": "club-psg-transfert-depart-2026-goncalo-ramos",
-      "indices": [
-        "2026",
-        "74 M€",
+        "2026-27",
+        "73,1 M€",
         "AC Milan"
       ],
       "affichee": "Gonçalo Ramos",
@@ -70,9 +59,9 @@
     },
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2026-ibrahim-mbaye",
+      "id": "club-psg-transfert-depart-2026-27-ibrahim-mbaye",
       "indices": [
-        "2026",
+        "2026-27",
         "55 M€",
         "Aston Villa"
       ],
@@ -83,9 +72,22 @@
     },
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2024-manuel-ugarte",
+      "id": "club-psg-transfert-depart-2024-25-xavi-simons",
       "indices": [
-        "2024",
+        "2024-25",
+        "50 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Xavi Simons",
+      "alias": [
+        "Simons"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2024-25-manuel-ugarte",
+      "indices": [
+        "2024-25",
         "50 M€",
         "Manchester United"
       ],
@@ -96,9 +98,9 @@
     },
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2023-marco-verratti",
+      "id": "club-psg-transfert-depart-2023-24-marco-verratti",
       "indices": [
-        "2023",
+        "2023-24",
         "45 M€",
         "Al-Arabi SC"
       ],
@@ -109,11 +111,24 @@
     },
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2018-goncalo-guedes",
+      "id": "club-psg-transfert-depart-2026-27-randal-kolo-muani",
       "indices": [
-        "2018",
+        "2026-27",
+        "41,2 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Muani"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2018-19-goncalo-guedes",
+      "indices": [
+        "2018-19",
         "40 M€",
-        "Valence CF"
+        "FC Valencia"
       ],
       "affichee": "Gonçalo Guedes",
       "alias": [
@@ -122,37 +137,22 @@
     },
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2026-lee-kang-in",
+      "id": "club-psg-transfert-depart-2026-27-kang-in-lee",
       "indices": [
-        "2026",
-        "40 M€",
-        "Atlético Madrid"
+        "2026-27",
+        "35 M€",
+        "Atlético de Madrid"
       ],
-      "affichee": "Lee Kang-in",
+      "affichee": "Kang-in Lee",
       "alias": [
-        "Lee",
-        "Kang-in"
+        "Lee"
       ]
     },
     {
       "section": "Départs",
-      "id": "club-psg-transfert-depart-2026-randal-kolo-muani",
+      "id": "club-psg-transfert-depart-2016-17-david-luiz",
       "indices": [
-        "2026",
-        "38 M€",
-        "Juventus FC"
-      ],
-      "affichee": "Randal Kolo Muani",
-      "alias": [
-        "Kolo Muani",
-        "Muani"
-      ]
-    },
-    {
-      "section": "Départs",
-      "id": "club-psg-transfert-depart-2016-david-luiz",
-      "indices": [
-        "2016",
+        "2016-17",
         "35 M€",
         "Chelsea FC"
       ],
@@ -162,10 +162,125 @@
       ]
     },
     {
-      "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2017-neymar",
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2003-04-ronaldinho",
       "indices": [
-        "2017",
+        "2003-04",
+        "32,25 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Ronaldinho",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2024-25-hugo-ekitike",
+      "indices": [
+        "2024-25",
+        "31,5 M€",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Hugo Ekitiké",
+      "alias": [
+        "Ekitiké"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2025-26-gianluigi-donnarumma",
+      "indices": [
+        "2025-26",
+        "30 M€",
+        "Manchester City"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2017-18-lucas-moura",
+      "indices": [
+        "2017-18",
+        "28,4 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Lucas Moura",
+      "alias": [
+        "Moura"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2017-18-blaise-matuidi",
+      "indices": [
+        "2017-18",
+        "25 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Blaise Matuidi",
+      "alias": [
+        "Matuidi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2017-18-serge-aurier",
+      "indices": [
+        "2017-18",
+        "25 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Serge Aurier",
+      "alias": [
+        "Aurier"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2018-19-yuri-berchiche",
+      "indices": [
+        "2018-19",
+        "24,75 M€",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Yuri Berchiche",
+      "alias": [
+        "Berchiche"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2018-19-javier-pastore",
+      "indices": [
+        "2018-19",
+        "24,7 M€",
+        "AS Roma"
+      ],
+      "affichee": "Javier Pastore",
+      "alias": [
+        "Pastore"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-psg-transfert-depart-2019-20-giovani-lo-celso",
+      "indices": [
+        "2019-20",
+        "22 M€",
+        "Real Betis Balompié"
+      ],
+      "affichee": "Giovani Lo Celso",
+      "alias": [
+        "Celso"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2017-18-neymar",
+      "indices": [
+        "2017-18",
         "222 M€",
         "FC Barcelone"
       ],
@@ -177,9 +292,9 @@
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2017-kylian-mbappe",
+      "id": "club-psg-transfert-arrivee-2018-19-kylian-mbappe",
       "indices": [
-        "2017",
+        "2018-19",
         "180 M€",
         "AS Monaco"
       ],
@@ -190,24 +305,23 @@
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2023-randal-kolo-muani",
+      "id": "club-psg-transfert-arrivee-2023-24-randal-kolo-muani",
       "indices": [
-        "2023",
+        "2023-24",
         "95 M€",
         "Eintracht Francfort"
       ],
       "affichee": "Randal Kolo Muani",
       "alias": [
-        "Kolo Muani",
         "Muani"
       ]
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2025-khvicha-kvaratskhelia",
+      "id": "club-psg-transfert-arrivee-2024-25-khvicha-kvaratskhelia",
       "indices": [
-        "2025",
-        "70 M€",
+        "2024-25",
+        "80 M€",
         "SSC Napoli"
       ],
       "affichee": "Khvicha Kvaratskhelia",
@@ -217,9 +331,9 @@
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2021-achraf-hakimi",
+      "id": "club-psg-transfert-arrivee-2021-22-achraf-hakimi",
       "indices": [
-        "2021",
+        "2021-22",
         "68 M€",
         "Inter Milan"
       ],
@@ -230,11 +344,24 @@
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2023-goncalo-ramos",
+      "id": "club-psg-transfert-arrivee-2024-25-joao-neves",
       "indices": [
-        "2023",
+        "2024-25",
+        "65,92 M€",
+        "SL Benfica"
+      ],
+      "affichee": "João Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2023-24-goncalo-ramos",
+      "indices": [
+        "2023-24",
         "65 M€",
-        "Benfica Lisbonne"
+        "SL Benfica"
       ],
       "affichee": "Gonçalo Ramos",
       "alias": [
@@ -243,11 +370,11 @@
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2013-edinson-cavani",
+      "id": "club-psg-transfert-arrivee-2013-14-edinson-cavani",
       "indices": [
-        "2013",
+        "2013-14",
         "64,5 M€",
-        "SSC Naples"
+        "SSC Napoli"
       ],
       "affichee": "Edinson Cavani",
       "alias": [
@@ -256,9 +383,9 @@
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2015-angel-di-maria",
+      "id": "club-psg-transfert-arrivee-2015-16-angel-di-maria",
       "indices": [
-        "2015",
+        "2015-16",
         "63 M€",
         "Manchester United"
       ],
@@ -270,22 +397,22 @@
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2024-joao-neves",
+      "id": "club-psg-transfert-arrivee-2025-26-ilya-zabarnyi",
       "indices": [
-        "2024",
-        "60 M€",
-        "Benfica Lisbonne"
+        "2025-26",
+        "63 M€",
+        "AFC Bournemouth"
       ],
-      "affichee": "João Neves",
+      "affichee": "Ilya Zabarnyi",
       "alias": [
-        "Neves"
+        "Zabarnyi"
       ]
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2023-manuel-ugarte",
+      "id": "club-psg-transfert-arrivee-2023-24-manuel-ugarte",
       "indices": [
-        "2023",
+        "2023-24",
         "60 M€",
         "Sporting CP"
       ],
@@ -296,19 +423,121 @@
     },
     {
       "section": "Arrivées",
-      "id": "club-psg-transfert-arrivee-2024-desire-doue",
+      "id": "club-psg-transfert-arrivee-2023-24-ousmane-dembele",
       "indices": [
-        "2024",
-        "60 M€",
-        "Stade Rennais"
+        "2023-24",
+        "50 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2020-21-mauro-icardi",
+      "indices": [
+        "2020-21",
+        "50 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Mauro Icardi",
+      "alias": [
+        "Icardi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2026-27-maghnes-akliouche",
+      "indices": [
+        "2026-27",
+        "50 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Maghnes Akliouche",
+      "alias": [
+        "Akliouche"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2024-25-desire-doue",
+      "indices": [
+        "2024-25",
+        "50 M€",
+        "Stade Rennais FC"
       ],
       "affichee": "Désiré Doué",
       "alias": [
         "Doué"
       ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2014-15-david-luiz",
+      "indices": [
+        "2014-15",
+        "49,5 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "David Luiz",
+      "alias": [
+        "Luiz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2026-27-ferran-torres",
+      "indices": [
+        "2026-27",
+        "48,5 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2023-24-lucas-hernandez",
+      "indices": [
+        "2023-24",
+        "45 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Lucas Hernández",
+      "alias": [
+        "Hernández"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2026-27-mika-godts",
+      "indices": [
+        "2026-27",
+        "45 M€",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Mika Godts",
+      "alias": [
+        "Godts"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-psg-transfert-arrivee-2023-24-bradley-barcola",
+      "indices": [
+        "2023-24",
+        "45 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Bradley Barcola",
+      "alias": [
+        "Barcola"
+      ]
     }
   ],
-  "categorie": "clubs",
-  "sous_categorie": "paris-saint-germain",
-  "personnes": true
+  "sous_categorie": "paris-saint-germain"
 }

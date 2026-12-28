@@ -1,0 +1,540 @@
+{
+  "id": "foot-club-barcelone-transferts-20",
+  "version": "0eb8ee5b390c",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "FC Barcelone - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants du FC Barcelone (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2017-18-neymar",
+      "indices": [
+        "2017-18",
+        "222 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2020-21-arthur-melo",
+      "indices": [
+        "2020-21",
+        "80,6 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Arthur Melo",
+      "alias": [
+        "Melo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2000-01-luis-figo",
+      "indices": [
+        "2000-01",
+        "60 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Luís Figo",
+      "alias": [
+        "Figo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2023-24-ousmane-dembele",
+      "indices": [
+        "2023-24",
+        "50 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2026-27-ferran-torres",
+      "indices": [
+        "2026-27",
+        "48,5 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2014-15-alexis-sanchez",
+      "indices": [
+        "2014-15",
+        "42,5 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Alexis Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2018-19-paulinho",
+      "indices": [
+        "2018-19",
+        "42 M€",
+        "Guangzhou Evergrande Taobao"
+      ],
+      "affichee": "Paulinho",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2019-20-malcom",
+      "indices": [
+        "2019-20",
+        "41,5 M€",
+        "Zenit St. Pétersbourg"
+      ],
+      "affichee": "Malcom",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2019-20-jasper-cillessen",
+      "indices": [
+        "2019-20",
+        "35 M€",
+        "FC Valencia"
+      ],
+      "affichee": "Jasper Cillessen",
+      "alias": [
+        "Cillessen"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2014-15-cesc-fabregas",
+      "indices": [
+        "2014-15",
+        "33 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Cesc Fàbregas",
+      "alias": [
+        "Fàbregas"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2020-21-nelson-semedo",
+      "indices": [
+        "2020-21",
+        "32 M€",
+        "Wolverhampton Wanderers"
+      ],
+      "affichee": "Nélson Semedo",
+      "alias": [
+        "Semedo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2018-19-yerry-mina",
+      "indices": [
+        "2018-19",
+        "30,25 M€",
+        "Everton FC"
+      ],
+      "affichee": "Yerry Mina",
+      "alias": [
+        "Mina"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2010-11-yaya-toure",
+      "indices": [
+        "2010-11",
+        "30 M€",
+        "Manchester City"
+      ],
+      "affichee": "Yaya Touré",
+      "alias": [
+        "Touré"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2015-16-pedro",
+      "indices": [
+        "2015-16",
+        "27 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-1997-98-ronaldo",
+      "indices": [
+        "1997-98",
+        "26,5 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2024-25-vitor-roque",
+      "indices": [
+        "2024-25",
+        "25,5 M€",
+        "Sociedade Esportiva Palmeiras"
+      ],
+      "affichee": "Vitor Roque",
+      "alias": [
+        "Roque"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2019-20-andre-gomes",
+      "indices": [
+        "2019-20",
+        "25 M€",
+        "Everton FC"
+      ],
+      "affichee": "André Gomes",
+      "alias": [
+        "Gomes"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2021-22-emerson-royal",
+      "indices": [
+        "2021-22",
+        "25 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Emerson Royal",
+      "alias": [
+        "Royal"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2013-14-thiago-alcantara",
+      "indices": [
+        "2013-14",
+        "25 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Thiago Alcántara",
+      "alias": [
+        "Alcántara"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-barcelone-transfert-depart-2008-09-ronaldinho",
+      "indices": [
+        "2008-09",
+        "24,15 M€",
+        "AC Milan"
+      ],
+      "affichee": "Ronaldinho",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2017-18-ousmane-dembele",
+      "indices": [
+        "2017-18",
+        "148 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2017-18-philippe-coutinho",
+      "indices": [
+        "2017-18",
+        "135 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Philippe Coutinho",
+      "alias": [
+        "Coutinho"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2019-20-antoine-griezmann",
+      "indices": [
+        "2019-20",
+        "120 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2013-14-neymar",
+      "indices": [
+        "2013-14",
+        "88 M€",
+        "Santos FC"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2019-20-frenkie-de-jong",
+      "indices": [
+        "2019-20",
+        "86 M€",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Frenkie de Jong",
+      "alias": [
+        "Jong",
+        "de Jong"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2014-15-luis-suarez",
+      "indices": [
+        "2014-15",
+        "81,72 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2026-27-anthony-gordon",
+      "indices": [
+        "2026-27",
+        "80 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Anthony Gordon",
+      "alias": [
+        "Gordon"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2009-10-zlatan-ibrahimovic",
+      "indices": [
+        "2009-10",
+        "69,5 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2024-25-dani-olmo",
+      "indices": [
+        "2024-25",
+        "61 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Dani Olmo",
+      "alias": [
+        "Olmo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2026-27-rodri",
+      "indices": [
+        "2026-27",
+        "60 M€",
+        "Manchester City"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2020-21-miralem-pjanic",
+      "indices": [
+        "2020-21",
+        "60 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Miralem Pjanić",
+      "alias": [
+        "Pjanić"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2022-23-raphinha",
+      "indices": [
+        "2022-23",
+        "58 M€",
+        "Leeds United"
+      ],
+      "affichee": "Raphinha",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2021-22-ferran-torres",
+      "indices": [
+        "2021-22",
+        "55 M€",
+        "Manchester City"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2022-23-jules-kounde",
+      "indices": [
+        "2022-23",
+        "50 M€",
+        "Séville FC"
+      ],
+      "affichee": "Jules Koundé",
+      "alias": [
+        "Koundé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2022-23-robert-lewandowski",
+      "indices": [
+        "2022-23",
+        "45 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2018-19-malcom",
+      "indices": [
+        "2018-19",
+        "41 M€",
+        "FC Girondins de Bordeaux"
+      ],
+      "affichee": "Malcom",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2010-11-david-villa",
+      "indices": [
+        "2010-11",
+        "40 M€",
+        "FC Valencia"
+      ],
+      "affichee": "David Villa",
+      "alias": [
+        "Villa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2017-18-paulinho",
+      "indices": [
+        "2017-18",
+        "40 M€",
+        "Guangzhou Evergrande Taobao"
+      ],
+      "affichee": "Paulinho",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2016-17-andre-gomes",
+      "indices": [
+        "2016-17",
+        "37 M€",
+        "FC Valencia"
+      ],
+      "affichee": "André Gomes",
+      "alias": [
+        "Gomes"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2018-19-clement-lenglet",
+      "indices": [
+        "2018-19",
+        "35,9 M€",
+        "Séville FC"
+      ],
+      "affichee": "Clément Lenglet",
+      "alias": [
+        "Lenglet"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-barcelone-transfert-arrivee-2001-02-javier-saviola",
+      "indices": [
+        "2001-02",
+        "35,9 M€",
+        "CA River Plate"
+      ],
+      "affichee": "Javier Saviola",
+      "alias": [
+        "Saviola"
+      ]
+    }
+  ],
+  "sous_categorie": "fc-barcelone"
+}

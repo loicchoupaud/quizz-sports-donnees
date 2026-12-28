@@ -1,0 +1,582 @@
+{
+  "id": "foot-club-athletic-transferts-20",
+  "version": "dd4a256a318c",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Athletic Bilbao - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’Athletic Bilbao (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2018-19-kepa-arrizabalaga",
+      "indices": [
+        "2018-19",
+        "80 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Kepa Arrizabalaga",
+      "alias": [
+        "Arrizabalaga"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2017-18-aymeric-laporte",
+      "indices": [
+        "2017-18",
+        "65 M€",
+        "Manchester City"
+      ],
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2012-13-javi-martinez",
+      "indices": [
+        "2012-13",
+        "40 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Javi Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2014-15-ander-herrera",
+      "indices": [
+        "2014-15",
+        "36 M€",
+        "Manchester United"
+      ],
+      "affichee": "Ander Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2005-06-asier-del-horno",
+      "indices": [
+        "2005-06",
+        "12 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Asier del Horno",
+      "alias": [
+        "Horno",
+        "del Horno"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2024-25-unai-nunez",
+      "indices": [
+        "2024-25",
+        "7 M€",
+        "Celta Vigo"
+      ],
+      "affichee": "Unai Núñez",
+      "alias": [
+        "Núñez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-1997-98-aitor-karanka",
+      "indices": [
+        "1997-98",
+        "6,01 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Aitor Karanka",
+      "alias": [
+        "Karanka"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2008-09-aritz-aduriz",
+      "indices": [
+        "2008-09",
+        "6 M€",
+        "RCD Mallorca"
+      ],
+      "affichee": "Aritz Aduriz",
+      "alias": [
+        "Aduriz"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2026-27-julen-agirrezabala",
+      "indices": [
+        "2026-27",
+        "4,5 M€",
+        "Racing Santander"
+      ],
+      "affichee": "Julen Agirrezabala",
+      "alias": [
+        "Agirrezabala"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2026-27-unai-gomez",
+      "indices": [
+        "2026-27",
+        "4,5 M€",
+        "Udinese Calcio"
+      ],
+      "affichee": "Unai Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-1997-98-bixente-lizarazu",
+      "indices": [
+        "1997-98",
+        "4,5 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Bixente Lizarazu",
+      "alias": [
+        "Lizarazu"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-1994-95-xabier-eskurza",
+      "indices": [
+        "1994-95",
+        "4 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Xabier Eskurza",
+      "alias": [
+        "Eskurza"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-1993-94-rafael-alkorta",
+      "indices": [
+        "1993-94",
+        "2,3 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Rafael Alkorta",
+      "alias": [
+        "Alkorta"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-1986-87-andoni-zubizarreta",
+      "indices": [
+        "1986-87",
+        "1,9 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Andoni Zubizarreta",
+      "alias": [
+        "Zubizarreta"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2000-01-edu-alonso",
+      "indices": [
+        "2000-01",
+        "1,8 M€",
+        "UD Las Palmas"
+      ],
+      "affichee": "Edu Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-1999-00-sergio-korino",
+      "indices": [
+        "1999-00",
+        "1,8 M€",
+        "Espanyol Barcelona"
+      ],
+      "affichee": "Sergio Korino",
+      "alias": [
+        "Korino"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2026-27-urko-izeta",
+      "indices": [
+        "2026-27",
+        "1,5 M€",
+        "Cádiz CF"
+      ],
+      "affichee": "Urko Izeta",
+      "alias": [
+        "Izeta"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-1999-00-juanjo-valencia",
+      "indices": [
+        "1999-00",
+        "1,2 M€",
+        "Séville FC"
+      ],
+      "affichee": "Juanjo Valencia",
+      "alias": [
+        "Valencia"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2024-25-asier-villalibre",
+      "indices": [
+        "2024-25",
+        "1 M€",
+        "Deportivo Alavés"
+      ],
+      "affichee": "Asier Villalibre",
+      "alias": [
+        "Villalibre"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-athletic-transfert-depart-2007-08-josu-sarriegi",
+      "indices": [
+        "2007-08",
+        "1 M€",
+        "Panathinaikos"
+      ],
+      "affichee": "Josu Sarriegi",
+      "alias": [
+        "Sarriegi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2017-18-inigo-martinez",
+      "indices": [
+        "2017-18",
+        "32 M€",
+        "Real Sociedad"
+      ],
+      "affichee": "Iñigo Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2018-19-yuri-berchiche",
+      "indices": [
+        "2018-19",
+        "24,75 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Yuri Berchiche",
+      "alias": [
+        "Berchiche"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2024-25-alvaro-djalo",
+      "indices": [
+        "2024-25",
+        "15 M€",
+        "SC Braga"
+      ],
+      "affichee": "Álvaro Djaló",
+      "alias": [
+        "Djaló"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2025-26-jesus-areso",
+      "indices": [
+        "2025-26",
+        "12 M€",
+        "CA Osasuna"
+      ],
+      "affichee": "Jesús Areso",
+      "alias": [
+        "Areso"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-1997-98-roberto-rios",
+      "indices": [
+        "1997-98",
+        "12 M€",
+        "Real Betis Balompié"
+      ],
+      "affichee": "Roberto Ríos",
+      "alias": [
+        "Ríos"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2020-21-alex-berenguer",
+      "indices": [
+        "2020-21",
+        "11,13 M€",
+        "Torino FC"
+      ],
+      "affichee": "Álex Berenguer",
+      "alias": [
+        "Berenguer"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2025-26-aymeric-laporte",
+      "indices": [
+        "2025-26",
+        "10 M€",
+        "Al-Nassr FC"
+      ],
+      "affichee": "Aymeric Laporte",
+      "alias": [
+        "Laporte"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2015-16-raul-garcia",
+      "indices": [
+        "2015-16",
+        "10 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Raúl García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2013-14-benat-etxebarria",
+      "indices": [
+        "2013-14",
+        "8 M€",
+        "Real Betis Balompié"
+      ],
+      "affichee": "Beñat Etxebarria",
+      "alias": [
+        "Etxebarria"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2011-12-ander-herrera",
+      "indices": [
+        "2011-12",
+        "7,5 M€",
+        "Real Zaragoza"
+      ],
+      "affichee": "Ander Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2006-07-javi-martinez",
+      "indices": [
+        "2006-07",
+        "6 M€",
+        "CA Osasuna Promesas"
+      ],
+      "affichee": "Javi Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-1998-99-santiago-ezquerro",
+      "indices": [
+        "1998-99",
+        "6 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Santiago Ezquerro",
+      "alias": [
+        "Ezquerro"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2006-07-iban-zubiaurre",
+      "indices": [
+        "2006-07",
+        "5,9 M€",
+        "Real Sociedad"
+      ],
+      "affichee": "Iban Zubiaurre",
+      "alias": [
+        "Zubiaurre"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2007-08-david-lopez",
+      "indices": [
+        "2007-08",
+        "5,8 M€",
+        "CA Osasuna"
+      ],
+      "affichee": "David López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-1994-95-jon-andoni-goikoetxea",
+      "indices": [
+        "1994-95",
+        "4,2 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Jon Andoni Goikoetxea",
+      "alias": [
+        "Goikoetxea"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2018-19-ibai-gomez",
+      "indices": [
+        "2018-19",
+        "4 M€",
+        "Deportivo Alavés"
+      ],
+      "affichee": "Ibai Gómez",
+      "alias": [
+        "Gómez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2013-14-kike-sola",
+      "indices": [
+        "2013-14",
+        "4 M€",
+        "CA Osasuna"
+      ],
+      "affichee": "Kike Sola",
+      "alias": [
+        "Sola"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2007-08-gorka-iraizoz",
+      "indices": [
+        "2007-08",
+        "4 M€",
+        "Espanyol Barcelona"
+      ],
+      "affichee": "Gorka Iraizoz",
+      "alias": [
+        "Iraizoz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2007-08-aitor-ocio",
+      "indices": [
+        "2007-08",
+        "3,5 M€",
+        "Séville FC"
+      ],
+      "affichee": "Aitor Ocio",
+      "alias": [
+        "Ocio"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2018-19-ander-capa",
+      "indices": [
+        "2018-19",
+        "3 M€",
+        "SD Eibar"
+      ],
+      "affichee": "Ander Capa",
+      "alias": [
+        "Capa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2024-25-maroan-sannadi",
+      "indices": [
+        "2024-25",
+        "3 M€",
+        "Deportivo Alavés"
+      ],
+      "affichee": "Maroan Sannadi",
+      "alias": [
+        "Sannadi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-2005-06-aritz-aduriz",
+      "indices": [
+        "2005-06",
+        "3 M€",
+        "Real Valladolid"
+      ],
+      "affichee": "Aritz Aduriz",
+      "alias": [
+        "Aduriz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-athletic-transfert-arrivee-1995-96-joseba-etxeberria",
+      "indices": [
+        "1995-96",
+        "3 M€",
+        "Real Sociedad"
+      ],
+      "affichee": "Joseba Etxeberria",
+      "alias": [
+        "Etxeberria"
+      ]
+    }
+  ],
+  "sous_categorie": "athletic-bilbao"
+}

@@ -1,0 +1,553 @@
+{
+  "id": "foot-club-milan-transferts-20",
+  "version": "b7067b2de147",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "AC Milan - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’AC Milan (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2023-24-sandro-tonali",
+      "indices": [
+        "2023-24",
+        "67,1 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Sandro Tonali",
+      "alias": [
+        "Tonali"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2009-10-kaka",
+      "indices": [
+        "2009-10",
+        "67 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2025-26-tijjani-reijnders",
+      "indices": [
+        "2025-26",
+        "54,9 M€",
+        "Manchester City"
+      ],
+      "affichee": "Tijjani Reijnders",
+      "alias": [
+        "Reijnders"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2006-07-andriy-shevchenko",
+      "indices": [
+        "2006-07",
+        "43,88 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Andriy Shevchenko",
+      "alias": [
+        "Shevchenko"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2012-13-thiago-silva",
+      "indices": [
+        "2012-13",
+        "42 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2026-27-rafael-leao",
+      "indices": [
+        "2026-27",
+        "38 M€",
+        "Galatasaray"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2018-19-leonardo-bonucci",
+      "indices": [
+        "2018-19",
+        "35 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2025-26-malick-thiaw",
+      "indices": [
+        "2025-26",
+        "35 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Malick Thiaw",
+      "alias": [
+        "Thiaw"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2025-26-theo-hernandez",
+      "indices": [
+        "2025-26",
+        "25 M€",
+        "Al-Hilal SFC"
+      ],
+      "affichee": "Theo Hernández",
+      "alias": [
+        "Hernández"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2019-20-krzysztof-piatek",
+      "indices": [
+        "2019-20",
+        "24 M€",
+        "Hertha BSC"
+      ],
+      "affichee": "Krzysztof Piatek",
+      "alias": [
+        "Piatek"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2024-25-charles-de-ketelaere",
+      "indices": [
+        "2024-25",
+        "23,7 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Charles De Ketelaere",
+      "alias": [
+        "Ketelaere",
+        "De Ketelaere"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2020-21-lucas-paqueta",
+      "indices": [
+        "2020-21",
+        "23 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Lucas Paquetá",
+      "alias": [
+        "Paquetá"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2002-03-francesco-coco",
+      "indices": [
+        "2002-03",
+        "22,5 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Francesco Coco",
+      "alias": [
+        "Coco"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2020-21-suso",
+      "indices": [
+        "2020-21",
+        "21,7 M€",
+        "Séville FC"
+      ],
+      "affichee": "Suso",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2012-13-zlatan-ibrahimovic",
+      "indices": [
+        "2012-13",
+        "21 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2014-15-mario-balotelli",
+      "indices": [
+        "2014-15",
+        "20 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Mario Balotelli",
+      "alias": [
+        "Balotelli"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2025-26-noah-okafor",
+      "indices": [
+        "2025-26",
+        "19 M€",
+        "Leeds United"
+      ],
+      "affichee": "Noah Okafor",
+      "alias": [
+        "Okafor"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2026-27-alex-jimenez",
+      "indices": [
+        "2026-27",
+        "18,5 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Álex Jiménez",
+      "alias": [
+        "Jiménez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2019-20-patrick-cutrone",
+      "indices": [
+        "2019-20",
+        "18 M€",
+        "Wolverhampton Wanderers"
+      ],
+      "affichee": "Patrick Cutrone",
+      "alias": [
+        "Cutrone"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2001-02-cristian-zenoni",
+      "indices": [
+        "2001-02",
+        "15,5 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Cristian Zenoni",
+      "alias": [
+        "Zenoni"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-milan-transfert-depart-2001-02-gianni-comandini",
+      "indices": [
+        "2001-02",
+        "15,5 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Gianni Comandini",
+      "alias": [
+        "Comandini"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2026-27-goncalo-ramos",
+      "indices": [
+        "2026-27",
+        "73,1 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gonçalo Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2026-27-diego-moreira",
+      "indices": [
+        "2026-27",
+        "50 M€",
+        "RC Strasbourg Alsace"
+      ],
+      "affichee": "Diego Moreira",
+      "alias": [
+        "Moreira"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2019-20-rafael-leao",
+      "indices": [
+        "2019-20",
+        "49,5 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2017-18-leonardo-bonucci",
+      "indices": [
+        "2017-18",
+        "42 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2001-02-rui-costa",
+      "indices": [
+        "2001-02",
+        "41,32 M€",
+        "AC Fiorentina"
+      ],
+      "affichee": "Rui Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2018-19-lucas-paqueta",
+      "indices": [
+        "2018-19",
+        "38,4 M€",
+        "Clube Regatas Flamengo"
+      ],
+      "affichee": "Lucas Paquetá",
+      "alias": [
+        "Paquetá"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2017-18-andre-silva",
+      "indices": [
+        "2017-18",
+        "38 M€",
+        "FC Porto"
+      ],
+      "affichee": "André Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2025-26-christopher-nkunku",
+      "indices": [
+        "2025-26",
+        "37,9 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Christopher Nkunku",
+      "alias": [
+        "Nkunku"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2018-19-mattia-caldara",
+      "indices": [
+        "2018-19",
+        "37,74 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Mattia Caldara",
+      "alias": [
+        "Caldara"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2022-23-charles-de-ketelaere",
+      "indices": [
+        "2022-23",
+        "37,5 M€",
+        "Club Brugge KV"
+      ],
+      "affichee": "Charles De Ketelaere",
+      "alias": [
+        "Ketelaere",
+        "De Ketelaere"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2001-02-filippo-inzaghi",
+      "indices": [
+        "2001-02",
+        "36,15 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2025-26-ardon-jashari",
+      "indices": [
+        "2025-26",
+        "35,7 M€",
+        "Club Brugge KV"
+      ],
+      "affichee": "Ardon Jashari",
+      "alias": [
+        "Jashari"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2021-22-fikayo-tomori",
+      "indices": [
+        "2021-22",
+        "35,3 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Fikayo Tomori",
+      "alias": [
+        "Tomori"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2018-19-krzysztof-piatek",
+      "indices": [
+        "2018-19",
+        "35 M€",
+        "Genoa CFC"
+      ],
+      "affichee": "Krzysztof Piatek",
+      "alias": [
+        "Piatek"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2015-16-carlos-bacca",
+      "indices": [
+        "2015-16",
+        "33,3 M€",
+        "Séville FC"
+      ],
+      "affichee": "Carlos Bacca",
+      "alias": [
+        "Bacca"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2019-20-franck-kessie",
+      "indices": [
+        "2019-20",
+        "32 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Franck Kessié",
+      "alias": [
+        "Kessié"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2002-03-alessandro-nesta",
+      "indices": [
+        "2002-03",
+        "31 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2024-25-santiago-gimenez",
+      "indices": [
+        "2024-25",
+        "30,2 M€",
+        "Feyenoord Rotterdam"
+      ],
+      "affichee": "Santiago Gimenez",
+      "alias": [
+        "Gimenez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2026-27-mario-gila",
+      "indices": [
+        "2026-27",
+        "30 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Mario Gila",
+      "alias": [
+        "Gila"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-milan-transfert-arrivee-2024-25-youssouf-fofana",
+      "indices": [
+        "2024-25",
+        "26 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Youssouf Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    }
+  ],
+  "sous_categorie": "ac-milan"
+}

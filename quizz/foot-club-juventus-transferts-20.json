@@ -1,0 +1,566 @@
+{
+  "id": "foot-club-juventus-transferts-20",
+  "version": "450d888e0fd7",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Juventus - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de la Juventus (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2016-17-paul-pogba",
+      "indices": [
+        "2016-17",
+        "105 M€",
+        "Manchester United"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2001-02-zinedine-zidane",
+      "indices": [
+        "2001-02",
+        "77,5 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2022-23-matthijs-de-ligt",
+      "indices": [
+        "2022-23",
+        "67 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2019-20-joao-cancelo",
+      "indices": [
+        "2019-20",
+        "65 M€",
+        "Manchester City"
+      ],
+      "affichee": "João Cancelo",
+      "alias": [
+        "Cancelo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2020-21-miralem-pjanic",
+      "indices": [
+        "2020-21",
+        "60 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Miralem Pjanić",
+      "alias": [
+        "Pjanić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2017-18-leonardo-bonucci",
+      "indices": [
+        "2017-18",
+        "42 M€",
+        "AC Milan"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2015-16-arturo-vidal",
+      "indices": [
+        "2015-16",
+        "39,25 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Arturo Vidal",
+      "alias": [
+        "Vidal"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2018-19-mattia-caldara",
+      "indices": [
+        "2018-19",
+        "37,74 M€",
+        "AC Milan"
+      ],
+      "affichee": "Mattia Caldara",
+      "alias": [
+        "Caldara"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2001-02-filippo-inzaghi",
+      "indices": [
+        "2001-02",
+        "36,15 M€",
+        "AC Milan"
+      ],
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2023-24-dejan-kulusevski",
+      "indices": [
+        "2023-24",
+        "30 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Dejan Kulusevski",
+      "alias": [
+        "Kulusevski"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2016-17-alvaro-morata",
+      "indices": [
+        "2016-17",
+        "30 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2019-20-leonardo-spinazzola",
+      "indices": [
+        "2019-20",
+        "29,5 M€",
+        "AS Roma"
+      ],
+      "affichee": "Leonardo Spinazzola",
+      "alias": [
+        "Spinazzola"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2024-25-matias-soule",
+      "indices": [
+        "2024-25",
+        "29,4 M€",
+        "AS Roma"
+      ],
+      "affichee": "Matías Soulé",
+      "alias": [
+        "Soulé"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2019-20-moise-kean",
+      "indices": [
+        "2019-20",
+        "27,5 M€",
+        "Everton FC"
+      ],
+      "affichee": "Moise Kean",
+      "alias": [
+        "Kean"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2020-21-emre-can",
+      "indices": [
+        "2020-21",
+        "25 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Emre Can",
+      "alias": [
+        "Can"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2006-07-zlatan-ibrahimovic",
+      "indices": [
+        "2006-07",
+        "24,8 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2024-25-dean-huijsen",
+      "indices": [
+        "2024-25",
+        "22,1 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Dean Huijsen",
+      "alias": [
+        "Huijsen"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2022-23-merih-demiral",
+      "indices": [
+        "2022-23",
+        "21 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Merih Demiral",
+      "alias": [
+        "Demiral"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2017-18-kingsley-coman",
+      "indices": [
+        "2017-18",
+        "21 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Kingsley Coman",
+      "alias": [
+        "Coman"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2023-24-denis-zakaria",
+      "indices": [
+        "2023-24",
+        "20 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Denis Zakaria",
+      "alias": [
+        "Zakaria"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2019-20-emil-audero",
+      "indices": [
+        "2019-20",
+        "20 M€",
+        "UC Sampdoria"
+      ],
+      "affichee": "Emil Audero",
+      "alias": [
+        "Audero"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-juventus-transfert-depart-2018-19-rolando-mandragora",
+      "indices": [
+        "2018-19",
+        "20 M€",
+        "Udinese Calcio"
+      ],
+      "affichee": "Rolando Mandragora",
+      "alias": [
+        "Mandragora"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2018-19-cristiano-ronaldo",
+      "indices": [
+        "2018-19",
+        "117 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2016-17-gonzalo-higuain",
+      "indices": [
+        "2016-17",
+        "90 M€",
+        "SSC Napoli"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2019-20-matthijs-de-ligt",
+      "indices": [
+        "2019-20",
+        "85,5 M€",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2021-22-dusan-vlahovic",
+      "indices": [
+        "2021-22",
+        "85,4 M€",
+        "ACF Fiorentina"
+      ],
+      "affichee": "Dušan Vlahović",
+      "alias": [
+        "Vlahović"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2020-21-arthur-melo",
+      "indices": [
+        "2020-21",
+        "80,6 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Arthur Melo",
+      "alias": [
+        "Melo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2024-25-teun-koopmeiners",
+      "indices": [
+        "2024-25",
+        "58,4 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Teun Koopmeiners",
+      "alias": [
+        "Koopmeiners"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2001-02-gianluigi-buffon",
+      "indices": [
+        "2001-02",
+        "52,88 M€",
+        "AC Parma"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2024-25-douglas-luiz",
+      "indices": [
+        "2024-25",
+        "51,5 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Douglas Luiz",
+      "alias": [
+        "Luiz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2022-23-bremer",
+      "indices": [
+        "2022-23",
+        "51,3 M€",
+        "Torino FC"
+      ],
+      "affichee": "Bremer",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2001-02-pavel-nedved",
+      "indices": [
+        "2001-02",
+        "45 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Pavel Nedved",
+      "alias": [
+        "Nedved"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2022-23-federico-chiesa",
+      "indices": [
+        "2022-23",
+        "44,6 M€",
+        "ACF Fiorentina"
+      ],
+      "affichee": "Federico Chiesa",
+      "alias": [
+        "Chiesa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2026-27-lois-openda",
+      "indices": [
+        "2026-27",
+        "42,75 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Loïs Openda",
+      "alias": [
+        "Openda"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2026-27-randal-kolo-muani",
+      "indices": [
+        "2026-27",
+        "41,2 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Muani"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2015-16-paulo-dybala",
+      "indices": [
+        "2015-16",
+        "41 M€",
+        "US Palermo"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2018-19-joao-cancelo",
+      "indices": [
+        "2018-19",
+        "40,4 M€",
+        "FC Valencia"
+      ],
+      "affichee": "João Cancelo",
+      "alias": [
+        "Cancelo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2018-19-douglas-costa",
+      "indices": [
+        "2018-19",
+        "40 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Douglas Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2017-18-federico-bernardeschi",
+      "indices": [
+        "2017-18",
+        "40 M€",
+        "ACF Fiorentina"
+      ],
+      "affichee": "Federico Bernardeschi",
+      "alias": [
+        "Bernardeschi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2019-20-dejan-kulusevski",
+      "indices": [
+        "2019-20",
+        "39 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Dejan Kulusevski",
+      "alias": [
+        "Kulusevski"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2019-20-danilo",
+      "indices": [
+        "2019-20",
+        "37 M€",
+        "Manchester City"
+      ],
+      "affichee": "Danilo",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-juventus-transfert-arrivee-2023-24-manuel-locatelli",
+      "indices": [
+        "2023-24",
+        "36,4 M€",
+        "US Sassuolo"
+      ],
+      "affichee": "Manuel Locatelli",
+      "alias": [
+        "Locatelli"
+      ]
+    }
+  ],
+  "sous_categorie": "juventus"
+}

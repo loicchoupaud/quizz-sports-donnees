@@ -1,0 +1,541 @@
+{
+  "id": "foot-club-atletico-transferts-20",
+  "version": "128478716b87",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Atlético de Madrid - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’Atlético de Madrid (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2019-20-antoine-griezmann",
+      "indices": [
+        "2019-20",
+        "120 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2019-20-lucas-hernandez",
+      "indices": [
+        "2019-20",
+        "80 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Lucas Hernández",
+      "alias": [
+        "Hernández"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2019-20-rodri",
+      "indices": [
+        "2019-20",
+        "70 M€",
+        "Manchester City"
+      ],
+      "affichee": "Rodri",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2024-25-joao-felix",
+      "indices": [
+        "2024-25",
+        "52 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2020-21-thomas-partey",
+      "indices": [
+        "2020-21",
+        "50 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Thomas Partey",
+      "alias": [
+        "Partey"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2023-24-matheus-cunha",
+      "indices": [
+        "2023-24",
+        "50 M€",
+        "Wolverhampton Wanderers"
+      ],
+      "affichee": "Matheus Cunha",
+      "alias": [
+        "Cunha"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2013-14-radamel-falcao",
+      "indices": [
+        "2013-14",
+        "43 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2015-16-jackson-martinez",
+      "indices": [
+        "2015-16",
+        "42 M€",
+        "Guangzhou Evergrande Taobao"
+      ],
+      "affichee": "Jackson Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2011-12-sergio-aguero",
+      "indices": [
+        "2011-12",
+        "40 M€",
+        "Manchester City"
+      ],
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2025-26-conor-gallagher",
+      "indices": [
+        "2025-26",
+        "40 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Conor Gallagher",
+      "alias": [
+        "Gallagher"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2014-15-diego-costa",
+      "indices": [
+        "2014-15",
+        "38 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Diego Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2007-08-fernando-torres",
+      "indices": [
+        "2007-08",
+        "38 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2015-16-arda-turan",
+      "indices": [
+        "2015-16",
+        "34 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Arda Turan",
+      "alias": [
+        "Turan"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2024-25-samu-aghehowa",
+      "indices": [
+        "2024-25",
+        "32 M€",
+        "FC Porto"
+      ],
+      "affichee": "Samu Aghehowa",
+      "alias": [
+        "Aghehowa"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2017-18-yannick-carrasco",
+      "indices": [
+        "2017-18",
+        "30 M€",
+        "Dalian Yifang"
+      ],
+      "affichee": "Yannick Carrasco",
+      "alias": [
+        "Carrasco"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2019-20-gelson-martins",
+      "indices": [
+        "2019-20",
+        "30 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Gelson Martins",
+      "alias": [
+        "Martins"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-1998-99-christian-vieri",
+      "indices": [
+        "1998-99",
+        "28,41 M€",
+        "Lazio Rome"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2026-27-matteo-ruggeri",
+      "indices": [
+        "2026-27",
+        "25 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Matteo Ruggeri",
+      "alias": [
+        "Ruggeri"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2011-12-david-de-gea",
+      "indices": [
+        "2011-12",
+        "25 M€",
+        "Manchester United"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-atletico-transfert-depart-2017-18-theo-hernandez",
+      "indices": [
+        "2017-18",
+        "24 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Theo Hernández",
+      "alias": [
+        "Hernández"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2019-20-joao-felix",
+      "indices": [
+        "2019-20",
+        "127,2 M€",
+        "SL Benfica"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2024-25-julian-alvarez",
+      "indices": [
+        "2024-25",
+        "75 M€",
+        "Manchester City"
+      ],
+      "affichee": "Julián Alvarez",
+      "alias": [
+        "Alvarez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2018-19-thomas-lemar",
+      "indices": [
+        "2018-19",
+        "72 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Thomas Lemar",
+      "alias": [
+        "Lemar"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2017-18-diego-costa",
+      "indices": [
+        "2017-18",
+        "60 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Diego Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2014-15-antoine-griezmann",
+      "indices": [
+        "2014-15",
+        "54 M€",
+        "Real Sociedad"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2025-26-alex-baena",
+      "indices": [
+        "2025-26",
+        "42 M€",
+        "Villarreal CF"
+      ],
+      "affichee": "Álex Baena",
+      "alias": [
+        "Baena"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2024-25-conor-gallagher",
+      "indices": [
+        "2024-25",
+        "42 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Conor Gallagher",
+      "alias": [
+        "Gallagher"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2026-27-morten-hjulmand",
+      "indices": [
+        "2026-27",
+        "40 M€",
+        "Sporting CP"
+      ],
+      "affichee": "Morten Hjulmand",
+      "alias": [
+        "Hjulmand"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2011-12-radamel-falcao",
+      "indices": [
+        "2011-12",
+        "40 M€",
+        "FC Porto"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2017-18-vitolo",
+      "indices": [
+        "2017-18",
+        "35,6 M€",
+        "Séville FC"
+      ],
+      "affichee": "Vitolo",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2021-22-rodrigo-de-paul",
+      "indices": [
+        "2021-22",
+        "35 M€",
+        "Udinese Calcio"
+      ],
+      "affichee": "Rodrigo De Paul",
+      "alias": [
+        "Paul",
+        "De Paul"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2020-21-alvaro-morata",
+      "indices": [
+        "2020-21",
+        "35 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2025-26-ademola-lookman",
+      "indices": [
+        "2025-26",
+        "35 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Ademola Lookman",
+      "alias": [
+        "Lookman"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2015-16-jackson-martinez",
+      "indices": [
+        "2015-16",
+        "35 M€",
+        "FC Porto"
+      ],
+      "affichee": "Jackson Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2021-22-matheus-cunha",
+      "indices": [
+        "2021-22",
+        "35 M€",
+        "Hertha BSC"
+      ],
+      "affichee": "Matheus Cunha",
+      "alias": [
+        "Cunha"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2026-27-kang-in-lee",
+      "indices": [
+        "2026-27",
+        "35 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kang-in Lee",
+      "alias": [
+        "Lee"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2024-25-robin-le-normand",
+      "indices": [
+        "2024-25",
+        "34,5 M€",
+        "Real Sociedad"
+      ],
+      "affichee": "Robin Le Normand",
+      "alias": [
+        "Normand",
+        "Le Normand"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2026-27-cristian-romero",
+      "indices": [
+        "2026-27",
+        "33 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Cristian Romero",
+      "alias": [
+        "Romero"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2024-25-alexander-sorloth",
+      "indices": [
+        "2024-25",
+        "32 M€",
+        "Villarreal CF"
+      ],
+      "affichee": "Alexander Sørloth",
+      "alias": [
+        "Sørloth"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-atletico-transfert-arrivee-2016-17-kevin-gameiro",
+      "indices": [
+        "2016-17",
+        "32 M€",
+        "Séville FC"
+      ],
+      "affichee": "Kévin Gameiro",
+      "alias": [
+        "Gameiro"
+      ]
+    }
+  ],
+  "sous_categorie": "atletico-madrid"
+}

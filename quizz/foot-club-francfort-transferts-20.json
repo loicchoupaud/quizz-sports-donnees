@@ -1,0 +1,540 @@
+{
+  "id": "foot-club-francfort-transferts-20",
+  "version": "453e97c87068",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Eintracht Francfort - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’Eintracht Francfort (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2023-24-randal-kolo-muani",
+      "indices": [
+        "2023-24",
+        "95 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Muani"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2025-26-hugo-ekitike",
+      "indices": [
+        "2025-26",
+        "95 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Hugo Ekitiké",
+      "alias": [
+        "Ekitiké"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2024-25-omar-marmoush",
+      "indices": [
+        "2024-25",
+        "75 M€",
+        "Manchester City"
+      ],
+      "affichee": "Omar Marmoush",
+      "alias": [
+        "Marmoush"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2019-20-luka-jovic",
+      "indices": [
+        "2019-20",
+        "63 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Luka Jović",
+      "alias": [
+        "Jović"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2026-27-nathaniel-brown",
+      "indices": [
+        "2026-27",
+        "50 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Nathaniel Brown",
+      "alias": [
+        "Brown"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2019-20-sebastien-haller",
+      "indices": [
+        "2019-20",
+        "50 M€",
+        "West Ham United"
+      ],
+      "affichee": "Sébastien Haller",
+      "alias": [
+        "Haller"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2024-25-willian-pacho",
+      "indices": [
+        "2024-25",
+        "40 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Willian Pacho",
+      "alias": [
+        "Pacho"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2023-24-jesper-lindstrom",
+      "indices": [
+        "2023-24",
+        "30 M€",
+        "SSC Napoli"
+      ],
+      "affichee": "Jesper Lindstrøm",
+      "alias": [
+        "Lindstrøm"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2021-22-andre-silva",
+      "indices": [
+        "2021-22",
+        "23 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "André Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2026-27-aurele-amenda",
+      "indices": [
+        "2026-27",
+        "18 M€",
+        "Coventry City"
+      ],
+      "affichee": "Aurèle Amenda",
+      "alias": [
+        "Amenda"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2025-26-tuta",
+      "indices": [
+        "2025-26",
+        "15 M€",
+        "Al-Duhail SC"
+      ],
+      "affichee": "Tuta",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2022-23-filip-kostic",
+      "indices": [
+        "2022-23",
+        "14,7 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Filip Kostić",
+      "alias": [
+        "Kostić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2023-24-djibril-sow",
+      "indices": [
+        "2023-24",
+        "10 M€",
+        "Séville FC"
+      ],
+      "affichee": "Djibril Sow",
+      "alias": [
+        "Sow"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2015-16-kevin-trapp",
+      "indices": [
+        "2015-16",
+        "9,5 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Kevin Trapp",
+      "alias": [
+        "Trapp"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2018-19-carlos-salcedo",
+      "indices": [
+        "2018-19",
+        "8,8 M€",
+        "Tigres UANL"
+      ],
+      "affichee": "Carlos Salcedo",
+      "alias": [
+        "Salcedo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-1988-89-lajos-detari",
+      "indices": [
+        "1988-89",
+        "8,7 M€",
+        "Olympiakós Le Pirée"
+      ],
+      "affichee": "Lajos Détári",
+      "alias": [
+        "Détári"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2025-26-paxten-aaronson",
+      "indices": [
+        "2025-26",
+        "7 M€",
+        "Colorado Rapids"
+      ],
+      "affichee": "Paxten Aaronson",
+      "alias": [
+        "Aaronson"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2020-21-ante-rebic",
+      "indices": [
+        "2020-21",
+        "6,7 M€",
+        "AC Milan"
+      ],
+      "affichee": "Ante Rebić",
+      "alias": [
+        "Rebić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2025-26-igor-matanovic",
+      "indices": [
+        "2025-26",
+        "6,7 M€",
+        "SC Fribourg"
+      ],
+      "affichee": "Igor Matanović",
+      "alias": [
+        "Matanović"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-francfort-transfert-depart-2023-24-rafael-santos-borre",
+      "indices": [
+        "2023-24",
+        "6,5 M€",
+        "SC Internacional Porto Alegre"
+      ],
+      "affichee": "Rafael Santos Borré",
+      "alias": [
+        "Borré"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2024-25-hugo-ekitike",
+      "indices": [
+        "2024-25",
+        "31,5 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Hugo Ekitiké",
+      "alias": [
+        "Ekitiké"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2024-25-elye-wahi",
+      "indices": [
+        "2024-25",
+        "26 M€",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Elye Wahi",
+      "alias": [
+        "Wahi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2019-20-luka-jovic",
+      "indices": [
+        "2019-20",
+        "22,34 M€",
+        "SL Benfica"
+      ],
+      "affichee": "Luka Jović",
+      "alias": [
+        "Jović"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2025-26-jonathan-burkardt",
+      "indices": [
+        "2025-26",
+        "21 M€",
+        "1.FSV Mainz 05"
+      ],
+      "affichee": "Jonathan Burkardt",
+      "alias": [
+        "Burkardt"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2025-26-ritsu-doan",
+      "indices": [
+        "2025-26",
+        "21 M€",
+        "SC Fribourg"
+      ],
+      "affichee": "Ritsu Doan",
+      "alias": [
+        "Doan"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2019-20-djibril-sow",
+      "indices": [
+        "2019-20",
+        "14 M€",
+        "BSC Young Boys"
+      ],
+      "affichee": "Djibril Sow",
+      "alias": [
+        "Sow"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2023-24-willian-pacho",
+      "indices": [
+        "2023-24",
+        "13,65 M€",
+        "Royal Antwerp FC"
+      ],
+      "affichee": "Willian Pacho",
+      "alias": [
+        "Pacho"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2024-25-arthur-theate",
+      "indices": [
+        "2024-25",
+        "13 M€",
+        "Stade Rennais FC"
+      ],
+      "affichee": "Arthur Theate",
+      "alias": [
+        "Theate"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2024-25-can-uzun",
+      "indices": [
+        "2024-25",
+        "13 M€",
+        "1.FC Nürnberg"
+      ],
+      "affichee": "Can Uzun",
+      "alias": [
+        "Uzun"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2026-27-noel-aseko",
+      "indices": [
+        "2026-27",
+        "12 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Noel Aseko",
+      "alias": [
+        "Aseko"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2017-18-sebastien-haller",
+      "indices": [
+        "2017-18",
+        "12 M€",
+        "FC Utrecht"
+      ],
+      "affichee": "Sébastien Haller",
+      "alias": [
+        "Haller"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2023-24-nathaniel-brown",
+      "indices": [
+        "2023-24",
+        "11,75 M€",
+        "1.FC Nürnberg"
+      ],
+      "affichee": "Nathaniel Brown",
+      "alias": [
+        "Brown"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2023-24-fares-chaibi",
+      "indices": [
+        "2023-24",
+        "10 M€",
+        "Toulouse FC"
+      ],
+      "affichee": "Farès Chaïbi",
+      "alias": [
+        "Chaïbi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2023-24-aurele-amenda",
+      "indices": [
+        "2023-24",
+        "9,5 M€",
+        "BSC Young Boys"
+      ],
+      "affichee": "Aurèle Amenda",
+      "alias": [
+        "Amenda"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2026-27-lilian-brassier",
+      "indices": [
+        "2026-27",
+        "9,2 M€",
+        "Stade Rennais FC"
+      ],
+      "affichee": "Lilian Brassier",
+      "alias": [
+        "Brassier"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2026-27-raphael-onyedika",
+      "indices": [
+        "2026-27",
+        "9 M€",
+        "Club Brugge KV"
+      ],
+      "affichee": "Raphael Onyedika",
+      "alias": [
+        "Onyedika"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2019-20-martin-hinteregger",
+      "indices": [
+        "2019-20",
+        "9 M€",
+        "FC Augsburg"
+      ],
+      "affichee": "Martin Hinteregger",
+      "alias": [
+        "Hinteregger"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2023-24-hugo-larsson",
+      "indices": [
+        "2023-24",
+        "9 M€",
+        "Malmö FF"
+      ],
+      "affichee": "Hugo Larsson",
+      "alias": [
+        "Larsson"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2019-20-dominik-kohr",
+      "indices": [
+        "2019-20",
+        "8,5 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Dominik Kohr",
+      "alias": [
+        "Kohr"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-francfort-transfert-arrivee-2022-23-jens-petter-hauge",
+      "indices": [
+        "2022-23",
+        "8,2 M€",
+        "AC Milan"
+      ],
+      "affichee": "Jens Petter Hauge",
+      "alias": [
+        "Hauge"
+      ]
+    }
+  ],
+  "sous_categorie": "eintracht-francfort"
+}

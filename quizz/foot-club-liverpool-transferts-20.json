@@ -1,0 +1,552 @@
+{
+  "id": "foot-club-liverpool-transferts-20",
+  "version": "05beb918ee33",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Liverpool - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de Liverpool (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2017-18-philippe-coutinho",
+      "indices": [
+        "2017-18",
+        "135 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Philippe Coutinho",
+      "alias": [
+        "Coutinho"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2014-15-luis-suarez",
+      "indices": [
+        "2014-15",
+        "81,72 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2025-26-luis-diaz",
+      "indices": [
+        "2025-26",
+        "70 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2015-16-raheem-sterling",
+      "indices": [
+        "2015-16",
+        "63,7 M€",
+        "Manchester City"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2010-11-fernando-torres",
+      "indices": [
+        "2010-11",
+        "58,5 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2025-26-darwin-nunez",
+      "indices": [
+        "2025-26",
+        "53 M€",
+        "Al-Hilal SFC"
+      ],
+      "affichee": "Darwin Núñez",
+      "alias": [
+        "Núñez"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2023-24-fabinho",
+      "indices": [
+        "2023-24",
+        "46,7 M€",
+        "Al-Ittihad Club"
+      ],
+      "affichee": "Fabinho",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2025-26-jarell-quansah",
+      "indices": [
+        "2025-26",
+        "35 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Jarell Quansah",
+      "alias": [
+        "Quansah"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2009-10-xabi-alonso",
+      "indices": [
+        "2009-10",
+        "34,5 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2022-23-sadio-mane",
+      "indices": [
+        "2022-23",
+        "32 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2016-17-christian-benteke",
+      "indices": [
+        "2016-17",
+        "31,2 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Christian Benteke",
+      "alias": [
+        "Benteke"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2026-27-curtis-jones",
+      "indices": [
+        "2026-27",
+        "30 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Curtis Jones",
+      "alias": [
+        "Jones"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2017-18-mamadou-sakho",
+      "indices": [
+        "2017-18",
+        "28,2 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Mamadou Sakho",
+      "alias": [
+        "Sakho"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2019-20-danny-ings",
+      "indices": [
+        "2019-20",
+        "25,1 M€",
+        "FC Southampton"
+      ],
+      "affichee": "Danny Ings",
+      "alias": [
+        "Ings"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2024-25-sepp-van-den-berg",
+      "indices": [
+        "2024-25",
+        "23,6 M€",
+        "FC Brentford"
+      ],
+      "affichee": "Sepp van den Berg",
+      "alias": [
+        "Berg",
+        "van den Berg"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2024-25-fabio-carvalho",
+      "indices": [
+        "2024-25",
+        "23,4 M€",
+        "FC Brentford"
+      ],
+      "affichee": "Fábio Carvalho",
+      "alias": [
+        "Carvalho"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2025-26-ben-gannon-doak",
+      "indices": [
+        "2025-26",
+        "23,2 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Ben Gannon-Doak",
+      "alias": [
+        "Gannon-Doak"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2018-19-dominic-solanke",
+      "indices": [
+        "2018-19",
+        "21,2 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Dominic Solanke",
+      "alias": [
+        "Solanke"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2010-11-javier-mascherano",
+      "indices": [
+        "2010-11",
+        "20 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Javier Mascherano",
+      "alias": [
+        "Mascherano"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-liverpool-transfert-depart-2022-23-neco-williams",
+      "indices": [
+        "2022-23",
+        "20 M€",
+        "Nottingham Forest"
+      ],
+      "affichee": "Neco Williams",
+      "alias": [
+        "Williams"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2025-26-alexander-isak",
+      "indices": [
+        "2025-26",
+        "145 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Alexander Isak",
+      "alias": [
+        "Isak"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2025-26-florian-wirtz",
+      "indices": [
+        "2025-26",
+        "125 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Florian Wirtz",
+      "alias": [
+        "Wirtz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2026-27-bradley-barcola",
+      "indices": [
+        "2026-27",
+        "125 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Bradley Barcola",
+      "alias": [
+        "Barcola"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2025-26-hugo-ekitike",
+      "indices": [
+        "2025-26",
+        "95 M€",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Hugo Ekitiké",
+      "alias": [
+        "Ekitiké"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2022-23-darwin-nunez",
+      "indices": [
+        "2022-23",
+        "85 M€",
+        "SL Benfica"
+      ],
+      "affichee": "Darwin Núñez",
+      "alias": [
+        "Núñez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2017-18-virgil-van-dijk",
+      "indices": [
+        "2017-18",
+        "84,65 M€",
+        "FC Southampton"
+      ],
+      "affichee": "Virgil van Dijk",
+      "alias": [
+        "Dijk",
+        "van Dijk"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2018-19-alisson",
+      "indices": [
+        "2018-19",
+        "72,5 M€",
+        "AS Roma"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2023-24-dominik-szoboszlai",
+      "indices": [
+        "2023-24",
+        "70 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Dominik Szoboszlai",
+      "alias": [
+        "Szoboszlai"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2026-27-jeremy-jacquet",
+      "indices": [
+        "2026-27",
+        "63,6 M€",
+        "Stade Rennais FC"
+      ],
+      "affichee": "Jérémy Jacquet",
+      "alias": [
+        "Jacquet"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2018-19-naby-keita",
+      "indices": [
+        "2018-19",
+        "60 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Naby Keïta",
+      "alias": [
+        "Keïta"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2021-22-luis-diaz",
+      "indices": [
+        "2021-22",
+        "49 M€",
+        "FC Porto"
+      ],
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2025-26-milos-kerkez",
+      "indices": [
+        "2025-26",
+        "46,9 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Milos Kerkez",
+      "alias": [
+        "Kerkez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2015-16-christian-benteke",
+      "indices": [
+        "2015-16",
+        "46,5 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Christian Benteke",
+      "alias": [
+        "Benteke"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2018-19-fabinho",
+      "indices": [
+        "2018-19",
+        "45 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Fabinho",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2020-21-diogo-jota",
+      "indices": [
+        "2020-21",
+        "44,7 M€",
+        "Wolverhampton Wanderers"
+      ],
+      "affichee": "Diogo Jota",
+      "alias": [
+        "Jota"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2023-24-alexis-mac-allister",
+      "indices": [
+        "2023-24",
+        "42 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "Alexis Mac Allister",
+      "alias": [
+        "Allister",
+        "Mac Allister"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2022-23-cody-gakpo",
+      "indices": [
+        "2022-23",
+        "42 M€",
+        "PSV Eindhoven"
+      ],
+      "affichee": "Cody Gakpo",
+      "alias": [
+        "Gakpo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2017-18-mohamed-salah",
+      "indices": [
+        "2017-18",
+        "42 M€",
+        "AS Roma"
+      ],
+      "affichee": "Mohamed Salah",
+      "alias": [
+        "Salah"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2016-17-sadio-mane",
+      "indices": [
+        "2016-17",
+        "41,2 M€",
+        "FC Southampton"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2015-16-roberto-firmino",
+      "indices": [
+        "2015-16",
+        "41 M€",
+        "TSG 1899 Hoffenheim"
+      ],
+      "affichee": "Roberto Firmino",
+      "alias": [
+        "Firmino"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-liverpool-transfert-arrivee-2010-11-andy-carroll",
+      "indices": [
+        "2010-11",
+        "41 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Andy Carroll",
+      "alias": [
+        "Carroll"
+      ]
+    }
+  ],
+  "sous_categorie": "liverpool"
+}

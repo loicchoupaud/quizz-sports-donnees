@@ -1,0 +1,542 @@
+{
+  "id": "foot-club-dortmund-transferts-20",
+  "version": "41693dfb0245",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Borussia Dortmund - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants du Borussia Dortmund (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2017-18-ousmane-dembele",
+      "indices": [
+        "2017-18",
+        "148 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2023-24-jude-bellingham",
+      "indices": [
+        "2023-24",
+        "127 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2021-22-jadon-sancho",
+      "indices": [
+        "2021-22",
+        "85 M€",
+        "Manchester United"
+      ],
+      "affichee": "Jadon Sancho",
+      "alias": [
+        "Sancho"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2018-19-christian-pulisic",
+      "indices": [
+        "2018-19",
+        "64 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Christian Pulisic",
+      "alias": [
+        "Pulisic"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2017-18-pierre-emerick-aubameyang",
+      "indices": [
+        "2017-18",
+        "63,75 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2022-23-erling-haaland",
+      "indices": [
+        "2022-23",
+        "60 M€",
+        "Manchester City"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2025-26-jamie-gittens",
+      "indices": [
+        "2025-26",
+        "56 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Jamie Gittens",
+      "alias": [
+        "Gittens"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2016-17-henrikh-mkhitaryan",
+      "indices": [
+        "2016-17",
+        "42 M€",
+        "Manchester United"
+      ],
+      "affichee": "Henrikh Mkhitaryan",
+      "alias": [
+        "Mkhitaryan"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2013-14-mario-gotze",
+      "indices": [
+        "2013-14",
+        "37 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Mario Götze",
+      "alias": [
+        "Götze"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2016-17-mats-hummels",
+      "indices": [
+        "2016-17",
+        "35 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2019-20-abdou-diallo",
+      "indices": [
+        "2019-20",
+        "32 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Abdou Diallo",
+      "alias": [
+        "Diallo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2016-17-ilkay-gundogan",
+      "indices": [
+        "2016-17",
+        "27 M€",
+        "Manchester City"
+      ],
+      "affichee": "İlkay Gündoğan",
+      "alias": [
+        "Gündoğan"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2024-25-niclas-fullkrug",
+      "indices": [
+        "2024-25",
+        "27 M€",
+        "West Ham United"
+      ],
+      "affichee": "Niclas Füllkrug",
+      "alias": [
+        "Füllkrug"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2019-20-paco-alcacer",
+      "indices": [
+        "2019-20",
+        "25 M€",
+        "Villarreal CF"
+      ],
+      "affichee": "Paco Alcácer",
+      "alias": [
+        "Alcácer"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2024-25-donyell-malen",
+      "indices": [
+        "2024-25",
+        "25 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Donyell Malen",
+      "alias": [
+        "Malen"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2026-27-karim-adeyemi",
+      "indices": [
+        "2026-27",
+        "22 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Karim Adeyemi",
+      "alias": [
+        "Adeyemi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2022-23-manuel-akanji",
+      "indices": [
+        "2022-23",
+        "20 M€",
+        "Manchester City"
+      ],
+      "affichee": "Manuel Akanji",
+      "alias": [
+        "Akanji"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2019-20-julian-weigl",
+      "indices": [
+        "2019-20",
+        "20 M€",
+        "SL Benfica"
+      ],
+      "affichee": "Julian Weigl",
+      "alias": [
+        "Weigl"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2018-19-andriy-yarmolenko",
+      "indices": [
+        "2018-19",
+        "20 M€",
+        "West Ham United"
+      ],
+      "affichee": "Andriy Yarmolenko",
+      "alias": [
+        "Yarmolenko"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-dortmund-transfert-depart-2019-20-maximilian-philipp",
+      "indices": [
+        "2019-20",
+        "20 M€",
+        "Dynamo Moscou"
+      ],
+      "affichee": "Maximilian Philipp",
+      "alias": [
+        "Philipp"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2016-17-ousmane-dembele",
+      "indices": [
+        "2016-17",
+        "35 M€",
+        "Stade Rennais FC"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2022-23-sebastien-haller",
+      "indices": [
+        "2022-23",
+        "31 M€",
+        "Ajax Amsterdam"
+      ],
+      "affichee": "Sébastien Haller",
+      "alias": [
+        "Haller"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2019-20-mats-hummels",
+      "indices": [
+        "2019-20",
+        "30,5 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2025-26-jobe-bellingham",
+      "indices": [
+        "2025-26",
+        "30,5 M€",
+        "AFC Sunderland"
+      ],
+      "affichee": "Jobe Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2020-21-jude-bellingham",
+      "indices": [
+        "2020-21",
+        "30,15 M€",
+        "Birmingham City"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2026-27-konstantinos-karetsas",
+      "indices": [
+        "2026-27",
+        "30 M€",
+        "KRC Genk"
+      ],
+      "affichee": "Konstantinos Karetsas",
+      "alias": [
+        "Karetsas"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2022-23-karim-adeyemi",
+      "indices": [
+        "2022-23",
+        "30 M€",
+        "Red Bull Salzbourg"
+      ],
+      "affichee": "Karim Adeyemi",
+      "alias": [
+        "Adeyemi"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2021-22-donyell-malen",
+      "indices": [
+        "2021-22",
+        "30 M€",
+        "PSV Eindhoven"
+      ],
+      "affichee": "Donyell Malen",
+      "alias": [
+        "Malen"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2016-17-andre-schurrle",
+      "indices": [
+        "2016-17",
+        "30 M€",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "André Schürrle",
+      "alias": [
+        "Schürrle"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2023-24-felix-nmecha",
+      "indices": [
+        "2023-24",
+        "30 M€",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Felix Nmecha",
+      "alias": [
+        "Nmecha"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2024-25-maximilian-beier",
+      "indices": [
+        "2024-25",
+        "28,5 M€",
+        "TSG 1899 Hoffenheim"
+      ],
+      "affichee": "Maximilian Beier",
+      "alias": [
+        "Beier"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2018-19-abdou-diallo",
+      "indices": [
+        "2018-19",
+        "28 M€",
+        "1.FSV Mainz 05"
+      ],
+      "affichee": "Abdou Diallo",
+      "alias": [
+        "Diallo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2013-14-henrikh-mkhitaryan",
+      "indices": [
+        "2013-14",
+        "27,5 M€",
+        "Shakhtar Donetsk"
+      ],
+      "affichee": "Henrikh Mkhitaryan",
+      "alias": [
+        "Mkhitaryan"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2026-27-giannis-konstantelias",
+      "indices": [
+        "2026-27",
+        "26 M€",
+        "PAOK Thessaloniki"
+      ],
+      "affichee": "Giannis Konstantelias",
+      "alias": [
+        "Konstantelias"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2019-20-thorgan-hazard",
+      "indices": [
+        "2019-20",
+        "25,5 M€",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Thorgan Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2019-20-nico-schulz",
+      "indices": [
+        "2019-20",
+        "25,5 M€",
+        "TSG 1899 Hoffenheim"
+      ],
+      "affichee": "Nico Schulz",
+      "alias": [
+        "Schulz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2001-02-marcio-amoroso",
+      "indices": [
+        "2001-02",
+        "25,5 M€",
+        "AC Parma"
+      ],
+      "affichee": "Márcio Amoroso",
+      "alias": [
+        "Amoroso"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2019-20-julian-brandt",
+      "indices": [
+        "2019-20",
+        "25 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Julian Brandt",
+      "alias": [
+        "Brandt"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2020-21-emre-can",
+      "indices": [
+        "2020-21",
+        "25 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Emre Can",
+      "alias": [
+        "Can"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-dortmund-transfert-arrivee-2017-18-andriy-yarmolenko",
+      "indices": [
+        "2017-18",
+        "25 M€",
+        "Dynamo Kyiv"
+      ],
+      "affichee": "Andriy Yarmolenko",
+      "alias": [
+        "Yarmolenko"
+      ]
+    }
+  ],
+  "sous_categorie": "borussia-dortmund"
+}

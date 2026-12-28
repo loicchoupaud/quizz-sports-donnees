@@ -1,0 +1,540 @@
+{
+  "id": "foot-club-real-madrid-transferts-20",
+  "version": "9720294f516f",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Real Madrid - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants du Real Madrid (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2018-19-cristiano-ronaldo",
+      "indices": [
+        "2018-19",
+        "117 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2014-15-angel-di-maria",
+      "indices": [
+        "2014-15",
+        "75 M€",
+        "Manchester United"
+      ],
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2022-23-casemiro",
+      "indices": [
+        "2022-23",
+        "70 M€",
+        "Manchester United"
+      ],
+      "affichee": "Casemiro",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2017-18-alvaro-morata",
+      "indices": [
+        "2017-18",
+        "66 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2024-25-nico-paz",
+      "indices": [
+        "2024-25",
+        "66 M€",
+        "Como 1907"
+      ],
+      "affichee": "Nico Paz",
+      "alias": [
+        "Paz"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2013-14-mesut-ozil",
+      "indices": [
+        "2013-14",
+        "47 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2019-20-mateo-kovacic",
+      "indices": [
+        "2019-20",
+        "45 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Mateo Kovačić",
+      "alias": [
+        "Kovačić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2020-21-achraf-hakimi",
+      "indices": [
+        "2020-21",
+        "43 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2008-09-robinho",
+      "indices": [
+        "2008-09",
+        "43 M€",
+        "Manchester City"
+      ],
+      "affichee": "Robinho",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2021-22-raphael-varane",
+      "indices": [
+        "2021-22",
+        "40 M€",
+        "Manchester United"
+      ],
+      "affichee": "Raphaël Varane",
+      "alias": [
+        "Varane"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2026-27-gonzalo-garcia",
+      "indices": [
+        "2026-27",
+        "40 M€",
+        "FC Fulham"
+      ],
+      "affichee": "Gonzalo García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2013-14-gonzalo-higuain",
+      "indices": [
+        "2013-14",
+        "39 M€",
+        "SSC Napoli"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2021-22-martin-odegaard",
+      "indices": [
+        "2021-22",
+        "35 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Martin Ødegaard",
+      "alias": [
+        "Ødegaard"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2000-01-nicolas-anelka",
+      "indices": [
+        "2000-01",
+        "34,5 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Nicolas Anelka",
+      "alias": [
+        "Anelka"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2020-21-sergio-reguilon",
+      "indices": [
+        "2020-21",
+        "30 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Sergio Reguilón",
+      "alias": [
+        "Reguilón"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2019-20-marcos-llorente",
+      "indices": [
+        "2019-20",
+        "30 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Marcos Llorente",
+      "alias": [
+        "Llorente"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2017-18-danilo",
+      "indices": [
+        "2017-18",
+        "30 M€",
+        "Manchester City"
+      ],
+      "affichee": "Danilo",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2009-10-arjen-robben",
+      "indices": [
+        "2009-10",
+        "25 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2016-17-jese",
+      "indices": [
+        "2016-17",
+        "25 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Jesé",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-real-madrid-transfert-depart-2025-26-victor-munoz",
+      "indices": [
+        "2025-26",
+        "25 M€",
+        "CA Osasuna"
+      ],
+      "affichee": "Víctor Muñoz",
+      "alias": [
+        "Muñoz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2023-24-jude-bellingham",
+      "indices": [
+        "2023-24",
+        "127 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2026-27-yan-diomande",
+      "indices": [
+        "2026-27",
+        "125 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Yan Diomande",
+      "alias": [
+        "Diomande"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2019-20-eden-hazard",
+      "indices": [
+        "2019-20",
+        "120,8 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2013-14-gareth-bale",
+      "indices": [
+        "2013-14",
+        "101 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2009-10-cristiano-ronaldo",
+      "indices": [
+        "2009-10",
+        "94 M€",
+        "Manchester United"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2022-23-aurelien-tchouameni",
+      "indices": [
+        "2022-23",
+        "80 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Aurélien Tchouaméni",
+      "alias": [
+        "Tchouaméni"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2001-02-zinedine-zidane",
+      "indices": [
+        "2001-02",
+        "77,5 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2014-15-james-rodriguez",
+      "indices": [
+        "2014-15",
+        "75 M€",
+        "AS Monaco"
+      ],
+      "affichee": "James Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2009-10-kaka",
+      "indices": [
+        "2009-10",
+        "67 M€",
+        "AC Milan"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2019-20-luka-jovic",
+      "indices": [
+        "2019-20",
+        "63 M€",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Luka Jović",
+      "alias": [
+        "Jović"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2025-26-dean-huijsen",
+      "indices": [
+        "2025-26",
+        "62,5 M€",
+        "AFC Bournemouth"
+      ],
+      "affichee": "Dean Huijsen",
+      "alias": [
+        "Huijsen"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2000-01-luis-figo",
+      "indices": [
+        "2000-01",
+        "60 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Luís Figo",
+      "alias": [
+        "Figo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2026-27-marc-cucurella",
+      "indices": [
+        "2026-27",
+        "55 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2019-20-eder-militao",
+      "indices": [
+        "2019-20",
+        "50 M€",
+        "FC Porto"
+      ],
+      "affichee": "Éder Militão",
+      "alias": [
+        "Militão"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2025-26-alvaro-carreras",
+      "indices": [
+        "2025-26",
+        "50 M€",
+        "SL Benfica"
+      ],
+      "affichee": "Álvaro Carreras",
+      "alias": [
+        "Carreras"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2019-20-ferland-mendy",
+      "indices": [
+        "2019-20",
+        "48 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Ferland Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2024-25-endrick",
+      "indices": [
+        "2024-25",
+        "47,5 M€",
+        "Sociedade Esportiva Palmeiras"
+      ],
+      "affichee": "Endrick",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2019-20-rodrygo",
+      "indices": [
+        "2019-20",
+        "45 M€",
+        "Santos FC"
+      ],
+      "affichee": "Rodrygo",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2018-19-vinicius-junior",
+      "indices": [
+        "2018-19",
+        "45 M€",
+        "Clube Regatas Flamengo"
+      ],
+      "affichee": "Vinicius Junior",
+      "alias": [
+        "Junior"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2025-26-franco-mastantuono",
+      "indices": [
+        "2025-26",
+        "45 M€",
+        "CA River Plate"
+      ],
+      "affichee": "Franco Mastantuono",
+      "alias": [
+        "Mastantuono"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-real-madrid-transfert-arrivee-2002-03-ronaldo",
+      "indices": [
+        "2002-03",
+        "45 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "real-madrid"
+}

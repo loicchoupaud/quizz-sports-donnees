@@ -1,0 +1,564 @@
+{
+  "id": "foot-club-schalke-transferts-20",
+  "version": "bfd0f5d559ed",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Schalke 04 - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de Schalke 04 (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2016-17-leroy-sane",
+      "indices": [
+        "2016-17",
+        "52 M€",
+        "Manchester City"
+      ],
+      "affichee": "Leroy Sané",
+      "alias": [
+        "Sané"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2015-16-julian-draxler",
+      "indices": [
+        "2015-16",
+        "43 M€",
+        "VfL Wolfsburg"
+      ],
+      "affichee": "Julian Draxler",
+      "alias": [
+        "Draxler"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2018-19-thilo-kehrer",
+      "indices": [
+        "2018-19",
+        "37 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Thilo Kehrer",
+      "alias": [
+        "Kehrer"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2011-12-manuel-neuer",
+      "indices": [
+        "2011-12",
+        "30 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2021-22-weston-mckennie",
+      "indices": [
+        "2021-22",
+        "21,9 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Weston McKennie",
+      "alias": [
+        "McKennie"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2022-23-malick-thiaw",
+      "indices": [
+        "2022-23",
+        "12,8 M€",
+        "AC Milan"
+      ],
+      "affichee": "Malick Thiaw",
+      "alias": [
+        "Thiaw"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2019-20-breel-embolo",
+      "indices": [
+        "2019-20",
+        "11 M€",
+        "Borussia Mönchengladbach"
+      ],
+      "affichee": "Breel Embolo",
+      "alias": [
+        "Embolo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2024-25-assan-ouedraogo",
+      "indices": [
+        "2024-25",
+        "10 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Assan Ouédraogo",
+      "alias": [
+        "Ouédraogo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2023-24-rodrigo-zalazar",
+      "indices": [
+        "2023-24",
+        "8,4 M€",
+        "SC Braga"
+      ],
+      "affichee": "Rodrigo Zalazar",
+      "alias": [
+        "Zalazar"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2010-11-rafinha",
+      "indices": [
+        "2010-11",
+        "8 M€",
+        "Genoa CFC"
+      ],
+      "affichee": "Rafinha",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2021-22-suat-serdar",
+      "indices": [
+        "2021-22",
+        "8 M€",
+        "Hertha BSC"
+      ],
+      "affichee": "Suat Serdar",
+      "alias": [
+        "Serdar"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2010-11-heiko-westermann",
+      "indices": [
+        "2010-11",
+        "7,5 M€",
+        "Hambourg SV"
+      ],
+      "affichee": "Heiko Westermann",
+      "alias": [
+        "Westermann"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2022-23-ozan-kabak",
+      "indices": [
+        "2022-23",
+        "7 M€",
+        "TSG 1899 Hoffenheim"
+      ],
+      "affichee": "Ozan Kabak",
+      "alias": [
+        "Kabak"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2015-16-jefferson-farfan",
+      "indices": [
+        "2015-16",
+        "7 M€",
+        "Al-Jazira Club"
+      ],
+      "affichee": "Jefferson Farfán",
+      "alias": [
+        "Farfán"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2015-16-kyriakos-papadopoulos",
+      "indices": [
+        "2015-16",
+        "6,5 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Kyriakos Papadopoulos",
+      "alias": [
+        "Papadopoulos"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2014-15-adam-szalai",
+      "indices": [
+        "2014-15",
+        "6 M€",
+        "TSG 1899 Hoffenheim"
+      ],
+      "affichee": "Ádám Szalai",
+      "alias": [
+        "Szalai"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2025-26-taylan-bulut",
+      "indices": [
+        "2025-26",
+        "6 M€",
+        "Besiktas JK"
+      ],
+      "affichee": "Taylan Bulut",
+      "alias": [
+        "Bulut"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2023-24-amine-harit",
+      "indices": [
+        "2023-24",
+        "5 M€",
+        "Olympique de Marseille"
+      ],
+      "affichee": "Amine Harit",
+      "alias": [
+        "Harit"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2018-19-benedikt-howedes",
+      "indices": [
+        "2018-19",
+        "5 M€",
+        "Lokomotiv Moscou"
+      ],
+      "affichee": "Benedikt Höwedes",
+      "alias": [
+        "Höwedes"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2007-08-lincoln",
+      "indices": [
+        "2007-08",
+        "5 M€",
+        "Galatasaray"
+      ],
+      "affichee": "Lincoln",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-schalke-transfert-depart-2007-08-mesut-ozil",
+      "indices": [
+        "2007-08",
+        "5 M€",
+        "SV Werder Brême"
+      ],
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2016-17-breel-embolo",
+      "indices": [
+        "2016-17",
+        "26,5 M€",
+        "FC Bâle 1893"
+      ],
+      "affichee": "Breel Embolo",
+      "alias": [
+        "Embolo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2017-18-nabil-bentaleb",
+      "indices": [
+        "2017-18",
+        "19 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Nabil Bentaleb",
+      "alias": [
+        "Bentaleb"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2018-19-sebastian-rudy",
+      "indices": [
+        "2018-19",
+        "16 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Sebastian Rudy",
+      "alias": [
+        "Rudy"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2019-20-ozan-kabak",
+      "indices": [
+        "2019-20",
+        "15 M€",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Ozan Kabak",
+      "alias": [
+        "Kabak"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2010-11-klaas-jan-huntelaar",
+      "indices": [
+        "2010-11",
+        "14 M€",
+        "AC Milan"
+      ],
+      "affichee": "Klaas-Jan Huntelaar",
+      "alias": [
+        "Huntelaar"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2017-18-yevgen-konoplyanka",
+      "indices": [
+        "2017-18",
+        "12,5 M€",
+        "Séville FC"
+      ],
+      "affichee": "Yevgen Konoplyanka",
+      "alias": [
+        "Konoplyanka"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2010-11-jose-manuel-jurado",
+      "indices": [
+        "2010-11",
+        "11 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "José Manuel Jurado",
+      "alias": [
+        "Jurado"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2018-19-suat-serdar",
+      "indices": [
+        "2018-19",
+        "11 M€",
+        "1.FSV Mainz 05"
+      ],
+      "affichee": "Suat Serdar",
+      "alias": [
+        "Serdar"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2015-16-johannes-geis",
+      "indices": [
+        "2015-16",
+        "10,5 M€",
+        "1.FSV Mainz 05"
+      ],
+      "affichee": "Johannes Geis",
+      "alias": [
+        "Geis"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2013-14-kevin-prince-boateng",
+      "indices": [
+        "2013-14",
+        "10 M€",
+        "AC Milan"
+      ],
+      "affichee": "Kevin-Prince Boateng",
+      "alias": [
+        "Boateng"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2008-09-jefferson-farfan",
+      "indices": [
+        "2008-09",
+        "10 M€",
+        "PSV Eindhoven"
+      ],
+      "affichee": "Jefferson Farfán",
+      "alias": [
+        "Farfán"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2019-20-benito-raman",
+      "indices": [
+        "2019-20",
+        "10 M€",
+        "Fortuna Düsseldorf"
+      ],
+      "affichee": "Benito Raman",
+      "alias": [
+        "Raman"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2018-19-omar-mascarell",
+      "indices": [
+        "2018-19",
+        "10 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Omar Mascarell",
+      "alias": [
+        "Mascarell"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2015-16-matija-nastasic",
+      "indices": [
+        "2015-16",
+        "9,5 M€",
+        "Manchester City"
+      ],
+      "affichee": "Matija Nastasić",
+      "alias": [
+        "Nastasić"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2018-19-rabbi-matondo",
+      "indices": [
+        "2018-19",
+        "9 M€",
+        "Manchester City U23"
+      ],
+      "affichee": "Rabbi Matondo",
+      "alias": [
+        "Matondo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-1999-00-emile-mpenza",
+      "indices": [
+        "1999-00",
+        "8,5 M€",
+        "Standard de Liège"
+      ],
+      "affichee": "Emile Mpenza",
+      "alias": [
+        "Mpenza"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2016-17-benjamin-stambouli",
+      "indices": [
+        "2016-17",
+        "8 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Benjamin Stambouli",
+      "alias": [
+        "Stambouli"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2013-14-adam-szalai",
+      "indices": [
+        "2013-14",
+        "8 M€",
+        "1.FSV Mainz 05"
+      ],
+      "affichee": "Ádám Szalai",
+      "alias": [
+        "Szalai"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2017-18-amine-harit",
+      "indices": [
+        "2017-18",
+        "8 M€",
+        "FC Nantes"
+      ],
+      "affichee": "Amine Harit",
+      "alias": [
+        "Harit"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2018-19-salif-sane",
+      "indices": [
+        "2018-19",
+        "7 M€",
+        "Hannover 96"
+      ],
+      "affichee": "Salif Sané",
+      "alias": [
+        "Sané"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-schalke-transfert-arrivee-2002-03-christian-poulsen",
+      "indices": [
+        "2002-03",
+        "7 M€",
+        "FC Copenhague"
+      ],
+      "affichee": "Christian Poulsen",
+      "alias": [
+        "Poulsen"
+      ]
+    }
+  ],
+  "sous_categorie": "schalke-04"
+}

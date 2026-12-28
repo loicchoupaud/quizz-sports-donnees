@@ -1,0 +1,538 @@
+{
+  "id": "foot-club-chelsea-transferts-20",
+  "version": "04356a9682a6",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Chelsea - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de Chelsea (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2026-27-enzo-fernandez",
+      "indices": [
+        "2026-27",
+        "145 M€",
+        "Manchester City"
+      ],
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2019-20-eden-hazard",
+      "indices": [
+        "2019-20",
+        "120,8 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2023-24-kai-havertz",
+      "indices": [
+        "2023-24",
+        "75 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Kai Havertz",
+      "alias": [
+        "Havertz"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2023-24-mason-mount",
+      "indices": [
+        "2023-24",
+        "67,7 M€",
+        "Manchester United"
+      ],
+      "affichee": "Mason Mount",
+      "alias": [
+        "Mount"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2017-18-diego-costa",
+      "indices": [
+        "2017-18",
+        "60 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Diego Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2016-17-oscar",
+      "indices": [
+        "2016-17",
+        "60 M€",
+        "Shanghai SIPG"
+      ],
+      "affichee": "Oscar",
+      "alias": []
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2026-27-andrey-santos",
+      "indices": [
+        "2026-27",
+        "56,3 M€",
+        "Manchester United"
+      ],
+      "affichee": "Andrey Santos",
+      "alias": [
+        "Santos"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2025-26-noni-madueke",
+      "indices": [
+        "2025-26",
+        "56 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Noni Madueke",
+      "alias": [
+        "Madueke"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2026-27-nicolas-jackson",
+      "indices": [
+        "2026-27",
+        "55,5 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Nicolas Jackson",
+      "alias": [
+        "Jackson"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2026-27-marc-cucurella",
+      "indices": [
+        "2026-27",
+        "55 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2026-27-liam-delap",
+      "indices": [
+        "2026-27",
+        "52,5 M€",
+        "Nottingham Forest"
+      ],
+      "affichee": "Liam Delap",
+      "alias": [
+        "Delap"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2014-15-david-luiz",
+      "indices": [
+        "2014-15",
+        "49,5 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "David Luiz",
+      "alias": [
+        "Luiz"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2013-14-juan-mata",
+      "indices": [
+        "2013-14",
+        "44,73 M€",
+        "Manchester United"
+      ],
+      "affichee": "Juan Mata",
+      "alias": [
+        "Mata"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2017-18-nemanja-matic",
+      "indices": [
+        "2017-18",
+        "44,7 M€",
+        "Manchester United"
+      ],
+      "affichee": "Nemanja Matić",
+      "alias": [
+        "Matić"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2024-25-ian-maatsen",
+      "indices": [
+        "2024-25",
+        "44,5 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Ian Maatsen",
+      "alias": [
+        "Maatsen"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2024-25-conor-gallagher",
+      "indices": [
+        "2024-25",
+        "42 M€",
+        "Atlético de Madrid"
+      ],
+      "affichee": "Conor Gallagher",
+      "alias": [
+        "Gallagher"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2021-22-tammy-abraham",
+      "indices": [
+        "2021-22",
+        "41 M€",
+        "AS Roma"
+      ],
+      "affichee": "Tammy Abraham",
+      "alias": [
+        "Abraham"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2025-26-christopher-nkunku",
+      "indices": [
+        "2025-26",
+        "37,9 M€",
+        "AC Milan"
+      ],
+      "affichee": "Christopher Nkunku",
+      "alias": [
+        "Nkunku"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2014-15-romelu-lukaku",
+      "indices": [
+        "2014-15",
+        "35,36 M€",
+        "Everton FC"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-chelsea-transfert-depart-2021-22-fikayo-tomori",
+      "indices": [
+        "2021-22",
+        "35,3 M€",
+        "AC Milan"
+      ],
+      "affichee": "Fikayo Tomori",
+      "alias": [
+        "Tomori"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2026-27-morgan-rogers",
+      "indices": [
+        "2026-27",
+        "138 M€",
+        "Aston Villa"
+      ],
+      "affichee": "Morgan Rogers",
+      "alias": [
+        "Rogers"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2022-23-enzo-fernandez",
+      "indices": [
+        "2022-23",
+        "121 M€",
+        "SL Benfica"
+      ],
+      "affichee": "Enzo Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2023-24-moises-caicedo",
+      "indices": [
+        "2023-24",
+        "116 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "Moisés Caicedo",
+      "alias": [
+        "Caicedo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2021-22-romelu-lukaku",
+      "indices": [
+        "2021-22",
+        "113 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2020-21-kai-havertz",
+      "indices": [
+        "2020-21",
+        "100 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Kai Havertz",
+      "alias": [
+        "Havertz"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2022-23-wesley-fofana",
+      "indices": [
+        "2022-23",
+        "80,4 M€",
+        "Leicester City"
+      ],
+      "affichee": "Wesley Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2018-19-kepa-arrizabalaga",
+      "indices": [
+        "2018-19",
+        "80 M€",
+        "Athletic Bilbao"
+      ],
+      "affichee": "Kepa Arrizabalaga",
+      "alias": [
+        "Arrizabalaga"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2022-23-mykhaylo-mudryk",
+      "indices": [
+        "2022-23",
+        "70 M€",
+        "Shakhtar Donetsk"
+      ],
+      "affichee": "Mykhaylo Mudryk",
+      "alias": [
+        "Mudryk"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2017-18-alvaro-morata",
+      "indices": [
+        "2017-18",
+        "66 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Álvaro Morata",
+      "alias": [
+        "Morata"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2022-23-marc-cucurella",
+      "indices": [
+        "2022-23",
+        "65,3 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2018-19-christian-pulisic",
+      "indices": [
+        "2018-19",
+        "64 M€",
+        "Borussia Dortmund"
+      ],
+      "affichee": "Christian Pulisic",
+      "alias": [
+        "Pulisic"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2025-26-joao-pedro",
+      "indices": [
+        "2025-26",
+        "63,7 M€",
+        "Brighton & Hove Albion"
+      ],
+      "affichee": "João Pedro",
+      "alias": [
+        "Pedro"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2023-24-romeo-lavia",
+      "indices": [
+        "2023-24",
+        "62,1 M€",
+        "FC Southampton"
+      ],
+      "affichee": "Roméo Lavia",
+      "alias": [
+        "Lavia"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2026-27-maxence-lacroix",
+      "indices": [
+        "2026-27",
+        "60,7 M€",
+        "Crystal Palace"
+      ],
+      "affichee": "Maxence Lacroix",
+      "alias": [
+        "Lacroix"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2023-24-christopher-nkunku",
+      "indices": [
+        "2023-24",
+        "60 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Christopher Nkunku",
+      "alias": [
+        "Nkunku"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2024-25-pedro-neto",
+      "indices": [
+        "2024-25",
+        "60 M€",
+        "Wolverhampton Wanderers"
+      ],
+      "affichee": "Pedro Neto",
+      "alias": [
+        "Neto"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2010-11-fernando-torres",
+      "indices": [
+        "2010-11",
+        "58,5 M€",
+        "FC Liverpool"
+      ],
+      "affichee": "Fernando Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2018-19-jorginho",
+      "indices": [
+        "2018-19",
+        "57 M€",
+        "SSC Napoli"
+      ],
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2026-27-marco-palestra",
+      "indices": [
+        "2026-27",
+        "57 M€",
+        "Atalanta BC"
+      ],
+      "affichee": "Marco Palestra",
+      "alias": [
+        "Palestra"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-chelsea-transfert-arrivee-2022-23-raheem-sterling",
+      "indices": [
+        "2022-23",
+        "56,2 M€",
+        "Manchester City"
+      ],
+      "affichee": "Raheem Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    }
+  ],
+  "sous_categorie": "chelsea"
+}

@@ -1,0 +1,540 @@
+{
+  "id": "foot-club-ol-transferts-20",
+  "version": "bf386000a716",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Olympique lyonnais - Top 20 des transferts (arrivées et départs)",
+  "type_indice": "Année, montant, club",
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’Olympique lyonnais (montants estimés, au 28 décembre 2026)",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Transfermarkt (transferts records du club)",
+    "repli": null,
+    "recoupement": "aucun (source unique ; montants estimés par Transfermarkt, arrondis)",
+    "date_import": "2026-12-28"
+  },
+  "reponses": [
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2019-20-tanguy-ndombele",
+      "indices": [
+        "2019-20",
+        "62 M€",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Tanguy Ndombélé",
+      "alias": [
+        "Ndombélé"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2017-18-alexandre-lacazette",
+      "indices": [
+        "2017-18",
+        "53 M€",
+        "Arsenal FC"
+      ],
+      "affichee": "Alexandre Lacazette",
+      "alias": [
+        "Lacazette"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2021-22-bruno-guimaraes",
+      "indices": [
+        "2021-22",
+        "50,1 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Bruno Guimarães",
+      "alias": [
+        "Guimarães"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2019-20-ferland-mendy",
+      "indices": [
+        "2019-20",
+        "48 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Ferland Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2023-24-bradley-barcola",
+      "indices": [
+        "2023-24",
+        "45 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Bradley Barcola",
+      "alias": [
+        "Barcola"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2022-23-lucas-paqueta",
+      "indices": [
+        "2022-23",
+        "42,95 M€",
+        "West Ham United"
+      ],
+      "affichee": "Lucas Paquetá",
+      "alias": [
+        "Paquetá"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2017-18-corentin-tolisso",
+      "indices": [
+        "2017-18",
+        "41,5 M€",
+        "Bayern Munich"
+      ],
+      "affichee": "Corentin Tolisso",
+      "alias": [
+        "Tolisso"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2005-06-michael-essien",
+      "indices": [
+        "2005-06",
+        "38 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Michael Essien",
+      "alias": [
+        "Essien"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2025-26-rayan-cherki",
+      "indices": [
+        "2025-26",
+        "36,5 M€",
+        "Manchester City"
+      ],
+      "affichee": "Rayan Cherki",
+      "alias": [
+        "Cherki"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2009-10-karim-benzema",
+      "indices": [
+        "2009-10",
+        "35 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2025-26-georges-mikautadze",
+      "indices": [
+        "2025-26",
+        "31 M€",
+        "Villarreal CF"
+      ],
+      "affichee": "Georges Mikautadze",
+      "alias": [
+        "Mikautadze"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2026-27-malick-fofana",
+      "indices": [
+        "2026-27",
+        "30 M€",
+        "AFC Sunderland"
+      ],
+      "affichee": "Malick Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2023-24-castello-lukeba",
+      "indices": [
+        "2023-24",
+        "30 M€",
+        "RB Leipzig"
+      ],
+      "affichee": "Castello Lukeba",
+      "alias": [
+        "Lukeba"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2022-23-malo-gusto",
+      "indices": [
+        "2022-23",
+        "30 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Malo Gusto",
+      "alias": [
+        "Gusto"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2026-27-afonso-moreira",
+      "indices": [
+        "2026-27",
+        "29,5 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Afonso Moreira",
+      "alias": [
+        "Moreira"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2006-07-mahamadou-diarra",
+      "indices": [
+        "2006-07",
+        "26 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Mahamadou Diarra",
+      "alias": [
+        "Diarra"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2019-20-lucas-tousart",
+      "indices": [
+        "2019-20",
+        "25 M€",
+        "Hertha BSC"
+      ],
+      "affichee": "Lucas Tousart",
+      "alias": [
+        "Tousart"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2016-17-samuel-umtiti",
+      "indices": [
+        "2016-17",
+        "25 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Samuel Umtiti",
+      "alias": [
+        "Umtiti"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2018-19-mariano-diaz",
+      "indices": [
+        "2018-19",
+        "21,5 M€",
+        "Real Madrid"
+      ],
+      "affichee": "Mariano Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-ol-transfert-depart-2018-19-willem-geubbels",
+      "indices": [
+        "2018-19",
+        "20 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Willem Geubbels",
+      "alias": [
+        "Geubbels"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2024-25-moussa-niakhate",
+      "indices": [
+        "2024-25",
+        "31,9 M€",
+        "Nottingham Forest"
+      ],
+      "affichee": "Moussa Niakhaté",
+      "alias": [
+        "Niakhaté"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2024-25-ernest-nuamah",
+      "indices": [
+        "2024-25",
+        "28,5 M€",
+        "RWD Molenbeek"
+      ],
+      "affichee": "Ernest Nuamah",
+      "alias": [
+        "Nuamah"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2019-20-jeff-reine-adelaide",
+      "indices": [
+        "2019-20",
+        "25 M€",
+        "Angers SCO"
+      ],
+      "affichee": "Jeff Reine-Adélaïde",
+      "alias": [
+        "Reine-Adélaïde"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2019-20-joachim-andersen",
+      "indices": [
+        "2019-20",
+        "24 M€",
+        "UC Sampdoria"
+      ],
+      "affichee": "Joachim Andersen",
+      "alias": [
+        "Andersen"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2009-10-lisandro-lopez",
+      "indices": [
+        "2009-10",
+        "24 M€",
+        "FC Porto"
+      ],
+      "affichee": "Lisandro López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2024-25-orel-mangala",
+      "indices": [
+        "2024-25",
+        "23,4 M€",
+        "Nottingham Forest"
+      ],
+      "affichee": "Orel Mangala",
+      "alias": [
+        "Mangala"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2020-21-lucas-paqueta",
+      "indices": [
+        "2020-21",
+        "23 M€",
+        "AC Milan"
+      ],
+      "affichee": "Lucas Paquetá",
+      "alias": [
+        "Paquetá"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2019-20-thiago-mendes",
+      "indices": [
+        "2019-20",
+        "22 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Thiago Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2010-11-yoann-gourcuff",
+      "indices": [
+        "2010-11",
+        "22 M€",
+        "FC Girondins de Bordeaux"
+      ],
+      "affichee": "Yoann Gourcuff",
+      "alias": [
+        "Gourcuff"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2018-19-moussa-dembele",
+      "indices": [
+        "2018-19",
+        "22 M€",
+        "Celtic Glasgow"
+      ],
+      "affichee": "Moussa Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2019-20-bruno-guimaraes",
+      "indices": [
+        "2019-20",
+        "20 M€",
+        "Club Athletico Paranaense"
+      ],
+      "affichee": "Bruno Guimarães",
+      "alias": [
+        "Guimarães"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2023-24-malick-fofana",
+      "indices": [
+        "2023-24",
+        "19,5 M€",
+        "KAA La Gantoise"
+      ],
+      "affichee": "Malick Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-1999-00-sonny-anderson",
+      "indices": [
+        "1999-00",
+        "19 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2024-25-georges-mikautadze",
+      "indices": [
+        "2024-25",
+        "18,5 M€",
+        "FC Metz"
+      ],
+      "affichee": "Georges Mikautadze",
+      "alias": [
+        "Mikautadze"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2009-10-michel-bastos",
+      "indices": [
+        "2009-10",
+        "18 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Michel Bastos",
+      "alias": [
+        "Bastos"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2007-08-abdul-kader-keita",
+      "indices": [
+        "2007-08",
+        "16,8 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Abdul Kader Keita",
+      "alias": [
+        "Keita"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2009-10-aly-cissokho",
+      "indices": [
+        "2009-10",
+        "16,2 M€",
+        "FC Porto"
+      ],
+      "affichee": "Aly Cissokho",
+      "alias": [
+        "Cissokho"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2016-17-memphis-depay",
+      "indices": [
+        "2016-17",
+        "16 M€",
+        "Manchester United"
+      ],
+      "affichee": "Memphis Depay",
+      "alias": [
+        "Depay"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2005-06-fred",
+      "indices": [
+        "2005-06",
+        "15,6 M€",
+        "Cruzeiro Esporte Clube"
+      ],
+      "affichee": "Fred",
+      "alias": []
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-ol-transfert-arrivee-2021-22-romain-faivre",
+      "indices": [
+        "2021-22",
+        "15 M€",
+        "Stade Brestois 29"
+      ],
+      "affichee": "Romain Faivre",
+      "alias": [
+        "Faivre"
+      ]
+    }
+  ],
+  "sous_categorie": "olympique-lyonnais"
+}

@@ -1,13 +1,15 @@
 {
-  "version": "054cd8ef9ece",
+  "id": "foot-club-asm-transferts-10",
+  "version": "b640dafb7098",
   "sport": "football",
+  "categorie": "clubs",
   "type": "fixe",
   "tolerance_fautes": 0,
-  "id": "foot-club-asm-transferts-10",
-  "titre": "AS Monaco - Top 10 des transferts (arrivées et départs)",
+  "personnes": true,
+  "titre": "AS Monaco - Top 20 des transferts (arrivées et départs)",
   "type_indice": "Année, montant, club",
-  "question": "Cite les 10 plus gros transferts entrants et les 10 plus gros transferts sortants de l’AS Monaco (montants annoncés, au 16 décembre 2026)",
-  "duree_secondes": 300,
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’AS Monaco (montants estimés, au 16 décembre 2026)",
+  "duree_secondes": 600,
   "source": {
     "nom": "Transfermarkt (transferts records du club)",
     "repli": null,
@@ -157,6 +159,123 @@
       ]
     },
     {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2017-18-tiemoue-bakayoko",
+      "indices": [
+        "2017-18",
+        "40 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Tiemoué Bakayoko",
+      "alias": [
+        "Bakayoko"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2022-23-benoit-badiashile",
+      "indices": [
+        "2022-23",
+        "38 M€",
+        "Chelsea FC"
+      ],
+      "affichee": "Benoît Badiashile",
+      "alias": [
+        "Badiashile"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2015-16-geoffrey-kondogbia",
+      "indices": [
+        "2015-16",
+        "36 M€",
+        "Inter Milan"
+      ],
+      "affichee": "Geoffrey Kondogbia",
+      "alias": [
+        "Kondogbia"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2026-27-aladji-bamba",
+      "indices": [
+        "2026-27",
+        "35,5 M€",
+        "Newcastle United"
+      ],
+      "affichee": "Aladji Bamba",
+      "alias": [
+        "Bamba"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2025-26-george-ilenikhena",
+      "indices": [
+        "2025-26",
+        "33 M€",
+        "Al-Ittihad Club"
+      ],
+      "affichee": "George Ilenikhena",
+      "alias": [
+        "Ilenikhena"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2025-26-eliesse-ben-seghir",
+      "indices": [
+        "2025-26",
+        "32 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Eliesse Ben Seghir",
+      "alias": [
+        "Seghir"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2025-26-wilfried-singo",
+      "indices": [
+        "2025-26",
+        "30,77 M€",
+        "Galatasaray"
+      ],
+      "affichee": "Wilfried Singo",
+      "alias": [
+        "Singo"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-1997-98-sonny-anderson",
+      "indices": [
+        "1997-98",
+        "26,25 M€",
+        "FC Barcelone"
+      ],
+      "affichee": "Sonny Anderson",
+      "alias": [
+        "Anderson"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asm-transfert-depart-2024-25-youssouf-fofana",
+      "indices": [
+        "2024-25",
+        "26 M€",
+        "AC Milan"
+      ],
+      "affichee": "Youssouf Fofana",
+      "alias": [
+        "Fofana"
+      ]
+    },
+    {
       "section": "Arrivées",
       "id": "club-asm-transfert-arrivee-2013-14-james-rodriguez",
       "indices": [
@@ -285,9 +404,137 @@
       "alias": [
         "Abline"
       ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2017-18-pietro-pellegri",
+      "indices": [
+        "2017-18",
+        "20,9 M€",
+        "Genoa CFC"
+      ],
+      "affichee": "Pietro Pellegri",
+      "alias": [
+        "Pellegri"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2023-24-denis-zakaria",
+      "indices": [
+        "2023-24",
+        "20 M€",
+        "Juventus Turin"
+      ],
+      "affichee": "Denis Zakaria",
+      "alias": [
+        "Zakaria"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2013-14-geoffrey-kondogbia",
+      "indices": [
+        "2013-14",
+        "20 M€",
+        "Séville FC"
+      ],
+      "affichee": "Geoffrey Kondogbia",
+      "alias": [
+        "Kondogbia"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2018-19-benjamin-henrichs",
+      "indices": [
+        "2018-19",
+        "20 M€",
+        "Bayer 04 Leverkusen"
+      ],
+      "affichee": "Benjamin Henrichs",
+      "alias": [
+        "Henrichs"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2018-19-willem-geubbels",
+      "indices": [
+        "2018-19",
+        "20 M€",
+        "Olympique Lyonnais"
+      ],
+      "affichee": "Willem Geubbels",
+      "alias": [
+        "Geubbels"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2000-01-shabani-nonda",
+      "indices": [
+        "2000-01",
+        "20 M€",
+        "Stade Rennais FC"
+      ],
+      "affichee": "Shabani Nonda",
+      "alias": [
+        "Nonda"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2024-25-george-ilenikhena",
+      "indices": [
+        "2024-25",
+        "18,75 M€",
+        "Royal Antwerp FC"
+      ],
+      "affichee": "George Ilenikhena",
+      "alias": [
+        "Ilenikhena"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2019-20-guillermo-maripan",
+      "indices": [
+        "2019-20",
+        "18 M€",
+        "Deportivo Alavés"
+      ],
+      "affichee": "Guillermo Maripán",
+      "alias": [
+        "Maripán"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2019-20-aurelien-tchouameni",
+      "indices": [
+        "2019-20",
+        "18 M€",
+        "FC Girondins de Bordeaux"
+      ],
+      "affichee": "Aurélien Tchouaméni",
+      "alias": [
+        "Tchouaméni"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asm-transfert-arrivee-2021-22-myron-boadu",
+      "indices": [
+        "2021-22",
+        "17 M€",
+        "AZ Alkmaar"
+      ],
+      "affichee": "Myron Boadu",
+      "alias": [
+        "Boadu"
+      ]
     }
   ],
-  "categorie": "clubs",
-  "sous_categorie": "as-monaco",
-  "personnes": true
+  "sous_categorie": "as-monaco"
 }

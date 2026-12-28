@@ -1,13 +1,15 @@
 {
-  "version": "acaf70e74d0f",
+  "id": "foot-club-asse-transferts-10",
+  "version": "9647e59b0b5b",
   "sport": "football",
+  "categorie": "clubs",
   "type": "fixe",
   "tolerance_fautes": 0,
-  "id": "foot-club-asse-transferts-10",
-  "titre": "AS Saint-Étienne - Top 10 des transferts (arrivées et départs)",
+  "personnes": true,
+  "titre": "AS Saint-Étienne - Top 20 des transferts (arrivées et départs)",
   "type_indice": "Année, montant, club",
-  "question": "Cite les 10 plus gros transferts entrants et les 10 plus gros transferts sortants de l’AS Saint-Étienne (montants annoncés, au 16 décembre 2026)",
-  "duree_secondes": 300,
+  "question": "Cite les 20 plus gros transferts entrants et les 20 plus gros transferts sortants de l’AS Saint-Étienne (montants estimés, au 16 décembre 2026)",
+  "duree_secondes": 600,
   "source": {
     "nom": "Transfermarkt (transferts records du club)",
     "repli": null,
@@ -156,6 +158,123 @@
       "affichee": "Josuha Guilavogui",
       "alias": [
         "Guilavogui"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2011-12-dimitri-payet",
+      "indices": [
+        "2011-12",
+        "9 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2017-18-kevin-malcuit",
+      "indices": [
+        "2017-18",
+        "9 M€",
+        "LOSC Lille"
+      ],
+      "affichee": "Kévin Malcuit",
+      "alias": [
+        "Malcuit"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2011-12-blaise-matuidi",
+      "indices": [
+        "2011-12",
+        "8 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Blaise Matuidi",
+      "alias": [
+        "Matuidi"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2023-24-niels-nkounkou",
+      "indices": [
+        "2023-24",
+        "7,5 M€",
+        "Eintracht Francfort"
+      ],
+      "affichee": "Niels Nkounkou",
+      "alias": [
+        "Nkounkou"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2007-08-frederic-piquionne",
+      "indices": [
+        "2007-08",
+        "6 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Frédéric Piquionne",
+      "alias": [
+        "Piquionne"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2011-12-emmanuel-riviere",
+      "indices": [
+        "2011-12",
+        "6 M€",
+        "Toulouse FC"
+      ],
+      "affichee": "Emmanuel Rivière",
+      "alias": [
+        "Rivière"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2007-08-zoumana-camara",
+      "indices": [
+        "2007-08",
+        "6 M€",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Zoumana Camara",
+      "alias": [
+        "Camara"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2018-19-ronael-pierre-gabriel",
+      "indices": [
+        "2018-19",
+        "6 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Ronaël Pierre-Gabriel",
+      "alias": [
+        "Pierre-Gabriel"
+      ]
+    },
+    {
+      "section": "Départs",
+      "id": "club-asse-transfert-depart-2018-19-ole-selnaes",
+      "indices": [
+        "2018-19",
+        "5,5 M€",
+        "Shenzhen FC"
+      ],
+      "affichee": "Ole Selnæs",
+      "alias": [
+        "Selnæs"
       ]
     },
     {
@@ -337,9 +456,137 @@
       "alias": [
         "Matuidi"
       ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2000-01-aleksandr-panov",
+      "indices": [
+        "2000-01",
+        "4,7 M€",
+        "Zenit St. Pétersbourg"
+      ],
+      "affichee": "Aleksandr Panov",
+      "alias": [
+        "Panov"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2019-20-denis-bouanga",
+      "indices": [
+        "2019-20",
+        "4,5 M€",
+        "Nîmes Olympique"
+      ],
+      "affichee": "Denis Bouanga",
+      "alias": [
+        "Bouanga"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2013-14-mevlut-erdinc",
+      "indices": [
+        "2013-14",
+        "4,5 M€",
+        "Stade Rennais FC"
+      ],
+      "affichee": "Mevlüt Erdinç",
+      "alias": [
+        "Erdinç"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2020-21-timothee-kolodziejczak",
+      "indices": [
+        "2020-21",
+        "4,5 M€",
+        "Tigres UANL"
+      ],
+      "affichee": "Timothée Kolodziejczak",
+      "alias": [
+        "Kolodziejczak"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2025-26-chico-lamba",
+      "indices": [
+        "2025-26",
+        "4,1 M€",
+        "FC Arouca"
+      ],
+      "affichee": "Chico Lamba",
+      "alias": [
+        "Lamba"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2014-15-yohan-mollo",
+      "indices": [
+        "2014-15",
+        "4 M€",
+        "AS Nancy-Lorraine"
+      ],
+      "affichee": "Yohan Mollo",
+      "alias": [
+        "Mollo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2012-13-romain-hamouma",
+      "indices": [
+        "2012-13",
+        "4 M€",
+        "SM Caen"
+      ],
+      "affichee": "Romain Hamouma",
+      "alias": [
+        "Hamouma"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2008-09-sylvain-monsoreau",
+      "indices": [
+        "2008-09",
+        "4 M€",
+        "AS Monaco"
+      ],
+      "affichee": "Sylvain Monsoreau",
+      "alias": [
+        "Monsoreau"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2016-17-bryan-dabo",
+      "indices": [
+        "2016-17",
+        "4 M€",
+        "Montpellier Hérault SC"
+      ],
+      "affichee": "Bryan Dabo",
+      "alias": [
+        "Dabo"
+      ]
+    },
+    {
+      "section": "Arrivées",
+      "id": "club-asse-transfert-arrivee-2007-08-dimitri-payet",
+      "indices": [
+        "2007-08",
+        "4 M€",
+        "FC Nantes"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
     }
   ],
-  "categorie": "clubs",
-  "sous_categorie": "as-saint-etienne",
-  "personnes": true
+  "sous_categorie": "as-saint-etienne"
 }
