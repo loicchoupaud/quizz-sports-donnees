@@ -1,0 +1,646 @@
+{
+  "id": "foot-sel-italie-effectifs-2020",
+  "version": "9da7449352ef",
+  "sport": "football",
+  "categorie": "selections",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "jusqu_a_edition": "Euro 2024",
+  "titre": "Italie - Les effectifs des années 2020",
+  "type_indice": "Poste, club à l’époque",
+  "question": "Cite les joueurs d’Italie sélectionnés aux Coupes du monde et aux Euros des années 2020",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (effectifs des phases finales)",
+    "repli": null,
+    "recoupement": "Fjelstul et football-data.org (Coupes du monde), Wikipédia FR (Euros)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-gianluigi-donnarumma",
+      "indices": [
+        "Gardien",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-giovanni-di-lorenzo",
+      "indices": [
+        "Défenseur",
+        "Naples"
+      ],
+      "affichee": "Giovanni Di Lorenzo",
+      "alias": [
+        "Lorenzo",
+        "Di Lorenzo"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-federico-dimarco",
+      "indices": [
+        "Défenseur",
+        "Inter Milan"
+      ],
+      "affichee": "Federico Dimarco",
+      "alias": [
+        "Dimarco"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-alessandro-buongiorno",
+      "indices": [
+        "Défenseur",
+        "Torino"
+      ],
+      "affichee": "Alessandro Buongiorno",
+      "alias": [
+        "Buongiorno"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-riccardo-calafiori",
+      "indices": [
+        "Défenseur",
+        "Bologna"
+      ],
+      "affichee": "Riccardo Calafiori",
+      "alias": [
+        "Calafiori"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-federico-gatti",
+      "indices": [
+        "Défenseur",
+        "Juventus"
+      ],
+      "affichee": "Federico Gatti",
+      "alias": [
+        "Gatti"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-davide-frattesi",
+      "indices": [
+        "Milieu",
+        "Inter Milan"
+      ],
+      "affichee": "Davide Frattesi",
+      "alias": [
+        "Frattesi"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-jorginho",
+      "indices": [
+        "Milieu",
+        "Arsenal"
+      ],
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-gianluca-scamacca",
+      "indices": [
+        "Attaquant",
+        "Atalanta"
+      ],
+      "affichee": "Gianluca Scamacca",
+      "alias": [
+        "Scamacca"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-lorenzo-pellegrini",
+      "indices": [
+        "Milieu",
+        "AS Rome"
+      ],
+      "affichee": "Lorenzo Pellegrini",
+      "alias": [
+        "Pellegrini"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-giacomo-raspadori",
+      "indices": [
+        "Attaquant",
+        "Naples"
+      ],
+      "affichee": "Giacomo Raspadori",
+      "alias": [
+        "Raspadori"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-guglielmo-vicario",
+      "indices": [
+        "Gardien",
+        "Tottenham Hotspur"
+      ],
+      "affichee": "Guglielmo Vicario",
+      "alias": [
+        "Vicario"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-matteo-darmian",
+      "indices": [
+        "Défenseur",
+        "Inter Milan"
+      ],
+      "affichee": "Matteo Darmian",
+      "alias": [
+        "Darmian"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-federico-chiesa",
+      "indices": [
+        "Attaquant",
+        "Juventus"
+      ],
+      "affichee": "Federico Chiesa",
+      "alias": [
+        "Chiesa"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-raoul-bellanova",
+      "indices": [
+        "Défenseur",
+        "Torino"
+      ],
+      "affichee": "Raoul Bellanova",
+      "alias": [
+        "Bellanova"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-bryan-cristante",
+      "indices": [
+        "Milieu",
+        "AS Rome"
+      ],
+      "affichee": "Bryan Cristante",
+      "alias": [
+        "Cristante"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-gianluca-mancini",
+      "indices": [
+        "Défenseur",
+        "AS Rome"
+      ],
+      "affichee": "Gianluca Mancini",
+      "alias": [
+        "Mancini"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "Inter Milan"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-mateo-retegui",
+      "indices": [
+        "Attaquant",
+        "Genoa"
+      ],
+      "affichee": "Mateo Retegui",
+      "alias": [
+        "Retegui"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-mattia-zaccagni",
+      "indices": [
+        "Attaquant",
+        "Lazio"
+      ],
+      "affichee": "Mattia Zaccagni",
+      "alias": [
+        "Zaccagni"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-nicolo-fagioli",
+      "indices": [
+        "Milieu",
+        "Juventus"
+      ],
+      "affichee": "Nicolò Fagioli",
+      "alias": [
+        "Fagioli"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-stephan-el-shaarawy",
+      "indices": [
+        "Attaquant",
+        "AS Rome"
+      ],
+      "affichee": "Stephan El Shaarawy",
+      "alias": [
+        "Shaarawy",
+        "El Shaarawy"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-alessandro-bastoni",
+      "indices": [
+        "Défenseur",
+        "Inter Milan"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-andrea-cambiaso",
+      "indices": [
+        "Défenseur",
+        "Juventus"
+      ],
+      "affichee": "Andrea Cambiaso",
+      "alias": [
+        "Cambiaso"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-michael-folorunsho",
+      "indices": [
+        "Attaquant",
+        "Hellas Verona"
+      ],
+      "affichee": "Michael Folorunsho",
+      "alias": [
+        "Folorunsho"
+      ]
+    },
+    {
+      "section": "Euro 2024",
+      "id": "sel-italie-2024-euro-alex-meret",
+      "indices": [
+        "Gardien",
+        "Naples"
+      ],
+      "affichee": "Alex Meret",
+      "alias": [
+        "Meret"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-salvatore-sirigu",
+      "indices": [
+        "Gardien",
+        "Torino"
+      ],
+      "affichee": "Salvatore Sirigu",
+      "alias": [
+        "Sirigu"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-giovanni-di-lorenzo",
+      "indices": [
+        "Défenseur",
+        "Naples"
+      ],
+      "affichee": "Giovanni Di Lorenzo",
+      "alias": [
+        "Lorenzo",
+        "Di Lorenzo"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-giorgio-chiellini",
+      "indices": [
+        "Défenseur",
+        "Juventus"
+      ],
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-leonardo-spinazzola",
+      "indices": [
+        "Défenseur",
+        "AS Rome"
+      ],
+      "affichee": "Leonardo Spinazzola",
+      "alias": [
+        "Spinazzola"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-manuel-locatelli",
+      "indices": [
+        "Milieu",
+        "Sassuolo"
+      ],
+      "affichee": "Manuel Locatelli",
+      "alias": [
+        "Locatelli"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-marco-verratti",
+      "indices": [
+        "Milieu",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-gaetano-castrovilli",
+      "indices": [
+        "Milieu",
+        "Fiorentina"
+      ],
+      "affichee": "Gaetano Castrovilli",
+      "alias": [
+        "Castrovilli"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-jorginho",
+      "indices": [
+        "Milieu",
+        "Chelsea"
+      ],
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-andrea-belotti",
+      "indices": [
+        "Attaquant",
+        "Torino"
+      ],
+      "affichee": "Andrea Belotti",
+      "alias": [
+        "Belotti"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-lorenzo-insigne",
+      "indices": [
+        "Attaquant",
+        "Naples"
+      ],
+      "affichee": "Lorenzo Insigne",
+      "alias": [
+        "Insigne"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-domenico-berardi",
+      "indices": [
+        "Attaquant",
+        "Sassuolo"
+      ],
+      "affichee": "Domenico Berardi",
+      "alias": [
+        "Berardi"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-matteo-pessina",
+      "indices": [
+        "Milieu",
+        "Atalanta"
+      ],
+      "affichee": "Matteo Pessina",
+      "alias": [
+        "Pessina"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-emerson-palmieri",
+      "indices": [
+        "Défenseur",
+        "Chelsea"
+      ],
+      "affichee": "Emerson Palmieri",
+      "alias": [
+        "Palmieri"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-federico-chiesa",
+      "indices": [
+        "Milieu",
+        "Juventus"
+      ],
+      "affichee": "Federico Chiesa",
+      "alias": [
+        "Chiesa"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-francesco-acerbi",
+      "indices": [
+        "Défenseur",
+        "Lazio"
+      ],
+      "affichee": "Francesco Acerbi",
+      "alias": [
+        "Acerbi"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-bryan-cristante",
+      "indices": [
+        "Milieu",
+        "AS Rome"
+      ],
+      "affichee": "Bryan Cristante",
+      "alias": [
+        "Cristante"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-ciro-immobile",
+      "indices": [
+        "Attaquant",
+        "Lazio"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-nicolo-barella",
+      "indices": [
+        "Milieu",
+        "Inter Milan"
+      ],
+      "affichee": "Nicolò Barella",
+      "alias": [
+        "Barella"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-leonardo-bonucci",
+      "indices": [
+        "Défenseur",
+        "Juventus"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-federico-bernardeschi",
+      "indices": [
+        "Milieu",
+        "Juventus"
+      ],
+      "affichee": "Federico Bernardeschi",
+      "alias": [
+        "Bernardeschi"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-gianluigi-donnarumma",
+      "indices": [
+        "Gardien",
+        "AC Milan"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-giacomo-raspadori",
+      "indices": [
+        "Attaquant",
+        "Sassuolo"
+      ],
+      "affichee": "Giacomo Raspadori",
+      "alias": [
+        "Raspadori"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-alessandro-bastoni",
+      "indices": [
+        "Défenseur",
+        "Inter Milan"
+      ],
+      "affichee": "Alessandro Bastoni",
+      "alias": [
+        "Bastoni"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-alessandro-florenzi",
+      "indices": [
+        "Défenseur",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Alessandro Florenzi",
+      "alias": [
+        "Florenzi"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-rafael-toloi",
+      "indices": [
+        "Défenseur",
+        "Atalanta"
+      ],
+      "affichee": "Rafael Tolói",
+      "alias": [
+        "Tolói"
+      ]
+    },
+    {
+      "section": "Euro 2020",
+      "id": "sel-italie-2020-euro-alex-meret",
+      "indices": [
+        "Gardien",
+        "Naples"
+      ],
+      "affichee": "Alex Meret",
+      "alias": [
+        "Meret"
+      ]
+    }
+  ],
+  "sous_categorie": "sel-italie"
+}

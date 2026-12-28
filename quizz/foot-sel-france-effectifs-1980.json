@@ -1,0 +1,792 @@
+{
+  "id": "foot-sel-france-effectifs-1980",
+  "version": "50527e8ff3be",
+  "sport": "football",
+  "categorie": "france",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "France - Les effectifs des années 1980",
+  "type_indice": "Poste, club à l’époque",
+  "question": "Cite les joueurs de l’équipe de France sélectionnés aux Coupes du monde et aux Euros des années 1980",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (effectifs des phases finales)",
+    "repli": null,
+    "recoupement": "Fjelstul et football-data.org (Coupes du monde), Wikipédia FR (Euros)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-joel-bats",
+      "indices": [
+        "Gardien",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Joël Bats",
+      "alias": [
+        "Bats"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-manuel-amoros",
+      "indices": [
+        "Défenseur",
+        "Monaco"
+      ],
+      "affichee": "Manuel Amoros",
+      "alias": [
+        "Amoros"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-william-ayache",
+      "indices": [
+        "Défenseur",
+        "Nantes"
+      ],
+      "affichee": "William Ayache",
+      "alias": [
+        "Ayache"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-patrick-battiston",
+      "indices": [
+        "Défenseur",
+        "Bordeaux"
+      ],
+      "affichee": "Patrick Battiston",
+      "alias": [
+        "Battiston"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-michel-bibard",
+      "indices": [
+        "Défenseur",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Michel Bibard",
+      "alias": [
+        "Bibard"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-maxime-bossis",
+      "indices": [
+        "Défenseur",
+        "Racing Paris"
+      ],
+      "affichee": "Maxime Bossis",
+      "alias": [
+        "Bossis"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-yvon-le-roux",
+      "indices": [
+        "Défenseur",
+        "Nantes"
+      ],
+      "affichee": "Yvon Le Roux",
+      "alias": [
+        "Roux",
+        "Le Roux"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-thierry-tusseau",
+      "indices": [
+        "Défenseur",
+        "Bordeaux"
+      ],
+      "affichee": "Thierry Tusseau",
+      "alias": [
+        "Tusseau"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-luis-fernandez",
+      "indices": [
+        "Milieu",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Luis Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-michel-platini",
+      "indices": [
+        "Milieu",
+        "Juventus"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-jean-marc-ferreri",
+      "indices": [
+        "Milieu",
+        "Auxerre"
+      ],
+      "affichee": "Jean-Marc Ferreri",
+      "alias": [
+        "Ferreri"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-alain-giresse",
+      "indices": [
+        "Milieu",
+        "Bordeaux"
+      ],
+      "affichee": "Alain Giresse",
+      "alias": [
+        "Giresse"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-bernard-genghini",
+      "indices": [
+        "Milieu",
+        "Monaco"
+      ],
+      "affichee": "Bernard Genghini",
+      "alias": [
+        "Genghini"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-jean-tigana",
+      "indices": [
+        "Milieu",
+        "Bordeaux"
+      ],
+      "affichee": "Jean Tigana",
+      "alias": [
+        "Tigana"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-philippe-vercruysse",
+      "indices": [
+        "Milieu",
+        "Lens"
+      ],
+      "affichee": "Philippe Vercruysse",
+      "alias": [
+        "Vercruysse"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-bruno-bellone",
+      "indices": [
+        "Attaquant",
+        "Monaco"
+      ],
+      "affichee": "Bruno Bellone",
+      "alias": [
+        "Bellone"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-jean-pierre-papin",
+      "indices": [
+        "Attaquant",
+        "Club Bruges"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-dominique-rocheteau",
+      "indices": [
+        "Attaquant",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Dominique Rocheteau",
+      "alias": [
+        "Rocheteau"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-yannick-stopyra",
+      "indices": [
+        "Attaquant",
+        "Toulouse"
+      ],
+      "affichee": "Yannick Stopyra",
+      "alias": [
+        "Stopyra"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-daniel-xuereb",
+      "indices": [
+        "Attaquant",
+        "Lens"
+      ],
+      "affichee": "Daniel Xuereb",
+      "alias": [
+        "Xuereb"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-philippe-bergeroo",
+      "indices": [
+        "Gardien",
+        "Toulouse"
+      ],
+      "affichee": "Philippe Bergeroo",
+      "alias": [
+        "Bergeroo"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "sel-france-1986-cdm-albert-rust",
+      "indices": [
+        "Gardien",
+        "Sochaux"
+      ],
+      "affichee": "Albert Rust",
+      "alias": [
+        "Rust"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-joel-bats",
+      "indices": [
+        "Gardien",
+        "Auxerre"
+      ],
+      "affichee": "Joël Bats",
+      "alias": [
+        "Bats"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-manuel-amoros",
+      "indices": [
+        "Défenseur",
+        "Monaco"
+      ],
+      "affichee": "Manuel Amoros",
+      "alias": [
+        "Amoros"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-jean-francois-domergue",
+      "indices": [
+        "Défenseur",
+        "Toulouse"
+      ],
+      "affichee": "Jean-François Domergue",
+      "alias": [
+        "Domergue"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-maxime-bossis",
+      "indices": [
+        "Défenseur",
+        "Nantes"
+      ],
+      "affichee": "Maxime Bossis",
+      "alias": [
+        "Bossis"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-patrick-battiston",
+      "indices": [
+        "Défenseur",
+        "Bordeaux"
+      ],
+      "affichee": "Patrick Battiston",
+      "alias": [
+        "Battiston"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-luis-fernandez",
+      "indices": [
+        "Milieu",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Luis Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-jean-marc-ferreri",
+      "indices": [
+        "Milieu",
+        "Auxerre"
+      ],
+      "affichee": "Jean-Marc Ferreri",
+      "alias": [
+        "Ferreri"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-daniel-bravo",
+      "indices": [
+        "Milieu",
+        "Monaco"
+      ],
+      "affichee": "Daniel Bravo",
+      "alias": [
+        "Bravo"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-bernard-genghini",
+      "indices": [
+        "Milieu",
+        "Monaco"
+      ],
+      "affichee": "Bernard Genghini",
+      "alias": [
+        "Genghini"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-michel-platini",
+      "indices": [
+        "Milieu",
+        "Juventus"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-bruno-bellone",
+      "indices": [
+        "Milieu",
+        "Monaco"
+      ],
+      "affichee": "Bruno Bellone",
+      "alias": [
+        "Bellone"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-alain-giresse",
+      "indices": [
+        "Milieu",
+        "Bordeaux"
+      ],
+      "affichee": "Alain Giresse",
+      "alias": [
+        "Giresse"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-didier-six",
+      "indices": [
+        "Milieu",
+        "Mulhouse"
+      ],
+      "affichee": "Didier Six",
+      "alias": [
+        "Six"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-jean-tigana",
+      "indices": [
+        "Milieu",
+        "Bordeaux"
+      ],
+      "affichee": "Jean Tigana",
+      "alias": [
+        "Tigana"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-yvon-le-roux",
+      "indices": [
+        "Défenseur",
+        "Monaco"
+      ],
+      "affichee": "Yvon Le Roux",
+      "alias": [
+        "Roux",
+        "Le Roux"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-dominique-rocheteau",
+      "indices": [
+        "Attaquant",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Dominique Rocheteau",
+      "alias": [
+        "Rocheteau"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-bernard-lacombe",
+      "indices": [
+        "Attaquant",
+        "Bordeaux"
+      ],
+      "affichee": "Bernard Lacombe",
+      "alias": [
+        "Lacombe"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-thierry-tusseau",
+      "indices": [
+        "Défenseur",
+        "Bordeaux"
+      ],
+      "affichee": "Thierry Tusseau",
+      "alias": [
+        "Tusseau"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-philippe-bergeroo",
+      "indices": [
+        "Gardien",
+        "Toulouse"
+      ],
+      "affichee": "Philippe Bergeroo",
+      "alias": [
+        "Bergeroo"
+      ]
+    },
+    {
+      "section": "Euro 1984",
+      "id": "sel-france-1984-euro-albert-rust",
+      "indices": [
+        "Gardien",
+        "Sochaux"
+      ],
+      "affichee": "Albert Rust",
+      "alias": [
+        "Rust"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-dominique-baratelli",
+      "indices": [
+        "Gardien",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Dominique Baratelli",
+      "alias": [
+        "Baratelli"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-manuel-amoros",
+      "indices": [
+        "Défenseur",
+        "Monaco"
+      ],
+      "affichee": "Manuel Amoros",
+      "alias": [
+        "Amoros"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-patrick-battiston",
+      "indices": [
+        "Défenseur",
+        "Saint-Étienne"
+      ],
+      "affichee": "Patrick Battiston",
+      "alias": [
+        "Battiston"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-maxime-bossis",
+      "indices": [
+        "Défenseur",
+        "Nantes"
+      ],
+      "affichee": "Maxime Bossis",
+      "alias": [
+        "Bossis"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-gerard-janvion",
+      "indices": [
+        "Défenseur",
+        "Saint-Étienne"
+      ],
+      "affichee": "Gérard Janvion",
+      "alias": [
+        "Janvion"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-christian-lopez",
+      "indices": [
+        "Défenseur",
+        "Saint-Étienne"
+      ],
+      "affichee": "Christian Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-philippe-mahut",
+      "indices": [
+        "Défenseur",
+        "Metz"
+      ],
+      "affichee": "Philippe Mahut",
+      "alias": [
+        "Mahut"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-marius-tresor",
+      "indices": [
+        "Défenseur",
+        "Bordeaux"
+      ],
+      "affichee": "Marius Trésor",
+      "alias": [
+        "Trésor"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-bernard-genghini",
+      "indices": [
+        "Milieu",
+        "Sochaux"
+      ],
+      "affichee": "Bernard Genghini",
+      "alias": [
+        "Genghini"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-michel-platini",
+      "indices": [
+        "Milieu",
+        "Saint-Étienne"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-rene-girard",
+      "indices": [
+        "Milieu",
+        "Bordeaux"
+      ],
+      "affichee": "René Girard",
+      "alias": [
+        "Girard"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-alain-giresse",
+      "indices": [
+        "Milieu",
+        "Bordeaux"
+      ],
+      "affichee": "Alain Giresse",
+      "alias": [
+        "Giresse"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-jean-francois-larios",
+      "indices": [
+        "Milieu",
+        "Saint-Étienne"
+      ],
+      "affichee": "Jean-François Larios",
+      "alias": [
+        "Larios"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-jean-tigana",
+      "indices": [
+        "Milieu",
+        "Bordeaux"
+      ],
+      "affichee": "Jean Tigana",
+      "alias": [
+        "Tigana"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-bruno-bellone",
+      "indices": [
+        "Attaquant",
+        "Monaco"
+      ],
+      "affichee": "Bruno Bellone",
+      "alias": [
+        "Bellone"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-alain-couriol",
+      "indices": [
+        "Attaquant",
+        "Monaco"
+      ],
+      "affichee": "Alain Couriol",
+      "alias": [
+        "Couriol"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-bernard-lacombe",
+      "indices": [
+        "Attaquant",
+        "Bordeaux"
+      ],
+      "affichee": "Bernard Lacombe",
+      "alias": [
+        "Lacombe"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-dominique-rocheteau",
+      "indices": [
+        "Attaquant",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Dominique Rocheteau",
+      "alias": [
+        "Rocheteau"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-didier-six",
+      "indices": [
+        "Attaquant",
+        "VfB Stuttgart"
+      ],
+      "affichee": "Didier Six",
+      "alias": [
+        "Six"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-gerard-soler",
+      "indices": [
+        "Attaquant",
+        "Bordeaux"
+      ],
+      "affichee": "Gérard Soler",
+      "alias": [
+        "Soler"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-jean-castaneda",
+      "indices": [
+        "Gardien",
+        "Saint-Étienne"
+      ],
+      "affichee": "Jean Castaneda",
+      "alias": [
+        "Castaneda"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "sel-france-1982-cdm-jean-luc-ettori",
+      "indices": [
+        "Gardien",
+        "Monaco"
+      ],
+      "affichee": "Jean-Luc Ettori",
+      "alias": [
+        "Ettori"
+      ]
+    }
+  ],
+  "sous_categorie": "equipe-de-france"
+}

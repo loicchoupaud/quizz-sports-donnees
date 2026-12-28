@@ -1,0 +1,791 @@
+{
+  "id": "foot-sel-france-effectifs-1990",
+  "version": "3b0e75d305aa",
+  "sport": "football",
+  "categorie": "france",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "France - Les effectifs des années 1990",
+  "type_indice": "Poste, club à l’époque",
+  "question": "Cite les joueurs de l’équipe de France sélectionnés aux Coupes du monde et aux Euros des années 1990",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (effectifs des phases finales)",
+    "repli": null,
+    "recoupement": "Fjelstul et football-data.org (Coupes du monde), Wikipédia FR (Euros)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-bernard-lama",
+      "indices": [
+        "Gardien",
+        "West Ham United"
+      ],
+      "affichee": "Bernard Lama",
+      "alias": [
+        "Lama"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-vincent-candela",
+      "indices": [
+        "Défenseur",
+        "AS Rome"
+      ],
+      "affichee": "Vincent Candela",
+      "alias": [
+        "Candela"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-bixente-lizarazu",
+      "indices": [
+        "Défenseur",
+        "Bayern Munich"
+      ],
+      "affichee": "Bixente Lizarazu",
+      "alias": [
+        "Lizarazu"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-patrick-vieira",
+      "indices": [
+        "Milieu",
+        "Arsenal"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-laurent-blanc",
+      "indices": [
+        "Défenseur",
+        "Marseille"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-youri-djorkaeff",
+      "indices": [
+        "Milieu",
+        "Inter Milan"
+      ],
+      "affichee": "Youri Djorkaeff",
+      "alias": [
+        "Djorkaeff"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-didier-deschamps",
+      "indices": [
+        "Milieu",
+        "Juventus"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-marcel-desailly",
+      "indices": [
+        "Défenseur",
+        "AC Milan"
+      ],
+      "affichee": "Marcel Desailly",
+      "alias": [
+        "Desailly"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-stephane-guivarc-h",
+      "indices": [
+        "Attaquant",
+        "Auxerre"
+      ],
+      "affichee": "Stéphane Guivarc'h",
+      "alias": [
+        "Guivarc'h"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-zinedine-zidane",
+      "indices": [
+        "Milieu",
+        "Juventus"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-robert-pires",
+      "indices": [
+        "Milieu",
+        "Metz"
+      ],
+      "affichee": "Robert Pires",
+      "alias": [
+        "Pires"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-thierry-henry",
+      "indices": [
+        "Attaquant",
+        "Monaco"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-bernard-diomede",
+      "indices": [
+        "Milieu",
+        "Auxerre"
+      ],
+      "affichee": "Bernard Diomède",
+      "alias": [
+        "Diomède"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-alain-boghossian",
+      "indices": [
+        "Milieu",
+        "Sampdoria"
+      ],
+      "affichee": "Alain Boghossian",
+      "alias": [
+        "Boghossian"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-lilian-thuram",
+      "indices": [
+        "Défenseur",
+        "Parma"
+      ],
+      "affichee": "Lilian Thuram",
+      "alias": [
+        "Thuram"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-fabien-barthez",
+      "indices": [
+        "Gardien",
+        "Monaco"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-emmanuel-petit",
+      "indices": [
+        "Milieu",
+        "Arsenal"
+      ],
+      "affichee": "Emmanuel Petit",
+      "alias": [
+        "Petit"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-frank-leboeuf",
+      "indices": [
+        "Défenseur",
+        "Chelsea"
+      ],
+      "affichee": "Frank Leboeuf",
+      "alias": [
+        "Leboeuf"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-christian-karembeu",
+      "indices": [
+        "Milieu",
+        "Real Madrid"
+      ],
+      "affichee": "Christian Karembeu",
+      "alias": [
+        "Karembeu"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-david-trezeguet",
+      "indices": [
+        "Attaquant",
+        "Monaco"
+      ],
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-christophe-dugarry",
+      "indices": [
+        "Attaquant",
+        "Marseille"
+      ],
+      "affichee": "Christophe Dugarry",
+      "alias": [
+        "Dugarry"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "sel-france-1998-cdm-lionel-charbonnier",
+      "indices": [
+        "Gardien",
+        "Auxerre"
+      ],
+      "affichee": "Lionel Charbonnier",
+      "alias": [
+        "Charbonnier"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-bernard-lama",
+      "indices": [
+        "Gardien",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Bernard Lama",
+      "alias": [
+        "Lama"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-jocelyn-angloma",
+      "indices": [
+        "Défenseur",
+        "Torino"
+      ],
+      "affichee": "Jocelyn Angloma",
+      "alias": [
+        "Angloma"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-eric-di-meco",
+      "indices": [
+        "Défenseur",
+        "Monaco"
+      ],
+      "affichee": "Éric Di Meco",
+      "alias": [
+        "Meco",
+        "Di Meco"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-frank-leboeuf",
+      "indices": [
+        "Défenseur",
+        "Strasbourg"
+      ],
+      "affichee": "Frank Leboeuf",
+      "alias": [
+        "Leboeuf"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-laurent-blanc",
+      "indices": [
+        "Défenseur",
+        "Auxerre"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-vincent-guerin",
+      "indices": [
+        "Milieu",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Vincent Guérin",
+      "alias": [
+        "Guérin"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-didier-deschamps",
+      "indices": [
+        "Milieu",
+        "Juventus"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-marcel-desailly",
+      "indices": [
+        "Défenseur",
+        "AC Milan"
+      ],
+      "affichee": "Marcel Desailly",
+      "alias": [
+        "Desailly"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-youri-djorkaeff",
+      "indices": [
+        "Milieu",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Youri Djorkaeff",
+      "alias": [
+        "Djorkaeff"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-zinedine-zidane",
+      "indices": [
+        "Milieu",
+        "Bordeaux"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-patrice-loko",
+      "indices": [
+        "Attaquant",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Patrice Loko",
+      "alias": [
+        "Loko"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-bixente-lizarazu",
+      "indices": [
+        "Défenseur",
+        "Bordeaux"
+      ],
+      "affichee": "Bixente Lizarazu",
+      "alias": [
+        "Lizarazu"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-christophe-dugarry",
+      "indices": [
+        "Attaquant",
+        "Bordeaux"
+      ],
+      "affichee": "Christophe Dugarry",
+      "alias": [
+        "Dugarry"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-sabri-lamouchi",
+      "indices": [
+        "Milieu",
+        "Auxerre"
+      ],
+      "affichee": "Sabri Lamouchi",
+      "alias": [
+        "Lamouchi"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-lilian-thuram",
+      "indices": [
+        "Défenseur",
+        "Monaco"
+      ],
+      "affichee": "Lilian Thuram",
+      "alias": [
+        "Thuram"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-fabien-barthez",
+      "indices": [
+        "Gardien",
+        "Monaco"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-mickael-madar",
+      "indices": [
+        "Attaquant",
+        "Monaco"
+      ],
+      "affichee": "Mickaël Madar",
+      "alias": [
+        "Madar"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-reynald-pedros",
+      "indices": [
+        "Milieu",
+        "Nantes"
+      ],
+      "affichee": "Reynald Pedros",
+      "alias": [
+        "Pedros"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-christian-karembeu",
+      "indices": [
+        "Milieu",
+        "Sampdoria"
+      ],
+      "affichee": "Christian Karembeu",
+      "alias": [
+        "Karembeu"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-alain-roche",
+      "indices": [
+        "Défenseur",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Alain Roche",
+      "alias": [
+        "Roche"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-corentin-martins",
+      "indices": [
+        "Milieu",
+        "Auxerre"
+      ],
+      "affichee": "Corentin Martins",
+      "alias": [
+        "Martins"
+      ]
+    },
+    {
+      "section": "Euro 1996",
+      "id": "sel-france-1996-euro-bruno-martini",
+      "indices": [
+        "Gardien",
+        "Montpellier"
+      ],
+      "affichee": "Bruno Martini",
+      "alias": [
+        "Martini"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-bruno-martini",
+      "indices": [
+        "Gardien",
+        "Auxerre"
+      ],
+      "affichee": "Bruno Martini",
+      "alias": [
+        "Martini"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-manuel-amoros",
+      "indices": [
+        "Défenseur",
+        "Marseille"
+      ],
+      "affichee": "Manuel Amoros",
+      "alias": [
+        "Amoros"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-franck-silvestre",
+      "indices": [
+        "Défenseur",
+        "Sochaux"
+      ],
+      "affichee": "Franck Silvestre",
+      "alias": [
+        "Silvestre"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-emmanuel-petit",
+      "indices": [
+        "Milieu",
+        "Monaco"
+      ],
+      "affichee": "Emmanuel Petit",
+      "alias": [
+        "Petit"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-laurent-blanc",
+      "indices": [
+        "Défenseur",
+        "Naples"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-bernard-casoni",
+      "indices": [
+        "Défenseur",
+        "Marseille"
+      ],
+      "affichee": "Bernard Casoni",
+      "alias": [
+        "Casoni"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-didier-deschamps",
+      "indices": [
+        "Milieu",
+        "Marseille"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-franck-sauzee",
+      "indices": [
+        "Milieu",
+        "Marseille"
+      ],
+      "affichee": "Franck Sauzée",
+      "alias": [
+        "Sauzée"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-jean-pierre-papin",
+      "indices": [
+        "Attaquant",
+        "Marseille"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-luis-fernandez",
+      "indices": [
+        "Milieu",
+        "Cannes"
+      ],
+      "affichee": "Luis Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-christian-perez",
+      "indices": [
+        "Attaquant",
+        "Paris Saint-Germain"
+      ],
+      "affichee": "Christian Perez",
+      "alias": [
+        "Perez"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-christophe-cocard",
+      "indices": [
+        "Milieu",
+        "Auxerre"
+      ],
+      "affichee": "Christophe Cocard",
+      "alias": [
+        "Cocard"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-basile-boli",
+      "indices": [
+        "Défenseur",
+        "Marseille"
+      ],
+      "affichee": "Basile Boli",
+      "alias": [
+        "Boli"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-jean-philippe-durand",
+      "indices": [
+        "Milieu",
+        "Marseille"
+      ],
+      "affichee": "Jean-Philippe Durand",
+      "alias": [
+        "Durand"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-fabrice-divert",
+      "indices": [
+        "Attaquant",
+        "Montpellier"
+      ],
+      "affichee": "Fabrice Divert",
+      "alias": [
+        "Divert"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-pascal-vahirua",
+      "indices": [
+        "Milieu",
+        "Auxerre"
+      ],
+      "affichee": "Pascal Vahirua",
+      "alias": [
+        "Vahirua"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-remi-garde",
+      "indices": [
+        "Milieu",
+        "Lyon"
+      ],
+      "affichee": "Rémi Garde",
+      "alias": [
+        "Garde"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-eric-cantona",
+      "indices": [
+        "Attaquant",
+        "Leeds United"
+      ],
+      "affichee": "Eric Cantona",
+      "alias": [
+        "Cantona"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-gilles-rousset",
+      "indices": [
+        "Gardien",
+        "Lyon"
+      ],
+      "affichee": "Gilles Rousset",
+      "alias": [
+        "Rousset"
+      ]
+    },
+    {
+      "section": "Euro 1992",
+      "id": "sel-france-1992-euro-jocelyn-angloma",
+      "indices": [
+        "Défenseur",
+        "Marseille"
+      ],
+      "affichee": "Jocelyn Angloma",
+      "alias": [
+        "Angloma"
+      ]
+    }
+  ],
+  "sous_categorie": "equipe-de-france"
+}
