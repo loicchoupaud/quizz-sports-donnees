@@ -1,0 +1,330 @@
+{
+  "id": "foot-club-spurs-buteurs-saisons",
+  "version": "187da94b562e",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Tottenham Hotspur - Meilleur buteur par saison depuis 2000",
+  "type_indice": "Saison, buts en championnat",
+  "question": "Cite le meilleur buteur en championnat de Tottenham de chaque saison depuis 2000-01",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "article Wikipédia de chaque buteur",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "spurs-buteur-saison-2025",
+      "indices": [
+        "2025-26",
+        "11 buts"
+      ],
+      "affichee": "Richarlison",
+      "alias": []
+    },
+    {
+      "id": "spurs-buteur-saison-2024",
+      "indices": [
+        "2024-25",
+        "11 buts"
+      ],
+      "affichee": "Brennan Johnson",
+      "alias": [
+        "Johnson"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2023",
+      "indices": [
+        "2023-24",
+        "17 buts"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Heung-min"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2022",
+      "indices": [
+        "2022-23",
+        "30 buts"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2021",
+      "indices": [
+        "2021-22",
+        "23 buts"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Heung-min"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2020",
+      "indices": [
+        "2020-21",
+        "23 buts"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2019",
+      "indices": [
+        "2019-20",
+        "18 buts"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2018",
+      "indices": [
+        "2018-19",
+        "17 buts"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2017",
+      "indices": [
+        "2017-18",
+        "30 buts"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2016",
+      "indices": [
+        "2016-17",
+        "29 buts"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2015",
+      "indices": [
+        "2015-16",
+        "25 buts"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2014",
+      "indices": [
+        "2014-15",
+        "21 buts"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2013",
+      "indices": [
+        "2013-14",
+        "11 buts"
+      ],
+      "affichee": "Emmanuel Adebayor",
+      "alias": [
+        "Adebayor"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2012",
+      "indices": [
+        "2012-13",
+        "21 buts"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2011",
+      "indices": [
+        "2011-12",
+        "17 buts"
+      ],
+      "affichee": "Emmanuel Adebayor",
+      "alias": [
+        "Adebayor"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2010",
+      "indices": [
+        "2010-11",
+        "13 buts"
+      ],
+      "affichee": "Rafael van der Vaart",
+      "alias": [
+        "Vaart",
+        "van der Vaart"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2009",
+      "indices": [
+        "2009-10",
+        "18 buts"
+      ],
+      "affichee": "Jermain Defoe",
+      "alias": [
+        "Defoe"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2008",
+      "indices": [
+        "2008-09",
+        "12 buts"
+      ],
+      "affichee": "Darren Bent",
+      "alias": [
+        "Bent"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2007",
+      "indices": [
+        "2007-08",
+        "15 buts"
+      ],
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-20071",
+      "indices": [
+        "2007-08",
+        "15 buts"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2006",
+      "indices": [
+        "2006-07",
+        "12 buts"
+      ],
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2005",
+      "indices": [
+        "2005-06",
+        "16 buts"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2004",
+      "indices": [
+        "2004-05",
+        "13 buts"
+      ],
+      "affichee": "Jermain Defoe",
+      "alias": [
+        "Defoe"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2003",
+      "indices": [
+        "2003-04",
+        "14 buts"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2002",
+      "indices": [
+        "2002-03",
+        "13 buts"
+      ],
+      "affichee": "Robbie Keane",
+      "alias": [
+        "Keane"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2001",
+      "indices": [
+        "2001-02",
+        "10 buts"
+      ],
+      "affichee": "Teddy Sheringham",
+      "alias": [
+        "Sheringham"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-20011",
+      "indices": [
+        "2001-02",
+        "10 buts"
+      ],
+      "affichee": "Gustavo Poyet",
+      "alias": [
+        "Poyet"
+      ]
+    },
+    {
+      "id": "spurs-buteur-saison-2000",
+      "indices": [
+        "2000-01",
+        "10 buts"
+      ],
+      "affichee": "Les Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ]
+    }
+  ],
+  "sous_categorie": "tottenham-hotspur"
+}

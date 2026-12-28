@@ -1,0 +1,330 @@
+{
+  "id": "foot-club-schalke-buteurs-saisons",
+  "version": "69d2b040485e",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Schalke 04 - Meilleur buteur par saison depuis 2000",
+  "type_indice": "Saison, buts en championnat",
+  "question": "Cite le meilleur buteur en championnat de Schalke 04 de chaque saison depuis 2000-01 (sauf 2018-19)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "article Wikipédia de chaque buteur",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "schalke-buteur-saison-2025",
+      "indices": [
+        "2025-26",
+        "14 buts"
+      ],
+      "affichee": "Kenan Karaman",
+      "alias": [
+        "Karaman"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2024",
+      "indices": [
+        "2024-25",
+        "16 buts"
+      ],
+      "affichee": "Moussa Sylla",
+      "alias": [
+        "Sylla"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2023",
+      "indices": [
+        "2023-24",
+        "13 buts"
+      ],
+      "affichee": "Kenan Karaman",
+      "alias": [
+        "Karaman"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2022",
+      "indices": [
+        "2022-23",
+        "11 buts"
+      ],
+      "affichee": "Marius Bülter",
+      "alias": [
+        "Bülter"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2021",
+      "indices": [
+        "2021-22",
+        "30 buts"
+      ],
+      "affichee": "Simon Terodde",
+      "alias": [
+        "Terodde"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2020",
+      "indices": [
+        "2020-21",
+        "6 buts"
+      ],
+      "affichee": "Matthew Hoppe",
+      "alias": [
+        "Hoppe"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2019",
+      "indices": [
+        "2019-20",
+        "7 buts"
+      ],
+      "affichee": "Suat Serdar",
+      "alias": [
+        "Serdar"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2017",
+      "indices": [
+        "2017-18",
+        "11 buts"
+      ],
+      "affichee": "Guido Burgstaller",
+      "alias": [
+        "Burgstaller"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2016",
+      "indices": [
+        "2016-17",
+        "9 buts"
+      ],
+      "affichee": "Guido Burgstaller",
+      "alias": [
+        "Burgstaller"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2015",
+      "indices": [
+        "2015-16",
+        "12 buts"
+      ],
+      "affichee": "Klaas-Jan Huntelaar",
+      "alias": [
+        "Huntelaar"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2014",
+      "indices": [
+        "2014-15",
+        "9 buts"
+      ],
+      "affichee": "Klaas-Jan Huntelaar",
+      "alias": [
+        "Huntelaar"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-20141",
+      "indices": [
+        "2014-15",
+        "9 buts"
+      ],
+      "affichee": "Eric Maxim Choupo-Moting",
+      "alias": [
+        "Choupo-Moting"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2013",
+      "indices": [
+        "2013-14",
+        "12 buts"
+      ],
+      "affichee": "Klaas-Jan Huntelaar",
+      "alias": [
+        "Huntelaar"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2012",
+      "indices": [
+        "2012-13",
+        "10 buts"
+      ],
+      "affichee": "Klaas-Jan Huntelaar",
+      "alias": [
+        "Huntelaar"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-20121",
+      "indices": [
+        "2012-13",
+        "10 buts"
+      ],
+      "affichee": "Julian Draxler",
+      "alias": [
+        "Draxler"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2011",
+      "indices": [
+        "2011-12",
+        "29 buts"
+      ],
+      "affichee": "Klaas-Jan Huntelaar",
+      "alias": [
+        "Huntelaar"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2010",
+      "indices": [
+        "2010-11",
+        "13 buts"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "schalke-buteur-saison-2009",
+      "indices": [
+        "2009-10",
+        "18 buts"
+      ],
+      "affichee": "Kevin Kurányi",
+      "alias": [
+        "Kurányi"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2008",
+      "indices": [
+        "2008-09",
+        "13 buts"
+      ],
+      "affichee": "Kevin Kurányi",
+      "alias": [
+        "Kurányi"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2007",
+      "indices": [
+        "2007-08",
+        "15 buts"
+      ],
+      "affichee": "Kevin Kurányi",
+      "alias": [
+        "Kurányi"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2006",
+      "indices": [
+        "2006-07",
+        "15 buts"
+      ],
+      "affichee": "Kevin Kurányi",
+      "alias": [
+        "Kurányi"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2005",
+      "indices": [
+        "2005-06",
+        "10 buts"
+      ],
+      "affichee": "Kevin Kurányi",
+      "alias": [
+        "Kurányi"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-20051",
+      "indices": [
+        "2005-06",
+        "10 buts"
+      ],
+      "affichee": "Søren Larsen",
+      "alias": [
+        "Larsen"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2004",
+      "indices": [
+        "2004-05",
+        "14 buts"
+      ],
+      "affichee": "Aílton Gonçalves da Silva",
+      "alias": [
+        "Silva",
+        "da Silva"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2003",
+      "indices": [
+        "2003-04",
+        "8 buts"
+      ],
+      "affichee": "Ebbe Sand",
+      "alias": [
+        "Sand"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2002",
+      "indices": [
+        "2002-03",
+        "7 buts"
+      ],
+      "affichee": "Victor Agali",
+      "alias": [
+        "Agali"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2001",
+      "indices": [
+        "2001-02",
+        "11 buts"
+      ],
+      "affichee": "Ebbe Sand",
+      "alias": [
+        "Sand"
+      ]
+    },
+    {
+      "id": "schalke-buteur-saison-2000",
+      "indices": [
+        "2000-01",
+        "22 buts"
+      ],
+      "affichee": "Ebbe Sand",
+      "alias": [
+        "Sand"
+      ]
+    }
+  ],
+  "sous_categorie": "schalke-04"
+}

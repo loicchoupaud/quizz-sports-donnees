@@ -1,0 +1,336 @@
+{
+  "id": "foot-club-lazio-buteurs-saisons",
+  "version": "8ab74a78e5ab",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Lazio - Meilleur buteur par saison depuis 2000",
+  "type_indice": "Saison, buts en championnat",
+  "question": "Cite le meilleur buteur en championnat de la Lazio de chaque saison depuis 2000-01",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "article Wikipédia de chaque buteur",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "lazio-buteur-saison-2025",
+      "indices": [
+        "2025-26",
+        "5 buts"
+      ],
+      "affichee": "Gustav Isaksen",
+      "alias": [
+        "Isaksen"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-20251",
+      "indices": [
+        "2025-26",
+        "5 buts"
+      ],
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "id": "lazio-buteur-saison-2024",
+      "indices": [
+        "2024-25",
+        "10 buts"
+      ],
+      "affichee": "Taty Castellanos",
+      "alias": [
+        "Castellanos"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-20241",
+      "indices": [
+        "2024-25",
+        "10 buts"
+      ],
+      "affichee": "Pedro",
+      "alias": []
+    },
+    {
+      "id": "lazio-buteur-saison-2023",
+      "indices": [
+        "2023-24",
+        "7 buts"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2022",
+      "indices": [
+        "2022-23",
+        "12 buts"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2021",
+      "indices": [
+        "2021-22",
+        "27 buts"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2020",
+      "indices": [
+        "2020-21",
+        "20 buts"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2019",
+      "indices": [
+        "2019-20",
+        "36 buts"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2018",
+      "indices": [
+        "2018-19",
+        "15 buts"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2017",
+      "indices": [
+        "2017-18",
+        "29 buts"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2016",
+      "indices": [
+        "2016-17",
+        "23 buts"
+      ],
+      "affichee": "Ciro Immobile",
+      "alias": [
+        "Immobile"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2015",
+      "indices": [
+        "2015-16",
+        "10 buts"
+      ],
+      "affichee": "Antonio Candreva",
+      "alias": [
+        "Candreva"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2014",
+      "indices": [
+        "2014-15",
+        "13 buts"
+      ],
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2013",
+      "indices": [
+        "2013-14",
+        "12 buts"
+      ],
+      "affichee": "Antonio Candreva",
+      "alias": [
+        "Candreva"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2012",
+      "indices": [
+        "2012-13",
+        "15 buts"
+      ],
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2011",
+      "indices": [
+        "2011-12",
+        "13 buts"
+      ],
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2010",
+      "indices": [
+        "2010-11",
+        "11 buts"
+      ],
+      "affichee": "Hernanes",
+      "alias": []
+    },
+    {
+      "id": "lazio-buteur-saison-2009",
+      "indices": [
+        "2009-10",
+        "8 buts"
+      ],
+      "affichee": "Sergio Floccari",
+      "alias": [
+        "Floccari"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2008",
+      "indices": [
+        "2008-09",
+        "13 buts"
+      ],
+      "affichee": "Mauro Zárate",
+      "alias": [
+        "Zárate"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2007",
+      "indices": [
+        "2007-08",
+        "14 buts"
+      ],
+      "affichee": "Goran Pandev",
+      "alias": [
+        "Pandev"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-20071",
+      "indices": [
+        "2007-08",
+        "14 buts"
+      ],
+      "affichee": "Tommaso Rocchi",
+      "alias": [
+        "Rocchi"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2006",
+      "indices": [
+        "2006-07",
+        "16 buts"
+      ],
+      "affichee": "Tommaso Rocchi",
+      "alias": [
+        "Rocchi"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2005",
+      "indices": [
+        "2005-06",
+        "16 buts"
+      ],
+      "affichee": "Tommaso Rocchi",
+      "alias": [
+        "Rocchi"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2004",
+      "indices": [
+        "2004-05",
+        "13 buts"
+      ],
+      "affichee": "Tommaso Rocchi",
+      "alias": [
+        "Rocchi"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2003",
+      "indices": [
+        "2003-04",
+        "10 buts"
+      ],
+      "affichee": "Bernardo Corradi",
+      "alias": [
+        "Corradi"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2002",
+      "indices": [
+        "2002-03",
+        "15 buts"
+      ],
+      "affichee": "Claudio López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2001",
+      "indices": [
+        "2001-02",
+        "13 buts"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "id": "lazio-buteur-saison-2000",
+      "indices": [
+        "2000-01",
+        "26 buts"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    }
+  ],
+  "sous_categorie": "lazio"
+}
