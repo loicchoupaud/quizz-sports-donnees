@@ -1,0 +1,132 @@
+{
+  "id": "foot-club-losc-entraineurs",
+  "version": "175333b55eb6",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "LOSC Lille - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs du LOSC Lille depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "losc-entraineur-davide-ancelotti",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Davide Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "losc-entraineur-bruno-genesio",
+      "indices": [
+        "2024-2026"
+      ],
+      "affichee": "Bruno Génésio",
+      "alias": [
+        "Génésio"
+      ]
+    },
+    {
+      "id": "losc-entraineur-paulo-fonseca",
+      "indices": [
+        "2022-2024"
+      ],
+      "affichee": "Paulo Fonseca",
+      "alias": [
+        "Fonseca"
+      ]
+    },
+    {
+      "id": "losc-entraineur-jocelyn-gourvennec",
+      "indices": [
+        "2021-2022"
+      ],
+      "affichee": "Jocelyn Gourvennec",
+      "alias": [
+        "Gourvennec"
+      ]
+    },
+    {
+      "id": "losc-entraineur-christophe-galtier",
+      "indices": [
+        "2017-2021"
+      ],
+      "affichee": "Christophe Galtier",
+      "alias": [
+        "Galtier"
+      ]
+    },
+    {
+      "id": "losc-entraineur-marcelo-bielsa",
+      "indices": [
+        "2017-2018"
+      ],
+      "affichee": "Marcelo Bielsa",
+      "alias": [
+        "Bielsa"
+      ]
+    },
+    {
+      "id": "losc-entraineur-frederic-antonetti",
+      "indices": [
+        "2015-2017"
+      ],
+      "affichee": "Frédéric Antonetti",
+      "alias": [
+        "Antonetti"
+      ]
+    },
+    {
+      "id": "losc-entraineur-rene-girard",
+      "indices": [
+        "2013-2015"
+      ],
+      "affichee": "René Girard",
+      "alias": [
+        "Girard"
+      ]
+    },
+    {
+      "id": "losc-entraineur-rudi-garcia",
+      "indices": [
+        "2008-2013"
+      ],
+      "affichee": "Rudi Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "losc-entraineur-claude-puel",
+      "indices": [
+        "2002-2008"
+      ],
+      "affichee": "Claude Puel",
+      "alias": [
+        "Puel"
+      ]
+    },
+    {
+      "id": "losc-entraineur-vahid-halilhodzic",
+      "indices": [
+        "2000-2002"
+      ],
+      "affichee": "Vahid Halilhodžić",
+      "alias": [
+        "Halilhodžić"
+      ]
+    }
+  ],
+  "sous_categorie": "losc-lille"
+}

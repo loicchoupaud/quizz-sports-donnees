@@ -1,0 +1,142 @@
+{
+  "id": "foot-club-napoli-entraineurs",
+  "version": "5a79aee53f48",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Naples - Les entraîneurs depuis 2006",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de Naples depuis la saison 2006-07, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "napoli-entraineur-massimiliano-allegri",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Massimiliano Allegri",
+      "alias": [
+        "Allegri"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-antonio-conte",
+      "indices": [
+        "2024-2026"
+      ],
+      "affichee": "Antonio Conte",
+      "alias": [
+        "Conte"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-rudi-garcia",
+      "indices": [
+        "2023-2024"
+      ],
+      "affichee": "Rudi Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-francesco-calzona",
+      "indices": [
+        "2023-2024"
+      ],
+      "affichee": "Francesco Calzona",
+      "alias": [
+        "Calzona"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-walter-mazzarri",
+      "indices": [
+        "2009-2013, 2023-2024"
+      ],
+      "affichee": "Walter Mazzarri",
+      "alias": [
+        "Mazzarri"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-luciano-spalletti",
+      "indices": [
+        "2021-2023"
+      ],
+      "affichee": "Luciano Spalletti",
+      "alias": [
+        "Spalletti"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-gennaro-gattuso",
+      "indices": [
+        "2019-2021"
+      ],
+      "affichee": "Gennaro Gattuso",
+      "alias": [
+        "Gattuso"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-carlo-ancelotti",
+      "indices": [
+        "2018-2020"
+      ],
+      "affichee": "Carlo Ancelotti",
+      "alias": [
+        "Ancelotti"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-maurizio-sarri",
+      "indices": [
+        "2015-2018"
+      ],
+      "affichee": "Maurizio Sarri",
+      "alias": [
+        "Sarri"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-rafael-benitez",
+      "indices": [
+        "2013-2015"
+      ],
+      "affichee": "Rafael Benítez",
+      "alias": [
+        "Benítez"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-roberto-donadoni",
+      "indices": [
+        "2008-2010"
+      ],
+      "affichee": "Roberto Donadoni",
+      "alias": [
+        "Donadoni"
+      ]
+    },
+    {
+      "id": "napoli-entraineur-edoardo-reja",
+      "indices": [
+        "2006-2009"
+      ],
+      "affichee": "Edoardo Reja",
+      "alias": [
+        "Reja"
+      ]
+    }
+  ],
+  "sous_categorie": "napoli"
+}

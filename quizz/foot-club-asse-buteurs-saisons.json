@@ -1,0 +1,300 @@
+{
+  "id": "foot-club-asse-buteurs-saisons",
+  "version": "9797e6a0ad9c",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "AS Saint-Étienne - Meilleur buteur par saison depuis 2000",
+  "type_indice": "Saison, buts en championnat",
+  "question": "Cite le meilleur buteur en championnat de l’AS Saint-Étienne de chaque saison depuis 2000-01 (sauf 2008-09) (sauf 2007-08)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "article Wikipédia de chaque buteur",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "asse-buteur-saison-2025",
+      "indices": [
+        "2025-26",
+        "15 buts"
+      ],
+      "affichee": "Zuriko Davitashvili",
+      "alias": [
+        "Davitashvili"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2024",
+      "indices": [
+        "2024-25",
+        "12 buts"
+      ],
+      "affichee": "Lucas Stassin",
+      "alias": [
+        "Stassin"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2023",
+      "indices": [
+        "2023-24",
+        "13 buts"
+      ],
+      "affichee": "Ibrahim Sissoko",
+      "alias": [
+        "Sissoko"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2022",
+      "indices": [
+        "2022-23",
+        "17 buts"
+      ],
+      "affichee": "Jean-Philippe Krasso",
+      "alias": [
+        "Krasso"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2021",
+      "indices": [
+        "2021-22",
+        "10 buts"
+      ],
+      "affichee": "Wahbi Khazri",
+      "alias": [
+        "Khazri"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2020",
+      "indices": [
+        "2020-21",
+        "7 buts"
+      ],
+      "affichee": "Denis Bouanga",
+      "alias": [
+        "Bouanga"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-20201",
+      "indices": [
+        "2020-21",
+        "7 buts"
+      ],
+      "affichee": "Wahbi Khazri",
+      "alias": [
+        "Khazri"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2019",
+      "indices": [
+        "2019-20",
+        "10 buts"
+      ],
+      "affichee": "Denis Bouanga",
+      "alias": [
+        "Bouanga"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2018",
+      "indices": [
+        "2018-19",
+        "13 buts"
+      ],
+      "affichee": "Wahbi Khazri",
+      "alias": [
+        "Khazri"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2017",
+      "indices": [
+        "2017-18",
+        "7 buts"
+      ],
+      "affichee": "Rémy Cabella",
+      "alias": [
+        "Cabella"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2016",
+      "indices": [
+        "2016-17",
+        "7 buts"
+      ],
+      "affichee": "Romain Hamouma",
+      "alias": [
+        "Hamouma"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2015",
+      "indices": [
+        "2015-16",
+        "9 buts"
+      ],
+      "affichee": "Nolan Roux",
+      "alias": [
+        "Roux"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2014",
+      "indices": [
+        "2014-15",
+        "17 buts"
+      ],
+      "affichee": "Max Gradel",
+      "alias": [
+        "Gradel"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2013",
+      "indices": [
+        "2013-14",
+        "11 buts"
+      ],
+      "affichee": "Mevlüt Erdinç",
+      "alias": [
+        "Erdinç"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2012",
+      "indices": [
+        "2012-13",
+        "19 buts"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2011",
+      "indices": [
+        "2011-12",
+        "16 buts"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2010",
+      "indices": [
+        "2010-11",
+        "13 buts"
+      ],
+      "affichee": "Dimitri Payet",
+      "alias": [
+        "Payet"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2009",
+      "indices": [
+        "2009-10",
+        "8 buts"
+      ],
+      "affichee": "Emmanuel Rivière",
+      "alias": [
+        "Rivière"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2006",
+      "indices": [
+        "2006-07",
+        "10 buts"
+      ],
+      "affichee": "Bafétimbi Gomis",
+      "alias": [
+        "Gomis"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2005",
+      "indices": [
+        "2005-06",
+        "6 buts"
+      ],
+      "affichee": "Frédéric Piquionne",
+      "alias": [
+        "Piquionne"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2004",
+      "indices": [
+        "2004-05",
+        "13 buts"
+      ],
+      "affichee": "Pascal Feindouno",
+      "alias": [
+        "Feindouno"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2003",
+      "indices": [
+        "2003-04",
+        "11 buts"
+      ],
+      "affichee": "Lilian Compan",
+      "alias": [
+        "Compan"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2002",
+      "indices": [
+        "2002-03",
+        "8 buts"
+      ],
+      "affichee": "Patrice Carteron",
+      "alias": [
+        "Carteron"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2001",
+      "indices": [
+        "2001-02",
+        "8 buts"
+      ],
+      "affichee": "Alex Di Rocco",
+      "alias": [
+        "Rocco",
+        "Di Rocco"
+      ]
+    },
+    {
+      "id": "asse-buteur-saison-2000",
+      "indices": [
+        "2000-01",
+        "13 buts"
+      ],
+      "affichee": "Alex Dias de Almeida",
+      "alias": [
+        "Almeida",
+        "de Almeida"
+      ]
+    }
+  ],
+  "sous_categorie": "as-saint-etienne"
+}

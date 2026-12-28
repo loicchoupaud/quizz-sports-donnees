@@ -1,0 +1,252 @@
+{
+  "id": "foot-club-asse-entraineurs",
+  "version": "4d721c5ee5d9",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "AS Saint-Étienne - Les entraîneurs depuis 2000",
+  "type_indice": "Saisons",
+  "question": "Cite les entraîneurs de l’AS Saint-Étienne depuis la saison 2000-01, du plus récent au plus ancien (certains intérimaires compris)",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia EN (pages de saison)",
+    "repli": null,
+    "recoupement": "pages du club et des entraîneurs (Wikipédia EN et FR)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "asse-entraineur-ian-cathro",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Ian Cathro",
+      "alias": [
+        "Cathro"
+      ]
+    },
+    {
+      "id": "asse-entraineur-philippe-montanier",
+      "indices": [
+        "2025-2026"
+      ],
+      "affichee": "Philippe Montanier",
+      "alias": [
+        "Montanier"
+      ]
+    },
+    {
+      "id": "asse-entraineur-eirik-horneland",
+      "indices": [
+        "2024-2026"
+      ],
+      "affichee": "Eirik Horneland",
+      "alias": [
+        "Horneland"
+      ]
+    },
+    {
+      "id": "asse-entraineur-olivier-dall-oglio",
+      "indices": [
+        "2023-2025"
+      ],
+      "affichee": "Olivier Dall'Oglio",
+      "alias": [
+        "Dall'Oglio"
+      ]
+    },
+    {
+      "id": "asse-entraineur-laurent-batlles",
+      "indices": [
+        "2022-2023"
+      ],
+      "affichee": "Laurent Batlles",
+      "alias": [
+        "Batlles"
+      ]
+    },
+    {
+      "id": "asse-entraineur-pascal-dupraz",
+      "indices": [
+        "2021-2022"
+      ],
+      "affichee": "Pascal Dupraz",
+      "alias": [
+        "Dupraz"
+      ]
+    },
+    {
+      "id": "asse-entraineur-claude-puel",
+      "indices": [
+        "2019-2022"
+      ],
+      "affichee": "Claude Puel",
+      "alias": [
+        "Puel"
+      ]
+    },
+    {
+      "id": "asse-entraineur-ghislain-printant",
+      "indices": [
+        "2019-2020"
+      ],
+      "affichee": "Ghislain Printant",
+      "alias": [
+        "Printant"
+      ]
+    },
+    {
+      "id": "asse-entraineur-jean-louis-gasset",
+      "indices": [
+        "2017-2019"
+      ],
+      "affichee": "Jean-Louis Gasset",
+      "alias": [
+        "Gasset"
+      ]
+    },
+    {
+      "id": "asse-entraineur-oscar-garcia",
+      "indices": [
+        "2017-2018"
+      ],
+      "affichee": "Óscar García",
+      "alias": [
+        "García"
+      ]
+    },
+    {
+      "id": "asse-entraineur-julien-sable",
+      "indices": [
+        "2017-2018"
+      ],
+      "affichee": "Julien Sablé",
+      "alias": [
+        "Sablé"
+      ]
+    },
+    {
+      "id": "asse-entraineur-christophe-galtier",
+      "indices": [
+        "2009-2017"
+      ],
+      "affichee": "Christophe Galtier",
+      "alias": [
+        "Galtier"
+      ]
+    },
+    {
+      "id": "asse-entraineur-alain-perrin",
+      "indices": [
+        "2008-2010"
+      ],
+      "affichee": "Alain Perrin",
+      "alias": [
+        "Perrin"
+      ]
+    },
+    {
+      "id": "asse-entraineur-laurent-roussey",
+      "indices": [
+        "2007-2009"
+      ],
+      "affichee": "Laurent Roussey",
+      "alias": [
+        "Roussey"
+      ]
+    },
+    {
+      "id": "asse-entraineur-ivan-hasek",
+      "indices": [
+        "2006-2007"
+      ],
+      "affichee": "Ivan Hašek",
+      "alias": [
+        "Hašek"
+      ]
+    },
+    {
+      "id": "asse-entraineur-elie-baup",
+      "indices": [
+        "2004-2006"
+      ],
+      "affichee": "Élie Baup",
+      "alias": [
+        "Baup"
+      ]
+    },
+    {
+      "id": "asse-entraineur-frederic-antonetti",
+      "indices": [
+        "2002-2004"
+      ],
+      "affichee": "Frédéric Antonetti",
+      "alias": [
+        "Antonetti"
+      ]
+    },
+    {
+      "id": "asse-entraineur-alain-michel",
+      "indices": [
+        "2001-2002"
+      ],
+      "affichee": "Alain Michel",
+      "alias": [
+        "Michel"
+      ]
+    },
+    {
+      "id": "asse-entraineur-robert-nouzaret",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Robert Nouzaret",
+      "alias": [
+        "Nouzaret"
+      ]
+    },
+    {
+      "id": "asse-entraineur-gerard-soler",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Gérard Soler",
+      "alias": [
+        "Soler"
+      ]
+    },
+    {
+      "id": "asse-entraineur-john-toshack",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "John Toshack",
+      "alias": [
+        "Toshack"
+      ]
+    },
+    {
+      "id": "asse-entraineur-rudi-garcia",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Rudi Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "asse-entraineur-jean-guy-wallemme",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Jean-Guy Wallemme",
+      "alias": [
+        "Wallemme"
+      ]
+    }
+  ],
+  "sous_categorie": "as-saint-etienne"
+}
