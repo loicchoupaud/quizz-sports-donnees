@@ -1,0 +1,196 @@
+{
+  "id": "foot-sel-belgique-selectionneurs",
+  "version": "5b8bfa7a3569",
+  "sport": "football",
+  "categorie": "selections",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Belgique - Sélectionneurs depuis 1960",
+  "type_indice": "Années",
+  "question": "Cite les sélectionneurs de la Belgique depuis 1960, du plus récent au plus ancien (certains intérimaires compris)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (équipe nationale, sélectionneurs)",
+    "repli": null,
+    "recoupement": "Wikipédia EN",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "belgique-selectionneur-mark-van-bommel",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Mark van Bommel",
+      "alias": [
+        "Bommel",
+        "van Bommel"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-rudi-garcia",
+      "indices": [
+        "2025-2026"
+      ],
+      "affichee": "Rudi Garcia",
+      "alias": [
+        "Garcia"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-domenico-tedesco",
+      "indices": [
+        "2023-2025"
+      ],
+      "affichee": "Domenico Tedesco",
+      "alias": [
+        "Tedesco"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-roberto-martinez",
+      "indices": [
+        "2016-2022"
+      ],
+      "affichee": "Roberto Martínez",
+      "alias": [
+        "Martínez"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-marc-wilmots",
+      "indices": [
+        "2012-2016"
+      ],
+      "affichee": "Marc Wilmots",
+      "alias": [
+        "Wilmots"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-georges-leekens",
+      "indices": [
+        "1997-1999, 2010-2012"
+      ],
+      "affichee": "Georges Leekens",
+      "alias": [
+        "Leekens"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-franky-vercauteren",
+      "indices": [
+        "2009 (intérim)"
+      ],
+      "affichee": "Franky Vercauteren",
+      "alias": [
+        "Vercauteren"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-dick-advocaat",
+      "indices": [
+        "2009-2010"
+      ],
+      "affichee": "Dick Advocaat",
+      "alias": [
+        "Advocaat"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-rene-vandereycken",
+      "indices": [
+        "2005-2009"
+      ],
+      "affichee": "René Vandereycken",
+      "alias": [
+        "Vandereycken"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-aime-anthuenis",
+      "indices": [
+        "2002-2005"
+      ],
+      "affichee": "Aimé Anthuenis",
+      "alias": [
+        "Anthuenis"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-robert-waseige",
+      "indices": [
+        "1999-2002"
+      ],
+      "affichee": "Robert Waseige",
+      "alias": [
+        "Waseige"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-wilfried-van-moer",
+      "indices": [
+        "1996"
+      ],
+      "affichee": "Wilfried Van Moer",
+      "alias": [
+        "Moer",
+        "Van Moer"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-paul-van-himst",
+      "indices": [
+        "1991-1996"
+      ],
+      "affichee": "Paul Van Himst",
+      "alias": [
+        "Himst",
+        "Van Himst"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-guy-thys",
+      "indices": [
+        "1976-1989, 1990-1991"
+      ],
+      "affichee": "Guy Thys",
+      "alias": [
+        "Thys"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-walter-meeuws",
+      "indices": [
+        "1989-1990"
+      ],
+      "affichee": "Walter Meeuws",
+      "alias": [
+        "Meeuws"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-raymond-goethals",
+      "indices": [
+        "1968-1976"
+      ],
+      "affichee": "Raymond Goethals",
+      "alias": [
+        "Goethals"
+      ]
+    },
+    {
+      "id": "belgique-selectionneur-constant-vanden-stock",
+      "indices": [
+        "1958-1968"
+      ],
+      "affichee": "Constant Vanden Stock",
+      "alias": [
+        "Stock"
+      ]
+    }
+  ],
+  "sous_categorie": "sel-belgique"
+}

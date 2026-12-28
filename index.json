@@ -99,7 +99,7 @@
         {
           "id": "selections",
           "nom": "Sélections",
-          "sous_titre": "Joueurs les plus capés, meilleurs buteurs et effectifs",
+          "sous_titre": "Joueurs les plus capés, meilleurs buteurs, effectifs et sélectionneurs",
           "sous_categories": [
             {
               "id": "sel-allemagne",
@@ -2995,6 +2995,16 @@
       "ajoute": "2026-12-27"
     },
     {
+      "id": "foot-allemagne-meilleur-buteur-par-cdm",
+      "version": "317e5166a78d",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-allemagne",
+      "titre": "Allemagne - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-angleterre-buteurs-cdm",
       "version": "afc8ae34dca1",
       "sport": "football",
@@ -3005,6 +3015,16 @@
       "ajoute": "2026-12-27"
     },
     {
+      "id": "foot-angleterre-meilleur-buteur-par-cdm",
+      "version": "8797380706be",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-angleterre",
+      "titre": "Angleterre - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-argentine-buteurs-cdm",
       "version": "2cd2714e39f0",
       "sport": "football",
@@ -3013,6 +3033,16 @@
       "titre": "Argentine - Tous les buteurs en Coupe du monde",
       "duree_secondes": 900,
       "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-argentine-meilleur-buteur-par-cdm",
+      "version": "36e74c5aed76",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-argentine",
+      "titre": "Argentine - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
     },
     {
       "id": "foot-ballon-dor-classes-1956-1969",
@@ -3178,6 +3208,16 @@
       "ajoute": "2026-12-27"
     },
     {
+      "id": "foot-belgique-meilleur-buteur-par-cdm",
+      "version": "fb772fed1706",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-belgique",
+      "titre": "Belgique - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-bresil-buteurs-cdm",
       "version": "7529adbe8358",
       "sport": "football",
@@ -3186,6 +3226,16 @@
       "titre": "Brésil - Tous les buteurs en Coupe du monde",
       "duree_secondes": 1200,
       "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-bresil-meilleur-buteur-par-cdm",
+      "version": "903842af4e39",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-bresil",
+      "titre": "Brésil - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
     },
     {
       "id": "foot-bundesliga-apparitions-50",
@@ -5689,6 +5739,16 @@
       "ajoute": "2026-12-27"
     },
     {
+      "id": "foot-espagne-meilleur-buteur-par-cdm",
+      "version": "4dbb31c66390",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-espagne",
+      "titre": "Espagne - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-euro-2024-buteurs",
       "version": "b836f94062b4",
       "sport": "football",
@@ -6228,6 +6288,16 @@
       "ajoute": "2026-12-27"
     },
     {
+      "id": "foot-france-meilleur-buteur-par-cdm",
+      "version": "6f8d0f9dacc7",
+      "sport": "football",
+      "categorie": "france",
+      "sous_categorie": "equipe-de-france",
+      "titre": "France - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-france-selectionneurs",
       "version": "78a0ddc5dadf",
       "sport": "football",
@@ -6281,6 +6351,16 @@
       "titre": "Italie - Tous les buteurs en Coupe du monde",
       "duree_secondes": 900,
       "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-italie-meilleur-buteur-par-cdm",
+      "version": "e1b7f02cb136",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-italie",
+      "titre": "Italie - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-28"
     },
     {
       "id": "foot-jo-f-vainqueurs",
@@ -7462,6 +7542,16 @@
       "ajoute": "2026-12-27"
     },
     {
+      "id": "foot-pays-bas-meilleur-buteur-par-cdm",
+      "version": "61f480829aa0",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-pays-bas",
+      "titre": "Pays-Bas - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-pl-apparitions-50",
       "version": "45765f69597f",
       "sport": "football",
@@ -7643,6 +7733,16 @@
       "ajoute": "2026-12-27"
     },
     {
+      "id": "foot-portugal-meilleur-buteur-par-cdm",
+      "version": "55aa7c0e12a1",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-portugal",
+      "titre": "Portugal - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-sel-allemagne-buteurs",
       "version": "bb1dbaef37af",
       "sport": "football",
@@ -7710,6 +7810,16 @@
       "sous_categorie": "sel-allemagne",
       "titre": "Allemagne - Les effectifs des années 2020",
       "duree_secondes": 900,
+      "ajoute": "2026-12-28"
+    },
+    {
+      "id": "foot-sel-allemagne-selectionneurs",
+      "version": "d067d05c96f1",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-allemagne",
+      "titre": "Allemagne - Sélectionneurs depuis 1960",
+      "duree_secondes": 300,
       "ajoute": "2026-12-28"
     },
     {
@@ -7783,6 +7893,16 @@
       "ajoute": "2026-12-28"
     },
     {
+      "id": "foot-sel-angleterre-selectionneurs",
+      "version": "bf42285f1e96",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-angleterre",
+      "titre": "Angleterre - Sélectionneurs depuis 1960",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-sel-argentine-buteurs",
       "version": "ebce66b64a66",
       "sport": "football",
@@ -7849,6 +7969,16 @@
       "categorie": "selections",
       "sous_categorie": "sel-argentine",
       "titre": "Argentine - Les effectifs des années 2020",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-28"
+    },
+    {
+      "id": "foot-sel-argentine-selectionneurs",
+      "version": "8bae0b8600bd",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-argentine",
+      "titre": "Argentine - Sélectionneurs depuis 1960",
       "duree_secondes": 600,
       "ajoute": "2026-12-28"
     },
@@ -7923,6 +8053,16 @@
       "ajoute": "2026-12-28"
     },
     {
+      "id": "foot-sel-belgique-selectionneurs",
+      "version": "5b8bfa7a3569",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-belgique",
+      "titre": "Belgique - Sélectionneurs depuis 1960",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-sel-bresil-buteurs",
       "version": "0d4fb6937dec",
       "sport": "football",
@@ -7989,6 +8129,16 @@
       "categorie": "selections",
       "sous_categorie": "sel-bresil",
       "titre": "Brésil - Les effectifs des années 2020",
+      "duree_secondes": 600,
+      "ajoute": "2026-12-28"
+    },
+    {
+      "id": "foot-sel-bresil-selectionneurs",
+      "version": "ff809c7b9acb",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-bresil",
+      "titre": "Brésil - Sélectionneurs depuis 1960",
       "duree_secondes": 600,
       "ajoute": "2026-12-28"
     },
@@ -8060,6 +8210,16 @@
       "sous_categorie": "sel-espagne",
       "titre": "Espagne - Les effectifs des années 2020",
       "duree_secondes": 900,
+      "ajoute": "2026-12-28"
+    },
+    {
+      "id": "foot-sel-espagne-selectionneurs",
+      "version": "8496ee784bd7",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-espagne",
+      "titre": "Espagne - Sélectionneurs depuis 1960",
+      "duree_secondes": 300,
       "ajoute": "2026-12-28"
     },
     {
@@ -8193,6 +8353,16 @@
       "ajoute": "2026-12-28"
     },
     {
+      "id": "foot-sel-italie-selectionneurs",
+      "version": "24321e7ac664",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-italie",
+      "titre": "Italie - Sélectionneurs depuis 1960",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-sel-pays-bas-buteurs",
       "version": "fc120cd01e4a",
       "sport": "football",
@@ -8260,6 +8430,16 @@
       "sous_categorie": "sel-pays-bas",
       "titre": "Pays-Bas - Les effectifs des années 2020",
       "duree_secondes": 900,
+      "ajoute": "2026-12-28"
+    },
+    {
+      "id": "foot-sel-pays-bas-selectionneurs",
+      "version": "9dfc09a39f07",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-pays-bas",
+      "titre": "Pays-Bas - Sélectionneurs depuis 1960",
+      "duree_secondes": 600,
       "ajoute": "2026-12-28"
     },
     {
@@ -8333,6 +8513,16 @@
       "ajoute": "2026-12-28"
     },
     {
+      "id": "foot-sel-portugal-selectionneurs",
+      "version": "e029a91888a4",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-portugal",
+      "titre": "Portugal - Sélectionneurs depuis 1960",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
+    },
+    {
       "id": "foot-sel-uruguay-buteurs",
       "version": "65b768905f4e",
       "sport": "football",
@@ -8400,6 +8590,16 @@
       "sous_categorie": "sel-uruguay",
       "titre": "Uruguay - Les effectifs des années 2020",
       "duree_secondes": 600,
+      "ajoute": "2026-12-28"
+    },
+    {
+      "id": "foot-sel-uruguay-selectionneurs",
+      "version": "f5552638601f",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-uruguay",
+      "titre": "Uruguay - Sélectionneurs depuis 1960",
+      "duree_secondes": 300,
       "ajoute": "2026-12-28"
     },
     {
@@ -8605,6 +8805,16 @@
       "titre": "Uruguay - Tous les buteurs en Coupe du monde",
       "duree_secondes": 600,
       "ajoute": "2026-12-27"
+    },
+    {
+      "id": "foot-uruguay-meilleur-buteur-par-cdm",
+      "version": "a05fff94fe52",
+      "sport": "football",
+      "categorie": "selections",
+      "sous_categorie": "sel-uruguay",
+      "titre": "Uruguay - Meilleur buteur à chaque Coupe du monde",
+      "duree_secondes": 300,
+      "ajoute": "2026-12-28"
     },
     {
       "id": "foot-yachine-classes-2019-2029",

@@ -1,0 +1,321 @@
+{
+  "id": "foot-france-meilleur-buteur-par-cdm",
+  "version": "6f8d0f9dacc7",
+  "sport": "football",
+  "categorie": "france",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "France - Meilleur buteur à chaque Coupe du monde",
+  "type_indice": "Buts dans le tournoi",
+  "question": "Cite le ou les meilleurs buteurs de la France à chaque Coupe du monde (buts contre son camp exclus)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Fjelstul (1930-2022), Wikipédia EN (2026)",
+    "repli": null,
+    "recoupement": "totaux par match ; football-data.org (2026)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "section": "Coupe du monde 2026",
+      "id": "france-cdm-2026-p-64077",
+      "indices": [
+        "10 buts"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2022",
+      "id": "france-cdm-2022-p-64077",
+      "indices": [
+        "8 buts"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2018",
+      "id": "france-cdm-2018-p-90908",
+      "indices": [
+        "4 buts"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2018",
+      "id": "france-cdm-2018-p-64077",
+      "indices": [
+        "4 buts"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2014",
+      "id": "france-cdm-2014-p-35408",
+      "indices": [
+        "3 buts"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2010",
+      "id": "france-cdm-2010-p-18830",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Florent Malouda",
+      "alias": [
+        "Malouda"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2006",
+      "id": "france-cdm-2006-p-51395",
+      "indices": [
+        "3 buts"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2006",
+      "id": "france-cdm-2006-p-56430",
+      "indices": [
+        "3 buts"
+      ],
+      "affichee": "Zinedine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1998",
+      "id": "france-cdm-1998-p-51395",
+      "indices": [
+        "3 buts"
+      ],
+      "affichee": "Thierry Henry",
+      "alias": [
+        "Henry"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "france-cdm-1986-p-31235",
+      "indices": [
+        "2 buts"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "france-cdm-1986-p-08939",
+      "indices": [
+        "2 buts"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "france-cdm-1986-p-22982",
+      "indices": [
+        "2 buts"
+      ],
+      "affichee": "Yannick Stopyra",
+      "alias": [
+        "Stopyra"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1982",
+      "id": "france-cdm-1982-p-79617",
+      "indices": [
+        "3 buts"
+      ],
+      "affichee": "Alain Giresse",
+      "alias": [
+        "Giresse"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1978",
+      "id": "france-cdm-1978-p-16067",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Bernard Lacombe",
+      "alias": [
+        "Lacombe"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1978",
+      "id": "france-cdm-1978-p-90883",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Christian Lopez",
+      "alias": [
+        "Lopez"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1978",
+      "id": "france-cdm-1978-p-99991",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Dominique Rocheteau",
+      "alias": [
+        "Rocheteau"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1978",
+      "id": "france-cdm-1978-p-27315",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Marc Berdoll",
+      "alias": [
+        "Berdoll"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1978",
+      "id": "france-cdm-1978-p-08939",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1966",
+      "id": "france-cdm-1966-p-05248",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Gérard Hausser",
+      "alias": [
+        "Hausser"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1966",
+      "id": "france-cdm-1966-p-39420",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Héctor De Bourgoing",
+      "alias": [
+        "Bourgoing",
+        "De Bourgoing"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1958",
+      "id": "france-cdm-1958-p-77939",
+      "indices": [
+        "13 buts"
+      ],
+      "affichee": "Just Fontaine",
+      "alias": [
+        "Fontaine"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1954",
+      "id": "france-cdm-1954-p-78417",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Jean Vincent",
+      "alias": [
+        "Vincent"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1954",
+      "id": "france-cdm-1954-p-94605",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Raymond Kopa",
+      "alias": [
+        "Kopa"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1938",
+      "id": "france-cdm-1938-p-70804",
+      "indices": [
+        "2 buts"
+      ],
+      "affichee": "Jean Nicolas",
+      "alias": [
+        "Nicolas"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1934",
+      "id": "france-cdm-1934-p-13166",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Georges Verriest",
+      "alias": [
+        "Verriest"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1934",
+      "id": "france-cdm-1934-p-70804",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Jean Nicolas",
+      "alias": [
+        "Nicolas"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1930",
+      "id": "france-cdm-1930-p-60620",
+      "indices": [
+        "2 buts"
+      ],
+      "affichee": "André Maschinot",
+      "alias": [
+        "Maschinot"
+      ]
+    }
+  ],
+  "sous_categorie": "equipe-de-france"
+}

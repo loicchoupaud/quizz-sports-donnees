@@ -1,0 +1,286 @@
+{
+  "id": "foot-sel-pays-bas-selectionneurs",
+  "version": "9dfc09a39f07",
+  "sport": "football",
+  "categorie": "selections",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Pays-Bas - Sélectionneurs depuis 1960",
+  "type_indice": "Années",
+  "question": "Cite les sélectionneurs des Pays-Bas depuis 1960, du plus récent au plus ancien (certains intérimaires compris)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (équipe nationale, sélectionneurs)",
+    "repli": null,
+    "recoupement": "Wikipédia EN",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "pays-bas-selectionneur-xavi",
+      "indices": [
+        "depuis 2026"
+      ],
+      "affichee": "Xavi",
+      "alias": []
+    },
+    {
+      "id": "pays-bas-selectionneur-ronald-koeman",
+      "indices": [
+        "2018-2020, 2023-2026"
+      ],
+      "affichee": "Ronald Koeman",
+      "alias": [
+        "Koeman"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-louis-van-gaal",
+      "indices": [
+        "2000-2002, 2012-2014, 2021-2022"
+      ],
+      "affichee": "Louis van Gaal",
+      "alias": [
+        "Gaal",
+        "van Gaal"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-dwight-lodeweges",
+      "indices": [
+        "2020 (intérim)"
+      ],
+      "affichee": "Dwight Lodeweges",
+      "alias": [
+        "Lodeweges"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-frank-de-boer",
+      "indices": [
+        "2020-2021"
+      ],
+      "affichee": "Frank de Boer",
+      "alias": [
+        "Boer",
+        "de Boer"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-dick-advocaat",
+      "indices": [
+        "1992-1994, 2002-2004, 2017"
+      ],
+      "affichee": "Dick Advocaat",
+      "alias": [
+        "Advocaat"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-fred-grim",
+      "indices": [
+        "2017 (intérim)"
+      ],
+      "affichee": "Fred Grim",
+      "alias": [
+        "Grim"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-danny-blind",
+      "indices": [
+        "2015-2017"
+      ],
+      "affichee": "Danny Blind",
+      "alias": [
+        "Blind"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-guus-hiddink",
+      "indices": [
+        "1995-1998, 2014-2015"
+      ],
+      "affichee": "Guus Hiddink",
+      "alias": [
+        "Hiddink"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-bert-van-marwijk",
+      "indices": [
+        "2008-2012"
+      ],
+      "affichee": "Bert van Marwijk",
+      "alias": [
+        "Marwijk",
+        "van Marwijk"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-marco-van-basten",
+      "indices": [
+        "2004-2008"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Basten",
+        "van Basten"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-frank-rijkaard",
+      "indices": [
+        "1998-2000"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-jan-rab",
+      "indices": [
+        "1997 (intérim)"
+      ],
+      "affichee": "Jan Rab",
+      "alias": [
+        "Rab"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-rinus-michels",
+      "indices": [
+        "1974, 1984, 1986-1988, 1990-1992"
+      ],
+      "affichee": "Rinus Michels",
+      "alias": [
+        "Michels"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-leo-beenhakker",
+      "indices": [
+        "1985-1986, 1990"
+      ],
+      "affichee": "Leo Beenhakker",
+      "alias": [
+        "Beenhakker"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-nol-de-ruiter",
+      "indices": [
+        "1990 (intérim)"
+      ],
+      "affichee": "Nol de Ruiter",
+      "alias": [
+        "Ruiter",
+        "de Ruiter"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-thijs-libregts",
+      "indices": [
+        "1988-1989"
+      ],
+      "affichee": "Thijs Libregts",
+      "alias": [
+        "Libregts"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-rob-baan",
+      "indices": [
+        "1981"
+      ],
+      "affichee": "Rob Baan",
+      "alias": [
+        "Baan"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-kees-rijvers",
+      "indices": [
+        "1981-1984"
+      ],
+      "affichee": "Kees Rijvers",
+      "alias": [
+        "Rijvers"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-jan-zwartkruis",
+      "indices": [
+        "1976-1977, 1978-1981"
+      ],
+      "affichee": "Jan Zwartkruis",
+      "alias": [
+        "Zwartkruis"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-ernst-happel",
+      "indices": [
+        "1977-1978"
+      ],
+      "affichee": "Ernst Happel",
+      "alias": [
+        "Happel"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-george-knobel",
+      "indices": [
+        "1974-1976"
+      ],
+      "affichee": "George Knobel",
+      "alias": [
+        "Knobel"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-frantisek-fadrhonc",
+      "indices": [
+        "1970-1973"
+      ],
+      "affichee": "František Fadrhonc",
+      "alias": [
+        "Fadrhonc"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-georg-kessler",
+      "indices": [
+        "1966-1970"
+      ],
+      "affichee": "Georg Kessler",
+      "alias": [
+        "Kessler"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-denis-neville",
+      "indices": [
+        "1964-1965"
+      ],
+      "affichee": "Denis Neville",
+      "alias": [
+        "Neville"
+      ]
+    },
+    {
+      "id": "pays-bas-selectionneur-elek-schwartz",
+      "indices": [
+        "1957-1964"
+      ],
+      "affichee": "Elek Schwartz",
+      "alias": [
+        "Schwartz"
+      ]
+    }
+  ],
+  "sous_categorie": "sel-pays-bas"
+}

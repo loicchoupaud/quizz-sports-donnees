@@ -1,0 +1,273 @@
+{
+  "id": "foot-sel-uruguay-selectionneurs",
+  "version": "f5552638601f",
+  "sport": "football",
+  "categorie": "selections",
+  "type": "vivant",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Uruguay - Sélectionneurs depuis 1960",
+  "type_indice": "Années",
+  "question": "Cite les sélectionneurs de l’Uruguay depuis 1960, du plus récent au plus ancien (certains intérimaires compris)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (équipe nationale, sélectionneurs)",
+    "repli": null,
+    "recoupement": "Wikipédia EN",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "uruguay-selectionneur-marcelo-bielsa",
+      "indices": [
+        "2023-2026"
+      ],
+      "affichee": "Marcelo Bielsa",
+      "alias": [
+        "Bielsa"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-diego-alonso",
+      "indices": [
+        "2021-2022"
+      ],
+      "affichee": "Diego Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-oscar-tabarez",
+      "indices": [
+        "1988-1990, 2006-2021"
+      ],
+      "affichee": "Oscar Tabárez",
+      "alias": [
+        "Tabárez"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-gustavo-ferrin",
+      "indices": [
+        "2006"
+      ],
+      "affichee": "Gustavo Ferrín",
+      "alias": [
+        "Ferrín"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-jorge-fossati",
+      "indices": [
+        "2004-2006"
+      ],
+      "affichee": "Jorge Fossati",
+      "alias": [
+        "Fossati"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-juan-ramon-carrasco",
+      "indices": [
+        "2003-2004"
+      ],
+      "affichee": "Juan Ramón Carrasco",
+      "alias": [
+        "Carrasco"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-victor-pua",
+      "indices": [
+        "1998-2000, 2001-2003"
+      ],
+      "affichee": "Víctor Púa",
+      "alias": [
+        "Púa"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-daniel-passarella",
+      "indices": [
+        "2000-2001"
+      ],
+      "affichee": "Daniel Passarella",
+      "alias": [
+        "Passarella"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-roque-maspoli",
+      "indices": [
+        "1979-1982, 1997-1998"
+      ],
+      "affichee": "Roque Máspoli",
+      "alias": [
+        "Máspoli"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-juan-ahuntchain",
+      "indices": [
+        "1996-1997"
+      ],
+      "affichee": "Juan Ahuntchaín",
+      "alias": [
+        "Ahuntchaín"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-hector-nunez",
+      "indices": [
+        "1994-1996"
+      ],
+      "affichee": "Héctor Núñez",
+      "alias": [
+        "Núñez"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-ildo-maneiro",
+      "indices": [
+        "1993-1994"
+      ],
+      "affichee": "Ildo Maneiro",
+      "alias": [
+        "Maneiro"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-luis-cubilla",
+      "indices": [
+        "1990-1993"
+      ],
+      "affichee": "Luis Cubilla",
+      "alias": [
+        "Cubilla"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-roberto-fleitas",
+      "indices": [
+        "1987-1988"
+      ],
+      "affichee": "Roberto Fleitas",
+      "alias": [
+        "Fleitas"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-omar-borras",
+      "indices": [
+        "1982-1987"
+      ],
+      "affichee": "Omar Borrás",
+      "alias": [
+        "Borrás"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-juan-hohberg",
+      "indices": [
+        "1969-1970, 1977"
+      ],
+      "affichee": "Juan Hohberg",
+      "alias": [
+        "Hohberg"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-raul-bentancor",
+      "indices": [
+        "1977-1979"
+      ],
+      "affichee": "Raúl Bentancor",
+      "alias": [
+        "Bentancor"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-jose-maria-rodriguez",
+      "indices": [
+        "1975-1977"
+      ],
+      "affichee": "José María Rodríguez",
+      "alias": [
+        "Rodríguez"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-roberto-porta",
+      "indices": [
+        "1974"
+      ],
+      "affichee": "Roberto Porta",
+      "alias": [
+        "Porta"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-juan-schiaffino",
+      "indices": [
+        "1974-1975"
+      ],
+      "affichee": "Juan Schiaffino",
+      "alias": [
+        "Schiaffino"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-hugo-bagnulo",
+      "indices": [
+        "1970-1973"
+      ],
+      "affichee": "Hugo Bagnulo",
+      "alias": [
+        "Bagnulo"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-enrique-fernandez",
+      "indices": [
+        "1961-1962, 1967-1969"
+      ],
+      "affichee": "Enrique Fernández",
+      "alias": [
+        "Fernández"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-ondino-viera",
+      "indices": [
+        "1965-1967"
+      ],
+      "affichee": "Ondino Viera",
+      "alias": [
+        "Viera"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-rafael-milans",
+      "indices": [
+        "1964-1965"
+      ],
+      "affichee": "Rafael Milans",
+      "alias": [
+        "Milans"
+      ]
+    },
+    {
+      "id": "uruguay-selectionneur-juan-carlos-corazzo",
+      "indices": [
+        "1959-1961, 1962-1964"
+      ],
+      "affichee": "Juan Carlos Corazzo",
+      "alias": [
+        "Corazzo"
+      ]
+    }
+  ],
+  "sous_categorie": "sel-uruguay"
+}

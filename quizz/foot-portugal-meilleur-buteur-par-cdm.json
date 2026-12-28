@@ -1,0 +1,143 @@
+{
+  "id": "foot-portugal-meilleur-buteur-par-cdm",
+  "version": "55aa7c0e12a1",
+  "sport": "football",
+  "categorie": "selections",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Portugal - Meilleur buteur à chaque Coupe du monde",
+  "type_indice": "Buts dans le tournoi",
+  "question": "Cite le ou les meilleurs buteurs du Portugal à chaque Coupe du monde (buts contre son camp exclus)",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Fjelstul (1930-2022), Wikipédia EN (2026)",
+    "repli": null,
+    "recoupement": "totaux par match ; football-data.org (2026)",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "section": "Coupe du monde 2026",
+      "id": "portugal-cdm-2026-p-70442",
+      "indices": [
+        "3 buts"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2022",
+      "id": "portugal-cdm-2022-p-41647",
+      "indices": [
+        "3 buts"
+      ],
+      "affichee": "Gonçalo Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2018",
+      "id": "portugal-cdm-2018-p-70442",
+      "indices": [
+        "4 buts"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2014",
+      "id": "portugal-cdm-2014-p-70442",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2014",
+      "id": "portugal-cdm-2014-p-78296",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Nani",
+      "alias": []
+    },
+    {
+      "section": "Coupe du monde 2014",
+      "id": "portugal-cdm-2014-p-25600",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Silvestre Varela",
+      "alias": [
+        "Varela"
+      ]
+    },
+    {
+      "section": "Coupe du monde 2010",
+      "id": "portugal-cdm-2010-p-21434",
+      "indices": [
+        "2 buts"
+      ],
+      "affichee": "Tiago",
+      "alias": []
+    },
+    {
+      "section": "Coupe du monde 2006",
+      "id": "portugal-cdm-2006-p-17581",
+      "indices": [
+        "2 buts"
+      ],
+      "affichee": "Maniche",
+      "alias": []
+    },
+    {
+      "section": "Coupe du monde 2002",
+      "id": "portugal-cdm-2002-p-57982",
+      "indices": [
+        "3 buts"
+      ],
+      "affichee": "Pauleta",
+      "alias": []
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "portugal-cdm-1986-p-81444",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Carlos Manuel",
+      "alias": [
+        "Manuel"
+      ]
+    },
+    {
+      "section": "Coupe du monde 1986",
+      "id": "portugal-cdm-1986-p-88661",
+      "indices": [
+        "1 but"
+      ],
+      "affichee": "Diamantino",
+      "alias": []
+    },
+    {
+      "section": "Coupe du monde 1966",
+      "id": "portugal-cdm-1966-p-74747",
+      "indices": [
+        "9 buts"
+      ],
+      "affichee": "Eusébio",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "sel-portugal"
+}
