@@ -1,0 +1,166 @@
+{
+  "version": "040a0f340205",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-asm-ballon-dor",
+  "titre": "AS Monaco - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à l’AS Monaco",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "asm-bo-kylian-mbappe",
+      "indices": [
+        "2017",
+        "7e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "asm-bo-radamel-falcao",
+      "indices": [
+        "2017",
+        "24e"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "id": "asm-bo-fernando-morientes",
+      "indices": [
+        "2004",
+        "17e"
+      ],
+      "affichee": "Fernando Morientes",
+      "alias": [
+        "Morientes"
+      ]
+    },
+    {
+      "id": "asm-bo-ludovic-giuly",
+      "indices": [
+        "2004",
+        "24e"
+      ],
+      "affichee": "Ludovic Giuly",
+      "alias": [
+        "Giuly"
+      ]
+    },
+    {
+      "id": "asm-bo-fabien-barthez",
+      "indices": [
+        "1998, 2000",
+        "12e"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "id": "asm-bo-david-trezeguet",
+      "indices": [
+        "2000",
+        "22e"
+      ],
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "id": "asm-bo-victor-ikpeba",
+      "indices": [
+        "1997",
+        "32e"
+      ],
+      "affichee": "Victor Ikpeba",
+      "alias": [
+        "Ikpeba"
+      ]
+    },
+    {
+      "id": "asm-bo-jurgen-klinsmann",
+      "indices": [
+        "1994",
+        "6e"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ]
+    },
+    {
+      "id": "asm-bo-enzo-scifo",
+      "indices": [
+        "1993",
+        "17e"
+      ],
+      "affichee": "Enzo Scifo",
+      "alias": [
+        "Scifo"
+      ]
+    },
+    {
+      "id": "asm-bo-manuel-amoros",
+      "indices": [
+        "1986, 1987",
+        "4e"
+      ],
+      "affichee": "Manuel Amoros",
+      "alias": [
+        "Amoros"
+      ]
+    },
+    {
+      "id": "asm-bo-mark-hateley",
+      "indices": [
+        "1987",
+        "14e"
+      ],
+      "affichee": "Mark Hateley",
+      "alias": [
+        "Hateley"
+      ]
+    },
+    {
+      "id": "asm-bo-glenn-hoddle",
+      "indices": [
+        "1987",
+        "30e"
+      ],
+      "affichee": "Glenn Hoddle",
+      "alias": [
+        "Hoddle"
+      ]
+    },
+    {
+      "id": "asm-bo-soren-lerby",
+      "indices": [
+        "1986",
+        "13e"
+      ],
+      "affichee": "Søren Lerby",
+      "alias": [
+        "Lerby"
+      ]
+    }
+  ],
+  "sous_categorie": "as-monaco",
+  "personnes": true
+}

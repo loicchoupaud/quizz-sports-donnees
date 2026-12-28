@@ -1,0 +1,373 @@
+{
+  "id": "foot-club-psg-effectif-2019",
+  "version": "abea8d27b1bc",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Paris Saint-Germain - L’effectif 2019-2020",
+  "type_indice": "Poste, pays",
+  "question": "Cite les joueurs de l’effectif du Paris Saint-Germain lors de la saison 2019-2020",
+  "jusqu_a_edition": "2020",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (page de saison)",
+    "repli": null,
+    "recoupement": "article Wikipédia de chaque joueur",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "psg-effectif-keylor-navas",
+      "indices": [
+        "Gardien",
+        "Costa Rica"
+      ],
+      "affichee": "Keylor Navas",
+      "alias": [
+        "Navas"
+      ]
+    },
+    {
+      "id": "psg-effectif-sergio-rico",
+      "indices": [
+        "Gardien",
+        "Espagne"
+      ],
+      "affichee": "Sergio Rico",
+      "alias": [
+        "Rico"
+      ]
+    },
+    {
+      "id": "psg-effectif-marcin-bułka",
+      "indices": [
+        "Gardien",
+        "Pologne"
+      ],
+      "affichee": "Marcin Bułka",
+      "alias": [
+        "Bułka"
+      ]
+    },
+    {
+      "id": "psg-effectif-garissone-innocent",
+      "indices": [
+        "Gardien",
+        "France"
+      ],
+      "affichee": "Garissone Innocent",
+      "alias": [
+        "Innocent"
+      ]
+    },
+    {
+      "id": "psg-effectif-alphonse-areola",
+      "indices": [
+        "Gardien",
+        "France"
+      ],
+      "affichee": "Alphonse Areola",
+      "alias": [
+        "Areola"
+      ]
+    },
+    {
+      "id": "psg-effectif-thiago-silva",
+      "indices": [
+        "Défenseur",
+        "Brésil"
+      ],
+      "affichee": "Thiago Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "psg-effectif-presnel-kimpembe",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Presnel Kimpembe",
+      "alias": [
+        "Kimpembe"
+      ]
+    },
+    {
+      "id": "psg-effectif-thilo-kehrer",
+      "indices": [
+        "Défenseur",
+        "Allemagne"
+      ],
+      "affichee": "Thilo Kehrer",
+      "alias": [
+        "Kehrer"
+      ]
+    },
+    {
+      "id": "psg-effectif-marquinhos",
+      "indices": [
+        "Défenseur",
+        "Brésil"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "psg-effectif-thomas-meunier",
+      "indices": [
+        "Défenseur",
+        "Belgique"
+      ],
+      "affichee": "Thomas Meunier",
+      "alias": [
+        "Meunier"
+      ]
+    },
+    {
+      "id": "psg-effectif-juan-bernat",
+      "indices": [
+        "Défenseur",
+        "Espagne"
+      ],
+      "affichee": "Juan Bernat",
+      "alias": [
+        "Bernat"
+      ]
+    },
+    {
+      "id": "psg-effectif-layvin-kurzawa",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Layvin Kurzawa",
+      "alias": [
+        "Kurzawa"
+      ]
+    },
+    {
+      "id": "psg-effectif-abdou-diallo",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Abdou Diallo",
+      "alias": [
+        "Diallo"
+      ]
+    },
+    {
+      "id": "psg-effectif-mitchel-bakker",
+      "indices": [
+        "Défenseur",
+        "Pays-Bas"
+      ],
+      "affichee": "Mitchel Bakker",
+      "alias": [
+        "Bakker"
+      ]
+    },
+    {
+      "id": "psg-effectif-colin-dagba",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Colin Dagba",
+      "alias": [
+        "Dagba"
+      ]
+    },
+    {
+      "id": "psg-effectif-tanguy-kouassi",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Tanguy Kouassi",
+      "alias": [
+        "Kouassi"
+      ]
+    },
+    {
+      "id": "psg-effectif-loïc-mbe-soh",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Loïc Mbe Soh",
+      "alias": [
+        "Soh"
+      ]
+    },
+    {
+      "id": "psg-effectif-arthur-zagre",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Arthur Zagre",
+      "alias": [
+        "Zagre"
+      ]
+    },
+    {
+      "id": "psg-effectif-marco-verratti",
+      "indices": [
+        "Milieu",
+        "Italie"
+      ],
+      "affichee": "Marco Verratti",
+      "alias": [
+        "Verratti"
+      ]
+    },
+    {
+      "id": "psg-effectif-leandro-paredes",
+      "indices": [
+        "Milieu",
+        "Argentine"
+      ],
+      "affichee": "Leandro Paredes",
+      "alias": [
+        "Paredes"
+      ]
+    },
+    {
+      "id": "psg-effectif-ángel-di-maría",
+      "indices": [
+        "Milieu",
+        "Argentine"
+      ],
+      "affichee": "Ángel Di María",
+      "alias": [
+        "María",
+        "Di María"
+      ]
+    },
+    {
+      "id": "psg-effectif-pablo-sarabia",
+      "indices": [
+        "Milieu",
+        "Espagne"
+      ],
+      "affichee": "Pablo Sarabia",
+      "alias": [
+        "Sarabia"
+      ]
+    },
+    {
+      "id": "psg-effectif-ander-herrera",
+      "indices": [
+        "Milieu",
+        "Espagne"
+      ],
+      "affichee": "Ander Herrera",
+      "alias": [
+        "Herrera"
+      ]
+    },
+    {
+      "id": "psg-effectif-julian-draxler",
+      "indices": [
+        "Milieu",
+        "Allemagne"
+      ],
+      "affichee": "Julian Draxler",
+      "alias": [
+        "Draxler"
+      ]
+    },
+    {
+      "id": "psg-effectif-idrissa-gueye",
+      "indices": [
+        "Milieu",
+        "Sénégal"
+      ],
+      "affichee": "Idrissa Gueye",
+      "alias": [
+        "Gueye"
+      ]
+    },
+    {
+      "id": "psg-effectif-adil-aouchiche",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Adil Aouchiche",
+      "alias": [
+        "Aouchiche"
+      ]
+    },
+    {
+      "id": "psg-effectif-kylian-mbappé",
+      "indices": [
+        "Attaquant",
+        "France"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "psg-effectif-edinson-cavani",
+      "indices": [
+        "Attaquant",
+        "Uruguay"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "psg-effectif-neymar",
+      "indices": [
+        "Attaquant",
+        "Brésil"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "psg-effectif-eric-maxim-choupo-moting",
+      "indices": [
+        "Attaquant",
+        "Cameroun"
+      ],
+      "affichee": "Eric Maxim Choupo-Moting",
+      "alias": [
+        "Choupo-Moting"
+      ]
+    },
+    {
+      "id": "psg-effectif-mauro-icardi",
+      "indices": [
+        "Attaquant",
+        "Argentine"
+      ],
+      "affichee": "Mauro Icardi",
+      "alias": [
+        "Icardi"
+      ]
+    },
+    {
+      "id": "psg-effectif-jesé",
+      "indices": [
+        "Attaquant",
+        "Espagne"
+      ],
+      "affichee": "Jesé",
+      "alias": []
+    }
+  ],
+  "sous_categorie": "paris-saint-germain"
+}

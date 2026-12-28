@@ -1,0 +1,177 @@
+{
+  "version": "76c2f25b500f",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-lazio-ballon-dor",
+  "titre": "Lazio - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à la Lazio",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "lazio-bo-alessandro-nesta",
+      "indices": [
+        "2000, 2001",
+        "5e"
+      ],
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ]
+    },
+    {
+      "id": "lazio-bo-juan-sebastian-veron",
+      "indices": [
+        "1999, 2000, 2001",
+        "8e"
+      ],
+      "affichee": "Juan Sebastián Verón",
+      "alias": [
+        "Verón"
+      ]
+    },
+    {
+      "id": "lazio-bo-hernan-crespo",
+      "indices": [
+        "2001",
+        "16e"
+      ],
+      "affichee": "Hernán Crespo",
+      "alias": [
+        "Crespo"
+      ]
+    },
+    {
+      "id": "lazio-bo-gaizka-mendieta",
+      "indices": [
+        "2001",
+        "18e"
+      ],
+      "affichee": "Gaizka Mendieta",
+      "alias": [
+        "Mendieta"
+      ]
+    },
+    {
+      "id": "lazio-bo-pavel-nedved",
+      "indices": [
+        "1999, 2000",
+        "15e"
+      ],
+      "affichee": "Pavel Nedvěd",
+      "alias": [
+        "Nedvěd"
+      ]
+    },
+    {
+      "id": "lazio-bo-claudio-lopez",
+      "indices": [
+        "2000",
+        "27e"
+      ],
+      "affichee": "Claudio López",
+      "alias": [
+        "López"
+      ]
+    },
+    {
+      "id": "lazio-bo-christian-vieri",
+      "indices": [
+        "1998, 1999",
+        "7e"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "id": "lazio-bo-sinisa-mihajlovic",
+      "indices": [
+        "1999",
+        "13e"
+      ],
+      "affichee": "Siniša Mihajlović",
+      "alias": [
+        "Mihajlović"
+      ]
+    },
+    {
+      "id": "lazio-bo-marcelo-salas",
+      "indices": [
+        "1999",
+        "26e"
+      ],
+      "affichee": "Marcelo Salas",
+      "alias": [
+        "Salas"
+      ]
+    },
+    {
+      "id": "lazio-bo-giuseppe-signori",
+      "indices": [
+        "1993, 1994",
+        "16e"
+      ],
+      "affichee": "Giuseppe Signori",
+      "alias": [
+        "Signori"
+      ]
+    },
+    {
+      "id": "lazio-bo-alen-boksic",
+      "indices": [
+        "1993",
+        "4e"
+      ],
+      "affichee": "Alen Bokšić",
+      "alias": [
+        "Bokšić"
+      ]
+    },
+    {
+      "id": "lazio-bo-thomas-doll",
+      "indices": [
+        "1991",
+        "21e"
+      ],
+      "affichee": "Thomas Doll",
+      "alias": [
+        "Doll"
+      ]
+    },
+    {
+      "id": "lazio-bo-michael-laudrup",
+      "indices": [
+        "1983, 1985",
+        "4e"
+      ],
+      "affichee": "Michael Laudrup",
+      "alias": [
+        "Laudrup"
+      ]
+    },
+    {
+      "id": "lazio-bo-giorgio-chinaglia",
+      "indices": [
+        "1972",
+        "18e"
+      ],
+      "affichee": "Giorgio Chinaglia",
+      "alias": [
+        "Chinaglia"
+      ]
+    }
+  ],
+  "sous_categorie": "lazio",
+  "personnes": true
+}

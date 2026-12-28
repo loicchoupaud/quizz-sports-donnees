@@ -1,0 +1,173 @@
+{
+  "version": "9eb3a8c03de5",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-roma-ballon-dor",
+  "titre": "AS Rome - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à l’AS Rome",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "roma-bo-mats-hummels",
+      "indices": [
+        "2024",
+        "29e"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "id": "roma-bo-artem-dovbyk",
+      "indices": [
+        "2024",
+        "29e"
+      ],
+      "affichee": "Artem Dovbyk",
+      "alias": [
+        "Dovbyk"
+      ]
+    },
+    {
+      "id": "roma-bo-alisson",
+      "indices": [
+        "2018",
+        "25e"
+      ],
+      "affichee": "Alisson",
+      "alias": []
+    },
+    {
+      "id": "roma-bo-edin-dzeko",
+      "indices": [
+        "2017",
+        "28e"
+      ],
+      "affichee": "Edin Džeko",
+      "alias": [
+        "Džeko"
+      ]
+    },
+    {
+      "id": "roma-bo-francesco-totti",
+      "indices": [
+        "2000, 2001, 2003, 2007",
+        "5e"
+      ],
+      "affichee": "Francesco Totti",
+      "alias": [
+        "Totti"
+      ]
+    },
+    {
+      "id": "roma-bo-traianos-dellas",
+      "indices": [
+        "2004",
+        "17e"
+      ],
+      "affichee": "Traianos Dellas",
+      "alias": [
+        "Dellas"
+      ]
+    },
+    {
+      "id": "roma-bo-cafu",
+      "indices": [
+        "2002",
+        "15e"
+      ],
+      "affichee": "Cafu",
+      "alias": []
+    },
+    {
+      "id": "roma-bo-damiano-tommasi",
+      "indices": [
+        "2001",
+        "18e"
+      ],
+      "affichee": "Damiano Tommasi",
+      "alias": [
+        "Tommasi"
+      ]
+    },
+    {
+      "id": "roma-bo-thomas-hassler",
+      "indices": [
+        "1992",
+        "4e"
+      ],
+      "affichee": "Thomas Häßler",
+      "alias": [
+        "Häßler"
+      ]
+    },
+    {
+      "id": "roma-bo-rudi-voller",
+      "indices": [
+        "1987, 1990, 1991",
+        "12e"
+      ],
+      "affichee": "Rudi Völler",
+      "alias": [
+        "Völler"
+      ]
+    },
+    {
+      "id": "roma-bo-zbigniew-boniek",
+      "indices": [
+        "1985",
+        "6e"
+      ],
+      "affichee": "Zbigniew Boniek",
+      "alias": [
+        "Boniek"
+      ]
+    },
+    {
+      "id": "roma-bo-bruno-conti",
+      "indices": [
+        "1982, 1983",
+        "5e"
+      ],
+      "affichee": "Bruno Conti",
+      "alias": [
+        "Conti"
+      ]
+    },
+    {
+      "id": "roma-bo-karl-heinz-schnellinger",
+      "indices": [
+        "1964, 1965",
+        "11e"
+      ],
+      "affichee": "Karl-Heinz Schnellinger",
+      "alias": [
+        "Schnellinger"
+      ]
+    },
+    {
+      "id": "roma-bo-john-charles",
+      "indices": [
+        "1962",
+        "8e"
+      ],
+      "affichee": "John Charles",
+      "alias": [
+        "Charles"
+      ]
+    }
+  ],
+  "sous_categorie": "roma",
+  "personnes": true
+}

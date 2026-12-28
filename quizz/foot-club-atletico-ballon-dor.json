@@ -1,0 +1,175 @@
+{
+  "version": "c2cf51f57501",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-atletico-ballon-dor",
+  "titre": "Atlético de Madrid - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à l’Atlético de Madrid",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "atletico-bo-antoine-griezmann",
+      "indices": [
+        "2016, 2017, 2018, 2019, 2023",
+        "3e"
+      ],
+      "affichee": "Antoine Griezmann",
+      "alias": [
+        "Griezmann"
+      ]
+    },
+    {
+      "id": "atletico-bo-luis-suarez",
+      "indices": [
+        "2021",
+        "17e"
+      ],
+      "affichee": "Luis Suárez",
+      "alias": [
+        "Suárez"
+      ]
+    },
+    {
+      "id": "atletico-bo-joao-felix",
+      "indices": [
+        "2019",
+        "28e"
+      ],
+      "affichee": "João Félix",
+      "alias": [
+        "Félix"
+      ]
+    },
+    {
+      "id": "atletico-bo-diego-godin",
+      "indices": [
+        "2016, 2018",
+        "20e"
+      ],
+      "affichee": "Diego Godín",
+      "alias": [
+        "Godín"
+      ]
+    },
+    {
+      "id": "atletico-bo-jan-oblak",
+      "indices": [
+        "2017, 2018",
+        "25e"
+      ],
+      "affichee": "Jan Oblak",
+      "alias": [
+        "Oblak"
+      ]
+    },
+    {
+      "id": "atletico-bo-koke",
+      "indices": [
+        "2016",
+        "20e"
+      ],
+      "affichee": "Koke",
+      "alias": []
+    },
+    {
+      "id": "atletico-bo-diego-forlan",
+      "indices": [
+        "2009, 2010",
+        "5e"
+      ],
+      "affichee": "Diego Forlán",
+      "alias": [
+        "Forlán"
+      ]
+    },
+    {
+      "id": "atletico-bo-sergio-aguero",
+      "indices": [
+        "2008",
+        "14e"
+      ],
+      "affichee": "Sergio Agüero",
+      "alias": [
+        "Agüero"
+      ]
+    },
+    {
+      "id": "atletico-bo-christian-vieri",
+      "indices": [
+        "1997, 1998",
+        "9e"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "id": "atletico-bo-juninho-paulista",
+      "indices": [
+        "1997",
+        "25e"
+      ],
+      "affichee": "Juninho Paulista",
+      "alias": [
+        "Paulista"
+      ]
+    },
+    {
+      "id": "atletico-bo-radek-bejbl",
+      "indices": [
+        "1996",
+        "26e"
+      ],
+      "affichee": "Radek Bejbl",
+      "alias": [
+        "Bejbl"
+      ]
+    },
+    {
+      "id": "atletico-bo-jose-luis-caminero",
+      "indices": [
+        "1994",
+        "16e"
+      ],
+      "affichee": "José Luis Caminero",
+      "alias": [
+        "Caminero"
+      ]
+    },
+    {
+      "id": "atletico-bo-paulo-futre",
+      "indices": [
+        "1987, 1989",
+        "2e"
+      ],
+      "affichee": "Paulo Futre",
+      "alias": [
+        "Futre"
+      ]
+    },
+    {
+      "id": "atletico-bo-joaquin-peiro",
+      "indices": [
+        "1962",
+        "19e"
+      ],
+      "affichee": "Joaquín Peiró",
+      "alias": [
+        "Peiró"
+      ]
+    }
+  ],
+  "sous_categorie": "atletico-madrid",
+  "personnes": true
+}

@@ -1,0 +1,414 @@
+{
+  "id": "foot-club-asm-effectif-2016",
+  "version": "77670c134363",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "AS Monaco - L’effectif 2016-2017",
+  "type_indice": "Poste, pays",
+  "question": "Cite les joueurs de l’effectif de l’AS Monaco lors de la saison 2016-2017",
+  "jusqu_a_edition": "2017",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (page de saison)",
+    "repli": null,
+    "recoupement": "article Wikipédia de chaque joueur",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "asm-effectif-danijel-subašić",
+      "indices": [
+        "Gardien",
+        "Croatie"
+      ],
+      "affichee": "Danijel Subašić",
+      "alias": [
+        "Subašić"
+      ]
+    },
+    {
+      "id": "asm-effectif-morgan-de-sanctis",
+      "indices": [
+        "Gardien",
+        "Italie"
+      ],
+      "affichee": "Morgan De Sanctis",
+      "alias": [
+        "Sanctis",
+        "De Sanctis"
+      ]
+    },
+    {
+      "id": "asm-effectif-seydou-sy",
+      "indices": [
+        "Gardien",
+        "Sénégal"
+      ],
+      "affichee": "Seydou Sy",
+      "alias": [
+        "Sy"
+      ]
+    },
+    {
+      "id": "asm-effectif-loïc-badiashile",
+      "indices": [
+        "Gardien",
+        "France"
+      ],
+      "affichee": "Loïc Badiashile",
+      "alias": [
+        "Badiashile"
+      ]
+    },
+    {
+      "id": "asm-effectif-fabinho",
+      "indices": [
+        "Défenseur",
+        "Brésil"
+      ],
+      "affichee": "Fabinho",
+      "alias": []
+    },
+    {
+      "id": "asm-effectif-jemerson",
+      "indices": [
+        "Défenseur",
+        "Brésil"
+      ],
+      "affichee": "Jemerson",
+      "alias": []
+    },
+    {
+      "id": "asm-effectif-jorge",
+      "indices": [
+        "Défenseur",
+        "Brésil"
+      ],
+      "affichee": "Jorge",
+      "alias": []
+    },
+    {
+      "id": "asm-effectif-djibril-sidibé",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Djibril Sidibé",
+      "alias": [
+        "Sidibé"
+      ]
+    },
+    {
+      "id": "asm-effectif-benjamin-mendy",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Benjamin Mendy",
+      "alias": [
+        "Mendy"
+      ]
+    },
+    {
+      "id": "asm-effectif-andrea-raggi",
+      "indices": [
+        "Défenseur",
+        "Italie"
+      ],
+      "affichee": "Andrea Raggi",
+      "alias": [
+        "Raggi"
+      ]
+    },
+    {
+      "id": "asm-effectif-kamil-glik",
+      "indices": [
+        "Défenseur",
+        "Pologne"
+      ],
+      "affichee": "Kamil Glik",
+      "alias": [
+        "Glik"
+      ]
+    },
+    {
+      "id": "asm-effectif-abdou-diallo",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Abdou Diallo",
+      "alias": [
+        "Diallo"
+      ]
+    },
+    {
+      "id": "asm-effectif-kévin-n-doram",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Kévin N'Doram",
+      "alias": [
+        "N'Doram"
+      ]
+    },
+    {
+      "id": "asm-effectif-almamy-touré",
+      "indices": [
+        "Défenseur",
+        "Mali"
+      ],
+      "affichee": "Almamy Touré",
+      "alias": [
+        "Touré"
+      ]
+    },
+    {
+      "id": "asm-effectif-kouadio-yves-dabila",
+      "indices": [
+        "Défenseur",
+        "Côte d'Ivoire"
+      ],
+      "affichee": "Kouadio-Yves Dabila",
+      "alias": [
+        "Dabila"
+      ]
+    },
+    {
+      "id": "asm-effectif-pierre-daniel-n-guinda",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Pierre-Daniel N'Guinda",
+      "alias": [
+        "N'Guinda"
+      ]
+    },
+    {
+      "id": "asm-effectif-safwan-mbaé",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Safwan Mbaé",
+      "alias": [
+        "Mbaé"
+      ]
+    },
+    {
+      "id": "asm-effectif-marcel-tisserand",
+      "indices": [
+        "Défenseur",
+        "République démocratique du Congo"
+      ],
+      "affichee": "Marcel Tisserand",
+      "alias": [
+        "Tisserand"
+      ]
+    },
+    {
+      "id": "asm-effectif-nabil-dirar",
+      "indices": [
+        "Milieu",
+        "Maroc"
+      ],
+      "affichee": "Nabil Dirar",
+      "alias": [
+        "Dirar"
+      ]
+    },
+    {
+      "id": "asm-effectif-joão-moutinho",
+      "indices": [
+        "Milieu",
+        "Portugal"
+      ],
+      "affichee": "João Moutinho",
+      "alias": [
+        "Moutinho"
+      ]
+    },
+    {
+      "id": "asm-effectif-bernardo-silva",
+      "indices": [
+        "Milieu",
+        "Portugal"
+      ],
+      "affichee": "Bernardo Silva",
+      "alias": [
+        "Silva"
+      ]
+    },
+    {
+      "id": "asm-effectif-tiémoué-bakayoko",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Tiémoué Bakayoko",
+      "alias": [
+        "Bakayoko"
+      ]
+    },
+    {
+      "id": "asm-effectif-gabriel-boschilia",
+      "indices": [
+        "Milieu",
+        "Brésil"
+      ],
+      "affichee": "Gabriel Boschilia",
+      "alias": [
+        "Boschilia"
+      ]
+    },
+    {
+      "id": "asm-effectif-thomas-lemar",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Thomas Lemar",
+      "alias": [
+        "Lemar"
+      ]
+    },
+    {
+      "id": "asm-effectif-yhoan-andzouana",
+      "indices": [
+        "Milieu",
+        "Congo"
+      ],
+      "affichee": "Yhoan Andzouana",
+      "alias": [
+        "Andzouana"
+      ]
+    },
+    {
+      "id": "asm-effectif-dylan-beaulieu",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Dylan Beaulieu",
+      "alias": [
+        "Beaulieu"
+      ]
+    },
+    {
+      "id": "asm-effectif-adrien-bongiovanni",
+      "indices": [
+        "Milieu",
+        "Belgique"
+      ],
+      "affichee": "Adrien Bongiovanni",
+      "alias": [
+        "Bongiovanni"
+      ]
+    },
+    {
+      "id": "asm-effectif-tristan-muyumba",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Tristan Muyumba",
+      "alias": [
+        "Muyumba"
+      ]
+    },
+    {
+      "id": "asm-effectif-adama-traoré",
+      "indices": [
+        "Milieu",
+        "Mali"
+      ],
+      "affichee": "Adama Traoré",
+      "alias": [
+        "Traoré"
+      ]
+    },
+    {
+      "id": "asm-effectif-radamel-falcao",
+      "indices": [
+        "Attaquant",
+        "Colombie"
+      ],
+      "affichee": "Radamel Falcao",
+      "alias": [
+        "Falcao"
+      ]
+    },
+    {
+      "id": "asm-effectif-guido-carrillo",
+      "indices": [
+        "Attaquant",
+        "Argentine"
+      ],
+      "affichee": "Guido Carrillo",
+      "alias": [
+        "Carrillo"
+      ]
+    },
+    {
+      "id": "asm-effectif-valère-germain",
+      "indices": [
+        "Attaquant",
+        "France"
+      ],
+      "affichee": "Valère Germain",
+      "alias": [
+        "Germain"
+      ]
+    },
+    {
+      "id": "asm-effectif-kylian-mbappé",
+      "indices": [
+        "Attaquant",
+        "France"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "asm-effectif-irvin-cardona",
+      "indices": [
+        "Attaquant",
+        "France"
+      ],
+      "affichee": "Irvin Cardona",
+      "alias": [
+        "Cardona"
+      ]
+    },
+    {
+      "id": "asm-effectif-ivan-cavaleiro",
+      "indices": [
+        "Attaquant",
+        "Portugal"
+      ],
+      "affichee": "Ivan Cavaleiro",
+      "alias": [
+        "Cavaleiro"
+      ]
+    },
+    {
+      "id": "asm-effectif-corentin-jean",
+      "indices": [
+        "Attaquant",
+        "France"
+      ],
+      "affichee": "Corentin Jean",
+      "alias": [
+        "Jean"
+      ]
+    }
+  ],
+  "sous_categorie": "as-monaco"
+}

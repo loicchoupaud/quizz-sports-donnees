@@ -1,0 +1,274 @@
+{
+  "version": "7ce702fcb5f5",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-chelsea-ballon-dor",
+  "titre": "Chelsea - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à Chelsea",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "chelsea-bo-marc-cucurella",
+      "indices": [
+        "2026",
+        "18e"
+      ],
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "id": "chelsea-bo-cole-palmer",
+      "indices": [
+        "2024, 2025",
+        "8e"
+      ],
+      "affichee": "Cole Palmer",
+      "alias": [
+        "Palmer"
+      ]
+    },
+    {
+      "id": "chelsea-bo-antonio-rudiger",
+      "indices": [
+        "2022",
+        "25e"
+      ],
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ]
+    },
+    {
+      "id": "chelsea-bo-jorginho",
+      "indices": [
+        "2021",
+        "3e"
+      ],
+      "affichee": "Jorginho",
+      "alias": []
+    },
+    {
+      "id": "chelsea-bo-n-golo-kante",
+      "indices": [
+        "2017, 2018, 2021",
+        "5e"
+      ],
+      "affichee": "N'Golo Kanté",
+      "alias": [
+        "Kanté"
+      ]
+    },
+    {
+      "id": "chelsea-bo-romelu-lukaku",
+      "indices": [
+        "2021",
+        "12e"
+      ],
+      "affichee": "Romelu Lukaku",
+      "alias": [
+        "Lukaku"
+      ]
+    },
+    {
+      "id": "chelsea-bo-mason-mount",
+      "indices": [
+        "2021",
+        "19e"
+      ],
+      "affichee": "Mason Mount",
+      "alias": [
+        "Mount"
+      ]
+    },
+    {
+      "id": "chelsea-bo-cesar-azpilicueta",
+      "indices": [
+        "2021",
+        "29e"
+      ],
+      "affichee": "César Azpilicueta",
+      "alias": [
+        "Azpilicueta"
+      ]
+    },
+    {
+      "id": "chelsea-bo-eden-hazard",
+      "indices": [
+        "2017, 2018, 2019",
+        "8e"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "chelsea-bo-thibaut-courtois",
+      "indices": [
+        "2018",
+        "14e"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "chelsea-bo-didier-drogba",
+      "indices": [
+        "2004, 2005, 2006, 2007, 2008, 2009, 2010",
+        "4e"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "chelsea-bo-frank-lampard",
+      "indices": [
+        "2004, 2005, 2006, 2008, 2009",
+        "2e"
+      ],
+      "affichee": "Frank Lampard",
+      "alias": [
+        "Lampard"
+      ]
+    },
+    {
+      "id": "chelsea-bo-john-terry",
+      "indices": [
+        "2005, 2006, 2009",
+        "10e"
+      ],
+      "affichee": "John Terry",
+      "alias": [
+        "Terry"
+      ]
+    },
+    {
+      "id": "chelsea-bo-michael-ballack",
+      "indices": [
+        "2008",
+        "19e"
+      ],
+      "affichee": "Michael Ballack",
+      "alias": [
+        "Ballack"
+      ]
+    },
+    {
+      "id": "chelsea-bo-petr-cech",
+      "indices": [
+        "2005, 2007",
+        "14e"
+      ],
+      "affichee": "Petr Čech",
+      "alias": [
+        "Čech"
+      ]
+    },
+    {
+      "id": "chelsea-bo-michael-essien",
+      "indices": [
+        "2005, 2007",
+        "22e"
+      ],
+      "affichee": "Michael Essien",
+      "alias": [
+        "Essien"
+      ]
+    },
+    {
+      "id": "chelsea-bo-claude-makelele",
+      "indices": [
+        "2005",
+        "13e"
+      ],
+      "affichee": "Claude Makélélé",
+      "alias": [
+        "Makélélé"
+      ]
+    },
+    {
+      "id": "chelsea-bo-ricardo-carvalho",
+      "indices": [
+        "2004",
+        "9e"
+      ],
+      "affichee": "Ricardo Carvalho",
+      "alias": [
+        "Carvalho"
+      ]
+    },
+    {
+      "id": "chelsea-bo-adrian-mutu",
+      "indices": [
+        "2003",
+        "22e"
+      ],
+      "affichee": "Adrian Mutu",
+      "alias": [
+        "Mutu"
+      ]
+    },
+    {
+      "id": "chelsea-bo-marcel-desailly",
+      "indices": [
+        "1998, 2000",
+        "10e"
+      ],
+      "affichee": "Marcel Desailly",
+      "alias": [
+        "Desailly"
+      ]
+    },
+    {
+      "id": "chelsea-bo-brian-laudrup",
+      "indices": [
+        "1998",
+        "23e"
+      ],
+      "affichee": "Brian Laudrup",
+      "alias": [
+        "Laudrup"
+      ]
+    },
+    {
+      "id": "chelsea-bo-gianfranco-zola",
+      "indices": [
+        "1997",
+        "15e"
+      ],
+      "affichee": "Gianfranco Zola",
+      "alias": [
+        "Zola"
+      ]
+    },
+    {
+      "id": "chelsea-bo-jimmy-greaves",
+      "indices": [
+        "1960, 1961",
+        "16e"
+      ],
+      "affichee": "Jimmy Greaves",
+      "alias": [
+        "Greaves"
+      ]
+    }
+  ],
+  "sous_categorie": "chelsea",
+  "personnes": true
+}

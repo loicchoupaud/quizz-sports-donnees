@@ -1,0 +1,188 @@
+{
+  "version": "cfe478bb0090",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-dortmund-ballon-dor",
+  "titre": "Borussia Dortmund - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient au Borussia Dortmund",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "dortmund-bo-serhou-guirassy",
+      "indices": [
+        "2025",
+        "21e"
+      ],
+      "affichee": "Serhou Guirassy",
+      "alias": [
+        "Guirassy"
+      ]
+    },
+    {
+      "id": "dortmund-bo-mats-hummels",
+      "indices": [
+        "2024",
+        "29e"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "id": "dortmund-bo-jude-bellingham",
+      "indices": [
+        "2023",
+        "18e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "dortmund-bo-erling-haaland",
+      "indices": [
+        "2021, 2022",
+        "10e"
+      ],
+      "affichee": "Erling Haaland",
+      "alias": [
+        "Haaland"
+      ]
+    },
+    {
+      "id": "dortmund-bo-sebastien-haller",
+      "indices": [
+        "2022",
+        "13e"
+      ],
+      "affichee": "Sébastien Haller",
+      "alias": [
+        "Haller"
+      ]
+    },
+    {
+      "id": "dortmund-bo-pierre-emerick-aubameyang",
+      "indices": [
+        "2016, 2017",
+        "11e"
+      ],
+      "affichee": "Pierre-Emerick Aubameyang",
+      "alias": [
+        "Aubameyang"
+      ]
+    },
+    {
+      "id": "dortmund-bo-jan-koller",
+      "indices": [
+        "2003",
+        "22e"
+      ],
+      "affichee": "Jan Koller",
+      "alias": [
+        "Koller"
+      ]
+    },
+    {
+      "id": "dortmund-bo-matthias-sammer",
+      "indices": [
+        "1995, 1996, 1997",
+        "1er"
+      ],
+      "affichee": "Matthias Sammer",
+      "alias": [
+        "Sammer"
+      ]
+    },
+    {
+      "id": "dortmund-bo-andreas-moller",
+      "indices": [
+        "1989, 1994, 1995, 1997",
+        "6e"
+      ],
+      "affichee": "Andreas Möller",
+      "alias": [
+        "Möller"
+      ]
+    },
+    {
+      "id": "dortmund-bo-jurgen-kohler",
+      "indices": [
+        "1997",
+        "11e"
+      ],
+      "affichee": "Jürgen Kohler",
+      "alias": [
+        "Kohler"
+      ]
+    },
+    {
+      "id": "dortmund-bo-paulo-sousa",
+      "indices": [
+        "1997",
+        "25e"
+      ],
+      "affichee": "Paulo Sousa",
+      "alias": [
+        "Sousa"
+      ]
+    },
+    {
+      "id": "dortmund-bo-patrik-berger",
+      "indices": [
+        "1996",
+        "22e"
+      ],
+      "affichee": "Patrik Berger",
+      "alias": [
+        "Berger"
+      ]
+    },
+    {
+      "id": "dortmund-bo-stephane-chapuisat",
+      "indices": [
+        "1991, 1992, 1993",
+        "9e"
+      ],
+      "affichee": "Stéphane Chapuisat",
+      "alias": [
+        "Chapuisat"
+      ]
+    },
+    {
+      "id": "dortmund-bo-flemming-povlsen",
+      "indices": [
+        "1992",
+        "12e"
+      ],
+      "affichee": "Flemming Povlsen",
+      "alias": [
+        "Povlsen"
+      ]
+    },
+    {
+      "id": "dortmund-bo-sigfried-held",
+      "indices": [
+        "1965",
+        "25e"
+      ],
+      "affichee": "Sigfried Held",
+      "alias": [
+        "Held"
+      ]
+    }
+  ],
+  "sous_categorie": "borussia-dortmund",
+  "personnes": true
+}

@@ -1,0 +1,291 @@
+{
+  "version": "4fead4fa70cc",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-psg-ballon-dor",
+  "titre": "Paris Saint-Germain - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient au Paris Saint-Germain",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "psg-bo-ousmane-dembele",
+      "indices": [
+        "2025, 2026",
+        "1er"
+      ],
+      "affichee": "Ousmane Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "psg-bo-vitinha",
+      "indices": [
+        "2024, 2025, 2026",
+        "3e"
+      ],
+      "affichee": "Vitinha",
+      "alias": []
+    },
+    {
+      "id": "psg-bo-achraf-hakimi",
+      "indices": [
+        "2025, 2026",
+        "6e"
+      ],
+      "affichee": "Achraf Hakimi",
+      "alias": [
+        "Hakimi"
+      ]
+    },
+    {
+      "id": "psg-bo-khvicha-kvaratskhelia",
+      "indices": [
+        "2025, 2026",
+        "6e"
+      ],
+      "affichee": "Khvicha Kvaratskhelia",
+      "alias": [
+        "Kvaratskhelia"
+      ]
+    },
+    {
+      "id": "psg-bo-nuno-mendes",
+      "indices": [
+        "2025, 2026",
+        "10e"
+      ],
+      "affichee": "Nuno Mendes",
+      "alias": [
+        "Mendes"
+      ]
+    },
+    {
+      "id": "psg-bo-fabian-ruiz",
+      "indices": [
+        "2025, 2026",
+        "10e"
+      ],
+      "affichee": "Fabián Ruiz",
+      "alias": [
+        "Ruiz"
+      ]
+    },
+    {
+      "id": "psg-bo-ferran-torres",
+      "indices": [
+        "2026",
+        "16e"
+      ],
+      "affichee": "Ferran Torres",
+      "alias": [
+        "Torres"
+      ]
+    },
+    {
+      "id": "psg-bo-joao-neves",
+      "indices": [
+        "2025, 2026",
+        "19e"
+      ],
+      "affichee": "João Neves",
+      "alias": [
+        "Neves"
+      ]
+    },
+    {
+      "id": "psg-bo-willian-pacho",
+      "indices": [
+        "2026",
+        "20e"
+      ],
+      "affichee": "Willian Pacho",
+      "alias": [
+        "Pacho"
+      ]
+    },
+    {
+      "id": "psg-bo-marquinhos",
+      "indices": [
+        "2019, 2026",
+        "25e"
+      ],
+      "affichee": "Marquinhos",
+      "alias": []
+    },
+    {
+      "id": "psg-bo-gianluigi-donnarumma",
+      "indices": [
+        "2021, 2025",
+        "9e"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "psg-bo-desire-doue",
+      "indices": [
+        "2025",
+        "14e"
+      ],
+      "affichee": "Désiré Doué",
+      "alias": [
+        "Doué"
+      ]
+    },
+    {
+      "id": "psg-bo-kylian-mbappe",
+      "indices": [
+        "2017, 2018, 2019, 2021, 2022, 2023, 2024",
+        "3e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "psg-bo-lionel-messi",
+      "indices": [
+        "2021, 2023",
+        "1er"
+      ],
+      "affichee": "Lionel Messi",
+      "alias": [
+        "Messi"
+      ]
+    },
+    {
+      "id": "psg-bo-randal-kolo-muani",
+      "indices": [
+        "2023",
+        "28e"
+      ],
+      "affichee": "Randal Kolo Muani",
+      "alias": [
+        "Muani"
+      ]
+    },
+    {
+      "id": "psg-bo-neymar",
+      "indices": [
+        "2017, 2018, 2021",
+        "3e"
+      ],
+      "affichee": "Neymar",
+      "alias": [
+        "Neymar Jr",
+        "Neymar Junior"
+      ]
+    },
+    {
+      "id": "psg-bo-edinson-cavani",
+      "indices": [
+        "2017, 2018",
+        "11e"
+      ],
+      "affichee": "Edinson Cavani",
+      "alias": [
+        "Cavani"
+      ]
+    },
+    {
+      "id": "psg-bo-zlatan-ibrahimovic",
+      "indices": [
+        "2016",
+        "13e"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "psg-bo-ronaldinho",
+      "indices": [
+        "2002, 2003",
+        "12e"
+      ],
+      "affichee": "Ronaldinho",
+      "alias": []
+    },
+    {
+      "id": "psg-bo-rai",
+      "indices": [
+        "1997",
+        "29e"
+      ],
+      "affichee": "Raí",
+      "alias": []
+    },
+    {
+      "id": "psg-bo-youri-djorkaeff",
+      "indices": [
+        "1996",
+        "9e"
+      ],
+      "affichee": "Youri Djorkaeff",
+      "alias": [
+        "Djorkaeff"
+      ]
+    },
+    {
+      "id": "psg-bo-george-weah",
+      "indices": [
+        "1995",
+        "1er"
+      ],
+      "affichee": "George Weah",
+      "alias": [
+        "Weah"
+      ]
+    },
+    {
+      "id": "psg-bo-luis-fernandez",
+      "indices": [
+        "1985, 1986",
+        "12e"
+      ],
+      "affichee": "Luis Fernandez",
+      "alias": [
+        "Fernandez"
+      ]
+    },
+    {
+      "id": "psg-bo-safet-susic",
+      "indices": [
+        "1983",
+        "15e"
+      ],
+      "affichee": "Safet Sušić",
+      "alias": [
+        "Sušić"
+      ]
+    },
+    {
+      "id": "psg-bo-joao-alves",
+      "indices": [
+        "1979",
+        "21e"
+      ],
+      "affichee": "João Alves",
+      "alias": [
+        "Alves"
+      ]
+    }
+  ],
+  "sous_categorie": "paris-saint-germain",
+  "personnes": true
+}

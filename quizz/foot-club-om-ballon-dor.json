@@ -1,0 +1,199 @@
+{
+  "version": "02f541f4e6d1",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-om-ballon-dor",
+  "titre": "Olympique de Marseille - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à l’Olympique de Marseille",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "om-bo-franck-ribery",
+      "indices": [
+        "2006, 2007",
+        "13e"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "om-bo-didier-drogba",
+      "indices": [
+        "2004",
+        "17e"
+      ],
+      "affichee": "Didier Drogba",
+      "alias": [
+        "Drogba"
+      ]
+    },
+    {
+      "id": "om-bo-laurent-blanc",
+      "indices": [
+        "1997, 1998",
+        "14e"
+      ],
+      "affichee": "Laurent Blanc",
+      "alias": [
+        "Blanc"
+      ]
+    },
+    {
+      "id": "om-bo-andreas-kopke",
+      "indices": [
+        "1996",
+        "13e"
+      ],
+      "affichee": "Andreas Köpke",
+      "alias": [
+        "Köpke"
+      ]
+    },
+    {
+      "id": "om-bo-alen-boksic",
+      "indices": [
+        "1993",
+        "4e"
+      ],
+      "affichee": "Alen Bokšić",
+      "alias": [
+        "Bokšić"
+      ]
+    },
+    {
+      "id": "om-bo-basile-boli",
+      "indices": [
+        "1993",
+        "15e"
+      ],
+      "affichee": "Basile Boli",
+      "alias": [
+        "Boli"
+      ]
+    },
+    {
+      "id": "om-bo-franck-sauzee",
+      "indices": [
+        "1993",
+        "21e"
+      ],
+      "affichee": "Franck Sauzée",
+      "alias": [
+        "Sauzée"
+      ]
+    },
+    {
+      "id": "om-bo-jean-pierre-papin",
+      "indices": [
+        "1989, 1990, 1991, 1992",
+        "1er"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "om-bo-chris-waddle",
+      "indices": [
+        "1990, 1991",
+        "10e"
+      ],
+      "affichee": "Chris Waddle",
+      "alias": [
+        "Waddle"
+      ]
+    },
+    {
+      "id": "om-bo-dragan-stojkovic",
+      "indices": [
+        "1990",
+        "12e"
+      ],
+      "affichee": "Dragan Stojković",
+      "alias": [
+        "Stojković"
+      ]
+    },
+    {
+      "id": "om-bo-klaus-allofs",
+      "indices": [
+        "1987",
+        "10e"
+      ],
+      "affichee": "Klaus Allofs",
+      "alias": [
+        "Allofs"
+      ]
+    },
+    {
+      "id": "om-bo-karl-heinz-forster",
+      "indices": [
+        "1986",
+        "24e"
+      ],
+      "affichee": "Karl-Heinz Förster",
+      "alias": [
+        "Förster"
+      ]
+    },
+    {
+      "id": "om-bo-marius-tresor",
+      "indices": [
+        "1972, 1977, 1978, 1979",
+        "18e"
+      ],
+      "affichee": "Marius Trésor",
+      "alias": [
+        "Trésor"
+      ]
+    },
+    {
+      "id": "om-bo-didier-six",
+      "indices": [
+        "1978",
+        "21e"
+      ],
+      "affichee": "Didier Six",
+      "alias": [
+        "Six"
+      ]
+    },
+    {
+      "id": "om-bo-anders-linderoth",
+      "indices": [
+        "1977",
+        "13e"
+      ],
+      "affichee": "Anders Linderoth",
+      "alias": [
+        "Linderoth"
+      ]
+    },
+    {
+      "id": "om-bo-josip-skoblar",
+      "indices": [
+        "1970, 1971",
+        "6e"
+      ],
+      "affichee": "Josip Skoblar",
+      "alias": [
+        "Skoblar"
+      ]
+    }
+  ],
+  "sous_categorie": "olympique-de-marseille",
+  "personnes": true
+}

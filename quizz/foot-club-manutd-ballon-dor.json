@@ -1,0 +1,464 @@
+{
+  "version": "c2e45ba0169b",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-manutd-ballon-dor",
+  "titre": "Manchester United - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à Manchester United",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "manutd-bo-bruno-fernandes",
+      "indices": [
+        "2021, 2026",
+        "21e"
+      ],
+      "affichee": "Bruno Fernandes",
+      "alias": [
+        "Fernandes"
+      ]
+    },
+    {
+      "id": "manutd-bo-andre-onana",
+      "indices": [
+        "2023",
+        "23e"
+      ],
+      "affichee": "André Onana",
+      "alias": [
+        "Onana"
+      ]
+    },
+    {
+      "id": "manutd-bo-cristiano-ronaldo",
+      "indices": [
+        "2004, 2005, 2006, 2007, 2008, 2009, 2021, 2022",
+        "1er"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "manutd-bo-casemiro",
+      "indices": [
+        "2022",
+        "17e"
+      ],
+      "affichee": "Casemiro",
+      "alias": []
+    },
+    {
+      "id": "manutd-bo-paul-pogba",
+      "indices": [
+        "2016, 2018",
+        "14e"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ]
+    },
+    {
+      "id": "manutd-bo-david-de-gea",
+      "indices": [
+        "2017",
+        "20e"
+      ],
+      "affichee": "David de Gea",
+      "alias": [
+        "Gea",
+        "de Gea"
+      ]
+    },
+    {
+      "id": "manutd-bo-zlatan-ibrahimovic",
+      "indices": [
+        "2016",
+        "13e"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "manutd-bo-wayne-rooney",
+      "indices": [
+        "2004, 2007, 2008, 2009",
+        "8e"
+      ],
+      "affichee": "Wayne Rooney",
+      "alias": [
+        "Rooney"
+      ]
+    },
+    {
+      "id": "manutd-bo-ryan-giggs",
+      "indices": [
+        "1993, 1997, 1999, 2007, 2009",
+        "9e"
+      ],
+      "affichee": "Ryan Giggs",
+      "alias": [
+        "Giggs"
+      ]
+    },
+    {
+      "id": "manutd-bo-nemanja-vidic",
+      "indices": [
+        "2008, 2009",
+        "16e"
+      ],
+      "affichee": "Nemanja Vidić",
+      "alias": [
+        "Vidić"
+      ]
+    },
+    {
+      "id": "manutd-bo-edwin-van-der-sar",
+      "indices": [
+        "2008",
+        "24e"
+      ],
+      "affichee": "Edwin van der Sar",
+      "alias": [
+        "Sar",
+        "van der Sar"
+      ]
+    },
+    {
+      "id": "manutd-bo-carlos-tevez",
+      "indices": [
+        "2007",
+        "30e"
+      ],
+      "affichee": "Carlos Tévez",
+      "alias": [
+        "Tévez"
+      ]
+    },
+    {
+      "id": "manutd-bo-ruud-van-nistelrooy",
+      "indices": [
+        "2002, 2003, 2004",
+        "6e"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "manutd-bo-david-beckham",
+      "indices": [
+        "1997, 1998, 1999, 2000, 2001, 2003",
+        "2e"
+      ],
+      "affichee": "David Beckham",
+      "alias": [
+        "Beckham"
+      ]
+    },
+    {
+      "id": "manutd-bo-rio-ferdinand",
+      "indices": [
+        "2002",
+        "21e"
+      ],
+      "affichee": "Rio Ferdinand",
+      "alias": [
+        "Ferdinand"
+      ]
+    },
+    {
+      "id": "manutd-bo-juan-sebastian-veron",
+      "indices": [
+        "2001",
+        "16e"
+      ],
+      "affichee": "Juan Sebastián Verón",
+      "alias": [
+        "Verón"
+      ]
+    },
+    {
+      "id": "manutd-bo-roy-keane",
+      "indices": [
+        "1999, 2000",
+        "6e"
+      ],
+      "affichee": "Roy Keane",
+      "alias": [
+        "Keane"
+      ]
+    },
+    {
+      "id": "manutd-bo-fabien-barthez",
+      "indices": [
+        "2000",
+        "12e"
+      ],
+      "affichee": "Fabien Barthez",
+      "alias": [
+        "Barthez"
+      ]
+    },
+    {
+      "id": "manutd-bo-peter-schmeichel",
+      "indices": [
+        "1992, 1993, 1997, 1999",
+        "5e"
+      ],
+      "affichee": "Peter Schmeichel",
+      "alias": [
+        "Schmeichel"
+      ]
+    },
+    {
+      "id": "manutd-bo-dwight-yorke",
+      "indices": [
+        "1999",
+        "11e"
+      ],
+      "affichee": "Dwight Yorke",
+      "alias": [
+        "Yorke"
+      ]
+    },
+    {
+      "id": "manutd-bo-jaap-stam",
+      "indices": [
+        "1999",
+        "12e"
+      ],
+      "affichee": "Jaap Stam",
+      "alias": [
+        "Stam"
+      ]
+    },
+    {
+      "id": "manutd-bo-andy-cole",
+      "indices": [
+        "1999",
+        "26e"
+      ],
+      "affichee": "Andy Cole",
+      "alias": [
+        "Cole"
+      ]
+    },
+    {
+      "id": "manutd-bo-eric-cantona",
+      "indices": [
+        "1993, 1994, 1996",
+        "3e"
+      ],
+      "affichee": "Éric Cantona",
+      "alias": [
+        "Cantona"
+      ]
+    },
+    {
+      "id": "manutd-bo-karel-poborsky",
+      "indices": [
+        "1996",
+        "10e"
+      ],
+      "affichee": "Karel Poborský",
+      "alias": [
+        "Poborský"
+      ]
+    },
+    {
+      "id": "manutd-bo-mark-hughes",
+      "indices": [
+        "1991",
+        "9e"
+      ],
+      "affichee": "Mark Hughes",
+      "alias": [
+        "Hughes"
+      ]
+    },
+    {
+      "id": "manutd-bo-gary-pallister",
+      "indices": [
+        "1991",
+        "21e"
+      ],
+      "affichee": "Gary Pallister",
+      "alias": [
+        "Pallister"
+      ]
+    },
+    {
+      "id": "manutd-bo-bryan-robson",
+      "indices": [
+        "1981, 1983, 1984, 1985, 1987",
+        "9e"
+      ],
+      "affichee": "Bryan Robson",
+      "alias": [
+        "Robson"
+      ]
+    },
+    {
+      "id": "manutd-bo-paul-mcgrath",
+      "indices": [
+        "1987",
+        "17e"
+      ],
+      "affichee": "Paul McGrath",
+      "alias": [
+        "McGrath"
+      ]
+    },
+    {
+      "id": "manutd-bo-jesper-olsen",
+      "indices": [
+        "1984",
+        "18e"
+      ],
+      "affichee": "Jesper Olsen",
+      "alias": [
+        "Olsen"
+      ]
+    },
+    {
+      "id": "manutd-bo-gordon-strachan",
+      "indices": [
+        "1984",
+        "18e"
+      ],
+      "affichee": "Gordon Strachan",
+      "alias": [
+        "Strachan"
+      ]
+    },
+    {
+      "id": "manutd-bo-norman-whiteside",
+      "indices": [
+        "1983",
+        "18e"
+      ],
+      "affichee": "Norman Whiteside",
+      "alias": [
+        "Whiteside"
+      ]
+    },
+    {
+      "id": "manutd-bo-frank-stapleton",
+      "indices": [
+        "1981",
+        "21e"
+      ],
+      "affichee": "Frank Stapleton",
+      "alias": [
+        "Stapleton"
+      ]
+    },
+    {
+      "id": "manutd-bo-gordon-mcqueen",
+      "indices": [
+        "1979",
+        "21e"
+      ],
+      "affichee": "Gordon McQueen",
+      "alias": [
+        "McQueen"
+      ]
+    },
+    {
+      "id": "manutd-bo-denis-law",
+      "indices": [
+        "1962, 1963, 1964, 1965, 1966, 1973",
+        "1er"
+      ],
+      "affichee": "Denis Law",
+      "alias": [
+        "Law"
+      ]
+    },
+    {
+      "id": "manutd-bo-bobby-charlton",
+      "indices": [
+        "1960, 1961, 1963, 1965, 1966, 1967, 1968, 1969, 1971",
+        "1er"
+      ],
+      "affichee": "Bobby Charlton",
+      "alias": [
+        "Charlton"
+      ]
+    },
+    {
+      "id": "manutd-bo-george-best",
+      "indices": [
+        "1967, 1968, 1969, 1971",
+        "1er"
+      ],
+      "affichee": "George Best",
+      "alias": [
+        "Best"
+      ]
+    },
+    {
+      "id": "manutd-bo-tony-dunne",
+      "indices": [
+        "1966",
+        "18e"
+      ],
+      "affichee": "Tony Dunne",
+      "alias": [
+        "Dunne"
+      ]
+    },
+    {
+      "id": "manutd-bo-harry-gregg",
+      "indices": [
+        "1958",
+        "8e"
+      ],
+      "affichee": "Harry Gregg",
+      "alias": [
+        "Gregg"
+      ]
+    },
+    {
+      "id": "manutd-bo-duncan-edwards",
+      "indices": [
+        "1956, 1957",
+        "3e"
+      ],
+      "affichee": "Duncan Edwards",
+      "alias": [
+        "Edwards"
+      ]
+    },
+    {
+      "id": "manutd-bo-tommy-taylor",
+      "indices": [
+        "1957",
+        "8e"
+      ],
+      "affichee": "Tommy Taylor",
+      "alias": [
+        "Taylor"
+      ]
+    }
+  ],
+  "sous_categorie": "manchester-united",
+  "personnes": true
+}

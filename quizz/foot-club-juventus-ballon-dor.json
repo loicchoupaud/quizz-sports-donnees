@@ -1,0 +1,618 @@
+{
+  "version": "15db709f0564",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-juventus-ballon-dor",
+  "titre": "Juventus - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à la Juventus",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "juventus-bo-dusan-vlahovic",
+      "indices": [
+        "2022",
+        "17e"
+      ],
+      "affichee": "Dušan Vlahović",
+      "alias": [
+        "Vlahović"
+      ]
+    },
+    {
+      "id": "juventus-bo-cristiano-ronaldo",
+      "indices": [
+        "2018, 2019, 2021",
+        "2e"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "juventus-bo-giorgio-chiellini",
+      "indices": [
+        "2021",
+        "13e"
+      ],
+      "affichee": "Giorgio Chiellini",
+      "alias": [
+        "Chiellini"
+      ]
+    },
+    {
+      "id": "juventus-bo-leonardo-bonucci",
+      "indices": [
+        "2017, 2021",
+        "14e"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "id": "juventus-bo-matthijs-de-ligt",
+      "indices": [
+        "2019",
+        "15e"
+      ],
+      "affichee": "Matthijs de Ligt",
+      "alias": [
+        "Ligt",
+        "de Ligt"
+      ]
+    },
+    {
+      "id": "juventus-bo-mario-mandzukic",
+      "indices": [
+        "2018",
+        "25e"
+      ],
+      "affichee": "Mario Mandžukić",
+      "alias": [
+        "Mandžukić"
+      ]
+    },
+    {
+      "id": "juventus-bo-gianluigi-buffon",
+      "indices": [
+        "2003, 2004, 2005, 2006, 2007, 2008, 2016, 2017",
+        "2e"
+      ],
+      "affichee": "Gianluigi Buffon",
+      "alias": [
+        "Buffon"
+      ]
+    },
+    {
+      "id": "juventus-bo-paulo-dybala",
+      "indices": [
+        "2016, 2017",
+        "15e"
+      ],
+      "affichee": "Paulo Dybala",
+      "alias": [
+        "Dybala"
+      ]
+    },
+    {
+      "id": "juventus-bo-paul-pogba",
+      "indices": [
+        "2016",
+        "14e"
+      ],
+      "affichee": "Paul Pogba",
+      "alias": [
+        "Pogba"
+      ]
+    },
+    {
+      "id": "juventus-bo-gonzalo-higuain",
+      "indices": [
+        "2016",
+        "20e"
+      ],
+      "affichee": "Gonzalo Higuaín",
+      "alias": [
+        "Higuaín"
+      ]
+    },
+    {
+      "id": "juventus-bo-diego",
+      "indices": [
+        "2009",
+        "25e"
+      ],
+      "affichee": "Diego",
+      "alias": []
+    },
+    {
+      "id": "juventus-bo-fabio-cannavaro",
+      "indices": [
+        "2006",
+        "1er"
+      ],
+      "affichee": "Fabio Cannavaro",
+      "alias": [
+        "Cannavaro"
+      ]
+    },
+    {
+      "id": "juventus-bo-patrick-vieira",
+      "indices": [
+        "2006",
+        "14e"
+      ],
+      "affichee": "Patrick Vieira",
+      "alias": [
+        "Vieira"
+      ]
+    },
+    {
+      "id": "juventus-bo-gianluca-zambrotta",
+      "indices": [
+        "2006",
+        "20e"
+      ],
+      "affichee": "Gianluca Zambrotta",
+      "alias": [
+        "Zambrotta"
+      ]
+    },
+    {
+      "id": "juventus-bo-pavel-nedved",
+      "indices": [
+        "2003, 2004, 2005",
+        "1er"
+      ],
+      "affichee": "Pavel Nedvěd",
+      "alias": [
+        "Nedvěd"
+      ]
+    },
+    {
+      "id": "juventus-bo-zlatan-ibrahimovic",
+      "indices": [
+        "2004, 2005",
+        "8e"
+      ],
+      "affichee": "Zlatan Ibrahimović",
+      "alias": [
+        "Ibrahimović"
+      ]
+    },
+    {
+      "id": "juventus-bo-alessandro-del-piero",
+      "indices": [
+        "1995, 1996, 1997, 1998, 2002, 2003",
+        "4e"
+      ],
+      "affichee": "Alessandro Del Piero",
+      "alias": [
+        "Piero",
+        "Del Piero"
+      ]
+    },
+    {
+      "id": "juventus-bo-zinedine-zidane",
+      "indices": [
+        "1996, 1997, 1998, 1999, 2000, 2001",
+        "1er"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "juventus-bo-david-trezeguet",
+      "indices": [
+        "2000, 2001",
+        "12e"
+      ],
+      "affichee": "David Trezeguet",
+      "alias": [
+        "Trezeguet"
+      ]
+    },
+    {
+      "id": "juventus-bo-edgar-davids",
+      "indices": [
+        "1998, 1999, 2000",
+        "8e"
+      ],
+      "affichee": "Edgar Davids",
+      "alias": [
+        "Davids"
+      ]
+    },
+    {
+      "id": "juventus-bo-didier-deschamps",
+      "indices": [
+        "1996, 1997, 1998",
+        "17e"
+      ],
+      "affichee": "Didier Deschamps",
+      "alias": [
+        "Deschamps"
+      ]
+    },
+    {
+      "id": "juventus-bo-christian-vieri",
+      "indices": [
+        "1997",
+        "9e"
+      ],
+      "affichee": "Christian Vieri",
+      "alias": [
+        "Vieri"
+      ]
+    },
+    {
+      "id": "juventus-bo-angelo-peruzzi",
+      "indices": [
+        "1997",
+        "29e"
+      ],
+      "affichee": "Angelo Peruzzi",
+      "alias": [
+        "Peruzzi"
+      ]
+    },
+    {
+      "id": "juventus-bo-ciro-ferrara",
+      "indices": [
+        "1997",
+        "33e"
+      ],
+      "affichee": "Ciro Ferrara",
+      "alias": [
+        "Ferrara"
+      ]
+    },
+    {
+      "id": "juventus-bo-fabrizio-ravanelli",
+      "indices": [
+        "1995, 1996",
+        "12e"
+      ],
+      "affichee": "Fabrizio Ravanelli",
+      "alias": [
+        "Ravanelli"
+      ]
+    },
+    {
+      "id": "juventus-bo-alen-boksic",
+      "indices": [
+        "1996",
+        "13e"
+      ],
+      "affichee": "Alen Bokšić",
+      "alias": [
+        "Bokšić"
+      ]
+    },
+    {
+      "id": "juventus-bo-roberto-baggio",
+      "indices": [
+        "1990, 1993, 1994, 1995",
+        "1er"
+      ],
+      "affichee": "Roberto Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "juventus-bo-paulo-sousa",
+      "indices": [
+        "1995",
+        "14e"
+      ],
+      "affichee": "Paulo Sousa",
+      "alias": [
+        "Sousa"
+      ]
+    },
+    {
+      "id": "juventus-bo-gianluca-vialli",
+      "indices": [
+        "1995",
+        "19e"
+      ],
+      "affichee": "Gianluca Vialli",
+      "alias": [
+        "Vialli"
+      ]
+    },
+    {
+      "id": "juventus-bo-andreas-moller",
+      "indices": [
+        "1993",
+        "11e"
+      ],
+      "affichee": "Andreas Möller",
+      "alias": [
+        "Möller"
+      ]
+    },
+    {
+      "id": "juventus-bo-david-platt",
+      "indices": [
+        "1992, 1993",
+        "16e"
+      ],
+      "affichee": "David Platt",
+      "alias": [
+        "Platt"
+      ]
+    },
+    {
+      "id": "juventus-bo-dino-baggio",
+      "indices": [
+        "1993",
+        "21e"
+      ],
+      "affichee": "Dino Baggio",
+      "alias": [
+        "Baggio"
+      ]
+    },
+    {
+      "id": "juventus-bo-salvatore-schillaci",
+      "indices": [
+        "1990",
+        "2e"
+      ],
+      "affichee": "Salvatore Schillaci",
+      "alias": [
+        "Schillaci"
+      ]
+    },
+    {
+      "id": "juventus-bo-oleksandr-zavarov",
+      "indices": [
+        "1988, 1989",
+        "8e"
+      ],
+      "affichee": "Oleksandr Zavarov",
+      "alias": [
+        "Zavarov"
+      ]
+    },
+    {
+      "id": "juventus-bo-ian-rush",
+      "indices": [
+        "1987",
+        "14e"
+      ],
+      "affichee": "Ian Rush",
+      "alias": [
+        "Rush"
+      ]
+    },
+    {
+      "id": "juventus-bo-michel-platini",
+      "indices": [
+        "1982, 1983, 1984, 1985, 1986",
+        "1er"
+      ],
+      "affichee": "Michel Platini",
+      "alias": [
+        "Platini"
+      ]
+    },
+    {
+      "id": "juventus-bo-michael-laudrup",
+      "indices": [
+        "1985, 1986",
+        "4e"
+      ],
+      "affichee": "Michael Laudrup",
+      "alias": [
+        "Laudrup"
+      ]
+    },
+    {
+      "id": "juventus-bo-zbigniew-boniek",
+      "indices": [
+        "1982, 1983, 1985",
+        "3e"
+      ],
+      "affichee": "Zbigniew Boniek",
+      "alias": [
+        "Boniek"
+      ]
+    },
+    {
+      "id": "juventus-bo-antonio-cabrini",
+      "indices": [
+        "1978, 1983, 1984",
+        "13e"
+      ],
+      "affichee": "Antonio Cabrini",
+      "alias": [
+        "Cabrini"
+      ]
+    },
+    {
+      "id": "juventus-bo-paolo-rossi",
+      "indices": [
+        "1982, 1983",
+        "1er"
+      ],
+      "affichee": "Paolo Rossi",
+      "alias": [
+        "Rossi"
+      ]
+    },
+    {
+      "id": "juventus-bo-dino-zoff",
+      "indices": [
+        "1973, 1975, 1976, 1980, 1981, 1982",
+        "2e"
+      ],
+      "affichee": "Dino Zoff",
+      "alias": [
+        "Zoff"
+      ]
+    },
+    {
+      "id": "juventus-bo-gaetano-scirea",
+      "indices": [
+        "1982",
+        "12e"
+      ],
+      "affichee": "Gaetano Scirea",
+      "alias": [
+        "Scirea"
+      ]
+    },
+    {
+      "id": "juventus-bo-marco-tardelli",
+      "indices": [
+        "1982",
+        "15e"
+      ],
+      "affichee": "Marco Tardelli",
+      "alias": [
+        "Tardelli"
+      ]
+    },
+    {
+      "id": "juventus-bo-liam-brady",
+      "indices": [
+        "1981",
+        "9e"
+      ],
+      "affichee": "Liam Brady",
+      "alias": [
+        "Brady"
+      ]
+    },
+    {
+      "id": "juventus-bo-franco-causio",
+      "indices": [
+        "1976, 1977, 1978, 1979",
+        "12e"
+      ],
+      "affichee": "Franco Causio",
+      "alias": [
+        "Causio"
+      ]
+    },
+    {
+      "id": "juventus-bo-roberto-bettega",
+      "indices": [
+        "1976, 1977, 1978",
+        "4e"
+      ],
+      "affichee": "Roberto Bettega",
+      "alias": [
+        "Bettega"
+      ]
+    },
+    {
+      "id": "juventus-bo-jose-altafini",
+      "indices": [
+        "1974",
+        "15e"
+      ],
+      "affichee": "José Altafini",
+      "alias": [
+        "Altafini"
+      ]
+    },
+    {
+      "id": "juventus-bo-omar-sivori",
+      "indices": [
+        "1960, 1961, 1962, 1963, 1964",
+        "1er"
+      ],
+      "affichee": "Omar Sívori",
+      "alias": [
+        "Sívori"
+      ]
+    },
+    {
+      "id": "juventus-bo-nestor-combin",
+      "indices": [
+        "1964",
+        "19e"
+      ],
+      "affichee": "Nestor Combin",
+      "alias": [
+        "Combin"
+      ]
+    },
+    {
+      "id": "juventus-bo-john-charles",
+      "indices": [
+        "1957, 1958, 1959, 1960, 1961, 1962",
+        "3e"
+      ],
+      "affichee": "John Charles",
+      "alias": [
+        "Charles"
+      ]
+    },
+    {
+      "id": "juventus-bo-luis-del-sol",
+      "indices": [
+        "1962",
+        "15e"
+      ],
+      "affichee": "Luis del Sol",
+      "alias": [
+        "Sol",
+        "del Sol"
+      ]
+    },
+    {
+      "id": "juventus-bo-bruno-nicole",
+      "indices": [
+        "1958",
+        "19e"
+      ],
+      "affichee": "Bruno Nicolè",
+      "alias": [
+        "Nicolè"
+      ]
+    },
+    {
+      "id": "juventus-bo-giampiero-boniperti",
+      "indices": [
+        "1958",
+        "25e"
+      ],
+      "affichee": "Giampiero Boniperti",
+      "alias": [
+        "Boniperti"
+      ]
+    },
+    {
+      "id": "juventus-bo-kurt-hamrin",
+      "indices": [
+        "1957",
+        "22e"
+      ],
+      "affichee": "Kurt Hamrin",
+      "alias": [
+        "Hamrin"
+      ]
+    }
+  ],
+  "sous_categorie": "juventus",
+  "personnes": true
+}

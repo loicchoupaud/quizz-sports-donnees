@@ -1,0 +1,364 @@
+{
+  "id": "foot-club-spurs-effectif-2018",
+  "version": "dd8b0823398c",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Tottenham Hotspur - L’effectif 2018-2019",
+  "type_indice": "Poste, pays",
+  "question": "Cite les joueurs de l’effectif de Tottenham lors de la saison 2018-2019",
+  "jusqu_a_edition": "2019",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (page de saison)",
+    "repli": null,
+    "recoupement": "article Wikipédia de chaque joueur",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "spurs-effectif-hugo-lloris",
+      "indices": [
+        "Gardien",
+        "France"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "spurs-effectif-michel-vorm",
+      "indices": [
+        "Gardien",
+        "Pays-Bas"
+      ],
+      "affichee": "Michel Vorm",
+      "alias": [
+        "Vorm"
+      ]
+    },
+    {
+      "id": "spurs-effectif-paulo-gazzaniga",
+      "indices": [
+        "Gardien",
+        "Argentine"
+      ],
+      "affichee": "Paulo Gazzaniga",
+      "alias": [
+        "Gazzaniga"
+      ]
+    },
+    {
+      "id": "spurs-effectif-kieran-trippier",
+      "indices": [
+        "Défenseur",
+        "Angleterre"
+      ],
+      "affichee": "Kieran Trippier",
+      "alias": [
+        "Trippier"
+      ]
+    },
+    {
+      "id": "spurs-effectif-danny-rose",
+      "indices": [
+        "Défenseur",
+        "Angleterre"
+      ],
+      "affichee": "Danny Rose",
+      "alias": [
+        "Rose"
+      ]
+    },
+    {
+      "id": "spurs-effectif-toby-alderweireld",
+      "indices": [
+        "Défenseur",
+        "Belgique"
+      ],
+      "affichee": "Toby Alderweireld",
+      "alias": [
+        "Alderweireld"
+      ]
+    },
+    {
+      "id": "spurs-effectif-jan-vertonghen",
+      "indices": [
+        "Défenseur",
+        "Belgique"
+      ],
+      "affichee": "Jan Vertonghen",
+      "alias": [
+        "Vertonghen"
+      ]
+    },
+    {
+      "id": "spurs-effectif-davinson-sánchez",
+      "indices": [
+        "Défenseur",
+        "Colombie"
+      ],
+      "affichee": "Davinson Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "spurs-effectif-kyle-walker-peters",
+      "indices": [
+        "Défenseur",
+        "Angleterre"
+      ],
+      "affichee": "Kyle Walker-Peters",
+      "alias": [
+        "Walker-Peters"
+      ]
+    },
+    {
+      "id": "spurs-effectif-juan-foyth",
+      "indices": [
+        "Défenseur",
+        "Argentine"
+      ],
+      "affichee": "Juan Foyth",
+      "alias": [
+        "Foyth"
+      ]
+    },
+    {
+      "id": "spurs-effectif-serge-aurier",
+      "indices": [
+        "Défenseur",
+        "Côte d'Ivoire"
+      ],
+      "affichee": "Serge Aurier",
+      "alias": [
+        "Aurier"
+      ]
+    },
+    {
+      "id": "spurs-effectif-ben-davies",
+      "indices": [
+        "Défenseur",
+        "Pays de Galles"
+      ],
+      "affichee": "Ben Davies",
+      "alias": [
+        "Davies"
+      ]
+    },
+    {
+      "id": "spurs-effectif-timothy-eyoma",
+      "indices": [
+        "Milieu",
+        "Angleterre"
+      ],
+      "affichee": "Timothy Eyoma",
+      "alias": [
+        "Eyoma"
+      ]
+    },
+    {
+      "id": "spurs-effectif-harry-winks",
+      "indices": [
+        "Milieu",
+        "Angleterre"
+      ],
+      "affichee": "Harry Winks",
+      "alias": [
+        "Winks"
+      ]
+    },
+    {
+      "id": "spurs-effectif-erik-lamela",
+      "indices": [
+        "Milieu",
+        "Argentine"
+      ],
+      "affichee": "Erik Lamela",
+      "alias": [
+        "Lamela"
+      ]
+    },
+    {
+      "id": "spurs-effectif-victor-wanyama",
+      "indices": [
+        "Milieu",
+        "Kenya"
+      ],
+      "affichee": "Victor Wanyama",
+      "alias": [
+        "Wanyama"
+      ]
+    },
+    {
+      "id": "spurs-effectif-georges-kévin-nkoudou",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Georges-Kévin Nkoudou",
+      "alias": [
+        "Nkoudou"
+      ]
+    },
+    {
+      "id": "spurs-effectif-eric-dier",
+      "indices": [
+        "Milieu",
+        "Angleterre"
+      ],
+      "affichee": "Eric Dier",
+      "alias": [
+        "Dier"
+      ]
+    },
+    {
+      "id": "spurs-effectif-moussa-sissoko",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Moussa Sissoko",
+      "alias": [
+        "Sissoko"
+      ]
+    },
+    {
+      "id": "spurs-effectif-dele-alli",
+      "indices": [
+        "Milieu",
+        "Angleterre"
+      ],
+      "affichee": "Dele Alli",
+      "alias": [
+        "Alli"
+      ]
+    },
+    {
+      "id": "spurs-effectif-christian-eriksen",
+      "indices": [
+        "Milieu",
+        "Danemark"
+      ],
+      "affichee": "Christian Eriksen",
+      "alias": [
+        "Eriksen"
+      ]
+    },
+    {
+      "id": "spurs-effectif-lucas-moura",
+      "indices": [
+        "Milieu",
+        "Brésil"
+      ],
+      "affichee": "Lucas Moura",
+      "alias": [
+        "Moura"
+      ]
+    },
+    {
+      "id": "spurs-effectif-luke-amos",
+      "indices": [
+        "Milieu",
+        "Angleterre"
+      ],
+      "affichee": "Luke Amos",
+      "alias": [
+        "Amos"
+      ]
+    },
+    {
+      "id": "spurs-effectif-george-marsh",
+      "indices": [
+        "Milieu",
+        "Angleterre"
+      ],
+      "affichee": "George Marsh",
+      "alias": [
+        "Marsh"
+      ]
+    },
+    {
+      "id": "spurs-effectif-oliver-skipp",
+      "indices": [
+        "Milieu",
+        "Angleterre"
+      ],
+      "affichee": "Oliver Skipp",
+      "alias": [
+        "Skipp"
+      ]
+    },
+    {
+      "id": "spurs-effectif-mousa-dembélé",
+      "indices": [
+        "Milieu",
+        "Belgique"
+      ],
+      "affichee": "Mousa Dembélé",
+      "alias": [
+        "Dembélé"
+      ]
+    },
+    {
+      "id": "spurs-effectif-son-heung-min",
+      "indices": [
+        "Attaquant",
+        "Corée du Sud"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Heung-min"
+      ]
+    },
+    {
+      "id": "spurs-effectif-vincent-janssen",
+      "indices": [
+        "Attaquant",
+        "Pays-Bas"
+      ],
+      "affichee": "Vincent Janssen",
+      "alias": [
+        "Janssen"
+      ]
+    },
+    {
+      "id": "spurs-effectif-harry-kane",
+      "indices": [
+        "Attaquant",
+        "Angleterre"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-effectif-fernando-llorente",
+      "indices": [
+        "Attaquant",
+        "Espagne"
+      ],
+      "affichee": "Fernando Llorente",
+      "alias": [
+        "Llorente"
+      ]
+    },
+    {
+      "id": "spurs-effectif-kazaiah-sterling",
+      "indices": [
+        "Attaquant",
+        "Angleterre"
+      ],
+      "affichee": "Kazaiah Sterling",
+      "alias": [
+        "Sterling"
+      ]
+    }
+  ],
+  "sous_categorie": "tottenham-hotspur"
+}

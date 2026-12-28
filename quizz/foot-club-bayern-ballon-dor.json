@@ -1,0 +1,452 @@
+{
+  "version": "35fcf66b10a8",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-bayern-ballon-dor",
+  "titre": "Bayern Munich - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient au Bayern Munich",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "bayern-bo-harry-kane",
+      "indices": [
+        "2023, 2024, 2025, 2026",
+        "1er"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "bayern-bo-michael-olise",
+      "indices": [
+        "2025, 2026",
+        "9e"
+      ],
+      "affichee": "Michael Olise",
+      "alias": [
+        "Olise"
+      ]
+    },
+    {
+      "id": "bayern-bo-luis-diaz",
+      "indices": [
+        "2026",
+        "24e"
+      ],
+      "affichee": "Luis Díaz",
+      "alias": [
+        "Díaz"
+      ]
+    },
+    {
+      "id": "bayern-bo-dayot-upamecano",
+      "indices": [
+        "2026",
+        "26e"
+      ],
+      "affichee": "Dayot Upamecano",
+      "alias": [
+        "Upamecano"
+      ]
+    },
+    {
+      "id": "bayern-bo-kim-min-jae",
+      "indices": [
+        "2023",
+        "22e"
+      ],
+      "affichee": "Kim Min-jae",
+      "alias": [
+        "Min-jae"
+      ]
+    },
+    {
+      "id": "bayern-bo-jamal-musiala",
+      "indices": [
+        "2023",
+        "26e"
+      ],
+      "affichee": "Jamal Musiala",
+      "alias": [
+        "Musiala"
+      ]
+    },
+    {
+      "id": "bayern-bo-robert-lewandowski",
+      "indices": [
+        "2016, 2017, 2019, 2021, 2022",
+        "2e"
+      ],
+      "affichee": "Robert Lewandowski",
+      "alias": [
+        "Lewandowski"
+      ]
+    },
+    {
+      "id": "bayern-bo-sadio-mane",
+      "indices": [
+        "2022",
+        "2e"
+      ],
+      "affichee": "Sadio Mané",
+      "alias": [
+        "Mané"
+      ]
+    },
+    {
+      "id": "bayern-bo-joshua-kimmich",
+      "indices": [
+        "2022",
+        "25e"
+      ],
+      "affichee": "Joshua Kimmich",
+      "alias": [
+        "Kimmich"
+      ]
+    },
+    {
+      "id": "bayern-bo-mats-hummels",
+      "indices": [
+        "2017",
+        "27e"
+      ],
+      "affichee": "Mats Hummels",
+      "alias": [
+        "Hummels"
+      ]
+    },
+    {
+      "id": "bayern-bo-manuel-neuer",
+      "indices": [
+        "2014, 2016",
+        "3e"
+      ],
+      "affichee": "Manuel Neuer",
+      "alias": [
+        "Neuer"
+      ]
+    },
+    {
+      "id": "bayern-bo-arturo-vidal",
+      "indices": [
+        "2016",
+        "14e"
+      ],
+      "affichee": "Arturo Vidal",
+      "alias": [
+        "Vidal"
+      ]
+    },
+    {
+      "id": "bayern-bo-thomas-muller",
+      "indices": [
+        "2010, 2016",
+        "15e"
+      ],
+      "affichee": "Thomas Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bayern-bo-franck-ribery",
+      "indices": [
+        "2007, 2008, 2009, 2013",
+        "3e"
+      ],
+      "affichee": "Franck Ribéry",
+      "alias": [
+        "Ribéry"
+      ]
+    },
+    {
+      "id": "bayern-bo-arjen-robben",
+      "indices": [
+        "2010",
+        "14e"
+      ],
+      "affichee": "Arjen Robben",
+      "alias": [
+        "Robben"
+      ]
+    },
+    {
+      "id": "bayern-bo-bastian-schweinsteiger",
+      "indices": [
+        "2010",
+        "16e"
+      ],
+      "affichee": "Bastian Schweinsteiger",
+      "alias": [
+        "Schweinsteiger"
+      ]
+    },
+    {
+      "id": "bayern-bo-miroslav-klose",
+      "indices": [
+        "2010",
+        "21e"
+      ],
+      "affichee": "Miroslav Klose",
+      "alias": [
+        "Klose"
+      ]
+    },
+    {
+      "id": "bayern-bo-philipp-lahm",
+      "indices": [
+        "2006, 2010",
+        "22e"
+      ],
+      "affichee": "Philipp Lahm",
+      "alias": [
+        "Lahm"
+      ]
+    },
+    {
+      "id": "bayern-bo-lukas-podolski",
+      "indices": [
+        "2006",
+        "17e"
+      ],
+      "affichee": "Lukas Podolski",
+      "alias": [
+        "Podolski"
+      ]
+    },
+    {
+      "id": "bayern-bo-michael-ballack",
+      "indices": [
+        "2002, 2003, 2005",
+        "5e"
+      ],
+      "affichee": "Michael Ballack",
+      "alias": [
+        "Ballack"
+      ]
+    },
+    {
+      "id": "bayern-bo-roy-makaay",
+      "indices": [
+        "2003",
+        "13e"
+      ],
+      "affichee": "Roy Makaay",
+      "alias": [
+        "Makaay"
+      ]
+    },
+    {
+      "id": "bayern-bo-oliver-kahn",
+      "indices": [
+        "2000, 2001, 2002",
+        "3e"
+      ],
+      "affichee": "Oliver Kahn",
+      "alias": [
+        "Kahn"
+      ]
+    },
+    {
+      "id": "bayern-bo-bixente-lizarazu",
+      "indices": [
+        "1998, 2001",
+        "11e"
+      ],
+      "affichee": "Bixente Lizarazu",
+      "alias": [
+        "Lizarazu"
+      ]
+    },
+    {
+      "id": "bayern-bo-stefan-effenberg",
+      "indices": [
+        "1991, 1999, 2001",
+        "13e"
+      ],
+      "affichee": "Stefan Effenberg",
+      "alias": [
+        "Effenberg"
+      ]
+    },
+    {
+      "id": "bayern-bo-giovane-elber",
+      "indices": [
+        "2001",
+        "18e"
+      ],
+      "affichee": "Giovane Élber",
+      "alias": [
+        "Élber"
+      ]
+    },
+    {
+      "id": "bayern-bo-lothar-matthaus",
+      "indices": [
+        "1986, 1987, 1994, 1999",
+        "10e"
+      ],
+      "affichee": "Lothar Matthäus",
+      "alias": [
+        "Matthäus"
+      ]
+    },
+    {
+      "id": "bayern-bo-mario-basler",
+      "indices": [
+        "1999",
+        "21e"
+      ],
+      "affichee": "Mario Basler",
+      "alias": [
+        "Basler"
+      ]
+    },
+    {
+      "id": "bayern-bo-jurgen-klinsmann",
+      "indices": [
+        "1995, 1996",
+        "2e"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ]
+    },
+    {
+      "id": "bayern-bo-christian-ziege",
+      "indices": [
+        "1996",
+        "22e"
+      ],
+      "affichee": "Christian Ziege",
+      "alias": [
+        "Ziege"
+      ]
+    },
+    {
+      "id": "bayern-bo-jean-pierre-papin",
+      "indices": [
+        "1994",
+        "16e"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "bayern-bo-brian-laudrup",
+      "indices": [
+        "1992",
+        "6e"
+      ],
+      "affichee": "Brian Laudrup",
+      "alias": [
+        "Laudrup"
+      ]
+    },
+    {
+      "id": "bayern-bo-jean-marie-pfaff",
+      "indices": [
+        "1983, 1986, 1987",
+        "6e"
+      ],
+      "affichee": "Jean-Marie Pfaff",
+      "alias": [
+        "Pfaff"
+      ]
+    },
+    {
+      "id": "bayern-bo-soren-lerby",
+      "indices": [
+        "1983, 1985, 1986",
+        "12e"
+      ],
+      "affichee": "Søren Lerby",
+      "alias": [
+        "Lerby"
+      ]
+    },
+    {
+      "id": "bayern-bo-karl-heinz-rummenigge",
+      "indices": [
+        "1978, 1979, 1980, 1981, 1982, 1983, 1984",
+        "1er"
+      ],
+      "affichee": "Karl-Heinz Rummenigge",
+      "alias": [
+        "Rummenigge"
+      ]
+    },
+    {
+      "id": "bayern-bo-paul-breitner",
+      "indices": [
+        "1972, 1974, 1979, 1981, 1982",
+        "2e"
+      ],
+      "affichee": "Paul Breitner",
+      "alias": [
+        "Breitner"
+      ]
+    },
+    {
+      "id": "bayern-bo-franz-beckenbauer",
+      "indices": [
+        "1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976",
+        "1er"
+      ],
+      "affichee": "Franz Beckenbauer",
+      "alias": [
+        "Beckenbauer"
+      ]
+    },
+    {
+      "id": "bayern-bo-gerd-muller",
+      "indices": [
+        "1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976",
+        "1er"
+      ],
+      "affichee": "Gerd Müller",
+      "alias": [
+        "Müller"
+      ]
+    },
+    {
+      "id": "bayern-bo-sepp-maier",
+      "indices": [
+        "1974, 1975",
+        "5e"
+      ],
+      "affichee": "Sepp Maier",
+      "alias": [
+        "Maier"
+      ]
+    },
+    {
+      "id": "bayern-bo-uli-hoeness",
+      "indices": [
+        "1973, 1974",
+        "11e"
+      ],
+      "affichee": "Uli Hoeneß",
+      "alias": [
+        "Hoeneß"
+      ]
+    }
+  ],
+  "sous_categorie": "bayern-munich",
+  "personnes": true
+}

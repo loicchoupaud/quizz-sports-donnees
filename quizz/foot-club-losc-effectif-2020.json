@@ -1,0 +1,307 @@
+{
+  "id": "foot-club-losc-effectif-2020",
+  "version": "071ccfa15f4d",
+  "sport": "football",
+  "categorie": "clubs",
+  "type": "fixe",
+  "tolerance_fautes": 0,
+  "personnes": true,
+  "titre": "Lille - L’effectif 2020-2021",
+  "type_indice": "Poste, pays",
+  "question": "Cite les joueurs de l’effectif de Lille lors de la saison 2020-2021",
+  "jusqu_a_edition": "2021",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia EN (page de saison)",
+    "repli": null,
+    "recoupement": "article Wikipédia de chaque joueur",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "losc-effectif-orestis-karnezis",
+      "indices": [
+        "Gardien",
+        "Grèce"
+      ],
+      "affichee": "Orestis Karnezis",
+      "alias": [
+        "Karnezis"
+      ]
+    },
+    {
+      "id": "losc-effectif-mike-maignan",
+      "indices": [
+        "Gardien",
+        "France"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "losc-effectif-lucas-chevalier",
+      "indices": [
+        "Gardien",
+        "France"
+      ],
+      "affichee": "Lucas Chevalier",
+      "alias": [
+        "Chevalier"
+      ]
+    },
+    {
+      "id": "losc-effectif-zeki-çelik",
+      "indices": [
+        "Défenseur",
+        "Turquie"
+      ],
+      "affichee": "Zeki Çelik",
+      "alias": [
+        "Çelik"
+      ]
+    },
+    {
+      "id": "losc-effectif-tiago-djaló",
+      "indices": [
+        "Défenseur",
+        "Portugal"
+      ],
+      "affichee": "Tiago Djaló",
+      "alias": [
+        "Djaló"
+      ]
+    },
+    {
+      "id": "losc-effectif-sven-botman",
+      "indices": [
+        "Défenseur",
+        "Pays-Bas"
+      ],
+      "affichee": "Sven Botman",
+      "alias": [
+        "Botman"
+      ]
+    },
+    {
+      "id": "losc-effectif-josé-fonte",
+      "indices": [
+        "Défenseur",
+        "Portugal"
+      ],
+      "affichee": "José Fonte",
+      "alias": [
+        "Fonte"
+      ]
+    },
+    {
+      "id": "losc-effectif-jérémy-pied",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Jérémy Pied",
+      "alias": [
+        "Pied"
+      ]
+    },
+    {
+      "id": "losc-effectif-reinildo-mandava",
+      "indices": [
+        "Défenseur",
+        "Mozambique"
+      ],
+      "affichee": "Reinildo Mandava",
+      "alias": [
+        "Mandava"
+      ]
+    },
+    {
+      "id": "losc-effectif-domagoj-bradarić",
+      "indices": [
+        "Défenseur",
+        "Croatie"
+      ],
+      "affichee": "Domagoj Bradarić",
+      "alias": [
+        "Bradarić"
+      ]
+    },
+    {
+      "id": "losc-effectif-adama-soumaoro",
+      "indices": [
+        "Défenseur",
+        "France"
+      ],
+      "affichee": "Adama Soumaoro",
+      "alias": [
+        "Soumaoro"
+      ]
+    },
+    {
+      "id": "losc-effectif-xeka",
+      "indices": [
+        "Milieu",
+        "Portugal"
+      ],
+      "affichee": "Xeka",
+      "alias": []
+    },
+    {
+      "id": "losc-effectif-jonathan-ikoné",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Jonathan Ikoné",
+      "alias": [
+        "Ikoné"
+      ]
+    },
+    {
+      "id": "losc-effectif-yusuf-yazıcı",
+      "indices": [
+        "Milieu",
+        "Turquie"
+      ],
+      "affichee": "Yusuf Yazıcı",
+      "alias": [
+        "Yazıcı"
+      ]
+    },
+    {
+      "id": "losc-effectif-eugenio-pizzuto",
+      "indices": [
+        "Milieu",
+        "Mexique"
+      ],
+      "affichee": "Eugenio Pizzuto",
+      "alias": [
+        "Pizzuto"
+      ]
+    },
+    {
+      "id": "losc-effectif-renato-sanches",
+      "indices": [
+        "Milieu",
+        "Portugal"
+      ],
+      "affichee": "Renato Sanches",
+      "alias": [
+        "Sanches"
+      ]
+    },
+    {
+      "id": "losc-effectif-benjamin-andré",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Benjamin André",
+      "alias": [
+        "André"
+      ]
+    },
+    {
+      "id": "losc-effectif-boubakary-soumaré",
+      "indices": [
+        "Milieu",
+        "France"
+      ],
+      "affichee": "Boubakary Soumaré",
+      "alias": [
+        "Soumaré"
+      ]
+    },
+    {
+      "id": "losc-effectif-aguibou-camara",
+      "indices": [
+        "Milieu",
+        "Guinée"
+      ],
+      "affichee": "Aguibou Camara",
+      "alias": [
+        "Camara"
+      ]
+    },
+    {
+      "id": "losc-effectif-cheikh-niasse",
+      "indices": [
+        "Milieu",
+        "Sénégal"
+      ],
+      "affichee": "Cheikh Niasse",
+      "alias": [
+        "Niasse"
+      ]
+    },
+    {
+      "id": "losc-effectif-jonathan-bamba",
+      "indices": [
+        "Attaquant",
+        "France"
+      ],
+      "affichee": "Jonathan Bamba",
+      "alias": [
+        "Bamba"
+      ]
+    },
+    {
+      "id": "losc-effectif-jonathan-david",
+      "indices": [
+        "Attaquant",
+        "Canada"
+      ],
+      "affichee": "Jonathan David",
+      "alias": [
+        "David"
+      ]
+    },
+    {
+      "id": "losc-effectif-luiz-araújo",
+      "indices": [
+        "Attaquant",
+        "Brésil"
+      ],
+      "affichee": "Luiz Araújo",
+      "alias": [
+        "Araújo"
+      ]
+    },
+    {
+      "id": "losc-effectif-burak-yılmaz",
+      "indices": [
+        "Attaquant",
+        "Turquie"
+      ],
+      "affichee": "Burak Yılmaz",
+      "alias": [
+        "Yılmaz"
+      ]
+    },
+    {
+      "id": "losc-effectif-isaac-lihadji",
+      "indices": [
+        "Attaquant",
+        "France"
+      ],
+      "affichee": "Isaac Lihadji",
+      "alias": [
+        "Lihadji"
+      ]
+    },
+    {
+      "id": "losc-effectif-timothy-weah",
+      "indices": [
+        "Attaquant",
+        "États-Unis"
+      ],
+      "affichee": "Timothy Weah",
+      "alias": [
+        "Weah"
+      ]
+    }
+  ],
+  "sous_categorie": "losc-lille"
+}

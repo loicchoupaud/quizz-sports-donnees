@@ -1,0 +1,730 @@
+{
+  "version": "e4d5867c1ee1",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-real-madrid-ballon-dor",
+  "titre": "Real Madrid - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient au Real Madrid",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 900,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "real-madrid-bo-vinicius-junior",
+      "indices": [
+        "2022, 2023, 2024, 2026",
+        "2e"
+      ],
+      "affichee": "Vinícius Júnior",
+      "alias": [
+        "Vinicius",
+        "Vinicius Jr",
+        "Vini Jr"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-kylian-mbappe",
+      "indices": [
+        "2024, 2025, 2026",
+        "2e"
+      ],
+      "affichee": "Kylian Mbappé",
+      "alias": [
+        "Mbappé"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-jude-bellingham",
+      "indices": [
+        "2023, 2024, 2025, 2026",
+        "3e"
+      ],
+      "affichee": "Jude Bellingham",
+      "alias": [
+        "Bellingham"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-marc-cucurella",
+      "indices": [
+        "2026",
+        "18e"
+      ],
+      "affichee": "Marc Cucurella",
+      "alias": [
+        "Cucurella"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-vinicius",
+      "indices": [
+        "2025",
+        "16e"
+      ],
+      "affichee": "Vinícius",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-dani-carvajal",
+      "indices": [
+        "2024",
+        "4e"
+      ],
+      "affichee": "Dani Carvajal",
+      "alias": [
+        "Carvajal"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-toni-kroos",
+      "indices": [
+        "2016, 2017, 2024",
+        "9e"
+      ],
+      "affichee": "Toni Kroos",
+      "alias": [
+        "Kroos"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-federico-valverde",
+      "indices": [
+        "2024",
+        "17e"
+      ],
+      "affichee": "Federico Valverde",
+      "alias": [
+        "Valverde"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-antonio-rudiger",
+      "indices": [
+        "2022, 2024",
+        "22e"
+      ],
+      "affichee": "Antonio Rüdiger",
+      "alias": [
+        "Rüdiger"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-karim-benzema",
+      "indices": [
+        "2009, 2017, 2018, 2019, 2021, 2022, 2023",
+        "1er"
+      ],
+      "affichee": "Karim Benzema",
+      "alias": [
+        "Benzema"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-luka-modric",
+      "indices": [
+        "2016, 2017, 2018, 2021, 2022, 2023",
+        "1er"
+      ],
+      "affichee": "Luka Modrić",
+      "alias": [
+        "Modrić"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-thibaut-courtois",
+      "indices": [
+        "2018, 2022",
+        "7e"
+      ],
+      "affichee": "Thibaut Courtois",
+      "alias": [
+        "Courtois"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-casemiro",
+      "indices": [
+        "2022",
+        "17e"
+      ],
+      "affichee": "Casemiro",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-eden-hazard",
+      "indices": [
+        "2019",
+        "13e"
+      ],
+      "affichee": "Eden Hazard",
+      "alias": [
+        "Hazard"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-cristiano-ronaldo",
+      "indices": [
+        "2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018",
+        "1er"
+      ],
+      "affichee": "Cristiano Ronaldo",
+      "alias": [
+        "Ronaldo"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-sergio-ramos",
+      "indices": [
+        "2008, 2016, 2017, 2018",
+        "6e"
+      ],
+      "affichee": "Sergio Ramos",
+      "alias": [
+        "Ramos"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-gareth-bale",
+      "indices": [
+        "2016, 2018",
+        "6e"
+      ],
+      "affichee": "Gareth Bale",
+      "alias": [
+        "Bale"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-raphael-varane",
+      "indices": [
+        "2018",
+        "7e"
+      ],
+      "affichee": "Raphaël Varane",
+      "alias": [
+        "Varane"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-isco",
+      "indices": [
+        "2017, 2018",
+        "12e"
+      ],
+      "affichee": "Isco",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-marcelo",
+      "indices": [
+        "2017, 2018",
+        "16e"
+      ],
+      "affichee": "Marcelo",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-pepe",
+      "indices": [
+        "2016",
+        "9e"
+      ],
+      "affichee": "Pepe",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-iker-casillas",
+      "indices": [
+        "2007, 2008, 2009, 2010",
+        "4e"
+      ],
+      "affichee": "Iker Casillas",
+      "alias": [
+        "Casillas"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-xabi-alonso",
+      "indices": [
+        "2010",
+        "10e"
+      ],
+      "affichee": "Xabi Alonso",
+      "alias": [
+        "Alonso"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-mesut-ozil",
+      "indices": [
+        "2010",
+        "13e"
+      ],
+      "affichee": "Mesut Özil",
+      "alias": [
+        "Özil"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-kaka",
+      "indices": [
+        "2009",
+        "6e"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-ruud-van-nistelrooy",
+      "indices": [
+        "2007, 2008",
+        "6e"
+      ],
+      "affichee": "Ruud van Nistelrooy",
+      "alias": [
+        "Nistelrooy",
+        "van Nistelrooy"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-fabio-cannavaro",
+      "indices": [
+        "2006, 2007",
+        "1er"
+      ],
+      "affichee": "Fabio Cannavaro",
+      "alias": [
+        "Cannavaro"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-robinho",
+      "indices": [
+        "2007",
+        "9e"
+      ],
+      "affichee": "Robinho",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-zinedine-zidane",
+      "indices": [
+        "2001, 2002, 2003, 2004, 2005, 2006",
+        "4e"
+      ],
+      "affichee": "Zinédine Zidane",
+      "alias": [
+        "Zidane"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-luis-figo",
+      "indices": [
+        "2000, 2001, 2002, 2004",
+        "1er"
+      ],
+      "affichee": "Luís Figo",
+      "alias": [
+        "Figo"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-fernando-morientes",
+      "indices": [
+        "2004",
+        "17e"
+      ],
+      "affichee": "Fernando Morientes",
+      "alias": [
+        "Morientes"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-ronaldo",
+      "indices": [
+        "2002, 2003",
+        "1er"
+      ],
+      "affichee": "Ronaldo",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-roberto-carlos",
+      "indices": [
+        "1997, 1998, 1999, 2002, 2003",
+        "2e"
+      ],
+      "affichee": "Roberto Carlos",
+      "alias": [
+        "Carlos"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-raul",
+      "indices": [
+        "1996, 1997, 1998, 1999, 2002, 2003",
+        "7e"
+      ],
+      "affichee": "Raúl",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-david-beckham",
+      "indices": [
+        "2003",
+        "10e"
+      ],
+      "affichee": "David Beckham",
+      "alias": [
+        "Beckham"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-raul-gonzalez",
+      "indices": [
+        "2000, 2001",
+        "2e"
+      ],
+      "affichee": "Raúl González",
+      "alias": [
+        "González"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-roberto-carlos-da-silva",
+      "indices": [
+        "2000, 2001",
+        "14e"
+      ],
+      "affichee": "Roberto Carlos da Silva",
+      "alias": [
+        "Silva",
+        "da Silva"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-fernando-redondo",
+      "indices": [
+        "2000",
+        "18e"
+      ],
+      "affichee": "Fernando Redondo",
+      "alias": [
+        "Redondo"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-davor-suker",
+      "indices": [
+        "1996, 1998",
+        "2e"
+      ],
+      "affichee": "Davor Šuker",
+      "alias": [
+        "Šuker"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-predrag-mijatovic",
+      "indices": [
+        "1996, 1997, 1998",
+        "2e"
+      ],
+      "affichee": "Predrag Mijatović",
+      "alias": [
+        "Mijatović"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-fernando-hierro",
+      "indices": [
+        "1995, 1997, 1998",
+        "17e"
+      ],
+      "affichee": "Fernando Hierro",
+      "alias": [
+        "Hierro"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-clarence-seedorf",
+      "indices": [
+        "1997, 1998",
+        "17e"
+      ],
+      "affichee": "Clarence Seedorf",
+      "alias": [
+        "Seedorf"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-michael-laudrup",
+      "indices": [
+        "1994, 1995",
+        "10e"
+      ],
+      "affichee": "Michael Laudrup",
+      "alias": [
+        "Laudrup"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-juan-esnaider",
+      "indices": [
+        "1995",
+        "27e"
+      ],
+      "affichee": "Juan Esnaider",
+      "alias": [
+        "Esnaider"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-ivan-zamorano",
+      "indices": [
+        "1995",
+        "27e"
+      ],
+      "affichee": "Iván Zamorano",
+      "alias": [
+        "Zamorano"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-gheorghe-hagi",
+      "indices": [
+        "1991",
+        "21e"
+      ],
+      "affichee": "Gheorghe Hagi",
+      "alias": [
+        "Hagi"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-rafael-martin-vazquez",
+      "indices": [
+        "1990",
+        "12e"
+      ],
+      "affichee": "Rafael Martín Vázquez",
+      "alias": [
+        "Vázquez"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-michel",
+      "indices": [
+        "1987, 1988, 1989",
+        "4e"
+      ],
+      "affichee": "Míchel",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-emilio-butragueno",
+      "indices": [
+        "1985, 1986, 1987",
+        "3e"
+      ],
+      "affichee": "Emilio Butragueño",
+      "alias": [
+        "Butragueño"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-rafael-gordillo",
+      "indices": [
+        "1985",
+        "14e"
+      ],
+      "affichee": "Rafael Gordillo",
+      "alias": [
+        "Gordillo"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-uli-stielike",
+      "indices": [
+        "1979, 1981",
+        "19e"
+      ],
+      "affichee": "Uli Stielike",
+      "alias": [
+        "Stielike"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-jose-martinez-sanchez",
+      "indices": [
+        "1977",
+        "20e"
+      ],
+      "affichee": "José Martínez Sánchez",
+      "alias": [
+        "Sánchez"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-santillana",
+      "indices": [
+        "1976",
+        "21e"
+      ],
+      "affichee": "Santillana",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-paul-breitner",
+      "indices": [
+        "1974, 1975",
+        "4e"
+      ],
+      "affichee": "Paul Breitner",
+      "alias": [
+        "Breitner"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-gunter-netzer",
+      "indices": [
+        "1973, 1975",
+        "9e"
+      ],
+      "affichee": "Günter Netzer",
+      "alias": [
+        "Netzer"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-pirri",
+      "indices": [
+        "1967, 1968, 1971, 1975",
+        "10e"
+      ],
+      "affichee": "Pirri",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-amancio-amaro",
+      "indices": [
+        "1965, 1968, 1972",
+        "7e"
+      ],
+      "affichee": "Amancio Amaro",
+      "alias": [
+        "Amaro"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-manuel-velazquez",
+      "indices": [
+        "1969",
+        "18e"
+      ],
+      "affichee": "Manuel Velázquez",
+      "alias": [
+        "Velázquez"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-pedro-de-felipe",
+      "indices": [
+        "1967",
+        "27e"
+      ],
+      "affichee": "Pedro de Felipe",
+      "alias": [
+        "Felipe",
+        "de Felipe"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-ferenc-puskas",
+      "indices": [
+        "1959, 1960, 1961, 1965",
+        "2e"
+      ],
+      "affichee": "Ferenc Puskás",
+      "alias": [
+        "Puskás"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-amancio",
+      "indices": [
+        "1964",
+        "3e"
+      ],
+      "affichee": "Amancio",
+      "alias": []
+    },
+    {
+      "id": "real-madrid-bo-francisco-gento",
+      "indices": [
+        "1957, 1958, 1959, 1960, 1961, 1962",
+        "8e"
+      ],
+      "affichee": "Francisco Gento",
+      "alias": [
+        "Gento"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-luis-del-sol",
+      "indices": [
+        "1960, 1962",
+        "15e"
+      ],
+      "affichee": "Luis del Sol",
+      "alias": [
+        "Sol",
+        "del Sol"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-alfredo-di-stefano",
+      "indices": [
+        "1956, 1957, 1959, 1960, 1961",
+        "1er"
+      ],
+      "affichee": "Alfredo Di Stéfano",
+      "alias": [
+        "Di Stéfano",
+        "Stéfano"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-jose-santamaria",
+      "indices": [
+        "1961",
+        "10e"
+      ],
+      "affichee": "José Santamaría",
+      "alias": [
+        "Santamaría"
+      ]
+    },
+    {
+      "id": "real-madrid-bo-raymond-kopa",
+      "indices": [
+        "1956, 1957, 1958, 1959",
+        "1er"
+      ],
+      "affichee": "Raymond Kopa",
+      "alias": [
+        "Kopa"
+      ]
+    }
+  ],
+  "sous_categorie": "real-madrid",
+  "personnes": true
+}

@@ -1,0 +1,188 @@
+{
+  "version": "7efcd53024d8",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-spurs-ballon-dor",
+  "titre": "Tottenham Hotspur - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à Tottenham",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 300,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "spurs-bo-harry-kane",
+      "indices": [
+        "2017, 2018, 2021, 2022, 2023",
+        "10e"
+      ],
+      "affichee": "Harry Kane",
+      "alias": [
+        "Kane"
+      ]
+    },
+    {
+      "id": "spurs-bo-son-heung-min",
+      "indices": [
+        "2019, 2022",
+        "11e"
+      ],
+      "affichee": "Son Heung-min",
+      "alias": [
+        "Heung-min"
+      ]
+    },
+    {
+      "id": "spurs-bo-hugo-lloris",
+      "indices": [
+        "2016, 2018, 2019",
+        "20e"
+      ],
+      "affichee": "Hugo Lloris",
+      "alias": [
+        "Lloris"
+      ]
+    },
+    {
+      "id": "spurs-bo-dimitar-berbatov",
+      "indices": [
+        "2007",
+        "30e"
+      ],
+      "affichee": "Dimitar Berbatov",
+      "alias": [
+        "Berbatov"
+      ]
+    },
+    {
+      "id": "spurs-bo-david-ginola",
+      "indices": [
+        "1999",
+        "26e"
+      ],
+      "affichee": "David Ginola",
+      "alias": [
+        "Ginola"
+      ]
+    },
+    {
+      "id": "spurs-bo-jurgen-klinsmann",
+      "indices": [
+        "1994, 1995",
+        "2e"
+      ],
+      "affichee": "Jürgen Klinsmann",
+      "alias": [
+        "Klinsmann"
+      ]
+    },
+    {
+      "id": "spurs-bo-gary-lineker",
+      "indices": [
+        "1989, 1990, 1991",
+        "6e"
+      ],
+      "affichee": "Gary Lineker",
+      "alias": [
+        "Lineker"
+      ]
+    },
+    {
+      "id": "spurs-bo-paul-gascoigne",
+      "indices": [
+        "1990",
+        "4e"
+      ],
+      "affichee": "Paul Gascoigne",
+      "alias": [
+        "Gascoigne"
+      ]
+    },
+    {
+      "id": "spurs-bo-glenn-hoddle",
+      "indices": [
+        "1987",
+        "30e"
+      ],
+      "affichee": "Glenn Hoddle",
+      "alias": [
+        "Hoddle"
+      ]
+    },
+    {
+      "id": "spurs-bo-pat-jennings",
+      "indices": [
+        "1973, 1975, 1985",
+        "21e"
+      ],
+      "affichee": "Pat Jennings",
+      "alias": [
+        "Jennings"
+      ]
+    },
+    {
+      "id": "spurs-bo-martin-chivers",
+      "indices": [
+        "1971",
+        "8e"
+      ],
+      "affichee": "Martin Chivers",
+      "alias": [
+        "Chivers"
+      ]
+    },
+    {
+      "id": "spurs-bo-jimmy-greaves",
+      "indices": [
+        "1961, 1962, 1963, 1964, 1967, 1968",
+        "3e"
+      ],
+      "affichee": "Jimmy Greaves",
+      "alias": [
+        "Greaves"
+      ]
+    },
+    {
+      "id": "spurs-bo-danny-blanchflower",
+      "indices": [
+        "1957, 1958, 1961",
+        "14e"
+      ],
+      "affichee": "Danny Blanchflower",
+      "alias": [
+        "Blanchflower"
+      ]
+    },
+    {
+      "id": "spurs-bo-bobby-smith",
+      "indices": [
+        "1960",
+        "14e"
+      ],
+      "affichee": "Bobby Smith",
+      "alias": [
+        "Smith"
+      ]
+    },
+    {
+      "id": "spurs-bo-cliff-jones",
+      "indices": [
+        "1959",
+        "23e"
+      ],
+      "affichee": "Cliff Jones",
+      "alias": [
+        "Jones"
+      ]
+    }
+  ],
+  "sous_categorie": "tottenham-hotspur",
+  "personnes": true
+}

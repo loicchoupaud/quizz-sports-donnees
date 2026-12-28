@@ -1,0 +1,462 @@
+{
+  "version": "6c09129649d7",
+  "sport": "football",
+  "tolerance_fautes": 0,
+  "categorie": "clubs",
+  "type": "fixe",
+  "id": "foot-club-milan-ballon-dor",
+  "titre": "AC Milan - Joueurs classés au Ballon d’or",
+  "type_indice": "Années, meilleur rang",
+  "question": "Cite les joueurs classés au Ballon d’or alors qu’ils jouaient à l’AC Milan",
+  "jusqu_a_edition": "2026",
+  "duree_secondes": 600,
+  "source": {
+    "nom": "Wikipédia FR (pages « Ballon d’or AAAA »)",
+    "repli": null,
+    "recoupement": "podiums : RSSSF et quizz publiés ; pas de 2e source pour les places 4 et suivantes",
+    "date_import": "2026-12-21"
+  },
+  "reponses": [
+    {
+      "id": "milan-bo-rafael-leao",
+      "indices": [
+        "2022",
+        "14e"
+      ],
+      "affichee": "Rafael Leão",
+      "alias": [
+        "Leão"
+      ]
+    },
+    {
+      "id": "milan-bo-mike-maignan",
+      "indices": [
+        "2022",
+        "25e"
+      ],
+      "affichee": "Mike Maignan",
+      "alias": [
+        "Maignan"
+      ]
+    },
+    {
+      "id": "milan-bo-gianluigi-donnarumma",
+      "indices": [
+        "2021",
+        "10e"
+      ],
+      "affichee": "Gianluigi Donnarumma",
+      "alias": [
+        "Donnarumma"
+      ]
+    },
+    {
+      "id": "milan-bo-simon-kjaer",
+      "indices": [
+        "2021",
+        "18e"
+      ],
+      "affichee": "Simon Kjær",
+      "alias": [
+        "Kjær"
+      ]
+    },
+    {
+      "id": "milan-bo-leonardo-bonucci",
+      "indices": [
+        "2017",
+        "21e"
+      ],
+      "affichee": "Leonardo Bonucci",
+      "alias": [
+        "Bonucci"
+      ]
+    },
+    {
+      "id": "milan-bo-kaka",
+      "indices": [
+        "2004, 2005, 2006, 2007, 2008, 2009",
+        "1er"
+      ],
+      "affichee": "Kaká",
+      "alias": []
+    },
+    {
+      "id": "milan-bo-paolo-maldini",
+      "indices": [
+        "1989, 1992, 1993, 1994, 1995, 1996, 2000, 2003, 2004, 2005, 2007",
+        "3e"
+      ],
+      "affichee": "Paolo Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    },
+    {
+      "id": "milan-bo-andrea-pirlo",
+      "indices": [
+        "2006, 2007",
+        "5e"
+      ],
+      "affichee": "Andrea Pirlo",
+      "alias": [
+        "Pirlo"
+      ]
+    },
+    {
+      "id": "milan-bo-gennaro-gattuso",
+      "indices": [
+        "2006, 2007",
+        "14e"
+      ],
+      "affichee": "Gennaro Gattuso",
+      "alias": [
+        "Gattuso"
+      ]
+    },
+    {
+      "id": "milan-bo-filippo-inzaghi",
+      "indices": [
+        "2002, 2003, 2007",
+        "16e"
+      ],
+      "affichee": "Filippo Inzaghi",
+      "alias": [
+        "Inzaghi"
+      ]
+    },
+    {
+      "id": "milan-bo-clarence-seedorf",
+      "indices": [
+        "2007",
+        "19e"
+      ],
+      "affichee": "Clarence Seedorf",
+      "alias": [
+        "Seedorf"
+      ]
+    },
+    {
+      "id": "milan-bo-andriy-chevtchenko",
+      "indices": [
+        "1999, 2000, 2001, 2003, 2004, 2005",
+        "1er"
+      ],
+      "affichee": "Andriy Chevtchenko",
+      "alias": [
+        "Chevtchenko",
+        "Shevchenko",
+        "Andriy Shevchenko",
+        "Andrei Shevchenko"
+      ]
+    },
+    {
+      "id": "milan-bo-dida",
+      "indices": [
+        "2003",
+        "13e"
+      ],
+      "affichee": "Dida",
+      "alias": []
+    },
+    {
+      "id": "milan-bo-alessandro-nesta",
+      "indices": [
+        "2003",
+        "13e"
+      ],
+      "affichee": "Alessandro Nesta",
+      "alias": [
+        "Nesta"
+      ]
+    },
+    {
+      "id": "milan-bo-rivaldo",
+      "indices": [
+        "2002",
+        "8e"
+      ],
+      "affichee": "Rivaldo",
+      "alias": []
+    },
+    {
+      "id": "milan-bo-rui-costa",
+      "indices": [
+        "2001",
+        "25e"
+      ],
+      "affichee": "Rui Costa",
+      "alias": [
+        "Costa"
+      ]
+    },
+    {
+      "id": "milan-bo-fernando-redondo",
+      "indices": [
+        "2000",
+        "18e"
+      ],
+      "affichee": "Fernando Redondo",
+      "alias": [
+        "Redondo"
+      ]
+    },
+    {
+      "id": "milan-bo-oliver-bierhoff",
+      "indices": [
+        "1998, 1999",
+        "18e"
+      ],
+      "affichee": "Oliver Bierhoff",
+      "alias": [
+        "Bierhoff"
+      ]
+    },
+    {
+      "id": "milan-bo-marcel-desailly",
+      "indices": [
+        "1994, 1995, 1996, 1998",
+        "8e"
+      ],
+      "affichee": "Marcel Desailly",
+      "alias": [
+        "Desailly"
+      ]
+    },
+    {
+      "id": "milan-bo-edgar-davids",
+      "indices": [
+        "1998",
+        "8e"
+      ],
+      "affichee": "Edgar Davids",
+      "alias": [
+        "Davids"
+      ]
+    },
+    {
+      "id": "milan-bo-george-weah",
+      "indices": [
+        "1995, 1996",
+        "1er"
+      ],
+      "affichee": "George Weah",
+      "alias": [
+        "Weah"
+      ]
+    },
+    {
+      "id": "milan-bo-franco-baresi",
+      "indices": [
+        "1988, 1989, 1990, 1992, 1993, 1994, 1995",
+        "2e"
+      ],
+      "affichee": "Franco Baresi",
+      "alias": [
+        "Baresi"
+      ]
+    },
+    {
+      "id": "milan-bo-dejan-savicevic",
+      "indices": [
+        "1994, 1995",
+        "9e"
+      ],
+      "affichee": "Dejan Savićević",
+      "alias": [
+        "Savićević"
+      ]
+    },
+    {
+      "id": "milan-bo-zvonimir-boban",
+      "indices": [
+        "1994, 1995",
+        "23e"
+      ],
+      "affichee": "Zvonimir Boban",
+      "alias": [
+        "Boban"
+      ]
+    },
+    {
+      "id": "milan-bo-jean-pierre-papin",
+      "indices": [
+        "1992, 1994",
+        "16e"
+      ],
+      "affichee": "Jean-Pierre Papin",
+      "alias": [
+        "Papin"
+      ]
+    },
+    {
+      "id": "milan-bo-marco-van-basten",
+      "indices": [
+        "1987, 1988, 1989, 1991, 1992",
+        "1er"
+      ],
+      "affichee": "Marco van Basten",
+      "alias": [
+        "Van Basten",
+        "Basten"
+      ]
+    },
+    {
+      "id": "milan-bo-frank-rijkaard",
+      "indices": [
+        "1988, 1989, 1990, 1992",
+        "3e"
+      ],
+      "affichee": "Frank Rijkaard",
+      "alias": [
+        "Rijkaard",
+        "Frank Rĳkaard"
+      ]
+    },
+    {
+      "id": "milan-bo-ruud-gullit",
+      "indices": [
+        "1987, 1988, 1989, 1991",
+        "1er"
+      ],
+      "affichee": "Ruud Gullit",
+      "alias": [
+        "Gullit"
+      ]
+    },
+    {
+      "id": "milan-bo-mark-hateley",
+      "indices": [
+        "1984, 1985, 1987",
+        "14e"
+      ],
+      "affichee": "Mark Hateley",
+      "alias": [
+        "Hateley"
+      ]
+    },
+    {
+      "id": "milan-bo-eric-gerets",
+      "indices": [
+        "1983",
+        "19e"
+      ],
+      "affichee": "Éric Gerets",
+      "alias": [
+        "Gerets"
+      ]
+    },
+    {
+      "id": "milan-bo-gianni-rivera",
+      "indices": [
+        "1962, 1963, 1964, 1965, 1967, 1968, 1969, 1970, 1972, 1973",
+        "1er"
+      ],
+      "affichee": "Gianni Rivera",
+      "alias": [
+        "Rivera"
+      ]
+    },
+    {
+      "id": "milan-bo-pierino-prati",
+      "indices": [
+        "1969",
+        "8e"
+      ],
+      "affichee": "Pierino Prati",
+      "alias": [
+        "Prati"
+      ]
+    },
+    {
+      "id": "milan-bo-angelo-sormani",
+      "indices": [
+        "1969",
+        "15e"
+      ],
+      "affichee": "Angelo Sormani",
+      "alias": [
+        "Sormani"
+      ]
+    },
+    {
+      "id": "milan-bo-karl-heinz-schnellinger",
+      "indices": [
+        "1965",
+        "12e"
+      ],
+      "affichee": "Karl-Heinz Schnellinger",
+      "alias": [
+        "Schnellinger"
+      ]
+    },
+    {
+      "id": "milan-bo-jose-altafini",
+      "indices": [
+        "1963, 1964",
+        "11e"
+      ],
+      "affichee": "José Altafini",
+      "alias": [
+        "Altafini"
+      ]
+    },
+    {
+      "id": "milan-bo-giovanni-trapattoni",
+      "indices": [
+        "1963",
+        "8e"
+      ],
+      "affichee": "Giovanni Trapattoni",
+      "alias": [
+        "Trapattoni"
+      ]
+    },
+    {
+      "id": "milan-bo-cesare-maldini",
+      "indices": [
+        "1963",
+        "17e"
+      ],
+      "affichee": "Cesare Maldini",
+      "alias": [
+        "Maldini"
+      ]
+    },
+    {
+      "id": "milan-bo-jimmy-greaves",
+      "indices": [
+        "1961",
+        "28e"
+      ],
+      "affichee": "Jimmy Greaves",
+      "alias": [
+        "Greaves"
+      ]
+    },
+    {
+      "id": "milan-bo-nils-liedholm",
+      "indices": [
+        "1958, 1959",
+        "8e"
+      ],
+      "affichee": "Nils Liedholm",
+      "alias": [
+        "Liedholm"
+      ]
+    },
+    {
+      "id": "milan-bo-juan-schiaffino",
+      "indices": [
+        "1956, 1957",
+        "13e"
+      ],
+      "affichee": "Juan Schiaffino",
+      "alias": [
+        "Schiaffino"
+      ]
+    }
+  ],
+  "sous_categorie": "ac-milan",
+  "personnes": true
+}
